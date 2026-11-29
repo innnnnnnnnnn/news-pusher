@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/eb6bc7798ab351d0bdb8026823b56692",
-    "title": "Own this website 2026-11-25 20:00",
-    "titleZh": "擁有本網站 2026-11-25 20:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/eb6bc7798ab351d0bdb8026823b56692",
-    "image": null,
-    "pushedAt": "2026-11-25T20:31:08.902Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/25/business/nvidia-stock-insider-trading-rumor.html",
     "title": "A Rumored $300 Million Score on Nvidia’s Stock Surge Isn’t Backed by Trading Records",
     "titleZh": "關於英偉達股價大漲的傳言沒有交易記錄的支持",
@@ -3516,7 +3507,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
     "image": null,
-    "pushedAt": "2026-11-29T16:34:42.944Z"
+    "pushedAt": "2026-11-29T18:15:55.322Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-26/milei-s-overhaul-of-argentina-s-central-bank-wins-final-approval-in-congress",
@@ -5397,7 +5388,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-spain-abascal-promo-zlgq/27int-spain-abascal-promo-zlgq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T16:33:04.609Z"
+    "pushedAt": "2026-11-29T18:14:08.308Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/27/world/middleeast/egypt-journalist-trial-lina-attalah-mada-masr.html",
@@ -5406,7 +5397,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/27/world/middleeast/egypt-journalist-trial-lina-attalah-mada-masr.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-Eygpt-journalist-vfzk/27int-Eygpt-journalist-vfzk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T16:33:54.584Z"
+    "pushedAt": "2026-11-29T18:15:06.177Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/27/world/europe/france-bookstore-crisis-closures.html",
@@ -5415,7 +5406,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/27/world/europe/france-bookstore-crisis-closures.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-france-bookshops-gmfk/27int-france-bookshops-gmfk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T16:34:18.907Z"
+    "pushedAt": "2026-11-29T18:15:30.855Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says",
@@ -8403,7 +8394,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-11-29/uk-streaming-services-viewers-to-pay-bbc-license-fee-times-says",
     "image": null,
-    "pushedAt": "2026-11-29T16:33:28.698Z"
+    "pushedAt": "2026-11-29T18:14:41.842Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/11/29/the-first-skirmish-over-the-democrats-future",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video",
     "image": null,
     "pushedAt": "2026-11-29T18:13:40.980Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
+    "title": "Live Updates: Spain Votes in Snap Election That Could Topple Sánchez",
+    "titleZh": "即時更新：西班牙提前大選投票可能推翻桑切斯",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29live-spainelection-fmjq-promo/29live-spainelection-fmjq-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-11-29T18:16:23.358Z"
   }
 ]
