@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-25/spacex-receives-government-approval-to-launch-space-data-centers",
-    "title": "SpaceX Wins Government Approval to Launch Space Data Centers",
-    "titleZh": "SpaceX 獲得政府批准啟動太空資料中心",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-25/spacex-receives-government-approval-to-launch-space-data-centers",
-    "image": null,
-    "pushedAt": "2026-11-26T04:41:12.288Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-25/open-interest-11-25-2026-video",
     "title": "Nasdaq 100 Enters Bear Market",
     "titleZh": "納斯達克 100 指數進入熊市",
@@ -3462,7 +3453,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/26/business/democrats-congress-agenda-taxes-spending.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27dc-dem-agenda--01-wzbj/27dc-dem-agenda--01-wzbj-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-11-29T10:28:56.072Z"
+    "pushedAt": "2026-11-29T12:07:40.280Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-26/oil-refining-profits-crash-with-global-fuel-supply-rebounding",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-pakistan-military-chzf/29int-pakistan-military-chzf-mediumSquareAt3X.jpg",
     "pushedAt": "2026-11-29T12:07:14.044Z"
+  },
+  {
+    "id": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408",
+    "title": "Democrats to target tax loophole beloved by US tech billionaires",
+    "titleZh": "民主黨瞄準美國科技億萬富翁喜愛的稅收漏洞",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2c64d514-4060-4823-87c2-4dd84218ed20.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-11-29T12:08:06.570Z"
   }
 ]
