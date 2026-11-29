@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-25/cme-e-mini-options-briefly-paused-during-chaotic-opening-session",
-    "title": "CME E-Mini Options Briefly Paused During Chaotic Opening Session",
-    "titleZh": "CME E-Mini 選擇權在開盤混亂期間短暫暫停",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-25/cme-e-mini-options-briefly-paused-during-chaotic-opening-session",
-    "image": null,
-    "pushedAt": "2026-11-25T18:58:31.391Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-25/s-p-says-it-may-downgrade-nvidia-s-ratings-on-governance-worries",
     "title": "S&P Says It May Downgrade Nvidia’s Ratings on Governance Worries",
     "titleZh": "標準普爾表示可能因治理擔憂而下調英偉達評級",
@@ -2769,7 +2760,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
     "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26nvidia-SEAsia-wvmq/26nvidia-SEAsia-wvmq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T11:21:53.698Z"
+    "pushedAt": "2026-11-29T13:00:03.553Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-26/lagarde-says-ai-has-helped-europe-withstand-higher-energy-prices",
@@ -3219,7 +3210,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/11/26/welcome-to-baby-governor-school",
     "image": null,
-    "pushedAt": "2026-11-29T11:22:16.691Z"
+    "pushedAt": "2026-11-29T13:00:26.590Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/11/26/congress-takes-aim-at-the-red-tape-that-makes-it-hard-to-build",
@@ -3228,7 +3219,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/11/26/congress-takes-aim-at-the-red-tape-that-makes-it-hard-to-build",
     "image": null,
-    "pushedAt": "2026-11-29T11:22:39.957Z"
+    "pushedAt": "2026-11-29T13:00:49.959Z"
   },
   {
     "id": "https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
@@ -3237,7 +3228,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
     "image": null,
-    "pushedAt": "2026-11-29T11:23:29.592Z"
+    "pushedAt": "2026-11-29T13:01:36.477Z"
   },
   {
     "id": "https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
@@ -7008,7 +6999,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-uk-royals-catherine-cancer--pkgv/27int-uk-royals-catherine-cancer--pkgv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T11:23:53.926Z"
+    "pushedAt": "2026-11-29T13:01:59.866Z"
   },
   {
     "id": "https://flipso.com/p/17112f8d26945ccdb4d0fce5840baada",
@@ -8295,7 +8286,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
     "image": null,
-    "pushedAt": "2026-11-29T11:21:30.346Z"
+    "pushedAt": "2026-11-29T12:59:39.584Z"
   },
   {
     "id": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217",
@@ -8817,7 +8808,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/673f62e33e95588a9de389fdab5f3a64",
     "image": null,
-    "pushedAt": "2026-11-29T11:23:03.749Z"
+    "pushedAt": "2026-11-29T13:01:13.269Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-29/merz-welcomes-eu-delay-on-stricter-co2-rules-for-plug-in-hybrids",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/14db391df8ed5d48bcdf7bdeb9b67998",
     "image": null,
     "pushedAt": "2026-11-29T12:49:51.711Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
+    "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
+    "titleZh": "對戰爭報導的新限制引發了烏克蘭新聞自由的擔憂",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-ukraine-media-zctw/29int-ukraine-media-zctw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-29T13:02:24.984Z"
   }
 ]
