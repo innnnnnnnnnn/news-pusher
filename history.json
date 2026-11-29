@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-25/open-interest-11-25-2026-video",
-    "title": "Nasdaq 100 Enters Bear Market",
-    "titleZh": "納斯達克 100 指數進入熊市",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-25/open-interest-11-25-2026-video",
-    "image": null,
-    "pushedAt": "2026-11-25T22:29:03.852Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-11-25/fast-fixes-for-cyber-flaws-mean-tech-outages-likely-to-continue",
     "title": "Fast Fixes for Cyber Flaws Mean Tech Outages Likely to Continue",
     "titleZh": "網路缺陷的快速修復意味著技術中斷可能會繼續",
@@ -4758,7 +4749,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-29T10:30:09.680Z"
+    "pushedAt": "2026-11-29T12:09:21.232Z"
   },
   {
     "id": "https://www.ft.com/content/2586bde3-a1e1-463c-b5fc-0775e8512d28",
@@ -4803,7 +4794,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/047e1a9d-0448-4ccd-aaec-c5c06125d111?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-29T10:30:34.828Z"
+    "pushedAt": "2026-11-29T12:09:44.289Z"
   },
   {
     "id": "https://www.ft.com/content/2a98efa0-2c2d-47e3-99a9-e00fbe699c34",
@@ -4848,7 +4839,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/71ffa69f-2a07-44e4-8305-ae5548b89828?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-29T10:30:58.373Z"
+    "pushedAt": "2026-11-29T12:10:08.958Z"
   },
   {
     "id": "https://www.ft.com/content/587198a8-ac15-46b2-83f2-f6e181ccd7cd",
@@ -5514,7 +5505,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-29T10:29:42.918Z"
+    "pushedAt": "2026-11-29T12:08:57.270Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-27/dubai-stocks-erase-wartime-losses-to-become-a-top-gulf-performer",
@@ -5838,7 +5829,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-taiwan-election-bpwl/27int-taiwan-election-bpwl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T10:29:19.357Z"
+    "pushedAt": "2026-11-29T12:08:33.867Z"
   },
   {
     "id": "https://www.ft.com/content/50626b00-6d7b-47ac-b1f2-4b150ff9417e",
@@ -8106,7 +8097,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-taiwan-election-vglk/28int-taiwan-election-vglk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T10:31:21.716Z"
+    "pushedAt": "2026-11-29T12:10:32.803Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2c64d514-4060-4823-87c2-4dd84218ed20.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-11-29T12:08:06.570Z"
+  },
+  {
+    "id": "https://www.ft.com/content/c97c3995-0e48-4071-818b-6494d897018f",
+    "title": "The trouble with net migration",
+    "titleZh": "網路遷移的麻煩",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/c97c3995-0e48-4071-818b-6494d897018f?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F20d329c5-177b-4f4c-b462-299fd5051c54.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-11-29T12:10:59.862Z"
   }
 ]
