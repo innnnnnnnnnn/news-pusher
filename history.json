@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-25/nasdaq-100-enters-bear-market-territory-on-ai-angst-video",
-    "title": "Nasdaq 100 Enters Bear Market Territory as AI Angst Fuels Losses",
-    "titleZh": "納斯達克 100 指數進入熊市，人工智慧焦慮加劇損失",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-25/nasdaq-100-enters-bear-market-territory-on-ai-angst-video",
-    "image": null,
-    "pushedAt": "2026-11-25T20:44:27.631Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-25/core-pce-momentum-remained-elevated-in-october-video",
     "title": "Core PCE Momentum Remained Elevated in October",
     "titleZh": "10 月核心 PCE 勢頭依然強勁",
@@ -1752,7 +1743,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/26/world/europe/pasolini-house-eviction-court.html",
     "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26italy-passolini-01-vwzh/26italy-passolini-01-vwzh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T04:10:00.917Z"
+    "pushedAt": "2026-11-29T06:00:58.392Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/26/world/asia/japan-china-takaichi-snubbed.html",
@@ -1761,7 +1752,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/26/world/asia/japan-china-takaichi-snubbed.html",
     "image": "https://static01.nyt.com/images/2026/11/26/multimedia/2026-11-24-apec-greeting-index/2026-11-24-apec-greeting-index-mediumSquareAt3X-v5.jpg",
-    "pushedAt": "2026-11-29T04:11:11.030Z"
+    "pushedAt": "2026-11-29T06:02:12.757Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/26/world/asia/india-extreme-heat-housing-roof-tiles.html",
@@ -1770,7 +1761,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/26/world/asia/india-extreme-heat-housing-roof-tiles.html",
     "image": "https://static01.nyt.com/images/2026/11/10/multimedia/INDIA-WARM-NIGHTS-SOLUTIONS-01-bthv/INDIA-WARM-NIGHTS-SOLUTIONS-01-bthv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T04:11:34.182Z"
+    "pushedAt": "2026-11-29T06:02:37.603Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/26/world/asia/the-unbearable-heat-of-delhis-summer-nights.html",
@@ -7161,7 +7152,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/27/world/europe/marijuana-farm-spain-playground.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27xp-cannabis-03/27xp-cannabis-03-mediumSquareAt3X.png",
-    "pushedAt": "2026-11-29T04:10:47.798Z"
+    "pushedAt": "2026-11-29T06:01:47.321Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/27/us/supreme-court-rulings-midterms-voting.html",
@@ -8385,7 +8376,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
     "image": null,
-    "pushedAt": "2026-11-29T04:10:24.627Z"
+    "pushedAt": "2026-11-29T06:01:23.784Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/987572c0-a07e-42ec-840c-bfb4511ce0d5?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-11-29T05:35:10.861Z"
+  },
+  {
+    "id": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
+    "title": "Back when Big Tech was good",
+    "titleZh": "回到大型科技公司還不錯的時候",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F91f1b203-d2e8-47d4-b13f-1e713c638a7e.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-11-29T06:03:06.459Z"
   }
 ]
