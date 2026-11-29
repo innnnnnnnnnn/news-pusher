@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-25/stocks-continue-fall-as-nvidia-reinstatement-rally-fades",
-    "title": "Stocks Continue Fall as Nvidia Reinstatement Rally Fades",
-    "titleZh": "隨著英偉達恢復漲勢消退，股市持續下跌",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-25/stocks-continue-fall-as-nvidia-reinstatement-rally-fades",
-    "image": null,
-    "pushedAt": "2026-11-25T19:50:31.317Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/23/world/americas/colombia-drone-attack-cucuta.html",
-    "title": "Drone Attack Hits Colombian City as Unmanned Explosives Transform Conflict",
-    "titleZh": "無人機襲擊哥倫比亞城市，無人爆炸物改變衝突",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/23/world/americas/colombia-drone-attack-cucuta.html",
-    "image": "https://static01.nyt.com/images/2026/11/23/multimedia/23int-colombia-drone-attack-bgqm/23int-colombia-drone-attack-bgqm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-26T12:43:03.932Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-25/nvidia-u-turn-is-bad-news-for-anthropic-parmy-olson-video",
     "title": "Nvidia U-Turn Is Bad News For Anthropic, Says Parmy Olson",
     "titleZh": "帕米·奧爾森 (Parmy Olson) 表示，Nvidia 的掉頭對 Anthropic 來說是個壞消息",
@@ -7242,7 +7224,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-29T13:48:56.789Z"
+    "pushedAt": "2026-11-29T15:39:12.040Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/25/world/asia/indonesia-miners-trapped.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html",
     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29cul-love-appraisal-blzp/29cul-love-appraisal-blzp-mediumSquareAt3X.jpg",
     "pushedAt": "2026-11-29T15:16:20.839Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html",
+    "title": "My Father, John le Carré, Knew Whom to Trust",
+    "titleZh": "我的父親約翰·勒卡雷知道該信任誰",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html",
+    "image": "https://static01.nyt.com/images/2026/11/29/opinion/29harkaway-image/29harkaway-image-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-29T15:39:38.193Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html",
+    "title": "A.I. Zombie Celebrities Are Super Creepy",
+    "titleZh": "人工智慧.殭屍名人超令人毛骨悚然",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html",
+    "image": "https://static01.nyt.com/images/2026/11/29/opinion/29schonfeld/29schonfeld-mediumSquareAt3X-v2.png",
+    "pushedAt": "2026-11-29T15:39:42.717Z"
   }
 ]
