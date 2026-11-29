@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/25/world/middleeast/israel-opposition-netanyahu-new-government.html",
-    "title": "Opposition Makes Progress Toward Ousting Netanyahu, Party Leader Says",
-    "titleZh": "黨領袖稱反對派在驅逐內塔尼亞胡方面取得進展",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/25/world/middleeast/israel-opposition-netanyahu-new-government.html",
-    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25Israel-coalition-01-hpgv/25Israel-coalition-01-hpgv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T07:44:44.559Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-25/bloomberg-tech-11-25-2026-video",
     "title": "Nasdaq 100 Tumbles in ‘Sell First’ Mode",
     "titleZh": "納斯達克 100 指數在「先賣」模式下暴跌",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-11-29T12:47:12.170Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/11/23/jensen-huang-returns-but-nvidia-will-never-be-the-same",
+    "title": "Jensen Huang returns. But Nvidia will never be the same",
+    "titleZh": "黃仁勳回歸。但英偉達將永遠不再一樣",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/11/23/jensen-huang-returns-but-nvidia-will-never-be-the-same",
+    "image": null,
+    "pushedAt": "2026-11-29T12:47:40.094Z"
   }
 ]
