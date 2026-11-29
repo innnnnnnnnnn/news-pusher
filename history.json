@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/23/business/elon-musk-ai-anthropic-google.html",
-    "title": "Elon Musk Faces an A.I. Dilemma at SpaceX",
-    "titleZh": "馬斯克 (Elon Musk) 面對人工智慧SpaceX 的困境",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/23/business/elon-musk-ai-anthropic-google.html",
-    "image": "https://static01.nyt.com/images/2026/11/24/multimedia/24biz-musk-anthropic-xai-hzpg/24biz-musk-anthropic-xai-hzpg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-26T08:45:25.910Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-25/ontario-teachers-ceo-says-very-long-ai-buildout-imperils-bets",
     "title": "Ontario Teachers’ CEO Says ‘Very Long’ AI Buildout Imperils Bets",
     "titleZh": "安大略省教師協會執行長表示「漫長」的人工智慧建設會危及賭注",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-11-29/niger-dispute-with-chinese-oil-firms-escalates-over-payments",
     "image": null,
     "pushedAt": "2026-11-29T11:33:35.101Z"
+  },
+  {
+    "id": "https://www.ft.com/content/402e640b-8933-4b3c-bb4c-ce12a7994ac6",
+    "title": "UK inflation may peak at lower rate than BoE forecast, says governor",
+    "titleZh": "行長表示英國通膨可能會以低於英國央行預測的速度見頂",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/402e640b-8933-4b3c-bb4c-ce12a7994ac6?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-11-29T11:34:02.339Z"
   }
 ]
