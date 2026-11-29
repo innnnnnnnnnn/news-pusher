@@ -1,50 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-25/michael-burry-is-more-long-than-short-after-dumping-nasdaq-puts",
-    "title": "Michael Burry Is More Long Than Short After Dumping Nasdaq Puts",
-    "titleZh": "在邁克爾·伯里 (Michael Burry) 拋售納斯達克看跌期權後，做多於做空",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-25/michael-burry-is-more-long-than-short-after-dumping-nasdaq-puts",
-    "image": null,
-    "pushedAt": "2026-11-25T19:32:28.667Z"
-  },
-  {
-    "id": "https://www.economist.com/business/2026/11/23/bartleby-newsletter-valley-mentality",
-    "title": "Bartleby newsletter: Valley mentality",
-    "titleZh": "巴特比電子報：山谷心態",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/11/23/bartleby-newsletter-valley-mentality",
-    "image": null,
-    "pushedAt": "2026-11-29T10:06:14.106Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-11-25/one-thing-in-markets-to-be-thankful-for",
-    "title": "One Thing In Markets To Be Thankful For",
-    "titleZh": "市場上值得慶幸的一件事",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-11-25/one-thing-in-markets-to-be-thankful-for",
-    "image": null,
-    "pushedAt": "2026-11-25T19:34:09.914Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-25/gold-slumps-on-rate-hike-outlook-ai-stocks-selloff-video",
-    "title": "Gold Slumps on Rate Hike Outlook, AI Stocks Selloff",
-    "titleZh": "黃金因升息前景和人工智慧股票拋售而暴跌",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-25/gold-slumps-on-rate-hike-outlook-ai-stocks-selloff-video",
-    "image": null,
-    "pushedAt": "2026-11-25T19:35:07.134Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-25/copper-can-t-escape-the-ai-trade-yet-gower-video",
-    "title": "Copper Can’t Escape the AI Trade Yet: Gower",
-    "titleZh": "銅仍無法逃脫人工智慧貿易：高爾",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-25/copper-can-t-escape-the-ai-trade-yet-gower-video",
-    "image": null,
-    "pushedAt": "2026-11-25T21:45:10.705Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-25/coreweave-s-banks-to-sell-4-5-billion-meta-tied-loan-next-week",
     "title": "CoreWeave’s Banks to Sell $4.5 Billion Meta-Tied Loan Next Week",
     "titleZh": "CoreWeave 的銀行下週將出售 45 億美元的元掛鉤貸款",
@@ -8998,5 +8953,50 @@
     "url": "https://www.bloomberg.com/news/articles/2026-11-29/israeli-prosecutes-seek-pause-in-netanyahu-trial-open-to-talks",
     "image": null,
     "pushedAt": "2026-11-29T10:47:13.360Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+    "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
+    "titleZh": "共和黨中期選舉失敗後，MAGA 運動的未來面臨“內戰”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29pol-maga-lmgk/29pol-maga-lmgk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-29T10:59:54.241Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html",
+    "title": "Mover’s Remorse: Conservatives Rethink Leaving California for Texas",
+    "titleZh": "搬家者的悔恨：保守派重新考慮離開加州前往德州",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29nat-TX-CA-paul-bqkz/29nat-TX-CA-paul-bqkz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-29T10:59:58.054Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
+    "title": "A.I. Has Upended Math. Is Physics Next?",
+    "titleZh": "人工智慧.顛覆了數學。接下來是物理嗎？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
+    "image": null,
+    "pushedAt": "2026-11-29T10:59:59.945Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html",
+    "title": "How A.I. Is Transforming Mathematics",
+    "titleZh": "人工智慧如何正在改變數學",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html",
+    "image": "https://static01.nyt.com/images/2026/11/27/podcasts/27hardfork-terence-tao/27hardfork-terence-tao-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-29T11:00:02.987Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+    "title": "A.I. Is His Wingman",
+    "titleZh": "人工智慧.是他的僚機",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+    "image": "https://static01.nyt.com/images/2026/12/21/business/21BIZSUN-AI-WINGMAN-ILLO/21BIZSUN-AI-WINGMAN-ILLO-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-29T11:00:07.033Z"
   }
 ]
