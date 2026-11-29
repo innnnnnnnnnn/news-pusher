@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/25/weather/thanksgiving-weather-storm-rain-flooding.html",
-    "title": "Thanksgiving Storm Is Expected to Hit East Coast With Heavy Rain and Flooding",
-    "titleZh": "感恩節風暴預計將襲擊東海岸，帶來大雨和洪水",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/25/weather/thanksgiving-weather-storm-rain-flooding.html",
-    "image": "https://static01.nyt.com/images/2026/11/25/weather/2026-11-25-outlooks-index-promo/2026-11-25-outlooks-index-promo-mediumSquareAt3X-v25.jpg",
-    "pushedAt": "2026-11-26T02:26:49.691Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-25/hassett-sees-a-goldilocks-economy-video",
     "title": "Hassett Sees a “Goldilocks” Economy",
     "titleZh": "哈塞特看到了「金髮姑娘」經濟",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
     "image": "https://static01.nyt.com/images/2026/10/13/obituaries/00love_mike-group/00love_mike-group-mediumSquareAt3X.jpg",
     "pushedAt": "2026-11-29T04:34:44.897Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+    "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
+    "titleZh": "幣安擴大股票交易進軍傳統金融",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+    "image": null,
+    "pushedAt": "2026-11-29T04:35:12.593Z"
   }
 ]
