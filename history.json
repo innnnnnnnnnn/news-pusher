@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/25/opinion/politics-family-midterms-voting-holidays.html",
-    "title": "I’m a Therapist. I Wish These Patients Would Not Cut Off Their Family Members.",
-    "titleZh": "太多人因為政治而與家人斷絕關係",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/25/opinion/politics-family-midterms-voting-holidays.html",
-    "image": null,
-    "pushedAt": "2026-11-26T08:48:40.952Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-25/sanofi-s-41b-insmed-deal-shows-cost-of-a-patent-cliff-video",
     "title": "Sanofi’s $41B Insmed Deal Shows Cost of a Patent Cliff",
     "titleZh": "賽諾菲 410 億美元的 Insmed 交易顯示了專利懸崖的成本",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
     "image": null,
     "pushedAt": "2026-11-29T18:02:46.991Z"
+  },
+  {
+    "id": "https://www.economist.com/china/2026/11/25/nuclear-arms-control-is-on-hold-until-china-catches-up",
+    "title": "Nuclear-arms control is on hold until China catches up",
+    "titleZh": "核武控制被擱置，直到中國迎頭趕上",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/china/2026/11/25/nuclear-arms-control-is-on-hold-until-china-catches-up",
+    "image": null,
+    "pushedAt": "2026-11-29T18:03:15.254Z"
   }
 ]
