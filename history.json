@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-25/anthropic-s-stock-sparks-rare-divide-inside-one-wall-street-firm",
-    "title": "Anthropic’s Stock Sparks Divide Inside One Wall Street Firm",
-    "titleZh": "Anthropic 的股票在一家華爾街公司內部引發了罕見的分歧",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-25/anthropic-s-stock-sparks-rare-divide-inside-one-wall-street-firm",
-    "image": null,
-    "pushedAt": "2026-11-27T03:43:04.803Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/25/us/ice-arrest-boston-lottery-winner.html",
     "title": "ICE Arrests Man in Boston Days After He Wins $1 Million Lottery Prize",
     "titleZh": "一名贏得 100 萬美元彩票大獎的男子幾天後被 ICE 逮捕",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/ab1b019d-3fd2-4e06-a62d-b6dd5959c8ae?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-11-29T21:40:43.232Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html",
+    "title": "A Man in Denver Has Been Throwing Eggs at Waymo Vehicles",
+    "titleZh": "丹佛一名男子向 Waymo 車輛扔雞蛋",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html",
+    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25xp-waymos-pqcw/25xp-waymos-pqcw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-29T21:41:09.661Z"
   }
 ]
