@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/43aa7321-2a95-463c-8cb9-77fcc7e39291",
-    "title": "US Treasury financial crime watchdog hit by suspected cyber attack",
-    "titleZh": "美國財政部金融犯罪監管機構遭受疑似網路攻擊",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/43aa7321-2a95-463c-8cb9-77fcc7e39291?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-26T09:58:52.117Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-25/bank-of-england-rate-setters-leave-december-hike-on-the-table",
     "title": "Bank of England Rate-Setters Leave December Hike on the Table",
     "titleZh": "英格蘭銀行利率制定者保留 12 月升息的可能性",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/b3b3aea9da0355a6942b9a3d42359786",
     "image": null,
     "pushedAt": "2026-11-29T09:14:32.575Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-11-29/uk-streaming-services-viewers-to-pay-bbc-license-fee-times-says",
+    "title": "UK Streaming Services Viewers to Pay BBC License Fee, Times Says",
+    "titleZh": "《泰晤士報》稱，英國串流媒體服務觀眾需支付 BBC 許可費",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-29/uk-streaming-services-viewers-to-pay-bbc-license-fee-times-says",
+    "image": null,
+    "pushedAt": "2026-11-29T09:36:18.570Z"
   }
 ]
