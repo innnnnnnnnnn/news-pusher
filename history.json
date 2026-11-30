@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/26/us/iowa-lead-ammunition-stockpile-history.html",
-    "title": "The Army Knew Much Earlier of the Explosive Risk in Iowa, Evidence Suggests",
-    "titleZh": "有證據表明，陸軍很早就知道愛荷華州的爆炸風險",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/26/us/iowa-lead-ammunition-stockpile-history.html",
-    "image": "https://static01.nyt.com/images/2026/11/25/arts/US-army-prep-cover-image/US-army-prep-cover-image-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-27T14:12:16.609Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-26/congo-gold-trader-plans-two-refineries-with-68-ton-capacity",
     "title": "Congo Gold Trader Plans Two Refineries with 68-Ton Capacity",
     "titleZh": "剛果黃金交易商計劃興建兩座產能 68 噸的精煉廠",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html",
     "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-netflix-film-1-pblc/30biz-netflix-film-1-pblc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-11-30T19:12:34.326Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-boosts-national-security-compliance-video",
+    "title": "Nvidia Enhances National Security, Export Control Compliance",
+    "titleZh": "Nvidia 加強國家安全和出口管制合規性",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-boosts-national-security-compliance-video",
+    "image": null,
+    "pushedAt": "2026-11-30T19:13:03.785Z"
   }
 ]
