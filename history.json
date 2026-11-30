@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/7283900d-43e6-4d9f-8ecd-d0b975d192dd",
-    "title": "A Fed tightening to allow subsequent loosening",
-    "titleZh": "聯準會收緊貨幣以允許隨後的寬鬆",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/7283900d-43e6-4d9f-8ecd-d0b975d192dd",
-    "image": null,
-    "pushedAt": "2026-11-29T14:31:22.672Z"
-  },
-  {
-    "id": "https://www.ft.com/content/651b89f5-7262-43e8-a022-a068b935950b",
-    "title": "Europe’s rearmament drive and its obsession with sovereignty",
-    "titleZh": "歐洲為建立自己的國防供應鏈付出了高昂的代價",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/651b89f5-7262-43e8-a022-a068b935950b?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-29T11:19:03.672Z"
-  },
-  {
     "id": "https://www.ft.com/content/125e9b6d-4e45-4554-9a86-a3ce172bcf65",
     "title": "The ICE raids ‘wreaking havoc’ across American academia",
     "titleZh": "ICE 突襲搜查對美國學術界“造成嚴重破壞”",
@@ -8007,7 +7989,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-election-turnout-gvfz/29spain-election-turnout-gvfz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T05:54:16.936Z"
+    "pushedAt": "2026-11-30T07:46:57.517Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html",
@@ -8016,7 +7998,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html",
     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28re-PORTUGAL-TOWN-tqfk/28re-PORTUGAL-TOWN-tqfk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T05:54:41.016Z"
+    "pushedAt": "2026-11-30T07:47:21.940Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-water-environment-extends-deadline-for-loan-restructuring",
     "image": null,
     "pushedAt": "2026-11-30T07:41:33.746Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-11-30/jpmorgan-s-batra-sees-ai-rally-extending-into-2027-video",
+    "title": "JPMorgan’s Batra Sees AI Rally Extending Into 2027",
+    "titleZh": "摩根大通 Batra 預計人工智慧漲勢將延續至 2027 年",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-30/jpmorgan-s-batra-sees-ai-rally-extending-into-2027-video",
+    "image": null,
+    "pushedAt": "2026-11-30T07:47:48.407Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-11-30/insight-with-haslinda-amin-11-30-2026-video",
+    "title": "Asia's AI Stocks Rally in Unison as Tech Trade Roars Back",
+    "titleZh": "隨著科技貿易的復甦，亞洲人工智慧股齊聲上漲",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-30/insight-with-haslinda-amin-11-30-2026-video",
+    "image": null,
+    "pushedAt": "2026-11-30T07:47:52.548Z"
   }
 ]
