@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/24/business/economy/trump-nvidia-national-security-us-economics.html",
-    "title": "Trump’s Nvidia Push Shows Companies’ Importance in Global Economic War",
-    "titleZh": "川普對英偉達的推動顯示了公司在全球經濟戰爭中的重要性",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/24/business/economy/trump-nvidia-national-security-us-economics.html",
-    "image": "https://static01.nyt.com/images/2026/11/24/multimedia/24Biz-nvidia-Trump-01-vqpj/24Biz-nvidia-Trump-01-vqpj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-27T20:40:32.277Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/26/world/europe/peter-mandelson-epstein-uk.html",
     "title": "U.K. Releases Files on Peter Mandelson, Ambassador Tied to Jeffrey Epstein",
     "titleZh": "英國公佈與傑弗裡·愛潑斯坦有關的大使彼得·曼德爾森的文件",
@@ -7089,7 +7080,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-11-30/targa-agrees-to-buy-blackstone-backed-pipeline-operator-kinetik",
     "image": null,
-    "pushedAt": "2026-11-30T15:37:43.428Z"
+    "pushedAt": "2026-11-30T21:25:45.931Z"
   },
   {
     "id": "https://www.ft.com/content/268385eb-c630-4a93-a2d5-c91d2f35ad55",
@@ -8259,7 +8250,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/11/26/young-people-are-having-less-sex-blame-helicopter-parenting",
     "image": null,
-    "pushedAt": "2026-11-30T19:01:47.743Z"
+    "pushedAt": "2026-11-30T21:26:10.949Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/apple-teams-up-with-news-publishers-to-improve-siri-ai-responses",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html",
     "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30xp-gtaarrest-vpcg/30xp-gtaarrest-vpcg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-11-30T21:14:27.587Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center",
+    "title": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center",
+    "titleZh": "SpaceX 將在德州大型資料中心使用 Bloom 能源系統",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center",
+    "image": null,
+    "pushedAt": "2026-11-30T21:26:38.797Z"
   }
 ]
