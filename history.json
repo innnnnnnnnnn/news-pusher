@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-26/why-the-ai-panic-may-be-premature-video",
-    "title": "Why the AI Panic May Be Premature",
-    "titleZh": "為什麼人工智慧恐慌可能為時過早",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-26/why-the-ai-panic-may-be-premature-video",
-    "image": null,
-    "pushedAt": "2026-11-26T08:56:03.269Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-26/chinese-carmakers-double-sales-in-europe-on-hybrid-demand",
-    "title": "Chinese Carmakers Double Sales in Europe on Hybrid Demand",
-    "titleZh": "中國汽車製造商在歐洲的混合動力需求銷售翻倍",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-26/chinese-carmakers-double-sales-in-europe-on-hybrid-demand",
-    "image": null,
-    "pushedAt": "2026-11-26T06:49:02.692Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-26/vietnam-weighs-delaying-nuclear-power-plants-beyond-2035-target",
     "title": "Vietnam Weighs Delaying Nuclear Power Plants Beyond 2035",
     "titleZh": "越南考慮延後核電廠建設時間，使其超過 2035 年目標",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
     "image": "https://static01.nyt.com/images/2026/11/04/multimedia/04Lebanon-resilience-01-tgzb/04Lebanon-resilience-01-tgzb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-11-30T10:06:31.348Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html",
+    "title": "Health Care Is the Affordability Crisis",
+    "titleZh": "醫療保健是負擔能力危機",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html",
+    "image": "https://static01.nyt.com/images/2026/11/30/opinion/30carroll-image/30carroll-image-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-30T10:07:03.854Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html",
+    "title": "Democrats Can Lower Costs. They Don’t Need Trump to Do It.",
+    "titleZh": "民主黨可以降低成本。他們不需要川普來做這件事。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html",
+    "image": "https://static01.nyt.com/images/2026/11/25/opinion/25adeoye/25adeoye-mediumSquareAt3X.png",
+    "pushedAt": "2026-11-30T10:07:10.146Z"
   }
 ]
