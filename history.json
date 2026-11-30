@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/26/opinion/thanksgiving-america-education-disabilities.html",
-    "title": "‘Pumpkin Pie Is Disgusting’ and Other Unpopular Opinions",
-    "titleZh": "「南瓜派真噁心」和其他不受歡迎的觀點",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/26/opinion/thanksgiving-america-education-disabilities.html",
-    "image": null,
-    "pushedAt": "2026-11-27T04:33:07.063Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/26/opinion/trump-maureen-dowd-brother.html",
     "title": "Trump Lost My Brother!",
     "titleZh": "川普失去了我的兄弟！",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta",
     "image": null,
     "pushedAt": "2026-11-30T13:01:30.870Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/26/nyregion/macys-thanksgiving-parade-history-timeline.html",
+    "title": "Photos: Macy’s Thanksgiving Day Parade History and Wacky Moments",
+    "titleZh": "照片：梅西百貨感恩節遊行歷史與古怪時刻",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/26/nyregion/macys-thanksgiving-parade-history-timeline.html",
+    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/xp-parade-moments-photos-01-zqpc/xp-parade-moments-photos-01-zqpc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-30T13:02:01.800Z"
   }
 ]
