@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/acd1b122-558c-42ba-ba28-0723ef04fd3f",
-    "title": "UK regulator finds ‘systemic’ problems in £8bn private dental market",
-    "titleZh": "英國監管機構發現 80 億英鎊的私人牙科市場存在「系統性」問題",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/acd1b122-558c-42ba-ba28-0723ef04fd3f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-27T04:36:53.234Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-26/ai-trade-rebounds-in-late-buying-ahead-of-us-holiday-video",
     "title": "AI Trade Rebounds in Late Buying Ahead of US Holiday",
     "titleZh": "美國假期前夕，人工智慧貿易反彈（影片）",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/spain-ushers-in-change-after-first-of-europe-s-electoral-tests",
     "image": null,
     "pushedAt": "2026-11-30T11:05:26.512Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-11-30/deepseek-signals-expansion-of-ai-agent-development-with-new-jobs",
+    "title": "DeepSeek Signals Expansion of AI Agent Development With New Jobs",
+    "titleZh": "DeepSeek 表示將透過新工作擴大 AI 代理開發",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/deepseek-signals-expansion-of-ai-agent-development-with-new-jobs",
+    "image": null,
+    "pushedAt": "2026-11-30T11:08:23.831Z"
   }
 ]
