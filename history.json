@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3f577839-deed-40f4-af9f-bf8fb54890e3",
-    "title": "Paris and Berlin seek to shield EU budget from Marine Le Pen",
-    "titleZh": "巴黎和柏林尋求保護歐盟預算不受瑪麗娜·勒龐的影響",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3f577839-deed-40f4-af9f-bf8fb54890e3?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-27T00:01:05.965Z"
-  },
-  {
     "id": "https://www.ft.com/content/325b93d6-bc2e-4dd3-9941-cf4688aca11d",
     "title": "Saudi Arabia prepares to delay flagship mining conference as attacks continue",
     "titleZh": "由於襲擊仍在繼續，沙烏地阿拉伯準備推遲旗艦採礦會議",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/cddc5880-f787-4557-9650-4e7d552c6c56",
     "image": null,
     "pushedAt": "2026-11-30T07:09:30.831Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html",
+    "title": "Flights at Miami Airport Are Disrupted After FedEx Jet Overshoots Runway",
+    "titleZh": "聯邦快遞噴射機衝出跑道後，邁阿密機場的航班受到干擾",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html",
+    "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26xp-fedex-jpfq/26xp-fedex-jpfq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-30T07:10:00.703Z"
   }
 ]
