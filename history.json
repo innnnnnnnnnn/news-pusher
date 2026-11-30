@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/5fd14979-e239-4eaf-bbfb-cde969afb514",
-    "title": "FirstFT: Investors welcome Jensen Huang’s return",
-    "titleZh": "FirstFT：投資者歡迎黃仁勳回歸",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5fd14979-e239-4eaf-bbfb-cde969afb514?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-26T16:02:11.212Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-26/shein-s-slow-india-start-lays-bare-limits-of-billionaire-ambani-s-retail-might",
-    "title": "Shein’s Slow India Start Lays Bare Limits of Billionaire Ambani’s Retail Might",
-    "titleZh": "Shein 在印度的緩慢起步暴露了億萬富翁安巴尼零售實力的局限性",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-26/shein-s-slow-india-start-lays-bare-limits-of-billionaire-ambani-s-retail-might",
-    "image": null,
-    "pushedAt": "2026-11-26T04:08:26.775Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-26/rupee-rally-has-91-in-sight-as-rbi-seen-holding-back-dollar-buys",
     "title": "Rupee Has Room to Rally Before RBI Steps In, Strategists Say",
     "titleZh": "策略師表示，在印度央行介入之前，盧比還有上漲空間",
@@ -7494,7 +7476,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/85cca83f-8a68-40df-9372-6bc92e391562?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-30T03:18:19.016Z"
+    "pushedAt": "2026-11-30T05:03:00.301Z"
   },
   {
     "id": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91",
@@ -7503,7 +7485,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-30T03:18:42.116Z"
+    "pushedAt": "2026-11-30T05:03:24.048Z"
   },
   {
     "id": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-11-30/the-economics-of-a-shrinking-population",
     "image": null,
     "pushedAt": "2026-11-30T05:02:34.040Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+    "title": "Vox Party Gains as Spain Swings Right, Testing European Politics",
+    "titleZh": "西班牙右傾，考驗歐洲政治，Vox黨獲勝",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-assess-cmlq/30int-spain-assess-cmlq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-30T05:03:51.869Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
+    "title": "A Real-Life Riff on ‘The Truman Show’ Shocks Denmark",
+    "titleZh": "《杜魯門的世界》的現實即興表演震驚了丹麥",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
+    "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00denmark-show-01-htzf/00denmark-show-01-htzf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-30T05:03:55.754Z"
   }
 ]
