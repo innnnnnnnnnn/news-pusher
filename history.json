@@ -1,50 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-26/banks-risk-outages-as-they-contend-with-ai-threats-video",
-    "title": "Banks Risk Outages as They Contend With AI Threats",
-    "titleZh": "銀行在應對人工智慧威脅時面臨中斷風險（影片）",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-26/banks-risk-outages-as-they-contend-with-ai-threats-video",
-    "image": null,
-    "pushedAt": "2026-11-27T04:01:50.462Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-26/the-asia-trade-11-26-2026-video",
-    "title": "US Proposes New Tariffs, Asian Stocks Rise As AI Trade Rebounds",
-    "titleZh": "美國提出新關稅，亞洲股市因人工智慧貿易反彈而上漲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-26/the-asia-trade-11-26-2026-video",
-    "image": null,
-    "pushedAt": "2026-11-26T09:37:18.097Z"
-  },
-  {
-    "id": "https://www.ft.com/content/511cf4f3-36ea-47a8-9c0b-96e0f8137a9f",
-    "title": "It’s an earnings bubble, not a valuation bubble",
-    "titleZh": "這是獲利泡沫，而不是估值泡沫",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/511cf4f3-36ea-47a8-9c0b-96e0f8137a9f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-26T13:59:10.882Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-26/diesel-carrying-ship-sinks-off-spanish-island-of-ibiza-one-dead",
-    "title": "Diesel-Carrying Ship Sinks Off Spanish Island of Ibiza, One Dead",
-    "titleZh": "載有柴油的船在西班牙伊維薩島附近沉沒，一人死亡",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-26/diesel-carrying-ship-sinks-off-spanish-island-of-ibiza-one-dead",
-    "image": null,
-    "pushedAt": "2026-11-26T09:43:28.503Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-11-26/ftse-100-eyes-rebound-as-shift-to-uk-gilts-pauses",
-    "title": "FTSE 100 Eyes Rebound as Shift to UK Gilts Pauses",
-    "titleZh": "隨著轉向英國金邊債券的暫停，富時 100 指數反彈",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-11-26/ftse-100-eyes-rebound-as-shift-to-uk-gilts-pauses",
-    "image": null,
-    "pushedAt": "2026-11-26T09:46:02.788Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/24/world/europe/pope-francis-diary.html",
     "title": "Pope Francis Diary Excerpts Published in New Book",
     "titleZh": "教宗方濟各日記摘錄在新書中出版",
@@ -8187,7 +8142,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/11b4e35f-fae8-456a-a157-9c0e3056cf36?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-30T08:56:55.415Z"
+    "pushedAt": "2026-11-30T10:56:05.804Z"
   },
   {
     "id": "https://www.ft.com/content/4e240bc0-92bb-4b6e-9a02-ea1fe54801ab",
@@ -8195,8 +8150,8 @@
     "titleZh": "中國在臨床試驗方面擴大領先優勢，西方落後",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4e240bc0-92bb-4b6e-9a02-ea1fe54801ab?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3e0e93b3-89c4-4c50-9266-e0b1e03e1474.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-11-30T08:57:19.475Z"
+    "image": null,
+    "pushedAt": "2026-11-30T10:56:29.946Z"
   },
   {
     "id": "https://www.ft.com/content/d2c73ae0-9bdc-45d9-b1b8-66ac1995ccba",
@@ -8998,5 +8953,50 @@
     "url": "https://www.bloomberg.com/news/videos/2026-11-30/oil-heads-for-its-first-monthly-decline-since-june-video",
     "image": null,
     "pushedAt": "2026-11-30T10:55:38.760Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+    "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+    "titleZh": "川普家族與英偉達的關係引發質疑與批評",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-Nvidia-Hut8-phbl/30dc-Nvidia-Hut8-phbl-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-11-30T10:56:55.952Z"
+  },
+  {
+    "id": "https://cooking.nytimes.com/article/2026-holiday-cookie-week-recipes",
+    "title": "Our 2026 Cookie Week Recipes Are Here",
+    "titleZh": "我們的 2026 年餅乾週食譜就在這裡",
+    "source": "紐約時報 New York Times",
+    "url": "https://cooking.nytimes.com/article/2026-holiday-cookie-week-recipes",
+    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30FD-COOKIE-WEEK-PROMO-mbwk/30FD-COOKIE-WEEK-PROMO-mbwk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-30T10:57:03.982Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/30/us/hegseth-is-eager-to-bring-back-firing-squads-in-1945-the-army-hid-one.html",
+    "title": "Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.",
+    "titleZh": "赫格斯渴望帶回射擊隊。 1945 年，軍隊隱藏了一個。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/30/us/hegseth-is-eager-to-bring-back-firing-squads-in-1945-the-army-hid-one.html",
+    "image": "https://static01.nyt.com/images/2026/11/30/us/30nat-firing-squad-1/30nat-firing-squad-1-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-30T10:57:08.414Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
+    "title": "Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.",
+    "titleZh": "對川普的共和黨全國委員會的挑戰匹克測試他對共和黨的控制力",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
+    "image": "https://static01.nyt.com/images/2026/09/09/multimedia/30pol-rnc-wtk-hp-promo/30pol-rnc-wtk-hp-promo-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-11-30T10:57:11.687Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html",
+    "title": "ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.",
+    "titleZh": "ICE 釋放了一名患有精神疾病的海地移民。幾天后，她去世了。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html",
+    "image": null,
+    "pushedAt": "2026-11-30T10:57:16.314Z"
   }
 ]
