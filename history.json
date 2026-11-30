@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
-    "title": "Hong Kongers commemorate the Tai Po fire",
-    "titleZh": "香港人紀念大埔火災",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
-    "image": null,
-    "pushedAt": "2026-11-30T16:09:49.607Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/24/world/middleeast/iran-singer-parastoo-ahmadi-flogging-lashes.html",
     "title": "Iranian Singer Receives 74 Lashes for Performing With No Hijab",
     "titleZh": "伊朗歌手因不戴頭巾表演而被鞭打 74 下",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/united-states/2026/11/26/congress-takes-aim-at-the-red-tape-that-makes-it-hard-to-build",
     "image": null,
     "pushedAt": "2026-11-30T17:15:11.842Z"
+  },
+  {
+    "id": "https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
+    "title": "China releases the first-ever AI-generated movie",
+    "titleZh": "中國首部人工智慧電影上映",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
+    "image": null,
+    "pushedAt": "2026-11-30T17:15:42.035Z"
   }
 ]
