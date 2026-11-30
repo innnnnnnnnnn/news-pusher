@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/asia/2026/11/26/nepals-ex-rapper-prime-minister-asks-india-for-cash",
-    "title": "Nepal’s ex-rapper prime minister asks India for cash",
-    "titleZh": "尼泊爾前饒舌歌手總理向印度索取現金",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/asia/2026/11/26/nepals-ex-rapper-prime-minister-asks-india-for-cash",
-    "image": null,
-    "pushedAt": "2026-11-30T18:05:40.278Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
     "title": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
     "titleZh": "官員稱，兩名義大利人在伊朗無人機襲擊科威特時喪生",
@@ -8106,7 +8097,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc0047437-15a8-43d5-be93-1272d0cef64f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-11-30T17:50:30.996Z"
+    "pushedAt": "2026-11-30T20:07:31.715Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/nigeria-to-tax-ai-streaming-firms-on-local-revenue-from-2027",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-11-30/investing-in-piping-of-energy-market-baiocchi-video",
     "image": null,
     "pushedAt": "2026-11-30T20:07:02.911Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+    "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+    "titleZh": "大學理事會稱駭客使用人工智慧存取學生帳戶的工具",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30xp-collegeboard-zwpc/30xp-collegeboard-zwpc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-30T20:07:59.852Z"
   }
 ]
