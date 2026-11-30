@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/26/world/middleeast/isis-attack-syria.html",
-    "title": "Attack Blamed on ISIS Kills 2 Syrian Security Force Members",
-    "titleZh": "伊斯蘭國襲擊造成兩名敘利亞安全部隊成員死亡",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/26/world/middleeast/isis-attack-syria.html",
-    "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26int-Syria-attack-gpwh/26int-Syria-attack-gpwh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T03:23:24.295Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/26/arts/television/late-night-meyers-huang-therapy-fallon.html",
-    "title": "Seth Meyers Drags Jensen Huang’s Daily 90-Minute Therapy Sessions",
-    "titleZh": "塞思·邁耶斯 (Seth Meyers) 拖累了黃仁勳 (Jensen Huang) 每日 90 分鐘的治療療程",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/26/arts/television/late-night-meyers-huang-therapy-fallon.html",
-    "image": null,
-    "pushedAt": "2026-11-26T19:05:48.255Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-26/rwanda-hikes-key-rate-for-fourth-time-in-row-to-cool-inflation",
     "title": "Rwanda Hikes Key Rate for Fourth Time in Row to Cool Inflation",
     "titleZh": "盧安達連續第四次升息以抑制通膨",
@@ -6927,7 +6909,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e65fbe02-e7ec-452b-b0b4-85ae60abd064?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-30T09:25:27.438Z"
+    "pushedAt": "2026-11-30T11:29:20.619Z"
   },
   {
     "id": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261",
@@ -8196,7 +8178,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-11-30/one-interest-rate-two-economies-test-thai-central-bank-s-monetary-policy",
     "image": null,
-    "pushedAt": "2026-11-30T09:24:34.248Z"
+    "pushedAt": "2026-11-30T11:28:55.890Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/msedcl-said-to-plan-filing-for-up-to-1-billion-ipo-this-week",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/p-g-s-ai-overhaul-brings-robots-digital-twins-and-job-cuts",
     "image": null,
     "pushedAt": "2026-11-30T11:28:28.340Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-11-30/how-south-korea-compares-with-other-stock-bubbles",
+    "title": "How South Korea Compares With Other Stock Bubbles",
+    "titleZh": "韓國與其他股市泡沫相比如何",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/how-south-korea-compares-with-other-stock-bubbles",
+    "image": null,
+    "pushedAt": "2026-11-30T11:29:46.293Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-11-30/emerging-stocks-extend-gains-on-tech-rebound-rupee-outperforms",
+    "title": "Emerging Stocks Extend Gains on Tech Rebound, Rupee Outperforms",
+    "titleZh": "新興股市因科技反彈而擴大漲幅，盧比跑贏大盤",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/emerging-stocks-extend-gains-on-tech-rebound-rupee-outperforms",
+    "image": null,
+    "pushedAt": "2026-11-30T11:29:49.577Z"
   }
 ]
