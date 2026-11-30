@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/video/us/politics/100000011304420/trump-president-turkey-pardon-thanksgiving.html",
-    "title": "How a Thanksgiving Tradition Connects to Presidential Powers",
-    "titleZh": "感恩節傳統如何與總統權力連結起來",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/video/us/politics/100000011304420/trump-president-turkey-pardon-thanksgiving.html",
-    "image": null,
-    "pushedAt": "2026-11-26T17:25:31.543Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/24/travel/crafting-retreat-grandma-hobbies.html",
-    "title": "6 Craft Retreats Offer Knitting, Pottery and More for All Skill Levels",
-    "titleZh": "6 個工藝靜修處提供適合所有技能等級的編織、陶器等活動",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/24/travel/crafting-retreat-grandma-hobbies.html",
-    "image": null,
-    "pushedAt": "2026-11-27T09:27:08.329Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/24/business/kalshi-nyc-council.html",
     "title": "Young New Yorkers Are Losing on Kalshi, City Council Says",
     "titleZh": "市議會稱年輕的紐約人正在失去卡爾希",
@@ -987,7 +969,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html",
     "image": "https://static01.nyt.com/images/2026/11/17/business/17-vertical-data-center-handouts-04/17-vertical-data-center-handouts-04-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T11:16:52.361Z"
+    "pushedAt": "2026-11-30T13:20:41.093Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/26/world/asia/delhi-heat-summer-nights.html",
@@ -2409,7 +2391,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f1669703-4e86-4ab0-b4d8-f43a40cb0294?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-30T11:18:04.864Z"
+    "pushedAt": "2026-11-30T13:21:29.797Z"
   },
   {
     "id": "https://www.ft.com/content/5122d17d-341b-4ca1-8bae-b8ec2b52b797",
@@ -5730,7 +5712,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
     "image": null,
-    "pushedAt": "2026-11-30T11:17:16.537Z"
+    "pushedAt": "2026-11-30T13:21:05.318Z"
   },
   {
     "id": "https://flipso.com/p/0977369c7a9d559fa82d49f56280eab7",
@@ -8155,12 +8137,12 @@
   },
   {
     "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-    "title": "Spain’s Far Right Expected to Offer Clues About Joining New Government",
+    "title": "Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief",
     "titleZh": "西班牙極右派預計將提供加入新政府的線索",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
     "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-feijoo-bvwp/30int-spain-feijoo-bvwp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T11:16:28.051Z"
+    "pushedAt": "2026-11-30T13:20:16.039Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/india-gold-lenders-muthoot-manappuram-drop-as-rbi-steps-up-loan-risk-checks",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-11-30/texas-stock-exchange-sets-ipo-rules-to-challenge-nyse-and-nasdaq",
     "image": null,
     "pushedAt": "2026-11-30T13:19:47.437Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges",
+    "title": "Futures Climb as Bulls Buy Tech Stocks, Holiday Shopping Surges",
+    "titleZh": "隨著多頭買入科技股、假期購物激增，期貨上漲",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges",
+    "image": null,
+    "pushedAt": "2026-11-30T13:21:56.331Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-11-30/chevron-starts-well-in-surge-of-oil-drilling-offshore-namibia",
+    "title": "Chevron Starts Well in Surge of Oil Drilling Offshore Namibia",
+    "titleZh": "雪佛龍在納米比亞近海石油鑽探激增中開局良好",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/chevron-starts-well-in-surge-of-oil-drilling-offshore-namibia",
+    "image": null,
+    "pushedAt": "2026-11-30T13:22:01.423Z"
   }
 ]
