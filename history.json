@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/23/business/trump-administration-megaspeed-trade-blacklist-nvidia.html",
-    "title": "Trump Administration Imposes Sanctions on Megaspeed, Singaporean Firm at Center of Nvidia Scandal",
-    "titleZh": "川普政府對英偉達醜聞中心的新加坡公司 Megaspeed 實施制裁",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/23/business/trump-administration-megaspeed-trade-blacklist-nvidia.html",
-    "image": "https://static01.nyt.com/images/2026/11/23/multimedia/23nvidia-megaspeed-wltb/23nvidia-megaspeed-wltb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-26T11:29:56.649Z"
-  },
-  {
     "id": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679",
     "title": "Global stocks climb after volatile US trading over AI risks",
     "titleZh": "人工智慧風險導緻美國交易波動，亞洲股市上漲",
@@ -7683,7 +7674,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-30T02:47:58.086Z"
+    "pushedAt": "2026-11-30T04:29:15.563Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
@@ -8421,7 +8412,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html",
     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29met-albany-power-vacuum-phfg/29met-albany-power-vacuum-phfg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T02:47:34.588Z"
+    "pushedAt": "2026-11-30T04:28:52.097Z"
   },
   {
     "id": "https://flipso.com/p/e334af3c171a5c62a846e3291a74975c",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/11/25/business/media/disney-fcc-abc-ruling.html",
     "image": "https://static01.nyt.com/images/2026/10/14/multimedia/00Biz-Disney-ABC-HFO-hvlk/00Biz-Disney-ABC-HFO-hvlk-mediumSquareAt3X.jpg",
     "pushedAt": "2026-11-30T04:16:38.714Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-11-30/southern-california-hit-by-magnitude-5-quake-video",
+    "title": "Southern California Hit by Magnitude 5 Quake",
+    "titleZh": "南加州遭受芮氏 5 級地震",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-30/southern-california-hit-by-magnitude-5-quake-video",
+    "image": null,
+    "pushedAt": "2026-11-30T04:29:41.668Z"
   }
 ]
