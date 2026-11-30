@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ab820f61-b8d4-4aa5-92bc-a51d6c04d0f7",
-    "title": "We’re stuck in a bonfire of the quangos doom loop",
-    "titleZh": "我們被困在 quagos 末日循環的篝火中",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ab820f61-b8d4-4aa5-92bc-a51d6c04d0f7?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F421260b9-9217-4ab2-beb8-f9db701961ad.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-11-27T04:43:33.821Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-26/irish-high-court-refuses-to-approve-bawag-s-ptsb-deal",
-    "title": "Bawag’s €1.6 Billion PTSB Deal Uncertain After Court Ruling",
-    "titleZh": "Bawag 16 億歐元的 PTSB 交易被愛爾蘭高等法院駁回",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-26/irish-high-court-refuses-to-approve-bawag-s-ptsb-deal",
-    "image": null,
-    "pushedAt": "2026-11-27T11:22:22.958Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-26/trans-oil-warns-of-going-concern-risk-pending-debt-waiver",
     "title": "Trans-Oil Warns of Going-Concern Risk Pending Debt Waiver",
     "titleZh": "跨石油公司警告持續經營風險未決債務豁免",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-11-30/bloomberg-tech-11-30-2026-video",
     "image": null,
     "pushedAt": "2026-11-30T19:28:42.047Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
+    "title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
+    "titleZh": "黃仁勳回來了，他在丹尼餐廳的牌匾也回來了",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
+    "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26xp-dennys-lmgz/26xp-dennys-lmgz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-30T19:29:11.971Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/26/business/ecb-pablo-hernandez-de-cos.html",
+    "title": "European Central Bank Chooses Pablo Hernández de Cos as Next President",
+    "titleZh": "歐洲央行選擇巴勃羅·埃爾南德斯·德科斯為下一任總裁",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/26/business/ecb-pablo-hernandez-de-cos.html",
+    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25Biz-ECB-Leaders-01-vmhk/25Biz-ECB-Leaders-01-vmhk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-30T19:29:15.064Z"
   }
 ]
