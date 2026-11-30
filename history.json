@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/1beb609f-b125-402a-a4a4-0fb09bea8584",
-    "title": "FirstFT: Nvidia halts chip shipments to south-east Asia",
-    "titleZh": "FirstFT：英偉達停止供應東南亞晶片",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/1beb609f-b125-402a-a4a4-0fb09bea8584?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-29T18:00:17.231Z"
-  },
-  {
     "id": "https://www.ft.com/content/7283900d-43e6-4d9f-8ecd-d0b975d192dd",
     "title": "A Fed tightening to allow subsequent loosening",
     "titleZh": "聯準會收緊貨幣以允許隨後的寬鬆",
@@ -6882,7 +6873,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html",
     "image": "https://static01.nyt.com/images/2026/11/26/multimedia/25biz-anthropic-pop-2-qlhp/25biz-anthropic-pop-2-qlhp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T05:35:06.060Z"
+    "pushedAt": "2026-11-30T07:41:08.057Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-11-30/horizons-middle-east-africa-11-30-2026-video",
     "image": null,
     "pushedAt": "2026-11-30T07:40:40.796Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-11-30/china-water-environment-extends-deadline-for-loan-restructuring",
+    "title": "China Water Environment Extends Deadline for Loan Restructuring",
+    "titleZh": "中國水環境延長貸款重組期限",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-water-environment-extends-deadline-for-loan-restructuring",
+    "image": null,
+    "pushedAt": "2026-11-30T07:41:33.746Z"
   }
 ]
