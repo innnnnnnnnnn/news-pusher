@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-26/peru-s-business-executives-exude-confidence-in-fujimori-era",
-    "title": "Peru’s Business Executives Exude Confidence in Fujimori Era",
-    "titleZh": "秘魯企業主管對藤森時代充滿信心",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-26/peru-s-business-executives-exude-confidence-in-fujimori-era",
-    "image": null,
-    "pushedAt": "2026-11-26T14:18:47.302Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-11-26/china-s-copper-crunch-hides-a-fragile-demand-outlook",
     "title": "China’s Copper Crunch Hides a Fragile Demand Outlook",
     "titleZh": "中國的銅緊縮掩蓋了脆弱的需求前景",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-natural-gas-drop-on-warmer-forecasts-in-midwest-northeast",
     "image": null,
     "pushedAt": "2026-11-30T14:57:48.794Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
+    "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
+    "titleZh": "由於美國收緊對中國的限制，英偉達停止向東南亞銷售",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
+    "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26nvidia-SEAsia-wvmq/26nvidia-SEAsia-wvmq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-11-30T14:58:17.787Z"
   }
 ]
