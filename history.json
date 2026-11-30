@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/23/us/politics/trump-nvidia-national-security.html",
-    "title": "Trump’s Extraordinary Nvidia Intervention Sidelines National Security Concerns",
-    "titleZh": "川普對英偉達的非凡幹預迴避了國家安全擔憂",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/23/us/politics/trump-nvidia-national-security.html",
-    "image": "https://static01.nyt.com/images/2026/11/23/multimedia/23dc-trump-nvidia-TOP-tbvl/23dc-trump-nvidia-TOP-tbvl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-26T13:53:27.369Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html",
-    "title": "Flights at Miami Airport Are Disrupted After FedEx Jet Overshoots Runway",
-    "titleZh": "聯邦快遞噴射機衝出跑道後，邁阿密機場的航班受到干擾",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html",
-    "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26xp-fedex-jpfq/26xp-fedex-jpfq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T05:30:25.421Z"
-  },
-  {
     "id": "https://www.ft.com/content/3f577839-deed-40f4-af9f-bf8fb54890e3",
     "title": "Paris and Berlin seek to shield EU budget from Marine Le Pen",
     "titleZh": "巴黎和柏林尋求保護歐盟預算不受瑪麗娜·勒龐的影響",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/e018636b-aea9-407d-a6d3-1c5fbd2e8791?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-11-30T07:03:24.003Z"
+  },
+  {
+    "id": "https://www.ft.com/content/1f7983b8-ed66-4c70-b7d6-4a8d521ebffc",
+    "title": "Whatever happened to the Japan repatriation trade?",
+    "titleZh": "日本遣返貿易到底怎麼了？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/1f7983b8-ed66-4c70-b7d6-4a8d521ebffc?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-11-30T07:09:27.238Z"
+  },
+  {
+    "id": "https://www.ft.com/content/cddc5880-f787-4557-9650-4e7d552c6c56",
+    "title": "FTAV’s further reading",
+    "titleZh": "FTAV 的進一步閱讀",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/cddc5880-f787-4557-9650-4e7d552c6c56",
+    "image": null,
+    "pushedAt": "2026-11-30T07:09:30.831Z"
   }
 ]
