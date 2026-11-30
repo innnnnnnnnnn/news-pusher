@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/0d0a770d-39d6-45cd-89e4-7877d2448cf1",
-    "title": "The debtlike deals beating buyouts",
-    "titleZh": "債務類交易擊敗收購",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/0d0a770d-39d6-45cd-89e4-7877d2448cf1?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-27T00:13:12.444Z"
-  },
-  {
-    "id": "https://www.ft.com/content/7f81ffd9-c259-4f36-9e22-77269244de1b",
-    "title": "Meta’s AI assistant is a fluffy frenemy to UK’s consumer finance brands",
-    "titleZh": "Meta 的人工智慧助理是英國消費金融品牌的軟敵",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/7f81ffd9-c259-4f36-9e22-77269244de1b?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-26T16:10:09.290Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/24/world/europe/ukraine-russia-psyops-radio-izium.html",
     "title": "Radio Offers Russian Troops Classic Rock, Nostalgia — and Pleas to Surrender",
     "titleZh": "電台播放俄羅斯軍隊的經典搖滾、懷舊之情以及投降請求",
@@ -8835,7 +8817,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html",
     "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26xp-fedex-jpfq/26xp-fedex-jpfq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T07:10:00.703Z"
+    "pushedAt": "2026-11-30T09:00:59.786Z"
   },
   {
     "id": "https://flipso.com/p/e5a1987444b053b9ac6ca0f79aadf7c2",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-11-30/polish-inflation-slows-on-price-cap-easing-rate-hike-chance",
     "image": null,
     "pushedAt": "2026-11-30T08:50:48.322Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations-mx31f230",
+    "title": "Louis-Vincent Gave on the New State of US-China Relations",
+    "titleZh": "路易文森特談美中關係新情勢",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations-mx31f230",
+    "image": null,
+    "pushedAt": "2026-11-30T09:01:28.049Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/audio/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations",
+    "title": "Louis Vincent-Gave on the New State of US-China Relations",
+    "titleZh": "路易斯·文森特·加夫談美中關係新形勢",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/audio/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations",
+    "image": null,
+    "pushedAt": "2026-11-30T09:01:33.471Z"
   }
 ]
