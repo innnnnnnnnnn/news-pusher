@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/7461793f-6983-45ea-8ba2-8b1824df9379",
-    "title": "Italy’s PM rebukes Ukraine for attacks on Russian ships in Mediterranean",
-    "titleZh": "義大利總理譴責烏克蘭在地中海襲擊俄羅斯船隻",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/7461793f-6983-45ea-8ba2-8b1824df9379?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-27T04:40:47.749Z"
-  },
-  {
     "id": "https://www.ft.com/content/ef05b4ab-7944-44ae-ad00-15475f8c1ec9",
     "title": "SAP explores at least 10,000 job cuts",
     "titleZh": "SAP 考慮裁員至少 1 萬人",
@@ -1806,7 +1797,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-gulag-memory.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27russia-memory-01-pkwg/27russia-memory-01-pkwg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T18:07:46.529Z"
+    "pushedAt": "2026-11-30T20:23:13.058Z"
   },
   {
     "id": "https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html",
@@ -4551,7 +4542,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html",
     "image": "https://static01.nyt.com/images/2026/11/26/multimedia/25biz-anthropic-pop-2-qlhp/25biz-anthropic-pop-2-qlhp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T18:08:12.332Z"
+    "pushedAt": "2026-11-30T20:23:40.086Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
@@ -7269,7 +7260,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
     "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-markets-qbgc/30biz-markets-qbgc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T18:07:21.254Z"
+    "pushedAt": "2026-11-30T20:22:45.121Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/south-africa-bonds-rally-after-s-p-restores-investment-grade",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-11-30/a-play-for-samsung-s-ecosystem-xetfs-wu-video",
     "image": null,
     "pushedAt": "2026-11-30T20:22:15.746Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-11-30/us-gasoline-demand-dipped-during-peak-driving-season-eia-says",
+    "title": "US Gasoline Demand Dipped During Peak Driving Season, EIA Says",
+    "titleZh": "EIA稱美國汽油需求在駕駛高峰期下降",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-gasoline-demand-dipped-during-peak-driving-season-eia-says",
+    "image": null,
+    "pushedAt": "2026-11-30T20:24:09.281Z"
   }
 ]
