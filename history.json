@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3f5ea9f4-064c-4547-9cf2-1140516c8002",
-    "title": "UK net migration falls by more than half to 77,000",
-    "titleZh": "英國淨移民人數減少一半以上至 77,000 人",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3f5ea9f4-064c-4547-9cf2-1140516c8002?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa53d39dd-b6a5-4ce8-b864-99cc989095ec.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-11-26T22:08:33.142Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
-    "title": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
-    "titleZh": "在高薪的誘惑下，一些巴西人被騙去為俄羅斯而戰",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
-    "image": "https://static01.nyt.com/images/2026/02/02/multimedia/00int-brazil-russia-soldiers-01-pmvf/00int-brazil-russia-soldiers-01-pmvf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T09:57:00.888Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/26/world/americas/brazil-soldier-ukraine-war.html",
     "title": "Brazilian Duped Into Fighting for Russia: ‘War Is Hell’",
     "titleZh": "巴西人被騙為俄羅斯而戰：“戰爭就是地獄”",
@@ -6477,7 +6459,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/11/29/the-first-skirmish-over-the-democrats-future",
     "image": null,
-    "pushedAt": "2026-11-30T10:10:09.426Z"
+    "pushedAt": "2026-11-30T12:13:54.492Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
@@ -8133,7 +8115,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/cd55274b-1ce7-43b0-8c0d-57e262322f4b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-30T10:10:33.936Z"
+    "pushedAt": "2026-11-30T12:14:18.634Z"
   },
   {
     "id": "https://www.ft.com/content/5b6121c0-5108-40d4-9c4a-b9fc1ade57db",
@@ -8142,7 +8124,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5b6121c0-5108-40d4-9c4a-b9fc1ade57db?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-11-30T10:10:57.821Z"
+    "pushedAt": "2026-11-30T12:14:43.215Z"
   },
   {
     "id": "https://www.ft.com/content/5fe0d34b-79b1-4e18-9055-da14b41c266f",
@@ -8151,7 +8133,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5fe0d34b-79b1-4e18-9055-da14b41c266f",
     "image": null,
-    "pushedAt": "2026-11-30T10:11:21.846Z"
+    "pushedAt": "2026-11-30T12:15:07.520Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/dollar-s-winning-streak-faces-a-traditional-december-challenge",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-11-30/cobre-y-dolar-motivaria-bajas-en-bonos-en-pesos-chilenos",
     "image": null,
     "pushedAt": "2026-11-30T12:13:26.034Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-11-30/byd-slashes-prices-nearly-40-in-germany-on-europe-sales-push",
+    "title": "BYD Slashes Prices Nearly 40% in Germany on Europe Sales Push",
+    "titleZh": "比亞迪在德國降價近40%，推動歐洲銷售",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-30/byd-slashes-prices-nearly-40-in-germany-on-europe-sales-push",
+    "image": null,
+    "pushedAt": "2026-11-30T12:15:35.558Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-11-30/the-pulse-11-30-2026-video",
+    "title": "Nvidia’s Jensen Huang To Face Congress Over China Chip Questions",
+    "titleZh": "英偉達的黃仁勳將就中國晶片問題面對國會",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-30/the-pulse-11-30-2026-video",
+    "image": null,
+    "pushedAt": "2026-11-30T12:15:39.923Z"
   }
 ]
