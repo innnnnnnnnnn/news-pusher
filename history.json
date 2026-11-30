@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/6a01bdc9-f242-4272-b5e3-a147af5b125c",
-    "title": "Nvidia’s ‘great man theory’ is flawed",
-    "titleZh": "英偉達的「偉人理論」有缺陷",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/6a01bdc9-f242-4272-b5e3-a147af5b125c?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-27T05:27:29.928Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-26/altria-studies-deal-for-cigarette-maker-imperial-brands",
-    "title": "Altria, Japan Tobacco Explore Takeover of Imperial Brands",
-    "titleZh": "奧馳亞研究捲菸製造商帝國品牌的交易",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-26/altria-studies-deal-for-cigarette-maker-imperial-brands",
-    "image": null,
-    "pushedAt": "2026-11-26T23:24:55.818Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-26/kim-shannon-of-sionna-tops-market-with-bet-on-cheap-value-picks",
     "title": "Kim Shannon of Sionna Tops Market With Bet on Cheap Value Picks",
     "titleZh": "Sionna 的 Kim Shannon 押注廉價精選精選，位居市場榜首",
@@ -6540,7 +6522,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-election-turnout-gvfz/29spain-election-turnout-gvfz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T13:51:42.519Z"
+    "pushedAt": "2026-11-30T16:00:10.149Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-11-30/tesla-spacex-merger-talks-novartis-skin-treatment-video",
     "image": null,
     "pushedAt": "2026-11-30T15:59:41.480Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-11-30/market-must-move-beyond-ai-stocks-sherry-paul-video",
+    "title": "Market Must Move Beyond ‘AI Stocks’: Sherry Paul",
+    "titleZh": "市場必須超越「人工智慧股」：Sherry Paul",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-30/market-must-move-beyond-ai-stocks-sherry-paul-video",
+    "image": null,
+    "pushedAt": "2026-11-30T16:00:39.292Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-11-30/ai-s-next-winners-will-come-from-adoption-qiu-video",
+    "title": "AI’s Next Winners Will Come From Adoption: Qiu",
+    "titleZh": "人工智慧的下一個贏家將來自採用：Qiu",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-30/ai-s-next-winners-will-come-from-adoption-qiu-video",
+    "image": null,
+    "pushedAt": "2026-11-30T16:00:43.283Z"
   }
 ]
