@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/23/world/jensen-huang-return-nvidia-ukraine.html",
-    "title": "The Return of Jensen Huang",
-    "titleZh": "黃仁勳回歸",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/23/world/jensen-huang-return-nvidia-ukraine.html",
-    "image": "https://static01.nyt.com/images/2026/11/24/multimedia/24int-theworld-nl-top-fkgc/24int-theworld-nl-top-fkgc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-26T17:40:40.068Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-25/balsam-hill-ceo-on-christmas-tree-shopping-outlook-video",
-    "title": "Balsam Hill CEO on Christmas Tree Shopping Outlook",
-    "titleZh": "Balsam Hill 執行長談聖誕樹購物前景",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-25/balsam-hill-ceo-on-christmas-tree-shopping-outlook-video",
-    "image": null,
-    "pushedAt": "2026-11-26T11:27:32.278Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-25/pro-shop-s-chad-mumm-on-skins-game-return-to-prime-video-video",
-    "title": "Pro Shop’s Chad Mumm on Skins Game Return To Prime Video",
-    "titleZh": "Pro Shop 的 Chad Mumm on Skins 遊戲回歸 Prime Video",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-25/pro-shop-s-chad-mumm-on-skins-game-return-to-prime-video-video",
-    "image": null,
-    "pushedAt": "2026-11-26T11:47:10.532Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-25/venus-williams-on-weward-deal-and-her-investing-mindset-video",
     "title": "Venus Williams on WeWard Deal and Her Investing Mindset",
     "titleZh": "維納斯威廉斯談 WeWard 交易和她的投資心態",
@@ -8998,5 +8971,32 @@
     "url": "https://flipso.com/p/66a4ac717fa45e05a92caf79292a8112",
     "image": null,
     "pushedAt": "2026-11-30T00:42:38.855Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/11/25/can-americas-government-afford-affordability",
+    "title": "Can America’s government afford “affordability”?",
+    "titleZh": "美國政府能「承受得起」嗎？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/11/25/can-americas-government-afford-affordability",
+    "image": null,
+    "pushedAt": "2026-11-30T00:43:06.503Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
+    "title": "Jensen Huang’s bail-out will not be the AI boom’s last",
+    "titleZh": "黃仁勳的救助不會是人工智慧繁榮的最後一次",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
+    "image": null,
+    "pushedAt": "2026-11-30T00:43:09.598Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/11/23/the-worlds-back-office-aims-to-become-a-deep-tech-powerhouse",
+    "title": "The world’s back office aims to become a “deep-tech” powerhouse",
+    "titleZh": "全球後台立志成為「深科技」強國",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/11/23/the-worlds-back-office-aims-to-become-a-deep-tech-powerhouse",
+    "image": null,
+    "pushedAt": "2026-11-30T00:43:12.735Z"
   }
 ]
