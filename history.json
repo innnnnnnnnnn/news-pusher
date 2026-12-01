@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/1953fdc7-b061-4a0c-86c5-5ffd00ebcec4",
-    "title": "The ‘diehard separatist’ shaking up Taipei’s election",
-    "titleZh": "「頑固分離主義者」撼動台北選舉",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/1953fdc7-b061-4a0c-86c5-5ffd00ebcec4?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-29T05:19:10.628Z"
-  },
-  {
     "id": "https://www.ft.com/content/892ffe2f-1641-4e3d-b0d6-2693ca15cc95",
     "title": "South Africa’s credit rating upgraded after years of economic stagnation",
     "titleZh": "南非在多年經濟停滯後信用評等上調",
@@ -7629,7 +7620,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01stephens-wbjh/01stephens-wbjh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T14:17:33.065Z"
+    "pushedAt": "2026-12-01T16:32:56.625Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/socar-s-refinery-in-turkey-ditches-russian-crude-for-iraqi-oil",
     "image": null,
     "pushedAt": "2026-12-01T16:32:25.625Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/us-construction-spending-on-data-centers-eclipses-100-billion",
+    "title": "US Construction Spending on Data Centers Eclipses $100 Billion",
+    "titleZh": "美國資料中心建設支出突破 1000 億美元",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-construction-spending-on-data-centers-eclipses-100-billion",
+    "image": null,
+    "pushedAt": "2026-12-01T16:33:23.315Z"
   }
 ]
