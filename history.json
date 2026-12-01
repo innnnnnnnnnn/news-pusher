@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/27/world/europe/russia-gulag-memory.html",
-    "title": "Plaque by Plaque, Russia Erases the Memory of the Gulag’s Horrors",
-    "titleZh": "俄羅斯用一塊牌子抹去古拉格恐怖事件的記憶",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-gulag-memory.html",
-    "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27russia-memory-01-pkwg/27russia-memory-01-pkwg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T20:23:13.058Z"
-  },
-  {
     "id": "https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html",
     "title": "Why Russia Is Erasing Stalin’s Crimes",
     "titleZh": "為什麼俄羅斯要消除史達林的罪行",
@@ -8178,7 +8169,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff46d35ce-71c7-4a6c-a8da-146ab343c183.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-01T07:06:20.871Z"
+    "pushedAt": "2026-12-01T09:08:29.831Z"
   },
   {
     "id": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f",
@@ -8186,8 +8177,8 @@
     "titleZh": "Nscale’s Chinese AI deals face scrutiny amid new US chip controls",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5f9e0bc7-9b75-4896-91d8-bd255cd3fa8d.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-01T07:07:15.504Z"
+    "image": null,
+    "pushedAt": "2026-12-01T09:09:17.048Z"
   },
   {
     "id": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
@@ -8619,7 +8610,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/uk-s-clearscore-to-roll-out-ai-agents-to-help-users-tap-credit",
     "image": null,
-    "pushedAt": "2026-12-01T07:06:47.547Z"
+    "pushedAt": "2026-12-01T09:08:53.212Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/turkey-economy-grows-3-with-tight-policy-clouding-outlook",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-african-economy-swings-back-to-growth-on-finance-catering",
     "image": null,
     "pushedAt": "2026-12-01T09:08:01.009Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-refinery-ceo-bird-on-ipo-secondary-listings-video",
+    "title": "Dangote Refinery CEO Bird on IPO Allocations, Secondary Listings",
+    "titleZh": "丹格特煉油廠執行長伯德談 IPO 分配、二次上市",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-refinery-ceo-bird-on-ipo-secondary-listings-video",
+    "image": null,
+    "pushedAt": "2026-12-01T09:09:43.230Z"
   }
 ]
