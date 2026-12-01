@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-    "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
-    "titleZh": "從臭名昭著的敘利亞監獄獲釋，但仍被恐怖所困",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28syria-prisoner-01-bflz/28syria-prisoner-01-bflz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T14:51:57.522Z"
-  },
-  {
     "id": "https://www.ft.com/content/1c5e962f-d2db-4ecc-8ab8-0294c1d41dbe",
     "title": "The little court that’s never been busier. Or under more pressure",
     "titleZh": "小法庭從未如此忙碌過。或承受更大的壓力",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-lutnick-hfpb/01dc-lutnick-hfpb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-01T20:41:36.102Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+    "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+    "titleZh": "北京的批評者在台灣關鍵市長選舉中落敗",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-taiwan-election-vglk/28int-taiwan-election-vglk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T20:42:05.784Z"
   }
 ]
