@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2",
-    "title": "AI agents are coming for big business",
-    "titleZh": "人工智慧代理正在為大生意而來",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-29T15:38:21.552Z"
-  },
-  {
     "id": "https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638",
     "title": "‘Only in America’ and other good lies",
     "titleZh": "“只有在美國”和其他善意的謊言",
@@ -2139,7 +2130,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-ledeall-photo2-pfqk/29int-spain-election-ledeall-photo2-pfqk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T14:54:47.926Z"
+    "pushedAt": "2026-12-01T17:13:40.688Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
@@ -2148,7 +2139,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-election-turnout-gvfz/29spain-election-turnout-gvfz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T14:55:12.905Z"
+    "pushedAt": "2026-12-01T17:14:05.426Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html",
@@ -2175,7 +2166,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-election-abascal-VERSION-topart-ctbz/29spain-election-abascal-VERSION-topart-ctbz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T14:55:37.839Z"
+    "pushedAt": "2026-12-01T17:14:30.552Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/south-korean-stocks-climb-on-potential-doubling-of-rescue-fund",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/14e4cb3712d5511892391bba4fb9b4ac",
     "image": null,
     "pushedAt": "2026-12-01T17:13:09.709Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-flaws-in-some-encryption-video",
+    "title": "Anthropic Discovers Flaws in Some Encryption (Video)",
+    "titleZh": "Anthropic 發現某些加密中的缺陷（影片）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-flaws-in-some-encryption-video",
+    "image": null,
+    "pushedAt": "2026-12-01T17:14:56.472Z"
   }
 ]
