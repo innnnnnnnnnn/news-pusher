@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/1fb6c15bf4ec5375bc2e6fe75bfce648",
-    "title": "Own this website 2026-11-28 17:00",
-    "titleZh": "擁有本網站 2026-11-28 17:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/1fb6c15bf4ec5375bc2e6fe75bfce648",
-    "image": null,
-    "pushedAt": "2026-11-28T18:59:58.564Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
-    "title": "Busiest Weekend For Holiday Shopping",
-    "titleZh": "假日購物最繁忙的週末",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
-    "image": null,
-    "pushedAt": "2026-11-29T15:44:13.959Z"
-  },
-  {
     "id": "https://flipso.com/p/a94e45c81e425fbf89965a2848f421e3",
     "title": "Own this website 2026-11-28 18:00",
     "titleZh": "擁有本網站 2026-11-28 18:00",
@@ -6378,7 +6360,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a42ed141-9fc3-44f7-872e-3c4b523540f5?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T18:38:20.204Z"
+    "pushedAt": "2026-12-01T20:52:38.686Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/india-scales-back-emergency-dollar-window-for-state-oil-refiners",
@@ -8511,7 +8493,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
     "image": null,
-    "pushedAt": "2026-12-01T18:37:49.240Z"
+    "pushedAt": "2026-12-01T20:52:14.240Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/bofa-s-subramanian-sets-street-low-2027-s-p-500-target-of-7-800",
@@ -8998,5 +8980,23 @@
     "url": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
     "image": null,
     "pushedAt": "2026-12-01T20:51:46.707Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
+    "title": "The Bukeleization of the Americas",
+    "titleZh": "美洲的布克萊化",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-theworld-bukele-01-kpbw-promo/02int-theworld-bukele-01-kpbw-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T20:53:06.624Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/huang-says-his-affair-didn-t-hurt-us-security-video",
+    "title": "Huang Says He Didn't Give Sensitive Info To Alleged Chinese Spy",
+    "titleZh": "黃說他沒有向被指控的中國間諜提供敏感訊息",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/huang-says-his-affair-didn-t-hurt-us-security-video",
+    "image": null,
+    "pushedAt": "2026-12-01T20:53:12.980Z"
   }
 ]
