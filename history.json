@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html",
-    "title": "Anthropic’s Stock Debut Could Hurt Tech Start-Ups",
-    "titleZh": "Anthropic 的股票首次亮相可能會損害科技新創企業",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html",
-    "image": "https://static01.nyt.com/images/2026/11/26/multimedia/25biz-anthropic-pop-2-qlhp/25biz-anthropic-pop-2-qlhp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T08:41:40.667Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
     "title": "Mike Love, a Founding Beach Boy Who Turned Litigious, Dies at 85",
     "titleZh": "兩極分化且愛訴訟的海灘男孩歌手邁克·洛夫 (Mike Love) 去世，享年 85 歲",
@@ -375,7 +366,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html",
     "image": "https://static01.nyt.com/images/2026/11/29/business/29ShopTalk-carspreading-illo/29ShopTalk-carspreading-illo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T20:15:31.912Z"
+    "pushedAt": "2026-12-01T22:32:54.836Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
@@ -8592,7 +8583,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/trumps-crypto-token-sinks-50-video",
     "image": null,
-    "pushedAt": "2026-12-01T20:15:03.780Z"
+    "pushedAt": "2026-12-01T22:32:30.165Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/moody-s-revises-outlook-on-general-motors-ratings-to-positive",
     "image": null,
     "pushedAt": "2026-12-01T22:32:00.412Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+    "title": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
+    "titleZh": "誰使用了人工智慧代理商在黑色星期五購物？幾乎沒有人。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-ai-agent-shopping-zvhq/01biz-ai-agent-shopping-zvhq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T22:33:22.288Z"
   }
 ]
