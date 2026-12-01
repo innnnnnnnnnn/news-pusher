@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542",
-    "title": "China warns Taiwan over ‘secessionist’ forces after local elections",
-    "titleZh": "親華候選人在台北市長競選中繼續掌權",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-29T20:41:42.452Z"
-  },
-  {
     "id": "https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59",
     "title": "Argentina loses bid to halt Falklands oil drilling",
     "titleZh": "阿根廷未能停止福克蘭群島石油鑽探",
@@ -4218,7 +4209,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/26/business/trump-tariffs-asia.html",
     "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26Biz-Asia-Tariffs-01-fzkq/26Biz-Asia-Tariffs-01-fzkq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T18:10:46.116Z"
+    "pushedAt": "2026-12-01T20:25:20.552Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html",
@@ -5658,7 +5649,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T18:11:37.239Z"
+    "pushedAt": "2026-12-01T20:25:45.045Z"
   },
   {
     "id": "https://www.ft.com/content/5e380d1f-6b2d-4d2e-940f-1a4b995fadd2",
@@ -6711,7 +6702,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/uk-factories-expand-most-since-may-on-ai-defense-pmi-shows",
     "image": null,
-    "pushedAt": "2026-12-01T18:12:03.185Z"
+    "pushedAt": "2026-12-01T20:26:10.269Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/currency-traders-doubt-dollar-s-rally-will-last-much-longer",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/nyc-approves-bonds-to-raze-and-rebuild-chelsea-public-housing",
     "image": null,
     "pushedAt": "2026-12-01T20:24:02.844Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-encryption-flaws-video",
+    "title": "Anthropic Discovers Encryption Flaws",
+    "titleZh": "Anthropic 發現加密缺陷",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-encryption-flaws-video",
+    "image": null,
+    "pushedAt": "2026-12-01T20:26:39.721Z"
   }
 ]
