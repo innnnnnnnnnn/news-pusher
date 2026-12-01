@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
-    "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
-    "titleZh": "北京的批評者在台灣關鍵市長選舉中落敗",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
-    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-taiwan-election-vglk/28int-taiwan-election-vglk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T20:32:40.358Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html",
-    "title": "I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.",
-    "titleZh": "我從奧斯威辛集中營倖存下來。新劇展現綁架我的人的閒暇時光",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html",
-    "image": "https://static01.nyt.com/images/2026/11/28/opinion/28Weiss/28Weiss-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-28T19:45:04.276Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
     "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
     "titleZh": "從臭名昭著的敘利亞監獄獲釋，但仍被恐怖所困",
@@ -4245,7 +4227,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/11/26/congress-takes-aim-at-the-red-tape-that-makes-it-hard-to-build",
     "image": null,
-    "pushedAt": "2026-12-01T18:28:07.143Z"
+    "pushedAt": "2026-12-01T20:39:47.413Z"
   },
   {
     "id": "https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
@@ -4254,7 +4236,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
     "image": null,
-    "pushedAt": "2026-12-01T18:28:56.747Z"
+    "pushedAt": "2026-12-01T20:40:37.949Z"
   },
   {
     "id": "https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
@@ -4263,7 +4245,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
     "image": null,
-    "pushedAt": "2026-12-01T18:29:22.202Z"
+    "pushedAt": "2026-12-01T20:41:02.242Z"
   },
   {
     "id": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
@@ -6432,7 +6414,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T18:27:16.170Z"
+    "pushedAt": "2026-12-01T20:39:22.673Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/eisenkot-races-to-form-government-before-deadline-video",
@@ -7206,7 +7188,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T18:28:31.879Z"
+    "pushedAt": "2026-12-01T20:40:12.749Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/consumers-deserve-transparent-platform-fortinksy-video",
     "image": null,
     "pushedAt": "2026-12-01T20:38:54.562Z"
+  },
+  {
+    "id": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
+    "title": "How Nvidia’s A.I. Chips Were Smuggled Into China",
+    "titleZh": "Nvidia 的 A.I.晶片被走私到中國",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
+    "image": null,
+    "pushedAt": "2026-12-01T20:41:30.762Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+    "title": "Senator Says Lutnick Refusing to Testify",
+    "titleZh": "參議員稱盧特尼克拒絕作證",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-lutnick-hfpb/01dc-lutnick-hfpb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T20:41:36.102Z"
   }
 ]
