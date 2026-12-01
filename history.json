@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/25/business/dealbook/nvidia-huang-ai-rally.html",
-    "title": "Why the Nvidia Rally Fizzled",
-    "titleZh": "英偉達集會為何失敗",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/25/business/dealbook/nvidia-huang-ai-rally.html",
-    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25db-nvda-kfvq/25db-nvda-kfvq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T20:13:37.387Z"
-  },
-  {
     "id": "https://www.ft.com/content/7f3900c2-bce6-495e-a6c4-e1133a3c46e9",
     "title": "The outsider from Cannes shaking up France’s presidential race",
     "titleZh": "來自坎城的局外人撼動了法國總統競選",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/f30599d5780c5a3ca7629f0a90da4a4c",
     "image": null,
     "pushedAt": "2026-12-01T19:50:25.305Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/open-interest-12-1-2026-video",
+    "title": "Nvidia CEO Denies Sharing Sensitive Information",
+    "titleZh": "英偉達執行長否認共享敏感訊息",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/open-interest-12-1-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-01T19:50:56.218Z"
   }
 ]
