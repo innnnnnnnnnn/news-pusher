@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a",
-    "title": "EU weighs rollover of pandemic-era debt to secure budget deal",
-    "titleZh": "歐盟權衡疫情時代債務展期以確保預算協議",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-30T03:46:48.363Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/25/business/corporate-america-democrats.html",
-    "title": "Empowered Democrats Aim at Weakened Regulation and Corporate Corruption",
-    "titleZh": "授權的民主黨人旨在削弱監管和企業腐敗",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/25/business/corporate-america-democrats.html",
-    "image": "https://static01.nyt.com/images/2026/11/24/multimedia/24dc-oversight--01-mhkf/24dc-oversight--01-mhkf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T08:39:16.771Z"
-  },
-  {
     "id": "https://www.ft.com/content/a8910dd0-d765-4038-bce2-abc997571eee",
     "title": "Albanese under pressure after Labor wiped out in Australian state election",
     "titleZh": "工黨在澳洲州選舉中慘敗後，阿爾巴尼斯面臨壓力",
@@ -1572,7 +1554,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/2a9b2a1e-f109-4672-befe-0c26fc05d120?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T21:18:35.284Z"
+    "pushedAt": "2026-12-01T23:39:14.445Z"
   },
   {
     "id": "https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb",
@@ -6765,7 +6747,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T21:19:24.641Z"
+    "pushedAt": "2026-12-01T23:39:39.128Z"
   },
   {
     "id": "https://www.ft.com/content/305959df-dd85-4e8e-99e5-6b3326b39982",
@@ -7647,7 +7629,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-india-vote-SWAP-01-htzm/01int-india-vote-SWAP-01-htzm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T21:18:10.502Z"
+    "pushedAt": "2026-12-01T23:38:49.978Z"
   },
   {
     "id": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/latest-oil-market-news-and-analysis-for-dec-2",
     "image": null,
     "pushedAt": "2026-12-01T23:37:56.733Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/superstar-investor-warren-buffett-dies-aged-96-video",
+    "title": "Superstar Investor Warren Buffett Dies Aged 96",
+    "titleZh": "超級巨星投資者沃倫巴菲特去世，享年 96 歲",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/superstar-investor-warren-buffett-dies-aged-96-video",
+    "image": null,
+    "pushedAt": "2026-12-01T23:40:07.507Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/the-trump-family-s-crypto-empire-just-took-a-650-million-hit",
+    "title": "The Trump Family’s Crypto Empire Just Took a $650 Million Hit",
+    "titleZh": "川普家族的加密帝國剛剛遭受了 6.5 億美元的打擊",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/the-trump-family-s-crypto-empire-just-took-a-650-million-hit",
+    "image": null,
+    "pushedAt": "2026-12-01T23:40:11.176Z"
   }
 ]
