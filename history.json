@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/23/opinion/national-popular-vote.html",
-    "title": "The National Popular Vote and the End of the Electoral College as We Know It",
-    "titleZh": "全國普選和我們所知的選舉團制度的終結",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/23/opinion/national-popular-vote.html",
-    "image": "https://static01.nyt.com/images/2026/11/23/opinion/23wegman-image/23wegman-image-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-28T23:26:46.816Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
     "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
     "titleZh": "儘管預算緊張，黑色星期五購物者仍在科技產品上花費巨資",
@@ -4866,7 +4857,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
     "image": null,
-    "pushedAt": "2026-12-01T19:20:02.291Z"
+    "pushedAt": "2026-12-01T21:29:48.727Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/fed-s-bowman-to-finalize-basel-plan-soon-in-win-for-wall-street",
@@ -4902,7 +4893,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T19:19:37.885Z"
+    "pushedAt": "2026-12-01T21:29:24.285Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/zoltan-pozsar-says-the-ai-trade-is-getting-tapered",
     "image": null,
     "pushedAt": "2026-12-01T21:23:57.308Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/marvell-raises-revenue-outlook-closing-bell-video",
+    "title": "Marvell Raises Revenue Outlook as AI Chip Stocks Extend Three-Day Rally | Closing Bell",
+    "titleZh": "隨著 AI 晶片股延續三天漲勢，Marvell 上調營收前景結束鐘聲",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/marvell-raises-revenue-outlook-closing-bell-video",
+    "image": null,
+    "pushedAt": "2026-12-01T21:30:15.453Z"
   }
 ]
