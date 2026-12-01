@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-video",
-    "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-    "titleZh": "Nvidia Blackwell 晶片出現在與 Alice Huang 相關的中國網站上",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-video",
-    "image": null,
-    "pushedAt": "2026-11-28T11:11:50.297Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
     "title": "Poland Signs $300 Million Palantir Deal to Use AI in Defense",
     "titleZh": "波蘭簽署 3 億美元 Palantir 協議，利用人工智慧進行國防",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-01T11:21:04.895Z"
+  },
+  {
+    "id": "https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8",
+    "title": "Trump’s big healthcare cuts begin to bite",
+    "titleZh": "川普的醫療保健大幅削減開始產生影響",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F95f99cf6-1f38-4716-a52d-1fc697ef6873.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-01T11:21:35.302Z"
   }
 ]
