@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/987572c0-a07e-42ec-840c-bfb4511ce0d5",
-    "title": "Legal regulator ‘looking at’ conduct of solicitors linked to Walliams and Brand",
-    "titleZh": "法律監管機構「關注」與 Walliams 和 Brand 有關的律師的行為",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/987572c0-a07e-42ec-840c-bfb4511ce0d5?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-30T03:22:37.645Z"
-  },
-  {
     "id": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
     "title": "Back when Big Tech was good",
     "titleZh": "回到大型科技公司還不錯的時候",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/warren-buffett-dies-at-96-video",
     "image": null,
     "pushedAt": "2026-12-01T23:34:18.077Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
+    "title": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
+    "titleZh": "塞內加爾移民船在茅利塔尼亞附近傾覆，造成至少100人死亡",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-mauritania-boat-bmjq/01int-mauritania-boat-bmjq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T23:34:49.198Z"
   }
 ]
