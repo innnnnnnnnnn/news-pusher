@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/13566b4a-e996-4029-829b-94fb89a76841",
-    "title": "England’s post-Brexit fishing windfall swept up by Dutch tycoon",
-    "titleZh": "英國脫歐後的漁業橫財被荷蘭大亨一掃而光",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/13566b4a-e996-4029-829b-94fb89a76841?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-30T04:57:10.089Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/25/world/europe/prince-william-kate-home-break-in-charged.html",
     "title": "2 Men Charged After Break-In at Prince William and Kate’s Country Home",
     "titleZh": "兩名男子闖入威廉王子和凱特的鄉村住宅後被指控",
@@ -5703,7 +5694,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
     "image": null,
-    "pushedAt": "2026-12-01T15:12:38.229Z"
+    "pushedAt": "2026-12-01T17:31:46.865Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/xpeng-says-robots-could-overtake-cars-in-profits-by-decade-s-end",
@@ -6108,7 +6099,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-kim-train-bltc/01int-nkorea-kim-train-bltc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T15:13:03.009Z"
+    "pushedAt": "2026-12-01T17:32:12.211Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/bnp-strategist-chi-lo-on-global-volatility-video",
@@ -6783,7 +6774,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/15168183-adbc-4a6f-b661-c6ac4ff90e76",
     "image": null,
-    "pushedAt": "2026-12-01T15:12:12.808Z"
+    "pushedAt": "2026-12-01T17:31:21.117Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/rakuten-credit-concerns-spill-over-to-card-arm-as-spreads-soar",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/ed-ludlow-nvidia",
     "image": null,
     "pushedAt": "2026-12-01T17:30:50.204Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
+    "title": "Meta Muse Charm Review: $299 AI Gadget Is Poised to Rival Smartphone",
+    "titleZh": "Meta Muse Charm 評測：售價 299 美元的人工智慧小工具有望與智慧型手機相媲美",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
+    "image": null,
+    "pushedAt": "2026-12-01T17:32:39.179Z"
   }
 ]
