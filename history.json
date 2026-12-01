@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/fd0ef0c75f385e0caacf6b737367d833",
-    "title": "Own this website 2026-11-27 23:00",
-    "titleZh": "擁有本網站 2026-11-27 23:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/fd0ef0c75f385e0caacf6b737367d833",
-    "image": null,
-    "pushedAt": "2026-11-27T23:47:50.685Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/27/us/thanksgiving-delayed-storm.html",
     "title": "After Storms and Power Outages, Some Try Thanksgiving Do-Overs",
     "titleZh": "由於停電和暴風雨，一些美國人取消或推遲了感恩節晚餐。",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-makes-history-with-africa-s-biggest-ipo-debut-video",
     "image": null,
     "pushedAt": "2026-12-01T16:08:05.640Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html",
+    "title": "NBC Pulls an Ad That Some Described as Antisemitic",
+    "titleZh": "NBC 撤下一則被一些人描述為反猶太主義的廣告",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html",
+    "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27biz-nbc-ad-hwfc/27biz-nbc-ad-hwfc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T16:08:34.495Z"
   }
 ]
