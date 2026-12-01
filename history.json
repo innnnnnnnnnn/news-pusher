@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-27/us-storm-triggers-east-coast-power-outages-video",
-    "title": "US Storm Triggers East Coast Power Outages",
-    "titleZh": "美國風暴引發東岸停電",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-27/us-storm-triggers-east-coast-power-outages-video",
-    "image": null,
-    "pushedAt": "2026-11-27T16:47:19.544Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-27/can-russia-ever-change-from-within-video",
     "title": "Can Russia Ever Change From Within",
     "titleZh": "俄羅斯能否從內部改變（影片）",
@@ -6099,7 +6090,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/11/24/republican-lawmakers-are-in-revolt-over-jensen-huangs-return",
     "image": null,
-    "pushedAt": "2026-12-01T10:26:32.146Z"
+    "pushedAt": "2026-12-01T12:30:31.500Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-01T12:28:00.188Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/weather/la-school-district-open-storm.html",
+    "title": "L.A. Public Schools Will Stay Open During Storm, District Says",
+    "titleZh": "學區表示，洛杉磯公立學校將在風暴期間保持開放",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/weather/la-school-district-open-storm.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01california-storm-LAUSD-lgmt/01california-storm-LAUSD-lgmt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T12:30:59.509Z"
   }
 ]
