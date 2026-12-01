@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
-    "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
-    "titleZh": "俄羅斯對烏克蘭鋼鐵廠的襲擊引發了對「殭屍城市」的擔憂",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
-    "image": null,
-    "pushedAt": "2026-11-30T05:06:25.702Z"
-  },
-  {
     "id": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
     "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
     "titleZh": "谷歌DeepMind負責人表示，最近人工智慧能力的飛躍來自於自我完善",
@@ -2841,7 +2832,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ca85eef3-1978-456d-9fb9-489e16216fc0?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T21:11:54.020Z"
+    "pushedAt": "2026-12-01T23:30:23.101Z"
   },
   {
     "id": "https://www.ft.com/content/4cbda306-d44b-4954-915f-e1bd10cee145",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/empower-ceo-on-integrating-private-assets-into-401ks-video",
     "image": null,
     "pushedAt": "2026-12-01T23:29:55.125Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race",
+    "title": "Ex-Anthropic Staffer Criticizes Company for Accelerating AI Race",
+    "titleZh": "前 Anthropic 員工批評公司加速人工智慧競賽",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race",
+    "image": null,
+    "pushedAt": "2026-12-01T23:30:50.210Z"
   }
 ]
