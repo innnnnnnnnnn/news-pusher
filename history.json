@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-    "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-    "titleZh": "內塔尼亞胡在壓力下在聯合政府中提供競爭領先優勢",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T20:33:05.440Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
     "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
     "titleZh": "美國就業穩定成長將使聯準會繼續關注通膨",
@@ -7628,8 +7619,8 @@
     "titleZh": "聯盟協議達成後，艾森科特距離組成政府又更近了一步",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa5e8f08b-0ec9-4f44-8cc8-d75addbea75d.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-01T19:23:54.000Z"
+    "image": null,
+    "pushedAt": "2026-12-01T21:35:06.685Z"
   },
   {
     "id": "https://www.ft.com/content/1a9133b5-39e4-44fc-a45a-6c6992003e66",
@@ -8115,7 +8106,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
     "image": "https://static01.nyt.com/images/2026/11/30/multimedia/BIZ-TACIT-1-10-twkm/BIZ-TACIT-1-10-twkm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T19:24:18.547Z"
+    "pushedAt": "2026-12-01T21:35:30.928Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/us/harvard-math-students-artificial-intelligence-experiment.html",
@@ -8124,7 +8115,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/us/harvard-math-students-artificial-intelligence-experiment.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01nat-harvard-ai-02-qwcz/01nat-harvard-ai-02-qwcz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T19:24:43.028Z"
+    "pushedAt": "2026-12-01T21:35:55.162Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/us/a-church-intern-packed-the-pews-then-the-pastor-discovered-his-posts.html",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/9589be158e04583b822e1091bf824123",
     "image": null,
     "pushedAt": "2026-12-01T21:34:38.758Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html",
+    "title": "Trump and His Team Have Sided With the Enemy",
+    "titleZh": "川普和他的團隊站在敵人一邊",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01friedman-zmbl/01friedman-zmbl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T21:36:24.026Z"
   }
 ]
