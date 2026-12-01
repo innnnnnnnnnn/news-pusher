@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/27/world/asia/rui-takahashi-japan-volleyball-gay-athlete.html",
-    "title": "Japanese Volleyball Player Rui Takahashi Makes Waves By Coming Out as Gay",
-    "titleZh": "日本排球運動員高橋銳因出櫃同性戀而引起轟動",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/27/world/asia/rui-takahashi-japan-volleyball-gay-athlete.html",
-    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25int-japan-volleyball-promo-tjhk/25int-japan-volleyball-promo-tjhk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T18:50:39.832Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-pares-gains-altria-moves-lower-stock-movers-video",
-    "title": "Nvidia Pares Gains on Blackwell Report; Altria Lower | Stock Movers",
-    "titleZh": "英偉達因 Blackwell 報告而削減漲幅；奧馳亞低層|庫存搬運工",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-pares-gains-altria-moves-lower-stock-movers-video",
-    "image": null,
-    "pushedAt": "2026-11-27T16:35:35.382Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-27/us-storm-triggers-east-coast-power-outages-video",
     "title": "US Storm Triggers East Coast Power Outages",
     "titleZh": "美國風暴引發東岸停電",
@@ -1482,7 +1464,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/11/28/checks-and-balance-newsletter-how-gta-helped-build-the-ai-revolution",
     "image": null,
-    "pushedAt": "2026-12-01T10:24:03.779Z"
+    "pushedAt": "2026-12-01T12:27:26.832Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-11-28/the-west-s-impossible-choice-with-china-s-exports-new-economy",
@@ -8565,7 +8547,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/9925a7f5-6b8e-42fe-8d37-d0221a12548d",
     "image": null,
-    "pushedAt": "2026-12-01T10:22:43.632Z"
+    "pushedAt": "2026-12-01T12:26:38.093Z"
   },
   {
     "id": "https://www.ft.com/content/6af89520-5379-46c7-bad3-dfaa28dd14fc",
@@ -8574,7 +8556,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6af89520-5379-46c7-bad3-dfaa28dd14fc?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T10:22:48.687Z"
+    "pushedAt": "2026-12-01T12:27:02.480Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/tata-sons-talking-to-banks-as-it-prepares-listing-plan-for-rbi",
     "image": null,
     "pushedAt": "2026-12-01T12:26:10.000Z"
+  },
+  {
+    "id": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
+    "title": "Dip in inflation unlikely to deter ECB’s December rate rise",
+    "titleZh": "通膨下降不太可能阻止歐洲央行 12 月升息",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
+    "image": null,
+    "pushedAt": "2026-12-01T12:27:54.229Z"
+  },
+  {
+    "id": "https://www.ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f",
+    "title": "In charts: Vox’s rise across Spain",
+    "titleZh": "圖表：Vox 在西班牙的崛起",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-01T12:28:00.188Z"
   }
 ]
