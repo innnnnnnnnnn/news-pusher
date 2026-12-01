@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/27/opinion/corruption-government-prosecutions.html",
-    "title": "I Prosecuted Government Corruption. We’re in Trouble.",
-    "titleZh": "我起訴政府腐敗。我們有麻煩了。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/27/opinion/corruption-government-prosecutions.html",
-    "image": "https://static01.nyt.com/images/2026/11/27/opinion/27gilbert/27gilbert-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-28T10:34:35.881Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-27/anterix-could-be-spacex-s-next-deal-for-mobile-network-access",
     "title": "Anterix Could Be SpaceX’s Next Deal for Mobile Network Access",
     "titleZh": "Anterix 可能是 SpaceX 的下一個行動網路存取交易",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/bloomberg-brief-12-01-2026-video",
     "image": null,
     "pushedAt": "2026-12-01T13:22:08.543Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/estonia-shuts-bridge-to-russia-as-europe-tightens-border-video",
+    "title": "Estonia Shuts Bridge to Russia as Europe Tightens Border (Video)",
+    "titleZh": "由於歐洲收緊邊境，愛沙尼亞關閉了通往俄羅斯的橋樑（影片）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/estonia-shuts-bridge-to-russia-as-europe-tightens-border-video",
+    "image": null,
+    "pushedAt": "2026-12-01T13:34:08.818Z"
   }
 ]
