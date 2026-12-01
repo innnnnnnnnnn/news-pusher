@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/27/opinion/ai-jobs.html",
-    "title": "Jobs Are Too Messy for A.I. to Take Them All",
-    "titleZh": "對人工智慧來說，工作太混亂了把他們全部帶走",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/27/opinion/ai-jobs.html",
-    "image": "https://static01.nyt.com/images/2026/11/27/opinion/27garicano-image/27garicano-image-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-27T18:16:38.498Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-27/verizon-in-talks-to-buy-fidium-in-6-billion-deal-ft-says",
     "title": "Verizon in Talks to Buy Fidium in $6 Billion Deal, FT Says",
     "titleZh": "英國《金融時報》稱 Verizon 正在洽談以 60 億美元收購 Fidium",
@@ -339,7 +330,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27xp-manchester-fkzm/27xp-manchester-fkzm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T12:25:42.905Z"
+    "pushedAt": "2026-12-01T14:32:42.357Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-27/vujcic-and-kocher-hint-at-more-ecb-rate-hiking-kurier-reports",
@@ -7773,7 +7764,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/eurogroup-chief-is-confident-france-will-pass-2027-budget",
     "image": null,
-    "pushedAt": "2026-12-01T12:24:54.588Z"
+    "pushedAt": "2026-12-01T14:32:17.868Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/greece-to-repay-5-1-billion-of-bailout-loans-early-in-2027",
@@ -8133,7 +8124,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/9925a7f5-6b8e-42fe-8d37-d0221a12548d",
     "image": null,
-    "pushedAt": "2026-12-01T12:26:38.093Z"
+    "pushedAt": "2026-12-01T14:33:31.924Z"
   },
   {
     "id": "https://www.ft.com/content/6af89520-5379-46c7-bad3-dfaa28dd14fc",
@@ -8565,7 +8556,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/tata-sons-talking-to-banks-as-it-prepares-listing-plan-for-rbi",
     "image": null,
-    "pushedAt": "2026-12-01T12:26:10.000Z"
+    "pushedAt": "2026-12-01T14:33:07.439Z"
   },
   {
     "id": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Germany-Ford-02-wpgh/01Biz-Germany-Ford-02-wpgh-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-01T14:31:50.068Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/jensen-huang-arrives-for-closed-house-hearing-video",
+    "title": "Jensen Huang Arrives for Closed House Hearing",
+    "titleZh": "黃仁勳抵達參加閉門聽證會",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/jensen-huang-arrives-for-closed-house-hearing-video",
+    "image": null,
+    "pushedAt": "2026-12-01T14:33:59.579Z"
   }
 ]
