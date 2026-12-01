@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-27/el-nino-flooding-put-squeeze-on-south-african-fruit-producers",
-    "title": "El Niño, Flooding Put Squeeze on South African Fruit Producers",
-    "titleZh": "厄爾尼諾現象和洪水給南非水果生產商帶來壓力",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/el-nino-flooding-put-squeeze-on-south-african-fruit-producers",
-    "image": null,
-    "pushedAt": "2026-11-27T15:27:10.401Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-27/turkey-s-tightening-steps-show-early-signs-of-calming-markets",
     "title": "Turkey’s Tightening Steps Show Early Signs of Calming Markets",
     "titleZh": "土耳其的緊縮措施顯示出市場平靜的早期跡象",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/ai-trade-isn-t-over-but-earnings-mean-more-now-shah-video",
     "image": null,
     "pushedAt": "2026-12-01T11:48:45.865Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+    "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+    "titleZh": "以色列會選出新總理，還是會對伊朗有新的打擊？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T11:55:56.627Z"
   }
 ]
