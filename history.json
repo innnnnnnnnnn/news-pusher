@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html",
-    "title": "Millions of Children Are Losing Food Stamps",
-    "titleZh": "數百萬兒童正在失去食品券",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html",
-    "image": "https://static01.nyt.com/images/2026/11/23/multimedia/00DC-SNAP-CUTS-wthl/00DC-SNAP-CUTS-wthl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-28T14:51:07.625Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/25/podcasts/the-daily/dont-let-go-my-balloon-training-for-the-macys-thanksgiving-day-parade.html",
-    "title": "My Balloon Training for the Macy’s Thanksgiving Day Parade",
-    "titleZh": "我為梅西百貨感恩節大遊行進行的氣球訓練",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/25/podcasts/the-daily/dont-let-go-my-balloon-training-for-the-macys-thanksgiving-day-parade.html",
-    "image": "https://static01.nyt.com/images/2026/11/21/multimedia/daily-thanksgiving-promo-2-balloons-cwkg/daily-thanksgiving-promo-2-balloons-cwkg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-28T20:18:57.591Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html",
     "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
     "titleZh": "佩德羅·帕斯卡的人生始於一場破裂。他仍在接受它。",
@@ -8052,7 +8034,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-un-lebanon-01-phvm/01int-un-lebanon-01-phvm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T16:50:49.909Z"
+    "pushedAt": "2026-12-01T19:07:56.513Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video",
@@ -8519,8 +8501,8 @@
     "titleZh": "印度議會改革計畫通過首次測試",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-india-vote-1-jlqh/01int-india-vote-1-jlqh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T16:51:40.953Z"
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-india-vote-SWAP-01-htzm/01int-india-vote-SWAP-01-htzm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T19:08:23.031Z"
   },
   {
     "id": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/aws-says-ai-agents-are-reshaping-how-companies-work-video",
     "image": null,
     "pushedAt": "2026-12-01T19:07:26.011Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/aws-expands-ai-push-with-new-customer-service-tools-video",
+    "title": "AWS Expands AI Push With New Customer Service Tools",
+    "titleZh": "AWS 透過新的客戶服務工具擴展 AI 推廣",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/aws-expands-ai-push-with-new-customer-service-tools-video",
+    "image": null,
+    "pushedAt": "2026-12-01T19:08:53.830Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/sacks-questions-anthropic-s-approach-to-ai-safety-video",
+    "title": "Sacks Questions Anthropic's Approach to AI Safety",
+    "titleZh": "薩克斯質疑 Anthropic 的人工智慧安全方法",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/sacks-questions-anthropic-s-approach-to-ai-safety-video",
+    "image": null,
+    "pushedAt": "2026-12-01T19:08:59.725Z"
   }
 ]
