@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217",
-    "title": "China’s green energy trading revolution",
-    "titleZh": "中國的綠色能源交易革命",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-30T04:26:29.347Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html",
-    "title": "Powerful Storm Is Poised to Inundate Southern California Next Week",
-    "titleZh": "強大的風暴將於下週淹沒南加州",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html",
-    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28wea-california-mzhl/28wea-california-mzhl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T10:33:18.797Z"
-  },
-  {
     "id": "https://flipso.com/p/5bed8700937e50d38a46eb88aec6edae",
     "title": "Own this website 2026-11-29 02:00",
     "titleZh": "擁有本網站 2026-11-29 02:00",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html",
     "image": null,
     "pushedAt": "2026-12-01T22:13:22.996Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/opinion-five-signs-a-bubble-is-ready-to-burst-video",
+    "title": "Five Signs a Bubble Is Ready to Burst",
+    "titleZh": "泡沫即將破裂的五個跡象",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/opinion-five-signs-a-bubble-is-ready-to-burst-video",
+    "image": null,
+    "pushedAt": "2026-12-01T22:20:58.093Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-touts-space-computers-us-production-at-dc-event-video",
+    "title": "Nvidia Touts Space Computers, US Production at DC Event",
+    "titleZh": "Nvidia 在 DC 活動中宣傳美國生產的太空計算機",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-touts-space-computers-us-production-at-dc-event-video",
+    "image": null,
+    "pushedAt": "2026-12-01T22:21:03.030Z"
   }
 ]
