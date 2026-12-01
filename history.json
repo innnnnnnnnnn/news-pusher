@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-27/bloomberg-surveillance-11-27-2026-video",
-    "title": "Traders Buy the Dip as Stocks Rise on Black Friday",
-    "titleZh": "黑色星期五股市上漲，交易員逢低買入",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-27/bloomberg-surveillance-11-27-2026-video",
-    "image": null,
-    "pushedAt": "2026-11-28T10:12:04.692Z"
-  },
-  {
     "id": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10",
     "title": "Trump’s Nvidia intervention has a cost for US stocks",
     "titleZh": "川普幹預英偉達讓美股付出代價",
@@ -8609,8 +8600,8 @@
     "titleZh": "川普和黃無法拯救彼此",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-01T12:40:34.014Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F28f32086-65d9-44b9-af15-c2ec799686d5.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-01T14:47:41.655Z"
   },
   {
     "id": "https://www.ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892",
@@ -8619,7 +8610,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T12:40:39.164Z"
+    "pushedAt": "2026-12-01T14:48:06.037Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/vale-forecasts-steady-iron-ore-output-in-2027-as-market-weakens",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-rejects-us-business-risk-warning-says-curbs-hurt-firms",
     "image": null,
     "pushedAt": "2026-12-01T14:47:13.136Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/pimco-s-karoui-sees-ai-driving-ig-credit-divide-video",
+    "title": "Pimco's Karoui Sees AI Driving IG Credit Divide",
+    "titleZh": "Pimco 的 Karoui 認為人工智慧將推動 IG 信用鴻溝",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/pimco-s-karoui-sees-ai-driving-ig-credit-divide-video",
+    "image": null,
+    "pushedAt": "2026-12-01T14:48:33.192Z"
   }
 ]
