@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/27/nyregion/national-weather-service-thanksgiving-storm.html",
-    "title": "Tonight’s Forecast Is Rain, Wind — and Leftover Turkey",
-    "titleZh": "今晚的天氣預報是雨、風——還有剩下的火雞",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/27/nyregion/national-weather-service-thanksgiving-storm.html",
-    "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27xp-meteorologists2/27xp-meteorologists2-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-27T09:08:29.192Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-27/the-china-show-11-27-2026-video",
     "title": "Huawei Teases AI Chip to Rival Giants SK Hynix, Samsung",
     "titleZh": "華為向競爭對手巨擘SK海力士、三星展示AI晶片",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/global-oil-market-risks-big-big-surplus-in-2027-rystad-warns",
     "image": null,
     "pushedAt": "2026-12-01T06:47:44.145Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-weighs-us-cross-listing-of-refinery-business-after-ipo",
+    "title": "Dangote Weighs US Cross-Listing of Refinery Business After IPO",
+    "titleZh": "丹格特考慮在首次公開發行後在美國交叉上市煉油業務",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-weighs-us-cross-listing-of-refinery-business-after-ipo",
+    "image": null,
+    "pushedAt": "2026-12-01T06:52:05.162Z"
   }
 ]
