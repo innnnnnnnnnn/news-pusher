@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/7f3900c2-bce6-495e-a6c4-e1133a3c46e9",
-    "title": "The outsider from Cannes shaking up France’s presidential race",
-    "titleZh": "來自坎城的局外人撼動了法國總統競選",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/7f3900c2-bce6-495e-a6c4-e1133a3c46e9?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-29T19:33:25.937Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html",
-    "title": "Trump Administration Unveils New Tariffs for China, EU and More, Citing Unfair Practices",
-    "titleZh": "川普政府以不公平做法為由對中國、歐盟等國家徵收新關稅",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html",
-    "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00dc-hfo-trump-tariffs-zptw/00dc-hfo-trump-tariffs-zptw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T22:38:06.725Z"
-  },
-  {
     "id": "https://flipso.com/p/5b4d15cbcf965c24b58c7654d9e54076",
     "title": "Own this website 2026-11-28 12:00",
     "titleZh": "擁有本網站 2026-11-28 12:00",
@@ -2913,7 +2895,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html",
     "image": "https://static01.nyt.com/images/2026/11/02/multimedia/02biz-taiwan-chips-01-fhzl/02biz-taiwan-chips-01-fhzl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T17:39:54.542Z"
+    "pushedAt": "2026-12-01T19:51:49.024Z"
   },
   {
     "id": "https://www.ft.com/content/4e7885bb-3076-4d5c-b822-a2306ccab97c",
@@ -2940,7 +2922,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html",
     "image": "https://static01.nyt.com/images/2026/11/30/world/30int-uk-fiennes-missing-promo/30int-uk-fiennes-missing-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T17:40:19.719Z"
+    "pushedAt": "2026-12-01T19:52:13.651Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
@@ -8592,7 +8574,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F32b9d132-196a-4af0-854b-685339b7ca5d.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-01T17:39:23.729Z"
+    "pushedAt": "2026-12-01T19:51:24.559Z"
   },
   {
     "id": "https://www.ft.com/content/65e7794b-f659-4455-92f2-cbb53e5982dd",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/open-interest-12-1-2026-video",
     "image": null,
     "pushedAt": "2026-12-01T19:50:56.218Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/tokenized-equities-not-the-biggest-unlock-friedman-video",
+    "title": "Tokenized Equities Not The Biggest ‘Unlock’: Friedman",
+    "titleZh": "弗里德曼：代幣化股票並不是最大的“解鎖”",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/tokenized-equities-not-the-biggest-unlock-friedman-video",
+    "image": null,
+    "pushedAt": "2026-12-01T19:52:41.767Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/congress-doesn-t-have-acumen-for-nvidia-probe-riggleman-video",
+    "title": "Congress Doesn't Have 'Acumen' to Get Answers on Huang, Says Riggleman",
+    "titleZh": "里格曼表示，國會沒有「智慧」來獲得有關黃的答案",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/congress-doesn-t-have-acumen-for-nvidia-probe-riggleman-video",
+    "image": null,
+    "pushedAt": "2026-12-01T19:52:48.377Z"
   }
 ]
