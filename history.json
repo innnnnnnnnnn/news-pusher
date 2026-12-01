@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81",
-    "title": "US tech stocks rise in latest market swing",
-    "titleZh": "隨著波動性激增，科技股將迎來四年來最糟糕的一個月",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-29T05:23:38.591Z"
-  },
-  {
     "id": "https://www.ft.com/content/9bbd926e-ccef-4717-9044-48a23c9353ba",
     "title": "Marine Le Pen: the woman who could break the EU",
     "titleZh": "瑪麗娜‧勒龐：能夠打破歐盟的女性",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-lng-flowing-to-europe-as-premium-over-asia-at-four-year-high",
     "image": null,
     "pushedAt": "2026-12-01T04:59:17.003Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through",
+    "title": "Chinese LGFV Offers Higher Yield After Bond Sale Falls Through",
+    "titleZh": "Chinese LGFV Offers Higher Yield After Bond Sale Falls Through",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through",
+    "image": null,
+    "pushedAt": "2026-12-01T04:59:45.171Z"
   }
 ]
