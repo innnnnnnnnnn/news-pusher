@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-27/verizon-in-talks-to-buy-fidium-in-6-billion-deal-ft-says",
-    "title": "Verizon in Talks to Buy Fidium in $6 Billion Deal, FT Says",
-    "titleZh": "英國《金融時報》稱 Verizon 正在洽談以 60 億美元收購 Fidium",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/verizon-in-talks-to-buy-fidium-in-6-billion-deal-ft-says",
-    "image": null,
-    "pushedAt": "2026-11-28T18:10:18.517Z"
-  },
-  {
     "id": "https://www.economist.com/international/2026/11/27/the-war-room-newsletter-the-best-armies-in-history",
     "title": "The War Room newsletter: The best armies in history",
     "titleZh": "作戰室時事通訊：史上最棒的軍隊",
@@ -1041,7 +1032,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/11/28/checks-and-balance-newsletter-how-gta-helped-build-the-ai-revolution",
     "image": null,
-    "pushedAt": "2026-12-01T12:27:26.832Z"
+    "pushedAt": "2026-12-01T14:34:27.048Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-11-28/the-west-s-impossible-choice-with-china-s-exports-new-economy",
@@ -7773,7 +7764,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/greece-to-repay-5-1-billion-of-bailout-loans-early-in-2027",
     "image": null,
-    "pushedAt": "2026-12-01T12:28:27.965Z"
+    "pushedAt": "2026-12-01T14:35:41.926Z"
   },
   {
     "id": "https://flipso.com/p/819682c48b6c55b6baf6e5492c8a01de",
@@ -8115,7 +8106,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/memory-selloff-gives-investors-a-shot-at-market-s-high-flyers",
     "image": null,
-    "pushedAt": "2026-12-01T12:25:18.752Z"
+    "pushedAt": "2026-12-01T14:36:06.457Z"
   },
   {
     "id": "https://www.ft.com/content/9925a7f5-6b8e-42fe-8d37-d0221a12548d",
@@ -8565,16 +8556,16 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
     "image": null,
-    "pushedAt": "2026-12-01T12:27:54.229Z"
+    "pushedAt": "2026-12-01T14:34:51.886Z"
   },
   {
     "id": "https://www.ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f",
-    "title": "In charts: Vox’s rise across Spain",
+    "title": "In charts: How Vox’s anti-immigrant message appealed across Spain",
     "titleZh": "圖表：Vox 在西班牙的崛起",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-01T12:28:00.188Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F77bf3b21-b35d-4b37-95ec-c487a0d3404b.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-01T14:35:17.189Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/weather/la-school-district-open-storm.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/jensen-huang-arrives-for-closed-house-hearing-video",
     "image": null,
     "pushedAt": "2026-12-01T14:33:59.579Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+    "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+    "titleZh": "聯合國調查稱，以色列可能在與真主黨的戰爭期間在黎巴嫩犯下戰爭罪",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-un-lebanon-01-phvm/01int-un-lebanon-01-phvm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T14:36:33.374Z"
   }
 ]
