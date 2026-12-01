@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html",
-    "title": "This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish",
-    "titleZh": "這個西雅圖工程奇蹟隱藏了一個謎團：死魚金字塔",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html",
-    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25nat-seattle-deadfish-1-kgvm/25nat-seattle-deadfish-1-kgvm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-28T22:32:55.063Z"
-  },
-  {
-    "id": "https://flipso.com/p/42e9f1932aac518997de5dd3d309e612",
-    "title": "Own this website 2026-11-28 19:00",
-    "titleZh": "擁有本網站 2026-11-28 19:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/42e9f1932aac518997de5dd3d309e612",
-    "image": null,
-    "pushedAt": "2026-11-28T20:52:20.802Z"
-  },
-  {
     "id": "https://www.ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3",
     "title": "Police target Le Pen aide in probe over judicial leaks",
     "titleZh": "警方針對勒龐助手調查司法洩密事件",
@@ -7647,7 +7629,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/international/2026/11/27/the-war-room-newsletter-the-best-armies-in-history",
     "image": null,
-    "pushedAt": "2026-12-01T19:13:14.839Z"
+    "pushedAt": "2026-12-01T21:22:25.842Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/china-rejects-us-business-risk-warning-says-curbs-hurt-firms",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/chile-central-bank-chief-says-she-ll-resign-in-february",
     "image": null,
     "pushedAt": "2026-12-01T21:21:57.519Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/aws-ceo-garman-on-amazon-ergo-faster-ai-chip-outages-video",
+    "title": "AWS CEO Garman on Amazon Ergo, Faster AI Chip and Outages",
+    "titleZh": "AWS 執行長 Garman 談 Amazon Ergo、更快的 AI 晶片和中斷",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/aws-ceo-garman-on-amazon-ergo-faster-ai-chip-outages-video",
+    "image": null,
+    "pushedAt": "2026-12-01T21:22:54.329Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations",
+    "title": "Marvell Gives Sales Forecast That Fails to Hit High Expectations",
+    "titleZh": "Marvell 給出的銷售預測未能達到高期望",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations",
+    "image": null,
+    "pushedAt": "2026-12-01T21:23:00.270Z"
   }
 ]
