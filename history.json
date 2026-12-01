@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/c9aefc31-fedc-489a-8b77-0547d7f6f29f",
-    "title": "How do you solve a problem like the Met?",
-    "titleZh": "您如何解決像大都會這樣的問題？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/c9aefc31-fedc-489a-8b77-0547d7f6f29f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-27T19:33:55.360Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-27/zambia-s-central-bank-holds-key-rate-as-inflation-risk-grow",
-    "title": "Zambia Pauses Rate Cuts as Kwacha Slide Threatens Inflation",
-    "titleZh": "隨著通膨風險的增加，尚比亞央行維持關鍵利率",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/zambia-s-central-bank-holds-key-rate-as-inflation-risk-grow",
-    "image": null,
-    "pushedAt": "2026-11-28T09:57:27.649Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-27/rwanda-wins-f1-hosting-rights-in-bet-on-tourism-video",
     "title": "Rwanda Wins F1 Hosting Rights in Bet on Tourism",
     "titleZh": "盧安達憑藉旅遊業贏得 F1 主辦權（影片）",
@@ -78,7 +60,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/27/business/holiday-shopping-deals-spending.html",
     "image": "https://static01.nyt.com/images/2026/11/26/business/00holiday-shopping-advice/00holiday-shopping-advice-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T06:43:13.157Z"
+    "pushedAt": "2026-12-01T08:49:30.483Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/lagarde-set-to-take-wef-helm-after-rule-change-at-friday-meeting",
     "image": null,
     "pushedAt": "2026-12-01T08:49:03.705Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/major-indian-refiner-stands-by-mideast-oil-suppliers-despite-war",
+    "title": "Major Indian Refiner Stands by Mideast Oil Suppliers Despite War",
+    "titleZh": "儘管發生戰爭，印度主要煉油廠仍支持中東石油供應商",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/major-indian-refiner-stands-by-mideast-oil-suppliers-despite-war",
+    "image": null,
+    "pushedAt": "2026-12-01T08:49:58.202Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/us-gasoline-drops-below-3-50-gallon-as-pump-price-relief-builds",
+    "title": "US Gasoline Drops Below $3.50 Gallon as Pump-Price Relief Builds",
+    "titleZh": "隨著零售價減免，美國汽油跌破 3.50 美元/加侖",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-gasoline-drops-below-3-50-gallon-as-pump-price-relief-builds",
+    "image": null,
+    "pushedAt": "2026-12-01T08:50:02.344Z"
   }
 ]
