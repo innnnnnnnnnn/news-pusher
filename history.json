@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines",
-    "title": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines",
-    "titleZh": "泰國將禁止向緬甸稀土礦出口化學品",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines",
-    "image": null,
-    "pushedAt": "2026-11-29T09:01:05.777Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
     "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
     "titleZh": "人工智慧.公司在紐約這個資源匱乏的城市爭奪空間",
@@ -4713,7 +4704,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/11/26/the-strange-satisfaction-of-eating-on-a-plane",
     "image": null,
-    "pushedAt": "2026-12-01T16:27:36.388Z"
+    "pushedAt": "2026-12-01T18:40:29.304Z"
   },
   {
     "id": "https://flipso.com/p/da4ebd8affd959e9aa11e28fed59f3ab",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/bofa-s-subramanian-sets-street-low-2027-s-p-500-target-of-7-800",
     "image": null,
     "pushedAt": "2026-12-01T18:37:52.290Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+    "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+    "titleZh": "在與 Alice Huang 有關的中國公司中發現受限的 Nvidia 晶片",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Nvidia-China-01-mtjp/01Biz-Nvidia-China-01-mtjp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T18:40:56.594Z"
   }
 ]
