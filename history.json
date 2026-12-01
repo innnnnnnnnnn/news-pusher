@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/24/business/martha-firestone-ford-dead.html",
-    "title": "Martha Firestone Ford, Owner of Detroit Lions, Dies at 101",
-    "titleZh": "底特律雄獅隊老闆瑪莎費爾斯通福特 (Martha Firestone Ford) 去世，享年 101 歲",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/24/business/martha-firestone-ford-dead.html",
-    "image": "https://static01.nyt.com/images/2026/11/28/obituaries/Ford-01-print1/Ford-01-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-11-30T09:58:44.520Z"
-  },
-  {
     "id": "https://www.ft.com/content/55d25c66-4405-4698-8fc9-9516010bd7fb",
     "title": "London is playing a game of penthouse one-upmanship",
     "titleZh": "倫敦正在玩一場頂樓公寓的勝者遊戲",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/01/style/jackie-kennedy-french-fashion-letter.html",
     "image": "https://static01.nyt.com/images/2026/12/01/fashion/01JACKIE-LETTERS-SOTHEBYS-horiz/01JACKIE-LETTERS-SOTHEBYS-horiz-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-01T11:01:24.227Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/the-pulse-12-1-2026-video",
+    "title": "Trump Administration Warns US Firms Over China Risks",
+    "titleZh": "川普政府就中國風險向美國企業發出警告",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/the-pulse-12-1-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-01T11:01:53.620Z"
   }
 ]
