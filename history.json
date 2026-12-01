@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-27/new-serb-leadership-picks-academic-saicic-to-run-for-president",
-    "title": "New Serb Leadership Picks Academic Saicic to Run for President",
-    "titleZh": "塞爾維亞新領導層選擇學術 Saicic 競選總統",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/new-serb-leadership-picks-academic-saicic-to-run-for-president",
-    "image": null,
-    "pushedAt": "2026-11-27T11:22:48.366Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-27/hackers-breached-us-air-force-s-cloud-platform",
-    "title": "Hackers Breached US Air Force’s Cloud Platform, Reuters Says",
-    "titleZh": "路透社稱駭客入侵了美國空軍的雲端平台",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/hackers-breached-us-air-force-s-cloud-platform",
-    "image": null,
-    "pushedAt": "2026-11-28T11:52:32.796Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-27/turkey-fund-investors-face-principal-loss-despite-erdogan-pledge",
     "title": "Turkey Fund Investors Face Principal Loss Despite Erdogan Pledge",
     "titleZh": "儘管艾爾段做出承諾，土耳其基金投資者仍面臨本金損失",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/memory-selloff-gives-investors-a-shot-at-market-s-high-flyers",
     "image": null,
     "pushedAt": "2026-12-01T10:21:48.938Z"
+  },
+  {
+    "id": "https://www.ft.com/content/9925a7f5-6b8e-42fe-8d37-d0221a12548d",
+    "title": "Worthwhile Canadian core inflation initiative",
+    "titleZh": "有價值的加拿大核心通膨舉措",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/9925a7f5-6b8e-42fe-8d37-d0221a12548d",
+    "image": null,
+    "pushedAt": "2026-12-01T10:22:43.632Z"
+  },
+  {
+    "id": "https://www.ft.com/content/6af89520-5379-46c7-bad3-dfaa28dd14fc",
+    "title": "Healey’s letter to households is symptom of larger malaise",
+    "titleZh": "希利給家庭的信是更大的不適的症狀",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/6af89520-5379-46c7-bad3-dfaa28dd14fc?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-01T10:22:48.687Z"
   }
 ]
