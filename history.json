@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/5a8b6b3c-c293-4f38-9f14-f5cc6cf98a34",
-    "title": "China’s super-rich have a new obsession: million-dollar fish",
-    "titleZh": "中國超級富豪有了新的迷戀：價值百萬美元的魚",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5a8b6b3c-c293-4f38-9f14-f5cc6cf98a34?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5a2e1b97-4f0f-4f0a-8085-6e62d9e32b1a.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-11-27T16:51:26.872Z"
-  },
-  {
-    "id": "https://www.ft.com/content/8aafaa00-9b46-4513-9be9-b5ec5c6d123f",
-    "title": "Rest of the world plays catch-up with China’s solar power dominance",
-    "titleZh": "世界其他地區正在追趕中國太陽能發電的主導地位",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/8aafaa00-9b46-4513-9be9-b5ec5c6d123f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-30T21:47:06.549Z"
-  },
-  {
     "id": "https://www.ft.com/content/f683c0d1-c48e-45fe-a0bb-666380299b31",
     "title": "China’s wind turbine makers look abroad as pressures grow at home",
     "titleZh": "隨著國內壓力增大，中國風力渦輪機製造商將目光投向海外",
@@ -5163,7 +5145,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/25/business/media/disney-fcc-abc-ruling.html",
     "image": "https://static01.nyt.com/images/2026/10/14/multimedia/00Biz-Disney-ABC-HFO-hvlk/00Biz-Disney-ABC-HFO-hvlk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T03:11:00.485Z"
+    "pushedAt": "2026-12-01T05:07:23.167Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-11-30/southern-california-hit-by-magnitude-5-quake-video",
@@ -8754,7 +8736,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-kim-train-01-twgc/01int-nkorea-kim-train-01-twgc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T03:10:32.451Z"
+    "pushedAt": "2026-12-01T05:06:58.886Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/bnp-strategist-chi-lo-on-global-volatility-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/india-eyes-early-2027-launch-of-workhorse-rocket-after-two-fails",
     "image": null,
     "pushedAt": "2026-12-01T05:06:31.164Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/rupee-starts-december-with-gains-after-best-month-in-eight-years",
+    "title": "Rupee Starts December With Gains After Best Month in Eight Years",
+    "titleZh": "Rupee Starts December With Gains After Best Month in Eight Years",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/rupee-starts-december-with-gains-after-best-month-in-eight-years",
+    "image": null,
+    "pushedAt": "2026-12-01T05:07:48.975Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/the-asia-trade-12-1-2026-video",
+    "title": "Asia Extends AI Trade Rebound; Nvidia’s Huang to Face US Congress",
+    "titleZh": "Asia Extends AI Trade Rebound; Nvidia’s Huang to Face US Congress",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/the-asia-trade-12-1-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-01T05:07:53.263Z"
   }
 ]
