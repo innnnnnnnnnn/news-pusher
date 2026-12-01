@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/international/2026/11/27/the-war-room-newsletter-the-best-armies-in-history",
-    "title": "The War Room newsletter: The best armies in history",
-    "titleZh": "作戰室時事通訊：史上最棒的軍隊",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/international/2026/11/27/the-war-room-newsletter-the-best-armies-in-history",
-    "image": null,
-    "pushedAt": "2026-12-01T13:29:33.854Z"
-  },
-  {
     "id": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4",
     "title": "OpenAI countersues Apple for stealing trade secrets",
     "titleZh": "OpenAI 反訴蘋果竊取商業機密",
@@ -339,7 +330,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27biz-nbc-ad-hwfc/27biz-nbc-ad-hwfc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T12:33:45.157Z"
+    "pushedAt": "2026-12-01T14:40:22.201Z"
   },
   {
     "id": "https://flipso.com/p/fd0ef0c75f385e0caacf6b737367d833",
@@ -3426,7 +3417,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T12:32:56.242Z"
+    "pushedAt": "2026-12-01T14:39:57.515Z"
   },
   {
     "id": "https://www.ft.com/content/3acfa994-06b6-48e8-89c1-d8986c321ed0",
@@ -6556,9 +6547,9 @@
     "title": "North Korea’s Kim Jong Un holds talks with Xi Jinping in China",
     "titleZh": "北韓金正恩來華與習近平會談",
     "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
+    "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T12:32:31.590Z"
+    "pushedAt": "2026-12-01T14:39:32.912Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/how-china-manages-the-yuan-exchange-rates-currency-tools-explained",
@@ -8583,7 +8574,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T12:31:29.727Z"
+    "pushedAt": "2026-12-01T14:38:18.410Z"
   },
   {
     "id": "https://www.ft.com/content/305959df-dd85-4e8e-99e5-6b3326b39982",
@@ -8592,7 +8583,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/305959df-dd85-4e8e-99e5-6b3326b39982",
     "image": null,
-    "pushedAt": "2026-12-01T12:31:34.565Z"
+    "pushedAt": "2026-12-01T14:38:43.216Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/27/travel/48-hours-tokyo-layover.html",
@@ -8601,7 +8592,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/27/travel/48-hours-tokyo-layover.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27Trav-tokyo-layover-06-tmcp/27Trav-tokyo-layover-06-tmcp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T12:32:02.461Z"
+    "pushedAt": "2026-12-01T14:39:08.374Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/pakistan-inflation-stays-above-target-despite-oil-price-relief",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-un-lebanon-01-phvm/01int-un-lebanon-01-phvm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-01T14:36:33.374Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video",
+    "title": "Nvidia’s Huang Says He Did Not Share Sensitive Info With Alice Huang",
+    "titleZh": "Nvidia 黃說他沒有與 Alice Huang 分享敏感訊息",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video",
+    "image": null,
+    "pushedAt": "2026-12-01T14:40:49.411Z"
   }
 ]
