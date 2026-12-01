@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/27/world/asia/a-japanese-volleyball-player-breaks-a-taboo.html",
-    "title": "A Japanese Volleyball Player Breaks a Taboo",
-    "titleZh": "日本排球選手打破禁忌",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/27/world/asia/a-japanese-volleyball-player-breaks-a-taboo.html",
-    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25int-japan-volleyball-promo-tjhk/25int-japan-volleyball-promo-tjhk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-27T12:49:44.550Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-27/taiwan-s-etf-godfather-julian-liu-on-market-momentum-video",
     "title": "Taiwan's ETF Godfather Julian Liu on Market Momentum",
     "titleZh": "台灣 ETF 教父 Julian Liu 談市場動能",
@@ -6216,7 +6207,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-11-30/uk-mortgage-approvals-edge-higher-in-subdued-housing-market",
     "image": null,
-    "pushedAt": "2026-12-01T01:25:33.053Z"
+    "pushedAt": "2026-12-01T03:30:22.254Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/wheat-rebounds-as-black-sea-disruptions-offset-weak-us-exports",
     "image": null,
     "pushedAt": "2026-12-01T03:29:54.723Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach",
+    "title": "Canada Took Government Web Service Offline After AI Cyber Breach",
+    "titleZh": "Canada Took Government Web Service Offline After AI Cyber Breach",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach",
+    "image": null,
+    "pushedAt": "2026-12-01T03:30:48.067Z"
   }
 ]
