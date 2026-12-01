@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
-    "title": "Why Some A.I. Evangelists Aren’t Bothered by the Potential for Human Extinction",
-    "titleZh": "為什麼有些人工智慧福音傳道者並不擔心人類滅絕的可能性",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/magazine/06mag-context-PROMO/06mag-context-PROMO-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-28T00:12:02.432Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/features/2026-11-27/bots-de-compras-con-ia-amenazan-el-dominio-de-amazon-y-google",
     "title": "Bots de compras con IA amenazan el dominio de Amazon y Google",
     "titleZh": "與 Amazon 和 Google 比較的機器人",
@@ -5568,7 +5559,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/26/business/holiday-shopping-ai-agents.html",
     "image": "https://static01.nyt.com/images/2026/11/26/business/00holiday-agents-sub/00holiday-agents-sub-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T12:58:03.829Z"
+    "pushedAt": "2026-12-01T15:07:08.778Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html",
@@ -5577,7 +5568,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html",
     "image": "https://static01.nyt.com/images/2026/11/17/business/17-vertical-data-center-handouts-04/17-vertical-data-center-handouts-04-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T12:58:28.075Z"
+    "pushedAt": "2026-12-01T15:07:33.630Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/german-coalition-agrees-on-reform-of-renewable-energy-subsidies",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-assess-01-mvtq/01int-nkorea-assess-01-mvtq-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-01T15:06:40.884Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/la-storm-packing-a-month-s-worth-of-rain-threatens-deadly-floods",
+    "title": "LA Storm Packing a Month’s Worth of Rain Threatens Deadly Floods",
+    "titleZh": "洛杉磯暴風雨帶來一個月的降雨量，可能引發致命的洪水",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/la-storm-packing-a-month-s-worth-of-rain-threatens-deadly-floods",
+    "image": null,
+    "pushedAt": "2026-12-01T15:08:00.604Z"
   }
 ]
