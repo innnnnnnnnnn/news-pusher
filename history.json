@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
-    "title": "Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps",
-    "titleZh": "數百萬兒童正在失去食品券",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
-    "image": "https://static01.nyt.com/images/2026/11/23/multimedia/00DC-SNAP-CUTS-wthl/00DC-SNAP-CUTS-wthl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T01:22:44.252Z"
-  },
-  {
-    "id": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
-    "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
-    "titleZh": "阿根廷加大對福克蘭群島的主權聲索。以下是您需要了解的內容。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
-    "image": "https://static01.nyt.com/images/2026/09/02/multimedia/00xp-falklands-lvbc/00xp-falklands-lvbc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T08:12:49.526Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html",
     "title": "Violent Protests in Albania: What to Know",
     "titleZh": "阿爾巴尼亞的暴力抗議：須知",
@@ -7197,7 +7179,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/14402232-9c86-42ca-af72-3d43186eafda?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T18:30:38.875Z"
+    "pushedAt": "2026-12-01T20:43:29.746Z"
   },
   {
     "id": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2",
@@ -7206,7 +7188,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T18:31:35.685Z"
+    "pushedAt": "2026-12-01T20:43:54.723Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-01/forget-the-greenspan-put-china-shows-what-real-market-support-is",
@@ -8538,7 +8520,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffd0ce684-bca2-4455-a360-3945002229af.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-01T18:32:04.786Z"
+    "pushedAt": "2026-12-01T20:44:19.620Z"
   },
   {
     "id": "https://www.ft.com/content/adf5c906-ad80-4dbc-be5d-350c02028c13",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/microsoft-exploring-mexico-for-energy-to-power-data-centers",
     "image": null,
     "pushedAt": "2026-12-01T20:43:01.639Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+    "title": "China’s communists have too much faith in the stock market",
+    "titleZh": "中國共產黨對股市過於信任",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+    "image": null,
+    "pushedAt": "2026-12-01T20:44:49.608Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+    "title": "Youngsters are AI-proofing their future careers",
+    "titleZh": "年輕人正在為他們未來的職業生涯提供人工智慧保障",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+    "image": null,
+    "pushedAt": "2026-12-01T20:44:53.422Z"
   }
 ]
