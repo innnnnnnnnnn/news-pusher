@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790",
-    "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
-    "titleZh": "伊朗兩次襲擊同一艘船以阻止霍爾木茲海峽的交通",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-30T04:54:49.864Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/25/world/asia/indonesia-miners-trapped.html",
-    "title": "13 Dead and 13 Thought Trapped in Indonesian Mine After Heavy Rain",
-    "titleZh": "印尼大雨後礦坑13人死亡13人受困",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/25/world/asia/indonesia-miners-trapped.html",
-    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25indonesia-mine-ztkg/25indonesia-mine-ztkg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-28T17:01:48.429Z"
-  },
-  {
     "id": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4",
     "title": "US military repelled drones at RAF base",
     "titleZh": "美軍在英國皇家空軍基地擊退無人機",
@@ -7179,7 +7161,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/lagarde-set-to-take-wef-helm-after-rule-change-at-friday-meeting",
     "image": null,
-    "pushedAt": "2026-12-01T15:01:20.704Z"
+    "pushedAt": "2026-12-01T17:21:19.575Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/major-indian-refiner-stands-by-mideast-oil-suppliers-despite-war",
@@ -8061,7 +8043,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01db-amodei-zhgk/01db-amodei-zhgk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T15:01:45.702Z"
+    "pushedAt": "2026-12-01T17:21:46.327Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-01/lng-growth-quickens-as-buyers-look-beyond-middle-east",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/5f4fcf2c-36b6-48ac-9caf-b67271cc15f2?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-01T17:20:49.818Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/fed-may-need-20-stock-drop-to-worry-t-rowe-s-uruci-video",
+    "title": "Fed May Need 20% Stock Drop to Worry: T. Rowe's Uruci",
+    "titleZh": "聯準會可能需要股價下跌 20% 才能引起擔憂：T. Rowe 的 Uruci",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/fed-may-need-20-stock-drop-to-worry-t-rowe-s-uruci-video",
+    "image": null,
+    "pushedAt": "2026-12-01T17:22:15.488Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-01/aliko-dangote-says-we-have-much-more-coming-video",
+    "title": "Aliko Dangote Says ‘We Have Much More Coming’",
+    "titleZh": "阿利科·丹格特 (Aliko Dangote) 表示“我們還有更多精彩”",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-01/aliko-dangote-says-we-have-much-more-coming-video",
+    "image": null,
+    "pushedAt": "2026-12-01T17:22:20.198Z"
   }
 ]
