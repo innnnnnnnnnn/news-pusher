@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/24/world/middleeast/saudi-skyscraper-houthi-strike.html",
-    "title": "Houthi Attack on Skyscraper in Saudi Capital Wounds 11, Officials Say",
-    "titleZh": "官員稱，胡塞武裝襲擊沙烏地阿拉伯首都摩天大樓造成 11 人受傷",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/24/world/middleeast/saudi-skyscraper-houthi-strike.html",
-    "image": "https://static01.nyt.com/images/2026/11/24/multimedia/24Saudi-tower-qhtf/24Saudi-tower-qhtf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-27T22:58:15.173Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/27/world/asia/the-threat-to-a-sanctuary-for-children-of-north-korean-defectors.html",
-    "title": "The Threat to a Sanctuary for Children of North Korean Defectors",
-    "titleZh": "北韓脫北者兒童庇護所面臨的威脅",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/27/world/asia/the-threat-to-a-sanctuary-for-children-of-north-korean-defectors.html",
-    "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-korea-defector-school-01-bgjf/27int-korea-defector-school-01-bgjf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-27T12:48:57.384Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/27/world/asia/a-japanese-volleyball-player-breaks-a-taboo.html",
     "title": "A Japanese Volleyball Player Breaks a Taboo",
     "titleZh": "日本排球選手打破禁忌",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/2835a473-0575-484e-b82a-48872011ecfc?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-01T03:29:21.504Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
+    "title": "Copper shows how AI is messing with markets",
+    "titleZh": "Copper shows how AI is messing with markets",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
+    "image": null,
+    "pushedAt": "2026-12-01T03:29:50.298Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-01/wheat-rebounds-as-black-sea-disruptions-offset-weak-us-exports",
+    "title": "Wheat Rebounds as Black Sea Disruptions Offset Weak US Exports",
+    "titleZh": "Wheat Rebounds as Black Sea Disruptions Offset Weak US Exports",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/wheat-rebounds-as-black-sea-disruptions-offset-weak-us-exports",
+    "image": null,
+    "pushedAt": "2026-12-01T03:29:54.723Z"
   }
 ]
