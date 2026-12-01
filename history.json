@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ca9f958e-40a4-4fc4-b300-866343f9228f",
-    "title": "Directors’ Deals: M&S chief offloads shares after they hit multiyear peak",
-    "titleZh": "董事交易：瑪莎百貨執行長在股價觸及多年高點後拋售股票",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ca9f958e-40a4-4fc4-b300-866343f9228f",
-    "image": null,
-    "pushedAt": "2026-11-29T03:56:43.683Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/27/magazine/ai-silicon-valley-human-extinction.html",
     "title": "Why Some A.I. Evangelists Aren’t Bothered by the Potential for Human Extinction",
     "titleZh": "為什麼有些人工智慧福音傳道者並不擔心人類滅絕的可能性",
@@ -8056,12 +8047,12 @@
   },
   {
     "id": "https://www.ft.com/content/13660d15-7de0-4e40-8333-3722a2799839",
-    "title": "Jewish settlers attack three churches in West Bank",
+    "title": "Jewish settlers attack West Bank churches",
     "titleZh": "猶太定居者襲擊約旦河西岸教堂",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/13660d15-7de0-4e40-8333-3722a2799839?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-01T12:57:39.698Z"
+    "pushedAt": "2026-12-01T15:06:13.130Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-factory-activity-holds-strong-on-pickup-in-new-orders-hiring",
     "image": null,
     "pushedAt": "2026-12-01T15:05:44.682Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+    "title": "What Did North Korea’s Kim Jong-un Get in Beijing?",
+    "titleZh": "北韓金正恩在北京得到了什麼？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-assess-01-mvtq/01int-nkorea-assess-01-mvtq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T15:06:40.884Z"
   }
 ]
