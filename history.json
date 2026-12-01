@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/0285a2eb-5312-443d-bd60-b094af9575b1",
-    "title": "Hong Kong seeks to lure sovereign wealth funds with tax breaks",
-    "titleZh": "香港尋求透過稅收減免吸引主權財富基金",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/0285a2eb-5312-443d-bd60-b094af9575b1?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-28T05:16:40.880Z"
-  },
-  {
     "id": "https://www.ft.com/content/698d29bd-490b-41ef-a3e3-20edc2b591f7",
     "title": "‘It’s not nation versus nation. It’s hyperscaler versus hyperscaler’",
     "titleZh": "‘這不是國家與國家之間的對抗。這是超大規模與超大規模之間的較量”",
@@ -8340,7 +8331,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-manufacturing-gauge-shows-slowest-activity-in-three-months",
     "image": null,
-    "pushedAt": "2026-12-01T04:11:05.174Z"
+    "pushedAt": "2026-12-01T06:02:17.331Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/indonesian-dollar-bonds-lose-most-in-asia-as-headwinds-mount",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/australia-household-spending-nearly-stalls-video",
     "image": null,
     "pushedAt": "2026-12-01T06:01:49.173Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/opinion/david-lammy-brexit-trump.html",
+    "title": "I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.",
+    "titleZh": "I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/opinion/david-lammy-brexit-trump.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/opinion/01lammy/01lammy-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T06:02:49.476Z"
   }
 ]
