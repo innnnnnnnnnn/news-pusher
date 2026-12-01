@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/901cc148-f3ed-460b-b2ed-8024f9ddff1d",
-    "title": "The reforms the NHS needs (and those it doesn’t)",
-    "titleZh": "NHS 所需的改革（以及不必要的改革）",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/901cc148-f3ed-460b-b2ed-8024f9ddff1d",
-    "image": null,
-    "pushedAt": "2026-11-28T15:53:06.430Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-27/ecb-s-nagel-signals-need-for-another-rate-hike-in-december",
     "title": "ECB’s Nagel Signals Need for Another Rate Hike in December",
     "titleZh": "歐洲央行內格爾暗示需要在 12 月再次升息",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/14402232-9c86-42ca-af72-3d43186eafda?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-01T12:00:52.252Z"
+  },
+  {
+    "id": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2",
+    "title": "Inflation and interest rates tracker: see how your country compares",
+    "titleZh": "通貨膨脹和利率追蹤器：了解您所在國家/地區的比較情況",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-01T12:01:19.925Z"
   }
 ]
