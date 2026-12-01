@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-27/us-goods-trade-deficit-widens-for-fourth-straight-month",
-    "title": "US Goods-Trade Deficit Widens for Fourth Straight Month",
-    "titleZh": "美國商品貿易逆差連續第四個月擴大",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-27/us-goods-trade-deficit-widens-for-fourth-straight-month",
-    "image": null,
-    "pushedAt": "2026-11-28T12:01:07.063Z"
-  },
-  {
-    "id": "https://www.ft.com/content/a8ecccda-f986-4ae9-9f45-9470d2be8c65",
-    "title": "EU weighs tighter export controls to prevent battery waste going to China",
-    "titleZh": "歐盟考慮收緊出口管制以防止電池廢棄物流入中國",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a8ecccda-f986-4ae9-9f45-9470d2be8c65?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-01T04:36:15.763Z"
-  },
-  {
     "id": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2",
     "title": "Inflation and interest rates tracker: see how your country compares",
     "titleZh": "通貨膨脹和利率追蹤器：了解您所在國家/地區的比較情況",
@@ -6045,7 +6027,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
     "image": null,
-    "pushedAt": "2026-12-01T09:58:07.880Z"
+    "pushedAt": "2026-12-01T11:59:25.647Z"
   },
   {
     "id": "https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
@@ -6054,7 +6036,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
     "image": null,
-    "pushedAt": "2026-12-01T09:58:31.125Z"
+    "pushedAt": "2026-12-01T11:59:49.832Z"
   },
   {
     "id": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/399ba199-23f6-4b47-91cf-365ca8e0f923?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-01T11:58:58.170Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+    "title": "Israeli Extremists Attack 2 Palestinian Churches in West Bank",
+    "titleZh": "以色列極端分子襲擊約旦河西岸兩座巴勒斯坦教堂",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-westbank-violence-01-qhmf/01int-westbank-violence-01-qhmf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T12:00:17.413Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/briefing/boat-attacks-military.html",
+    "title": "Attacked at Sea",
+    "titleZh": "海上遭遇襲擊",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/briefing/boat-attacks-military.html",
+    "image": "https://static01.nyt.com/images/2026/11/19/world/01themorning-nl-TOP/01themorning-nl-TOP-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T12:00:21.577Z"
   }
 ]
