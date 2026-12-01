@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/eaa15512dd5d5d50930cfa4ace7cd13e",
-    "title": "Own this website 2026-11-28 06:00",
-    "titleZh": "擁有本網站 2026-11-28 06:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/eaa15512dd5d5d50930cfa4ace7cd13e",
-    "image": null,
-    "pushedAt": "2026-11-28T06:14:00.665Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/25/business/dealbook/watch-task-force-dealbook-summit.html",
-    "title": "Watch the Task Force Panel Discussions From the DealBook Summit",
-    "titleZh": "觀看 DealBook 高峰會上工作小組討論",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/25/business/dealbook/watch-task-force-dealbook-summit.html",
-    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25db-watch-summit-task-forces-zmtq/25db-watch-summit-task-forces-zmtq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T18:03:59.396Z"
-  },
-  {
-    "id": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061",
-    "title": "The mathematicians living through an AI revolution",
-    "titleZh": "經歷人工智慧革命的數學家",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3e8d60a0-cf20-49cc-9801-0007edb2352e.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-11-28T16:19:25.036Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-28/united-fidelity-is-shut-in-biggest-us-bank-collapse-in-two-years",
     "title": "United Fidelity Shut in Biggest US Bank Failure in Two Years",
     "titleZh": "聯合富達因兩年來最嚴重的美國銀行倒閉而關閉",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-01/xi-pledges-stronger-ties-with-north-korea-in-kim-visit-video",
     "image": null,
     "pushedAt": "2026-12-01T17:55:54.825Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html",
+    "title": "Banks Balk at Treasury Push to Handle U.S.-Controlled Venezuela Funds",
+    "titleZh": "銀行對財政部推動處理美國控制的委內瑞拉資金猶豫不決",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-vzbanks-top-tcfl/01dc-vzbanks-top-tcfl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T17:56:24.941Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao.html",
+    "title": "Senate Republicans Advance Trump Ally for Federal Watchdog Role at G.A.O.",
+    "titleZh": "參議院共和黨人推動川普盟友在政府問責局擔任聯邦監督者角色",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-ueland-bcgt/01dc-ueland-bcgt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T17:56:29.843Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html",
+    "title": "Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban",
+    "titleZh": "桑迪·胡克家族對最高法院對 AR-15 禁令的審查作出反應",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html",
+    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/dc-sandyhook-1-tcpm/dc-sandyhook-1-tcpm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-01T17:56:34.152Z"
   }
 ]
