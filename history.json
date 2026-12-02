@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/a671f3eb639959d4a0d5f3a38113f985",
-    "title": "Own this website 2026-11-30 12:00",
-    "titleZh": "擁有本網站 2026-11-30 12:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/a671f3eb639959d4a0d5f3a38113f985",
-    "image": null,
-    "pushedAt": "2026-11-30T12:59:46.485Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta",
     "title": "CoreWeave’s $4.3 Billion Meta-Tied Loan Revives High-Grade Goals",
     "titleZh": "CoreWeave 開始出售與 Meta 相關的 43 億美元晶片貸款",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/south-africa-faces-hurdles-to-islamic-finance-growth-fitch-says",
     "image": null,
     "pushedAt": "2026-12-02T15:18:42.295Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
+    "title": "Jensen Huang in the Hot Seat",
+    "titleZh": "黃仁勳陷入困境",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
+    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30db-huang-hmjl/30db-huang-hmjl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T15:19:12.481Z"
   }
 ]
