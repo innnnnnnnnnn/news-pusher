@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ee56101b-5fa2-474e-adb6-6ab4cde7aa2a",
-    "title": "Riotous Rake’s Progress shows Stravinsky can still surprise",
-    "titleZh": "Riotous Rake 的進步表明斯特拉文斯基仍然可以帶來驚喜",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ee56101b-5fa2-474e-adb6-6ab4cde7aa2a",
-    "image": null,
-    "pushedAt": "2026-12-01T04:05:44.555Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers",
     "title": "Core Scientific Gets $1.1 Billion Bridge Loan for Data Centers",
     "titleZh": "Core Scientific 獲得 11 億美元資料中心過橋貸款",
@@ -8376,7 +8367,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact",
     "image": null,
-    "pushedAt": "2026-12-02T16:49:00.766Z"
+    "pushedAt": "2026-12-02T19:13:20.961Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/investor-concern-over-tapering-of-ai-trade-video",
@@ -8385,7 +8376,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-02/investor-concern-over-tapering-of-ai-trade-video",
     "image": null,
-    "pushedAt": "2026-12-02T16:49:04.447Z"
+    "pushedAt": "2026-12-02T19:13:48.518Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
     "image": null,
     "pushedAt": "2026-12-02T19:12:51.571Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
+    "title": "Spanish Police Ask to Investigate Pedro Sánchez",
+    "titleZh": "西班牙警方要求調查佩德羅·桑切斯",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-spain-sanchez-01-zlwb/02int-spain-sanchez-01-zlwb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T19:14:18.217Z"
   }
 ]
