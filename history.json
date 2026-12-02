@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408",
-    "title": "Democrats to target tax loophole beloved by US tech billionaires",
-    "titleZh": "民主黨瞄準美國科技億萬富翁喜愛的稅收漏洞",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-30T10:39:14.217Z"
-  },
-  {
     "id": "https://www.ft.com/content/c97c3995-0e48-4071-818b-6494d897018f",
     "title": "The trouble with net migration",
     "titleZh": "網路遷移的麻煩",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-buffett-reax-pfgq/01biz-buffett-reax-pfgq-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-02T00:59:26.567Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+    "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+    "titleZh": "巴基斯坦向沙烏地阿拉伯派遣軍隊以應對與胡塞武裝的戰爭",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-pakistan-military-chzf/29int-pakistan-military-chzf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T00:59:55.321Z"
   }
 ]
