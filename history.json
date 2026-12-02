@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d",
-    "title": "Spain’s far right wins chance to govern as Sánchez is defeated",
-    "titleZh": "右翼政黨在西班牙大選中民調領先",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-30T17:12:18.151Z"
-  },
-  {
     "id": "https://www.ft.com/content/6169cbc6-654f-42d5-b5a8-df132586abda",
     "title": "British official’s consultancy worked with fake C4 supplier",
     "titleZh": "英國官方顧問公司與假C4供應商合作",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-02/veolia-ceo-sees-massive-asia-water-opportunity-in-ai-video",
     "image": null,
     "pushedAt": "2026-12-02T05:18:25.596Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html",
+    "title": "Saudi Warplanes and Cardamom Tea",
+    "titleZh": "沙烏地阿拉伯戰機和荳蔻茶",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html",
+    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/30int-theworld-yemen-01-mzwc-promo/30int-theworld-yemen-01-mzwc-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T05:18:53.521Z"
   }
 ]
