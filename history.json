@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-11-30/trump-s-new-tariffs",
-    "title": "Trump’s new tariffs",
-    "titleZh": "川普的新關稅",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/trump-s-new-tariffs",
-    "image": null,
-    "pushedAt": "2026-12-01T06:54:54.705Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-11-30/ai-slop-comes-to-the-neighborhood-storefronts-for-the-holidays",
     "title": "AI Slop Comes to the Neighborhood Storefronts for the Holidays",
     "titleZh": "節慶期間，AI Slop 來到社區店面",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-02/fed-shouldn-t-let-the-economy-rip-bill-dudley-video",
     "image": null,
     "pushedAt": "2026-12-02T14:30:32.661Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users",
+    "title": "OpenAI Rolls Out Its Always-On Agent, Dots, to More Users",
+    "titleZh": "OpenAI 向更多用戶推出其永遠在線的代理 Dots",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users",
+    "image": null,
+    "pushedAt": "2026-12-02T14:31:06.918Z"
   }
 ]
