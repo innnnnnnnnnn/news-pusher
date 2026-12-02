@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html",
-    "title": "My Father, John le Carré, Knew Whom to Trust",
-    "titleZh": "我的父親約翰·勒卡雷知道該信任誰",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html",
-    "image": "https://static01.nyt.com/images/2026/11/29/opinion/29harkaway-image/29harkaway-image-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-29T17:19:19.315Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html",
     "title": "Let Celebrities Rest in Peace",
     "titleZh": "人工智慧.殭屍名人超令人毛骨悚然",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/yen-s-slide-past-160-tests-tokyo-as-traders-eye-fed-decision",
     "image": null,
     "pushedAt": "2026-12-02T02:50:21.510Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video",
+    "title": "Warren Buffet's Japan Investment Legacy",
+    "titleZh": "華倫巴菲特的日本投資遺產",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video",
+    "image": null,
+    "pushedAt": "2026-12-02T02:58:30.762Z"
   }
 ]
