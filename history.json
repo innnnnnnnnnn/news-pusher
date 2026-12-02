@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-30/one-interest-rate-two-economies-test-thai-central-bank-s-monetary-policy",
-    "title": "One Interest Rate, Two Economies Test Thai Central Bank’s Monetary Policy",
-    "titleZh": "一種利率、兩種經濟體考驗泰國央行貨幣政策",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/one-interest-rate-two-economies-test-thai-central-bank-s-monetary-policy",
-    "image": null,
-    "pushedAt": "2026-11-30T22:36:15.638Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-30/msedcl-said-to-plan-filing-for-up-to-1-billion-ipo-this-week",
-    "title": "MSEDCL Said to Plan Filing for Up to $1 Billion IPO This Week",
-    "titleZh": "MSEDCL 稱計劃本週申請高達 10 億美元的 IPO",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/msedcl-said-to-plan-filing-for-up-to-1-billion-ipo-this-week",
-    "image": null,
-    "pushedAt": "2026-11-30T05:35:31.732Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/palm-oil-price-heads-for-worst-monthly-drop-since-april-2025",
     "title": "Palm Oil Price Heads for Worst Monthly Drop Since April 2025",
     "titleZh": "棕櫚油價格將迎來 2025 年 4 月以來最嚴重月跌幅",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02toobin-wckp/02toobin-wckp-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-02T10:06:46.882Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
+    "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
+    "titleZh": "Ousmane Sonko 和 Bassirou Diomaye Faye：塞內加爾政治裂痕的內部",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-senegal-sonko-promo-klcg/02int-senegal-sonko-promo-klcg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T10:07:15.480Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+    "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
+    "titleZh": "被俄羅斯士兵強暴的烏克蘭婦女尋求正義",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02Ukraine-activist-01-zvjh/02Ukraine-activist-01-zvjh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T10:07:19.092Z"
   }
 ]
