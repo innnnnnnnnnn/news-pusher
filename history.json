@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
-    "title": "Hong Kongers commemorate the Tai Po fire",
-    "titleZh": "香港人紀念大埔火災",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
-    "image": null,
-    "pushedAt": "2026-12-02T17:45:47.818Z"
-  },
-  {
     "id": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
     "title": "The US financial system needs updating for the AI revolution",
     "titleZh": "美國金融體系需要針對人工智慧革命進行更新",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/united-states/2026/11/26/congress-takes-aim-at-the-red-tape-that-makes-it-hard-to-build",
     "image": null,
     "pushedAt": "2026-12-02T19:05:57.366Z"
+  },
+  {
+    "id": "https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
+    "title": "China releases the first-ever AI-generated movie",
+    "titleZh": "中國首部人工智慧電影上映",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/china/2026/11/26/china-releases-the-first-ever-ai-generated-movie",
+    "image": null,
+    "pushedAt": "2026-12-02T19:06:28.583Z"
   }
 ]
