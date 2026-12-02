@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-30/ibiden-shares-jump-on-prospects-of-ramped-up-output-capacity",
-    "title": "Ibiden Shares Jump on Prospects of Ramped-Up Output Capacity",
-    "titleZh": "Ibiden 股價因產能增加前景而上漲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/ibiden-shares-jump-on-prospects-of-ramped-up-output-capacity",
-    "image": null,
-    "pushedAt": "2026-11-30T11:50:36.604Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/30/opinion/france-far-right.html",
-    "title": "The French Culture War That Became a Food Fight",
-    "titleZh": "在法國，盛宴是政治性的",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/opinion/france-far-right.html",
-    "image": "https://static01.nyt.com/images/2026/11/23/multimedia/00wildman-gzqh/00wildman-gzqh-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-11-30T09:48:56.870Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/stanchart-set-to-arrange-rare-600-million-emerging-market-clo",
     "title": "StanChart to Arrange Rare $600 Million Emerging-Market CLO",
     "titleZh": "渣打銀行將罕見地安排新興市場 6 億美元的 CLO",
@@ -8998,5 +8980,23 @@
     "url": "https://flipso.com/p/e489094b03555185b847ad9ebef3232d",
     "image": null,
     "pushedAt": "2026-12-02T10:10:32.381Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-meeting-woodstock-capitalism.html",
+    "title": "For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’",
+    "titleZh": "幾十年來，華倫·巴菲特主辦“資本家伍德斯托克音樂節”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-meeting-woodstock-capitalism.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02db-buffett-shareholder-pkjz/02db-buffett-shareholder-pkjz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T10:11:01.032Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html",
+    "title": "The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.",
+    "titleZh": "美國正試圖保持霍爾木茲海峽開放。中國正在受益。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-hormuz-beneficiaries-01-lkfh/01biz-hormuz-beneficiaries-01-lkfh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T10:11:02.931Z"
   }
 ]
