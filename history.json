@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-30/why-copper-is-heading-for-its-worst-month-since-2011-video",
-    "title": "Why Copper Is Heading for Its Worst Month Since 2011",
-    "titleZh": "為什麼銅價將迎來 2011 年以來最糟糕的月份",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-30/why-copper-is-heading-for-its-worst-month-since-2011-video",
-    "image": null,
-    "pushedAt": "2026-11-30T18:39:17.739Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-30/steady-us-job-growth-keeps-fed-s-focus-on-inflation-video",
-    "title": "Steady US Job Growth Keeps Fed’s Focus on Inflation",
-    "titleZh": "美國就業穩定成長使聯準會持續關注通膨",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-30/steady-us-job-growth-keeps-fed-s-focus-on-inflation-video",
-    "image": null,
-    "pushedAt": "2026-11-30T18:39:45.033Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/nutrien-targets-9-boost-in-potash-fertilizer-output-by-2029",
     "title": "Nutrien Targets 9% Boost in Potash Fertilizer Output by 2029",
     "titleZh": "Nutrien 的目標是到 2029 年鉀肥產量增加 9%",
@@ -627,7 +609,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c02f0314-ed34-465e-a045-86b3c5cd7334",
     "image": null,
-    "pushedAt": "2026-12-02T15:48:45.207Z"
+    "pushedAt": "2026-12-02T18:14:16.826Z"
   },
   {
     "id": "https://www.ft.com/content/cc0be51d-2da6-45fd-9e6e-0d31ef72e677",
@@ -6332,8 +6314,8 @@
     "titleZh": "黃仁勳承認 Nvidia 晶片被走私到中國",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F62544490-2e50-4765-bbae-c213fc2f5c9c.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-02T15:47:53.559Z"
+    "image": null,
+    "pushedAt": "2026-12-02T18:13:22.611Z"
   },
   {
     "id": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567",
@@ -6342,7 +6324,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb6ebd01f-c209-4cdf-b8a6-45365c87ecde.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-02T15:48:19.867Z"
+    "pushedAt": "2026-12-02T18:13:50.430Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/poland-to-hold-rates-with-case-for-tightening-pushed-into-2027",
@@ -7044,7 +7026,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-buffett-diet-hwmg/02xp-buffett-diet-hwmg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T15:49:10.909Z"
+    "pushedAt": "2026-12-02T18:14:43.534Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/california-sues-kalshi-over-sports-gambling-state-ag-bonta-says",
     "image": null,
     "pushedAt": "2026-12-02T18:12:51.428Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+    "title": "Ford Recalls 700,000 Vehicles for a Serious Safety Defect",
+    "titleZh": "福特因嚴重安全缺陷召回 70 萬輛汽車",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-ford-recall-bkjv/02biz-ford-recall-bkjv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T18:15:13.407Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+    "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+    "titleZh": "更多的就業機會和更少的移民正在重塑勞動市場",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-immigration-labor-01-mkpv/04biz-immigration-labor-01-mkpv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T18:15:17.122Z"
   }
 ]
