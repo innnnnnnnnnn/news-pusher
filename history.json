@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-30/apple-teams-up-with-news-publishers-to-improve-siri-ai-responses",
-    "title": "Apple Teams Up With News Publishers to Improve Siri AI Responses",
-    "titleZh": "Apple 與新聞出版商合作改善 Siri 人工智慧回應",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-teams-up-with-news-publishers-to-improve-siri-ai-responses",
-    "image": null,
-    "pushedAt": "2026-11-30T19:06:32.480Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/26/business/trump-tariffs-asia.html",
     "title": "Trump’s Latest Tariffs Revive Focus on Pressuring China",
     "titleZh": "川普的最新關稅再次成為向中國施壓的焦點",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
     "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30BIZ-NVIDIA-1-zfvg/30BIZ-NVIDIA-1-zfvg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-02T18:43:57.862Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/11/26/young-people-are-having-less-sex-blame-helicopter-parenting",
+    "title": "Young people are having less sex. Blame helicopter parenting",
+    "titleZh": "年輕人的性生活越來越少。歸咎於直升機育兒",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/11/26/young-people-are-having-less-sex-blame-helicopter-parenting",
+    "image": null,
+    "pushedAt": "2026-12-02T18:44:27.403Z"
   }
 ]
