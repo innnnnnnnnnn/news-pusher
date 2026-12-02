@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html",
-    "title": "Fired Warner Bros. Film Chiefs Land at Netflix",
-    "titleZh": "解僱華納兄弟電影酋長登陸 Netflix",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html",
-    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-netflix-film-1-pblc/30biz-netflix-film-1-pblc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T20:00:42.424Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-boosts-national-security-compliance-video",
     "title": "Nvidia Enhances National Security, Export Control Compliance",
     "titleZh": "Nvidia 加強國家安全和出口管制合規性",
@@ -6900,7 +6891,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters",
     "image": null,
-    "pushedAt": "2026-12-02T18:21:52.730Z"
+    "pushedAt": "2026-12-02T20:40:42.382Z"
   },
   {
     "id": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
     "image": null,
     "pushedAt": "2026-12-02T20:40:13.704Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-02/huang-says-nvidia-chips-diverted-to-china-video",
+    "title": "Huang Says Nvidia Chips Diverted to China, Reversing Denials",
+    "titleZh": "黃仁勳推翻否認稱英偉達晶片已轉移到中國",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-02/huang-says-nvidia-chips-diverted-to-china-video",
+    "image": null,
+    "pushedAt": "2026-12-02T20:41:10.007Z"
   }
 ]
