@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/06aada93-367e-48ec-8742-ccc7f99037a1",
-    "title": "Unpaid internships erect barriers for the young. Ban them",
-    "titleZh": "無薪實習為年輕人設置了障礙。禁止他們",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/06aada93-367e-48ec-8742-ccc7f99037a1",
-    "image": null,
-    "pushedAt": "2026-11-30T03:36:04.300Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
     "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
     "titleZh": "黃仁勳的 Nvidia 復出之旅將他帶到了充滿敵意的國會",
@@ -2193,7 +2184,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/11/26/mexicos-export-boom-is-real-and-disappointing",
     "image": null,
-    "pushedAt": "2026-12-02T01:39:35.468Z"
+    "pushedAt": "2026-12-02T03:43:03.583Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-11-30/tata-sons-advances-listing-amid-lawsuit-video",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/f557505bdf725a9795dd358ba6d06c3c",
     "image": null,
     "pushedAt": "2026-12-02T03:42:36.799Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html",
+    "title": "In Hard-Hit Ventura County, Thousand Oaks Gets More Than 10 Inches of Rain",
+    "titleZh": "在受災嚴重的文圖拉縣，千橡市降雨量超過 10 英寸",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01california-storm-venturacounty2-pcfw/01california-storm-venturacounty2-pcfw-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-02T03:43:29.455Z"
   }
 ]
