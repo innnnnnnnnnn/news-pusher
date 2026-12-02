@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb",
-    "title": "Spain’s coalition talks to hinge on far-right immigration demands",
-    "titleZh": "西班牙聯合政府談判將取決於極右翼移民要求",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0c0ff3ae-b46b-4ded-8862-f7dcf672ad7f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-01T03:25:11.114Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-30/opinion-morgan-stanley-wants-in-on-anthropic-video",
-    "title": "Morgan Stanley Wants in on Anthropic",
-    "titleZh": "摩根士丹利希望加入 Anthropic",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-30/opinion-morgan-stanley-wants-in-on-anthropic-video",
-    "image": null,
-    "pushedAt": "2026-11-30T16:46:07.921Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-30/goldman-says-hedge-funds-return-to-buying-us-stocks-after-month",
-    "title": "Goldman Says Hedge Funds Return to Buying US Stocks After Month",
-    "titleZh": "高盛稱對沖基金在月後恢復買進美國股票",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/goldman-says-hedge-funds-return-to-buying-us-stocks-after-month",
-    "image": null,
-    "pushedAt": "2026-11-30T14:31:38.657Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/botswana-demands-budget-belt-tightening-ahead-of-ratings-visit",
     "title": "Botswana Demands Budget Belt-Tightening Ahead of Ratings Visit",
     "titleZh": "博茨瓦納要求在評級訪問之前勒緊預算",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/drug-rehab-chain-wants-to-tap-muni-market-for-616-million-deal",
     "image": null,
     "pushedAt": "2026-12-02T16:48:30.343Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact",
+    "title": "Robots will have a staggering economic impact",
+    "titleZh": "機器人將產生驚人的經濟影響",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact",
+    "image": null,
+    "pushedAt": "2026-12-02T16:49:00.766Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-02/investor-concern-over-tapering-of-ai-trade-video",
+    "title": "Investor Concern Over Tapering of AI Trade",
+    "titleZh": "投資者對人工智慧貿易逐漸減少的擔憂",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-02/investor-concern-over-tapering-of-ai-trade-video",
+    "image": null,
+    "pushedAt": "2026-12-02T16:49:04.447Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center",
+    "title": "Google Plans $17 Billion Investment in New Georgia Data Center",
+    "titleZh": "Google 計畫投資 170 億美元興建喬治亞州新資料中心",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center",
+    "image": null,
+    "pushedAt": "2026-12-02T16:49:09.763Z"
   }
 ]
