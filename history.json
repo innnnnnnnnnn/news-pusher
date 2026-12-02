@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261",
-    "title": "Will US jobs data ease calls for higher interest rates?",
-    "titleZh": "美國就業數據會緩和升息的呼聲嗎？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-01T08:37:12.566Z"
-  },
-  {
     "id": "https://www.economist.com/business/2026/11/23/jensen-huang-returns-but-nvidia-will-never-be-the-same",
     "title": "Jensen Huang returns. But Nvidia will never be the same",
     "titleZh": "黃仁勳回歸。但英偉達將永遠不再一樣",
@@ -8142,7 +8133,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-01/okta-boosts-outlook-as-clients-beef-up-cover-against-ai-threats",
     "image": null,
-    "pushedAt": "2026-12-01T23:29:24.681Z"
+    "pushedAt": "2026-12-02T01:35:22.052Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/fed-expands-bank-credit-union-use-of-payment-network-system",
@@ -8542,12 +8533,12 @@
   },
   {
     "id": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9",
-    "title": "Warren Buffett dies at 96",
+    "title": "Warren Buffett, America’s legendary investor, dies at 96",
     "titleZh": "華倫巴菲特去世，享年 96 歲",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fea9c6408-b8f1-4434-b25c-896347b10b35.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-01T23:29:51.774Z"
+    "pushedAt": "2026-12-02T01:35:47.305Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/empower-ceo-on-integrating-private-assets-into-401ks-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/japanese-bonds-drop-as-fed-rate-hike-bets-drive-treasury-selloff",
     "image": null,
     "pushedAt": "2026-12-02T01:34:03.575Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-02/hedge-fund-coatue-rises-5-in-november-to-defy-wider-market-drop",
+    "title": "Hedge Fund Coatue Rises 5% In November to Defy Wider Market Drop",
+    "titleZh": "對沖基金 Coatue 11 月上漲 5%，抵禦更廣泛的市場下跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/hedge-fund-coatue-rises-5-in-november-to-defy-wider-market-drop",
+    "image": null,
+    "pushedAt": "2026-12-02T01:36:15.458Z"
   }
 ]
