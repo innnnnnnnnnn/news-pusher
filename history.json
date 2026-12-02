@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
-    "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
-    "titleZh": "由於美國收緊對中國的限制，英偉達停止向東南亞銷售",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
-    "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26nvidia-SEAsia-wvmq/26nvidia-SEAsia-wvmq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T21:04:23.203Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html",
     "title": "Unions Put Health Care Atop Wish List for Democrats in Congress",
     "titleZh": "工會將醫療保健列為國會民主黨人的願望清單",
@@ -6486,7 +6477,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01cul-inter-alia-1-vtqm/01cul-inter-alia-1-vtqm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T14:52:34.365Z"
+    "pushedAt": "2026-12-02T17:15:02.385Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-words-of-advice-from-the-archives-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-surveillance-12-2-2026-video",
     "image": null,
     "pushedAt": "2026-12-02T17:14:33.768Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html",
+    "title": "Independent Scientists Find No Lead Contamination After Iowa Army Blast",
+    "titleZh": "獨立科學家發現愛荷華州軍隊爆炸後沒有鉛污染",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/CLI-IOWA-BLAST-FALLOUT-01-mljt/CLI-IOWA-BLAST-FALLOUT-01-mljt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T17:15:31.272Z"
   }
 ]
