@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html",
-    "title": "For L.A. Mayor Karen Bass, Relief and a Few Regrets",
-    "titleZh": "洛杉磯市長凱倫巴斯 (Karen Bass) 鬆了一口氣，但也有些遺憾",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html",
-    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29nat-ca-mayor-bass-kpth/29nat-ca-mayor-bass-kpth-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T09:05:59.316Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/samsung-heavy-hopes-to-build-world-s-first-large-floating-data-center-in-texas",
     "title": "Samsung Heavy Hopes to Build World’s First Large Floating Data Center in Texas",
     "titleZh": "三星重工希望在德州建造世界上第一個大型浮動資料中心",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html",
     "image": null,
     "pushedAt": "2026-12-02T21:24:14.313Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-02/chinese-robot-firm-robotera-sees-logistics-hubs-driving-mass-humanoid-rollout",
+    "title": "Chinese Robot Firm Robotera Sees Logistics Hubs Driving Mass Humanoid Rollout",
+    "titleZh": "中國機器人公司 Robotera 認為物流中心正在推動大規模人形機器人的推廣",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/chinese-robot-firm-robotera-sees-logistics-hubs-driving-mass-humanoid-rollout",
+    "image": null,
+    "pushedAt": "2026-12-02T21:29:05.521Z"
   }
 ]
