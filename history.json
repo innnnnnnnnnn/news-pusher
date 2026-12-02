@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion",
-    "title": "Blackstone-Backed Crux AI Aims to Boost Chip Loan to $29 Billion",
-    "titleZh": "Blackstone 支援的 Crux AI 旨在將晶片貸款增加至 290 億美元",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/blackstone-backed-crux-ai-aims-to-boost-chip-loan-to-29-billion",
-    "image": null,
-    "pushedAt": "2026-11-30T21:27:35.961Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-ceo-amodei-calls-for-federal-ai-regulation-video",
     "title": "Anthropic CEO Amodei Calls for Federal AI Regulation",
     "titleZh": "Anthropic 執行長 Amodei 呼籲聯邦人工智慧監管",
@@ -6837,7 +6828,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/09/19/us/politics/assault-weapons-bans-court-cases.html",
     "image": "https://static01.nyt.com/images/2026/09/18/multimedia/2026-08-26-assault-weapon-bans-index/2026-08-26-assault-weapon-bans-index-mediumSquareAt3X-v8.png",
-    "pushedAt": "2026-12-02T17:59:10.226Z"
+    "pushedAt": "2026-12-02T20:24:08.798Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html",
@@ -6855,7 +6846,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html",
     "image": null,
-    "pushedAt": "2026-12-02T18:00:00.327Z"
+    "pushedAt": "2026-12-02T20:24:36.758Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/us/politics/federal-election-commission-paralysis.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
     "image": null,
     "pushedAt": "2026-12-02T20:23:36.252Z"
+  },
+  {
+    "id": "https://www.ft.com/content/565bbcd8-f967-4e5e-a88b-826665fd1a65",
+    "title": "US Supreme Court appears split on striking down assault weapon bans",
+    "titleZh": "美國最高法院在廢除攻擊性武器禁令方面似乎存在分歧",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/565bbcd8-f967-4e5e-a88b-826665fd1a65?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb9b7a60b-fe7e-4ffc-9ccc-bd1d761fbdef.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-02T20:25:06.180Z"
   }
 ]
