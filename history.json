@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers",
-    "title": "Core Scientific Gets $1.1 Billion Bridge Loan for Data Centers",
-    "titleZh": "Core Scientific 獲得 11 億美元資料中心過橋貸款",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/core-scientific-gets-1-1-billion-bridge-loan-for-data-centers",
-    "image": null,
-    "pushedAt": "2026-11-30T19:38:11.600Z"
-  },
-  {
     "id": "https://www.economist.com/business/2026/11/26/the-strange-satisfaction-of-eating-on-a-plane",
     "title": "The strange satisfaction of eating on a plane",
     "titleZh": "在飛機上吃飯有種奇怪的滿足感",
@@ -8380,12 +8371,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center",
-    "title": "Google Plans $17 Billion Investment in New Georgia Data Center",
+    "title": "Google Invests $17 Billion in Georgia Data Center Campus",
     "titleZh": "Google 計畫投資 170 億美元興建喬治亞州新資料中心",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/google-plans-17-billion-investment-in-new-georgia-data-center",
     "image": null,
-    "pushedAt": "2026-12-02T16:49:09.763Z"
+    "pushedAt": "2026-12-02T19:14:50.391Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/gitlab-rises-on-earnings-okta-falls-on-outlook-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-spain-sanchez-01-zlwb/02int-spain-sanchez-01-zlwb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-02T19:14:18.217Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-tech-12-02-2026-video",
+    "title": "Nvidia Execs Faces Mounting Scrutiny Over China Chip Exports",
+    "titleZh": "英偉達高層因中國晶片出口面臨越來越嚴格的審查",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-tech-12-02-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-02T19:15:18.447Z"
   }
 ]
