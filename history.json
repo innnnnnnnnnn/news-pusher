@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/30/business/nvidiia-compliance-officer-chips.html",
-    "title": "Nvidia Introduces New Compliance Measures Amid Congressional Scrutiny",
-    "titleZh": "Nvidia 在國會審查中推出新的合規措施",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/business/nvidiia-compliance-officer-chips.html",
-    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30BIZ-NVIDIA-1-zfvg/30BIZ-NVIDIA-1-zfvg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-11-30T15:46:40.904Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/lagarde-urges-governments-to-appoint-female-central-bank-chiefs",
     "title": "Lagarde Urges Governments to Appoint Female Central-Bank Chiefs",
     "titleZh": "拉加德敦促各國政府任命女性央行總裁",
@@ -708,7 +699,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
     "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-sweden-government-01-zwvq/30int-sweden-government-01-zwvq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T15:11:42.063Z"
+    "pushedAt": "2026-12-02T17:38:52.109Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-11-30/unclear-who-dropped-the-ball-on-nvidia-chips-says-issa-video",
@@ -5964,7 +5955,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/japan-s-katayama-says-will-take-bold-action-on-fx-if-necessary",
     "image": null,
-    "pushedAt": "2026-12-02T15:10:52.286Z"
+    "pushedAt": "2026-12-02T17:38:01.378Z"
   },
   {
     "id": "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
@@ -5973,7 +5964,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
     "image": null,
-    "pushedAt": "2026-12-02T15:11:17.144Z"
+    "pushedAt": "2026-12-02T17:38:27.070Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-02/titans-of-business-mourn-warren-buffett-video",
     "image": null,
     "pushedAt": "2026-12-02T17:36:16.409Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-02/nvidia-ceo-huang-makes-surprise-appearance-at-gtc-expo-video",
+    "title": "Nvidia CEO Huang Makes Surprise Appearance at GTC Expo",
+    "titleZh": "Nvidia CEO黃仁勳驚喜亮相GTC Expo",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-02/nvidia-ceo-huang-makes-surprise-appearance-at-gtc-expo-video",
+    "image": null,
+    "pushedAt": "2026-12-02T17:39:21.032Z"
   }
 ]
