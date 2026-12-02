@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e8ebe894-7c33-41bb-a350-c6bd987dd714",
-    "title": "India’s economy surges despite Iran war",
-    "titleZh": "儘管伊朗戰爭，印度經濟仍強勁成長",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e8ebe894-7c33-41bb-a350-c6bd987dd714?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-01T00:14:06.355Z"
-  },
-  {
     "id": "https://www.ft.com/content/1d0dff2f-f066-45b0-8443-7b27dfc2c7a2",
     "title": "The Fed should kill calendar-based forecasting, not forward guidance",
     "titleZh": "聯準會應該取消基於日曆的預測，而不是前瞻性指引",
@@ -7485,7 +7476,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
     "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-china-kim-mglb/30int-china-kim-mglb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T13:09:56.936Z"
+    "pushedAt": "2026-12-02T15:26:00.270Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/canada-taking-greater-focus-on-malign-cyber-activity-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/warren-buffett-invested-little-in-india-but-inspired-many",
     "image": null,
     "pushedAt": "2026-12-02T15:24:37.470Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-02/kenyan-lawmakers-seek-temporary-halt-to-power-line-payments",
+    "title": "Kenyan Lawmakers Seek Temporary Halt to Power Line Payments",
+    "titleZh": "肯亞立法者尋求暫時停止電力線付款",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/kenyan-lawmakers-seek-temporary-halt-to-power-line-payments",
+    "image": null,
+    "pushedAt": "2026-12-02T15:26:28.626Z"
   }
 ]
