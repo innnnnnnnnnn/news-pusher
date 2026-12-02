@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-30/coreweave-launches-4-3-billion-chip-loan-for-meta-video",
-    "title": "CoreWeave Launches $4.3 Billion Chip Loan for Meta",
-    "titleZh": "CoreWeave 為 Meta 推出 43 億美元晶片貸款",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-30/coreweave-launches-4-3-billion-chip-loan-for-meta-video",
-    "image": null,
-    "pushedAt": "2026-11-30T17:45:18.013Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/burnham-seeks-urgent-global-guardrails-on-ai-after-cyber-attack",
     "title": "Amodei Endorses Burnham’s Push for Global AI Safety Deal",
     "titleZh": "伯納姆在網路攻擊後尋求緊急的人工智慧全球防護",
@@ -7988,8 +7979,8 @@
     "titleZh": "世界上最大的野生動物過境點在洛杉磯附近開放",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02nat-wildlife-crossing-bzhj/02nat-wildlife-crossing-bzhj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T14:57:43.288Z"
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02nat-wildlife-crossing-ztpj/02nat-wildlife-crossing-ztpj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T17:24:53.454Z"
   },
   {
     "id": "https://www.ft.com/content/c8258293-fcb7-49c6-acde-5c637aeb08c8",
@@ -7998,7 +7989,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c8258293-fcb7-49c6-acde-5c637aeb08c8",
     "image": null,
-    "pushedAt": "2026-12-02T14:58:09.925Z"
+    "pushedAt": "2026-12-02T17:25:18.494Z"
   },
   {
     "id": "https://www.ft.com/content/2a7480f8-22ac-4955-9714-a3c4a90a2814",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/mark-walter-insurer-downgraded-by-s-p-as-doj-probes-his-empire",
     "image": null,
     "pushedAt": "2026-12-02T17:24:24.386Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html",
+    "title": "Congress Clears Another Epstein Files Bill With Unanimous Senate Vote",
+    "titleZh": "國會通過參議院一致投票通過另一項愛潑斯坦提交的法案",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-cong-epstein-pklq/02dc-cong-epstein-pklq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T17:25:45.955Z"
   }
 ]
