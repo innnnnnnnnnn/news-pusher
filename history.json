@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/5b6121c0-5108-40d4-9c4a-b9fc1ade57db",
-    "title": "Ex-McKinsey partner’s $500bn empire",
-    "titleZh": "前麥肯錫合夥人的 5000 億美元帝國",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5b6121c0-5108-40d4-9c4a-b9fc1ade57db?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-30T23:13:20.789Z"
-  },
-  {
     "id": "https://www.ft.com/content/5fe0d34b-79b1-4e18-9055-da14b41c266f",
     "title": "Congratulations to Citi for winning ‘QIS house of the year’",
     "titleZh": "恭喜花旗榮獲“QIS年度最佳住宅”",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/ghana-inflation-unexpectedly-cools-for-first-in-four-months",
     "image": null,
     "pushedAt": "2026-12-02T10:42:00.735Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-02/dangote-refinery-falls-after-africa-s-biggest-trading-debut",
+    "title": "Dangote Refinery Falls After Africa’s Biggest Trading Debut",
+    "titleZh": "非洲最大的貿易首次亮相後丹格特煉油廠倒閉",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/dangote-refinery-falls-after-africa-s-biggest-trading-debut",
+    "image": null,
+    "pushedAt": "2026-12-02T10:42:28.775Z"
   }
 ]
