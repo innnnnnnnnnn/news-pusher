@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-30/italian-inflation-stays-at-highest-among-top-european-economies",
-    "title": "Italian Inflation Stays at Highest Among Top European Economies",
-    "titleZh": "義大利通膨維持歐洲頂級經濟體最高水平",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/italian-inflation-stays-at-highest-among-top-european-economies",
-    "image": null,
-    "pushedAt": "2026-12-01T03:23:31.951Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/uk-mortgage-approvals-edge-higher-in-subdued-housing-market",
     "title": "Britons Pour Cash Into Bank Accounts as Fresh Energy Shock Looms",
     "titleZh": "在低迷的房地產市場中，英國抵押貸款批准量小幅上升",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/apple-wins-uk-top-court-case-overturning-502-million-patent-fee",
     "image": null,
     "pushedAt": "2026-12-02T12:29:01.133Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+    "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
+    "titleZh": "加薩協議受阻，川普召集和平委員會",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-gaza-bop-photo1-clbh/29int-gaza-bop-photo1-clbh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T12:29:29.144Z"
   }
 ]
