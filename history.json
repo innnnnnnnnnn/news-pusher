@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/6a5a85bf-f8f5-4e18-9776-2d95d5a90b6f",
-    "title": "The political tide turns in Spain",
-    "titleZh": "西班牙政治潮流逆轉",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/6a5a85bf-f8f5-4e18-9776-2d95d5a90b6f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-11-30T07:17:05.623Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-11-30/one-interest-rate-two-economies-test-thai-central-bank-s-monetary-policy",
     "title": "One Interest Rate, Two Economies Test Thai Central Bank’s Monetary Policy",
     "titleZh": "一種利率、兩種經濟體考驗泰國央行貨幣政策",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/02/business/iran-war-fertilizer-india-farming.html",
     "image": "https://static01.nyt.com/images/2026/11/27/multimedia/Biz-India-Farming-videp-still-zktj/Biz-India-Farming-videp-still-zktj-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-02T10:06:19.012Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html",
+    "title": "A Case for Impeaching Trump",
+    "titleZh": "彈劾川普的理由",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02toobin-wckp/02toobin-wckp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T10:06:46.882Z"
   }
 ]
