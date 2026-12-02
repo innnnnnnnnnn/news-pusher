@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html",
-    "title": "Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be",
-    "titleZh": "洛杉磯的降雨並不罕見，但這場風暴的強度可能會",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html",
-    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-intensity-vkjm/30wea-intensity-vkjm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T16:05:56.824Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
-    "title": "Anthropic Finds Encryption Flaws Though No Immediate Threat",
-    "titleZh": "Anthropic 表示密碼學研究結果不會威脅系統",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
-    "image": null,
-    "pushedAt": "2026-12-01T20:21:06.151Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
-    "title": "Gold Slips as Strong US Jobs Data Bolsters Fed Rate-Hike Bets",
-    "titleZh": "由於升息押注抵消了股市驅動的復甦，黃金維持下跌",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
-    "image": null,
-    "pushedAt": "2026-12-01T23:54:29.501Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/30/nyregion/brooklyn-building-collapse-demolition-flatbush.html",
     "title": "Building Damaged in Brooklyn Collapse Will Be Demolished Piece by Piece",
     "titleZh": "布魯克林倒塌中受損的建築將逐塊拆除",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html",
     "image": "https://static01.nyt.com/images/2026/09/04/well/00HFOWELL-SCHOOL-MEALS1/00HFOWELL-SCHOOL-MEALS1-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-02T22:58:06.035Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+    "title": "Unpacking Warren Buffett’s remarkable record",
+    "titleZh": "揭秘華倫巴菲特的非凡紀錄",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+    "image": null,
+    "pushedAt": "2026-12-02T23:05:03.209Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/02/leopold-aschenbrenners-letter-is-wacky-and-important",
+    "title": "Leopold Aschenbrenner’s letter is wacky—and important",
+    "titleZh": "利奧波德·阿申布倫納的信很古怪，但很重要",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/02/leopold-aschenbrenners-letter-is-wacky-and-important",
+    "image": null,
+    "pushedAt": "2026-12-02T23:05:05.126Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-02/australia-watchdog-fines-broker-shaw-and-partners-for-deal-leaks",
+    "title": "Australia Watchdog Fines Broker Shaw and Partners for Deal Leaks",
+    "titleZh": "澳洲監管機構因交易洩密對經紀商 Shaw 及其合作夥伴處以罰款",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/australia-watchdog-fines-broker-shaw-and-partners-for-deal-leaks",
+    "image": null,
+    "pushedAt": "2026-12-02T23:05:07.039Z"
   }
 ]
