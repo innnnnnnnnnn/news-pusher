@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/31dba5f2-82ea-4745-9cef-d0dd5c77ef46",
-    "title": "GCSE exam time will be cut 10% to reduce students’ stress",
-    "titleZh": "GCSE考試時間將縮短10%以減輕學生壓力",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/31dba5f2-82ea-4745-9cef-d0dd5c77ef46?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-01T04:07:23.908Z"
-  },
-  {
     "id": "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19",
     "title": "China controls export of ‘legged’ robots with possible military use",
     "titleZh": "中國控制可能用於軍事用途的「有腿」機器人的出口",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/c02f0314-ed34-465e-a045-86b3c5cd7334",
     "image": null,
     "pushedAt": "2026-12-02T20:58:00.943Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+    "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+    "titleZh": "俄羅斯的襲擊，包括對歌劇院的襲擊，殺死了基輔的平民",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-ukraine-attack-new-zlgv/02int-ukraine-attack-new-zlgv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T20:58:33.300Z"
   }
 ]
