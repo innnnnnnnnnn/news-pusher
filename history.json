@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-11-30/qantas-see-demand-remain-really-resilient-video",
-    "title": "DIGI: FULL INTV Vanessa Hudson, Qantas CEO",
-    "titleZh": "DIGI：FULL INTV Vanessa Hudson，澳洲航空首席執行官",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-11-30/qantas-see-demand-remain-really-resilient-video",
-    "image": null,
-    "pushedAt": "2026-11-30T14:12:02.010Z"
-  },
-  {
     "id": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73",
     "title": "Anthropic delays next model to improve safety",
     "titleZh": "Anthropic 推遲下一款車型的發布，以提高安全性",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
     "image": null,
     "pushedAt": "2026-12-02T16:42:35.625Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
+    "title": "Former President of France Loses Appeal in Graft Case",
+    "titleZh": "法國前總統在貪污案中上訴失敗",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
+    "image": "https://static01.nyt.com/images/2026/11/30/world/europe/30vid-france-sarkozy-cover-image/30vid-france-sarkozy-cover-image-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-02T16:43:06.796Z"
   }
 ]
