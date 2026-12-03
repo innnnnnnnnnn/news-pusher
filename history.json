@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f60003bc-a136-41ff-94d4-70d2786d4ec4",
-    "title": "Something strange has happened to our spending in Advent",
-    "titleZh": "我們在降臨節的支出發生了一些奇怪的事情",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f60003bc-a136-41ff-94d4-70d2786d4ec4",
-    "image": null,
-    "pushedAt": "2026-12-02T05:00:35.768Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/apollo-s-grewal-stresses-no-walls-approach-to-ai-video",
     "title": "Apollo’s Grewal Stresses 'No-Walls' Approach to AI Investing",
     "titleZh": "Apollo 的 Grewal 強調人工智慧投資的「無牆」方法",
@@ -7827,7 +7818,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T12:00:52.223Z"
+    "pushedAt": "2026-12-03T14:10:47.291Z"
   },
   {
     "id": "https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71",
@@ -8358,7 +8349,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/uganda-becomes-middle-income-economy-after-data-overhaul",
     "image": null,
-    "pushedAt": "2026-12-03T12:00:23.223Z"
+    "pushedAt": "2026-12-03T14:10:21.732Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram",
@@ -8367,7 +8358,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram",
     "image": null,
-    "pushedAt": "2026-12-03T12:01:19.047Z"
+    "pushedAt": "2026-12-03T14:11:12.225Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-rival-majestic-wins-600-million-in-orders-for-ai-server",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/a3a75ef3-eba3-4ca8-98af-a6fae7d6797e?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-03T14:09:53.816Z"
+  },
+  {
+    "id": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
+    "title": "China’s local governments rely ever more on arbitrary fines",
+    "titleZh": "中國地方政府越來越依賴任意罰款",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
+    "image": null,
+    "pushedAt": "2026-12-03T14:11:40.391Z"
   }
 ]
