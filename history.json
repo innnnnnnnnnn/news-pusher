@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/27/business/stocks-tech-stocks-ai.html",
-    "title": "Stocks Rally at End of a Week of Wild Swings",
-    "titleZh": "股市在一週劇烈波動後反彈",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/27/business/stocks-tech-stocks-ai.html",
-    "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27markets-promo-pvkw/27markets-promo-pvkw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T13:49:25.260Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/euro-zone-inflation-slows-for-the-first-time-in-five-months",
-    "title": "Euro-Zone Inflation Slows for the First Time in Five Months",
-    "titleZh": "歐元區通膨五個月來首次放緩",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/euro-zone-inflation-slows-for-the-first-time-in-five-months",
-    "image": null,
-    "pushedAt": "2026-12-01T21:09:43.299Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
     "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
     "titleZh": "烏克蘭透過攻擊遙遠的俄羅斯船隻來測試法律的極限",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-03T08:59:48.355Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/ezra-klein-on-ai-infrastructure-and-abundance",
+    "title": "Ezra Klein on AI, Infrastructure and Abundance",
+    "titleZh": "Ezra Klein 談人工智慧、基礎設施和豐富性",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/ezra-klein-on-ai-infrastructure-and-abundance",
+    "image": null,
+    "pushedAt": "2026-12-03T09:00:41.583Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/audio/2026-12-03/odd-lots-ezra-klein-on-bottlenecks-and-the-ai-boom-podcast",
+    "title": "Odd Lots: Ezra Klein on Bottlenecks and the AI Boom (Podcast)",
+    "titleZh": "《奇數股》：以斯拉·克萊因 (Ezra Klein) 談瓶頸與人工智慧的蓬勃發展（Podcast）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/audio/2026-12-03/odd-lots-ezra-klein-on-bottlenecks-and-the-ai-boom-podcast",
+    "image": null,
+    "pushedAt": "2026-12-03T09:00:46.003Z"
   }
 ]
