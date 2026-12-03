@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
-    "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-    "titleZh": "AI boom boosts South Korea’s annual exports to $1tn for first time",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T02:34:50.569Z"
-  },
-  {
     "id": "https://www.ft.com/content/5e380d1f-6b2d-4d2e-940f-1a4b995fadd2",
     "title": "Economic revival faces familiar obstacles",
     "titleZh": "Economic revival faces familiar obstacles",
@@ -5865,7 +5856,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters",
     "image": null,
-    "pushedAt": "2026-12-03T01:02:23.244Z"
+    "pushedAt": "2026-12-03T03:08:04.000Z"
   },
   {
     "id": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900",
@@ -7962,7 +7953,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
     "image": null,
-    "pushedAt": "2026-12-03T01:01:58.048Z"
+    "pushedAt": "2026-12-03T03:07:38.583Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/huang-says-nvidia-chips-diverted-to-china-video",
@@ -7971,7 +7962,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-02/huang-says-nvidia-chips-diverted-to-china-video",
     "image": null,
-    "pushedAt": "2026-12-03T01:02:49.202Z"
+    "pushedAt": "2026-12-03T03:08:29.343Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html",
@@ -7980,7 +7971,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/30/business/media/netflix-mike-deluca-pam-abdy.html",
     "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-netflix-film-1-pblc/30biz-netflix-film-1-pblc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T01:03:14.480Z"
+    "pushedAt": "2026-12-03T03:08:54.304Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/moody-s-turns-negative-on-us-cities-counties-as-costs-increase",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/cc99c925ea0c553ca4e51d49f7482e4d",
     "image": null,
     "pushedAt": "2026-12-03T03:07:09.492Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion",
+    "title": "Nvidia’s Huang Vows to ‘Get to the Bottom’ of Chip Diversion",
+    "titleZh": "英偉達黃仁勳誓言要「徹底查清」晶片轉移問題",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion",
+    "image": null,
+    "pushedAt": "2026-12-03T03:09:23.108Z"
   }
 ]
