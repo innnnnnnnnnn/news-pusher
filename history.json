@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/d9a8e0d8-90d0-41b1-8357-329ed1df1307",
-    "title": "Investment influx reshapes housing market",
-    "titleZh": "Investment influx reshapes housing market",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d9a8e0d8-90d0-41b1-8357-329ed1df1307",
-    "image": null,
-    "pushedAt": "2026-12-01T07:29:25.898Z"
-  },
-  {
     "id": "https://www.ft.com/content/93272157-6501-4536-bb5f-8c1bb47c2ee7",
     "title": "Cyprus president seeks to reinvent island’s economic model",
     "titleZh": "Cyprus president seeks to reinvent island’s economic model",
@@ -3237,7 +3228,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/11/28/checks-and-balance-newsletter-how-gta-helped-build-the-ai-revolution",
     "image": null,
-    "pushedAt": "2026-12-03T00:16:13.984Z"
+    "pushedAt": "2026-12-03T02:20:46.086Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/trump-s-world-liberty-selloff-explained-in-data-video",
@@ -3741,7 +3732,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html",
     "image": null,
-    "pushedAt": "2026-12-03T00:17:29.802Z"
+    "pushedAt": "2026-12-03T02:22:03.971Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/opinion-five-signs-a-bubble-is-ready-to-burst-video",
@@ -4488,7 +4479,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T00:16:39.470Z"
+    "pushedAt": "2026-12-03T02:21:11.512Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/11/25/do-americans-have-a-right-to-own-assault-rifles",
@@ -5163,7 +5154,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-oz-vic-election-01-vmpj/02int-oz-vic-election-01-vmpj-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-03T00:17:04.849Z"
+    "pushedAt": "2026-12-03T02:21:36.947Z"
   },
   {
     "id": "https://www.ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4",
@@ -8448,7 +8439,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a24e5f85-833e-40a5-b527-eeb96e3c6ec0?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T00:14:58.205Z"
+    "pushedAt": "2026-12-03T02:19:54.853Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/opinion/sudan-uae-trump.html",
@@ -8457,7 +8448,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/opinion/sudan-uae-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02kristof-top-mhvj/02kristof-top-mhvj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T00:15:23.271Z"
+    "pushedAt": "2026-12-03T02:20:20.940Z"
   },
   {
     "id": "https://flipso.com/p/1513b30073345f52ae5ca31e7baad879",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/c79d776ccfb65a838d859e8d79922024",
     "image": null,
     "pushedAt": "2026-12-03T02:18:56.222Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/vietnam-trade-surplus-narrows-as-us-trade-talks-hang-in-balance-inflation-slows",
+    "title": "Vietnam Trade Surplus Narrows as US Trade Talks Hang in Balance, Inflation Slows",
+    "titleZh": "美國貿易談判懸而未決、通膨放緩，越南貿易順差收窄",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/vietnam-trade-surplus-narrows-as-us-trade-talks-hang-in-balance-inflation-slows",
+    "image": null,
+    "pushedAt": "2026-12-03T02:22:31.002Z"
   }
 ]
