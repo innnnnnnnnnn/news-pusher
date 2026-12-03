@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda",
-    "title": "BlackRock turns bullish on US stocks following tech sell-off",
-    "titleZh": "科技股遭拋售後貝萊德重振美國股市樂觀前景",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F07043b35-26bb-407f-9eb5-de36cf8babcd.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-02T12:39:56.983Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/tokenization-trend-is-happening-no-matter-what-leshner-video",
-    "title": "Trend of Tokenization Is Happening No Matter What: Leshner",
-    "titleZh": "無論如何，代幣化的趨勢正在發生：Leshner",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/tokenization-trend-is-happening-no-matter-what-leshner-video",
-    "image": null,
-    "pushedAt": "2026-12-01T22:21:58.136Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/bloomberg-crypto-12-1-2026-video",
     "title": "World Liberty Under Pressure, White House Reviews Prediction Market Rules, DATs Face Unclear Future",
     "titleZh": "世界自由面臨壓力，白宮審查預測市場規則，DAT 面臨不明朗的未來",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/d513c37d-8b67-4868-841f-0090d0a98ee0?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-03T17:00:30.912Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+    "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+    "titleZh": "胡塞武裝襲擊石油和金融目標，沙烏地阿拉伯為經濟而戰",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/Biz-Saudi-Attacks-01-zpmq/Biz-Saudi-Attacks-01-zpmq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T17:01:02.808Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
+    "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
+    "titleZh": "黃仁勳卸任和回歸 Nvidia 首席執行官的時間表",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-timeline-jcbl/03jensen-huang-live-timeline-jcbl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T17:01:07.241Z"
   }
 ]
