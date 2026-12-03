@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/a5f6184d-f8e8-4e69-8269-f4fbc8340adf",
-    "title": "Hizbollah supporters block Beirut’s streets in protest over cabinet ruling",
-    "titleZh": "真主黨支持者封鎖貝魯特街道，抗議內閣裁決",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a5f6184d-f8e8-4e69-8269-f4fbc8340adf?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-02T04:26:12.470Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html",
     "title": "Lengthy Outages Hit Insurers Allstate and Prudential",
     "titleZh": "長時間停電對保險公司 Allstate 和 Prudential 造成打擊",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-03T18:54:05.602Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
+    "title": "Just How Hot Could It Get?",
+    "titleZh": "到底能有多熱？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/climate/oakImage-1796313482355/oakImage-1796313482355-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-03T18:54:36.139Z"
   }
 ]
