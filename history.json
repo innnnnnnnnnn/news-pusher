@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f",
-    "title": "In charts: How Vox’s anti-immigrant message appealed across Spain",
-    "titleZh": "圖表：Vox 在西班牙的崛起",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3ef56e5c-75d3-4be5-9f3f-8c78b3efb16f?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F77bf3b21-b35d-4b37-95ec-c487a0d3404b.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-01T14:35:17.189Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/weather/la-school-district-open-storm.html",
     "title": "L.A. Public Schools Will Stay Open During Storm, District Says",
     "titleZh": "學區表示，洛杉磯公立學校將在風暴期間保持開放",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/tech-washout-enough-to-nibble-at-cheap-names-robinhood-video",
     "image": null,
     "pushedAt": "2026-12-03T11:15:34.388Z"
+  },
+  {
+    "id": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
+    "title": "Dip in inflation unlikely to deter ECB’s December rate rise",
+    "titleZh": "通膨下降不太可能阻止歐洲央行 12 月升息",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
+    "image": null,
+    "pushedAt": "2026-12-03T11:16:03.874Z"
   }
 ]
