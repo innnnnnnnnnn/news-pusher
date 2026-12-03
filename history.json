@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/jensen-huang-arrives-for-closed-house-hearing-video",
-    "title": "Jensen Huang Arrives for Closed House Hearing",
-    "titleZh": "黃仁勳抵達參加閉門聽證會",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/jensen-huang-arrives-for-closed-house-hearing-video",
-    "image": null,
-    "pushedAt": "2026-12-01T14:33:59.579Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
     "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
     "titleZh": "聯合國調查稱，以色列可能在與真主黨的戰爭期間在黎巴嫩犯下戰爭罪",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-03T12:44:08.709Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
+    "title": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
+    "titleZh": "福特計劃在近一個世紀後停止在德國生產汽車",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Germany-Ford-02-wpgh/01Biz-Germany-Ford-02-wpgh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T12:44:37.294Z"
   }
 ]
