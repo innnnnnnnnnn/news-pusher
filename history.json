@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/aws-expands-ai-push-with-new-customer-service-tools-video",
-    "title": "AWS Expands AI Push With New Customer Service Tools",
-    "titleZh": "AWS 透過新的客戶服務工具擴展 AI 推廣",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/aws-expands-ai-push-with-new-customer-service-tools-video",
-    "image": null,
-    "pushedAt": "2026-12-01T19:08:53.830Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/sacks-questions-anthropic-s-approach-to-ai-safety-video",
     "title": "Sacks Questions Anthropic's Approach to AI Safety",
     "titleZh": "薩克斯質疑 Anthropic 的人工智慧安全方法",
@@ -6054,7 +6045,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-spain-assess-01-htlk/01int-spain-assess-01-htlk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T14:02:17.588Z"
+    "pushedAt": "2026-12-03T16:29:44.536Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
@@ -6063,7 +6054,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
     "image": "https://static01.nyt.com/images/2026/12/01/climate/01cli-UN-nature/01cli-UN-nature-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T14:03:15.176Z"
+    "pushedAt": "2026-12-03T16:30:34.877Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-10-year-bond-sale-demand-in-line-with-12-month-average",
@@ -8349,7 +8340,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-david-rubenstein-show-john-travolta-video",
     "image": null,
-    "pushedAt": "2026-12-03T14:02:46.370Z"
+    "pushedAt": "2026-12-03T16:30:09.559Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-apple-relationship-thawing-interview-with-meta-cto-bosworth-and-alan-dye",
     "image": null,
     "pushedAt": "2026-12-03T16:29:15.926Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
+    "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
+    "titleZh": "共和黨人對英偉達執行長黃仁勳進行攻擊，加深了與川普的分歧",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-gop-nvidia-01-ktgf/03dc-gop-nvidia-01-ktgf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T16:31:04.254Z"
   }
 ]
