@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
-    "title": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
-    "titleZh": "福特計劃在近一個世紀後停止在德國生產汽車",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Germany-Ford-02-wpgh/01Biz-Germany-Ford-02-wpgh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T11:51:36.454Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/jensen-huang-arrives-for-closed-house-hearing-video",
     "title": "Jensen Huang Arrives for Closed House Hearing",
     "titleZh": "黃仁勳抵達參加閉門聽證會",
@@ -159,7 +150,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-assess-01-mvtq/01int-nkorea-assess-01-mvtq-mediumSquareAt3X-v4.jpg",
-    "pushedAt": "2026-12-03T10:24:12.458Z"
+    "pushedAt": "2026-12-03T12:42:01.458Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/la-storm-packing-a-month-s-worth-of-rain-threatens-deadly-floods",
@@ -4461,7 +4452,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-lebanon-hezbollah-01-tcgz/02int-lebanon-hezbollah-01-tcgz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T10:24:37.034Z"
+    "pushedAt": "2026-12-03T12:42:26.485Z"
   },
   {
     "id": "https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a",
@@ -7107,7 +7098,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/style/warren-buffett-astrid-menks-susie-buffett-marriage.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/ST-BUFFETT-OPEN-MARRIAGE-fbpm/ST-BUFFETT-OPEN-MARRIAGE-fbpm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T10:26:19.592Z"
+    "pushedAt": "2026-12-03T12:42:51.517Z"
   },
   {
     "id": "https://flipso.com/p/26cec39a2a285fdc9ff090a0d19c401a",
@@ -7926,7 +7917,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/206b1ddc-79a2-4788-b77b-2056b272c97b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T10:26:45.219Z"
+    "pushedAt": "2026-12-03T12:43:16.486Z"
   },
   {
     "id": "https://www.ft.com/content/ccfd6459-a670-4c48-9812-d415de38b01e",
@@ -7935,7 +7926,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ccfd6459-a670-4c48-9812-d415de38b01e?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T10:27:12.839Z"
+    "pushedAt": "2026-12-03T12:43:41.448Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-brief-12-03-2026-video",
     "image": null,
     "pushedAt": "2026-12-03T12:41:32.801Z"
+  },
+  {
+    "id": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce",
+    "title": "Nvidia’s Jensen Huang to be grilled by US lawmakers",
+    "titleZh": "英偉達的黃仁勳將受到美國立法者的拷問",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-03T12:44:08.709Z"
   }
 ]
