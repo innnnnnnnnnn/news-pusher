@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-flaws-in-some-encryption-video",
-    "title": "Anthropic Discovers Flaws in Some Encryption Used To Protect Sensitive Data",
-    "titleZh": "Anthropic 發現某些加密中的缺陷（影片）",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-flaws-in-some-encryption-video",
-    "image": null,
-    "pushedAt": "2026-12-01T19:29:04.620Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/russian-diesel-cargo-is-speeding-away-from-us-after-aborting-new-york-journey",
     "title": "Russian Diesel Cargo Is Speeding Away From US After Aborting New York Journey",
     "titleZh": "紐約之旅中止後，俄羅斯柴油貨物正加速離開美國",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
     "image": null,
     "pushedAt": "2026-12-03T15:01:13.400Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/riksbank-s-it-chief-targeted-in-graft-probe-over-foreign-trips",
+    "title": "Riksbank’s IT Chief Targeted in Graft Probe Over Foreign Trips",
+    "titleZh": "瑞典央行 IT 主管因出國旅行而受到腐敗調查",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/riksbank-s-it-chief-targeted-in-graft-probe-over-foreign-trips",
+    "image": null,
+    "pushedAt": "2026-12-03T15:02:11.325Z"
   }
 ]
