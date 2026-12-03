@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/we-re-closer-to-a-recession-than-i-thought",
-    "title": "We’re Closer to a Recession Than I Thought",
-    "titleZh": "我們比我想像的更接近經濟衰退",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/we-re-closer-to-a-recession-than-i-thought",
-    "image": null,
-    "pushedAt": "2026-12-01T15:21:57.771Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html",
     "title": "Richard Drummie, Half of Hitmaking ’80s Duo Go West, Dies at 67",
     "titleZh": "80 年代熱門二人組 Go West 的一半成員理查德·德魯米 (Richard Drummie) 去世，享年 67 歲",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/cvc-credit-closes-1-billion-private-debt-continuation-fund",
     "image": null,
     "pushedAt": "2026-12-03T13:14:53.431Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
+    "title": "ByteDance’s Brazil Data Center Push Hits Snag After US Crackdown",
+    "titleZh": "位元組跳動的巴西資料中心在美國鎮壓後遇到障礙",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
+    "image": null,
+    "pushedAt": "2026-12-03T13:15:23.378Z"
   }
 ]
