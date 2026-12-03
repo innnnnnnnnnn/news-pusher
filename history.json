@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/la-storm-packing-a-month-s-worth-of-rain-threatens-deadly-floods",
-    "title": "Massive LA Storm Charged by El Niño Threatens Deadly Floods",
-    "titleZh": "洛杉磯暴風雨帶來一個月的降雨量，可能引發致命的洪水",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/la-storm-packing-a-month-s-worth-of-rain-threatens-deadly-floods",
-    "image": null,
-    "pushedAt": "2026-12-01T17:27:21.888Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/california-sues-berkshire-over-alleged-gas-manipulation-scheme",
     "title": "California Sues Berkshire Over Alleged Gas Price Gouging",
     "titleZh": "加州起訴伯克希爾涉嫌天然氣操縱計劃",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-opening-statement-wkvl/03jensen-huang-live-opening-statement-wkvl-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-03T13:10:03.404Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+    "title": "What Did North Korea’s Kim Jong-un Get in Beijing?",
+    "titleZh": "北韓金正恩在北京得到了什麼？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-assess-01-mvtq/01int-nkorea-assess-01-mvtq-mediumSquareAt3X-v4.jpg",
+    "pushedAt": "2026-12-03T13:10:31.567Z"
   }
 ]
