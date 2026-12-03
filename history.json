@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
-    "title": "Lutnick Plans to Testify on Nvidia as Trump Expresses His Support",
-    "titleZh": "參議員稱盧特尼克拒絕作證",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-lutnick-hfpb/01dc-lutnick-hfpb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T15:29:25.902Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
     "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
     "titleZh": "北京的批評者在台灣關鍵市長選舉中落敗",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-timeline-discrepancies-top-01-mqvp/03jensen-huang-live-timeline-discrepancies-top-01-mqvp-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-03T17:41:26.699Z"
+  },
+  {
+    "id": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
+    "title": "How Nvidia’s A.I. Chips Were Smuggled Into China",
+    "titleZh": "Nvidia 的 A.I.晶片被走私到中國",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
+    "image": null,
+    "pushedAt": "2026-12-03T17:41:55.923Z"
   }
 ]
