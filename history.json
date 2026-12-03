@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e",
-    "title": "US approves sweeping overhaul of energy infrastructure development",
-    "titleZh": "US poised for sweeping overhaul of energy infrastructure development",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-02T06:29:34.937Z"
-  },
-  {
-    "id": "https://www.ft.com/content/2c864a46-d227-40c4-8404-5df95bf0ed0d",
-    "title": "France says the US is ready to lower champagne tariffs",
-    "titleZh": "France says the US is ready to lower champagne tariffs",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/2c864a46-d227-40c4-8404-5df95bf0ed0d?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T04:35:57.215Z"
-  },
-  {
     "id": "https://www.ft.com/content/18f6e7ee-f81c-4373-849f-4edbcf2eab18",
     "title": "OpenAI’s high-stakes fundraising",
     "titleZh": "OpenAI’s high-stakes fundraising",
@@ -429,7 +411,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/9d29ebc7-a545-4b7a-8720-fd628847d4bd",
     "image": null,
-    "pushedAt": "2026-12-03T02:30:30.930Z"
+    "pushedAt": "2026-12-03T04:39:39.411Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/hungary-wealth-tax-risks-denting-drive-to-expand-stock-listings",
@@ -3939,7 +3921,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Buffett-Index-Funds-kflg/01Biz-Buffett-Index-Funds-kflg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T02:30:05.392Z"
+    "pushedAt": "2026-12-03T04:39:16.539Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/pizzas-arrive-at-huang-s-marathon-interview-with-us-lawmakers",
@@ -5172,7 +5154,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T02:31:22.161Z"
+    "pushedAt": "2026-12-03T04:40:27.464Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/france-s-lecornu-expects-2027-growth-to-be-below-1-forecast",
@@ -8178,7 +8160,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
     "image": null,
-    "pushedAt": "2026-12-03T02:32:12.896Z"
+    "pushedAt": "2026-12-03T04:40:50.936Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
@@ -8547,7 +8529,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/557cc20f-668f-4e12-ba4c-b7d08b55f76b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T02:30:56.745Z"
+    "pushedAt": "2026-12-03T04:40:04.243Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/csop-am-on-apac-etfs-market-video",
     "image": null,
     "pushedAt": "2026-12-03T04:38:49.801Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/sakana-ai-ceo-on-growth-business-plans-video",
+    "title": "Sakana AI CEO on Growth, Business Plans",
+    "titleZh": "Sakana AI 執行長談成長、商業計劃",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/sakana-ai-ceo-on-growth-business-plans-video",
+    "image": null,
+    "pushedAt": "2026-12-03T04:41:17.506Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model",
+    "title": "Sakana AI CEO Says ‘Perfect Time’ to Build Japan Domestic Model",
+    "titleZh": "Sakana AI 執行長表示建立日本國內模式的“最佳時機”",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/sakana-ai-ceo-says-perfect-time-to-build-japan-domestic-model",
+    "image": null,
+    "pushedAt": "2026-12-03T04:41:22.102Z"
   }
 ]
