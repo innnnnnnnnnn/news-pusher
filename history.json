@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html",
-    "title": "Richard Drummie, Half of Hitmaking ’80s Duo Go West, Dies at 67",
-    "titleZh": "80 年代熱門二人組 Go West 的一半成員理查德·德魯米 (Richard Drummie) 去世，享年 67 歲",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/1xp-gowest-top/1xp-gowest-top-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T12:52:30.815Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/investors-compete-for-venezuela-s-largest-nickel-deposit-near-caracas",
     "title": "Investors Compete for Venezuela’s Largest Nickel Deposit Near Caracas",
     "titleZh": "投資者爭奪委內瑞拉加拉加斯附近最大的鎳礦床",
@@ -1113,7 +1104,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
     "image": null,
-    "pushedAt": "2026-12-03T11:02:42.383Z"
+    "pushedAt": "2026-12-03T13:19:13.674Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
@@ -1122,7 +1113,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
     "image": null,
-    "pushedAt": "2026-12-03T11:03:07.432Z"
+    "pushedAt": "2026-12-03T13:19:38.394Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/us/politics/schumer-majority-leader-insider.html",
@@ -2400,7 +2391,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
     "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25germany-AFD-01-qcmj/25germany-AFD-01-qcmj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T11:01:53.047Z"
+    "pushedAt": "2026-12-03T13:18:49.066Z"
   },
   {
     "id": "https://www.ft.com/content/62da2063-507e-4442-ab92-d26d83969a83",
@@ -6603,7 +6594,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs",
     "image": null,
-    "pushedAt": "2026-12-03T11:01:01.873Z"
+    "pushedAt": "2026-12-03T13:18:24.137Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/hong-kong-asset-manager-sees-shift-in-japan-investment-video",
@@ -6999,7 +6990,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T11:03:57.928Z"
+    "pushedAt": "2026-12-03T13:20:03.137Z"
   },
   {
     "id": "https://www.ft.com/content/695c0d9c-55bc-4349-86e4-2df21cafbc1b",
@@ -8349,7 +8340,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03thedaily-alice-huang3-czmw/03thedaily-alice-huang3-czmw-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-03T11:04:25.335Z"
+    "pushedAt": "2026-12-03T13:20:28.026Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
@@ -8358,7 +8349,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
     "image": null,
-    "pushedAt": "2026-12-03T11:04:57.424Z"
+    "pushedAt": "2026-12-03T13:20:53.252Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
     "image": null,
     "pushedAt": "2026-12-03T13:15:23.378Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-in-local-elections",
+    "title": "Taiwan’s ruling party gains in local elections",
+    "titleZh": "台灣執政黨在地方選舉中獲勝",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-in-local-elections",
+    "image": null,
+    "pushedAt": "2026-12-03T13:21:23.639Z"
   }
 ]
