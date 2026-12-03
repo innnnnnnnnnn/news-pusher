@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
-    "title": "The Romanisation of Hindi",
-    "titleZh": "印地語的羅馬化",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
-    "image": null,
-    "pushedAt": "2026-12-03T20:01:59.085Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
     "title": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
     "titleZh": "華倫·巴菲特被譽為平易近人的「甲骨文」和投資拓荒者",
@@ -5513,8 +5504,8 @@
     "titleZh": "科技公司與美國政府警告加密技術面臨迫在眉睫的威脅",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0d3d0545-8c19-43bc-a37c-f5880257a284.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-03T19:59:50.899Z"
+    "image": null,
+    "pushedAt": "2026-12-03T22:13:22.073Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/five-takeaways-from-day-two-of-nvidia-s-trip-to-washington",
@@ -6936,7 +6927,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
     "image": null,
-    "pushedAt": "2026-12-03T20:00:17.648Z"
+    "pushedAt": "2026-12-03T22:13:46.141Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/economist-sahm-sees-good-jobs-picture-fed-rate-tension-video",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/cdc34e6251875ebb81b49807b337c1e0",
     "image": null,
     "pushedAt": "2026-12-03T22:10:00.604Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion",
+    "title": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion",
+    "titleZh": "日本企業外幣債券銷售規模達 1,300 億美元",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion",
+    "image": null,
+    "pushedAt": "2026-12-03T22:14:14.624Z"
   }
 ]
