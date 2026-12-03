@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/goldman-says-euro-to-fall-on-hawkish-fed-france-risks-video",
-    "title": "Goldman Says Euro to Fall on Hawkish Fed, France Risks (Video)",
-    "titleZh": "高盛稱歐元將因聯準會鷹派和法國風險而下跌（影片）",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/goldman-says-euro-to-fall-on-hawkish-fed-france-risks-video",
-    "image": null,
-    "pushedAt": "2026-12-01T08:07:49.998Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/big-pharma-bets-on-chinese-cancer-drugs-as-deals-surge-video",
     "title": "Big Pharma Bets on Chinese Cancer Drugs as Deals Surge",
     "titleZh": "隨著交易激增，大型製藥公司押注中國抗癌藥物",
@@ -8519,8 +8510,8 @@
     "titleZh": "對房地產開發商徵稅被稱為英國最言辭的稅收",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c023eb49-9d6c-4d11-b907-fb72c5776770?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T05:01:53.514Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F85332ecd-397a-495a-87b7-e9df85827b0c.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-03T06:59:39.276Z"
   },
   {
     "id": "https://www.ft.com/content/fd5a3011-6eed-44a1-b8c1-60f8319cf754",
@@ -8529,7 +8520,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/fd5a3011-6eed-44a1-b8c1-60f8319cf754?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T05:01:56.782Z"
+    "pushedAt": "2026-12-03T07:00:03.486Z"
   },
   {
     "id": "https://www.ft.com/content/e6752f70-5137-4e64-a569-7da7f7c4e947",
@@ -8538,7 +8529,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e6752f70-5137-4e64-a569-7da7f7c4e947?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T05:02:01.597Z"
+    "pushedAt": "2026-12-03T07:00:26.979Z"
   },
   {
     "id": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/leaders/2026/11/26/america-needs-to-slash-red-tape-and-build",
     "image": null,
     "pushedAt": "2026-12-03T06:58:56.887Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/jpmorgan-s-chang-sees-two-sided-risk-fueling-volatility-video",
+    "title": "JPMorgan's Chang Sees Two-Sided Risk Fueling Volatility (Video)",
+    "titleZh": "摩根大通的張認為雙向風險加劇了波動性（影片）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/jpmorgan-s-chang-sees-two-sided-risk-fueling-volatility-video",
+    "image": null,
+    "pushedAt": "2026-12-03T07:00:50.867Z"
   }
 ]
