@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/0430cfb7-bdab-4075-98c9-e0e0490c15aa",
-    "title": "The Man Who Read Books — solace amid the rubble of Gaza",
-    "titleZh": "閱讀的人－加薩廢墟中的安慰燈塔",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/0430cfb7-bdab-4075-98c9-e0e0490c15aa",
-    "image": null,
-    "pushedAt": "2026-12-02T01:54:22.416Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
     "title": "The Next Way to Talk to A.I. Might Be Not Talking at All",
     "titleZh": "與人工智慧對話的下一種方式可能根本不說話",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/united-states/2026/12/03/donald-trumps-china-policy-satisfies-neither-hawks-nor-doves",
     "image": null,
     "pushedAt": "2026-12-03T14:48:32.579Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/us-initial-jobless-claims-fall-but-they-may-be-junk-video",
+    "title": "US Initial Jobless Claims Fall, But They May Be 'Junk'",
+    "titleZh": "美國首次申請失業救濟人數下降，但可能是“垃圾”",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/us-initial-jobless-claims-fall-but-they-may-be-junk-video",
+    "image": null,
+    "pushedAt": "2026-12-03T14:49:03.888Z"
   }
 ]
