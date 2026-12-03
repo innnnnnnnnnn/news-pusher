@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6",
-    "title": "Trump and Huang can’t save each other",
-    "titleZh": "川普和黃無法拯救彼此",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F28f32086-65d9-44b9-af15-c2ec799686d5.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-02T03:56:04.373Z"
-  },
-  {
     "id": "https://www.ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892",
     "title": "ECB warns Giorgia Meloni’s government over bank tax plans",
     "titleZh": "歐洲央行就銀行稅收計畫向喬治亞·梅洛尼政府發出警告",
@@ -1221,7 +1212,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Nvidia-China-01-mtjp/01Biz-Nvidia-China-01-mtjp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T09:23:44.059Z"
+    "pushedAt": "2026-12-03T11:32:50.521Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html",
@@ -8115,7 +8106,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/turkish-inflation-quickens-for-second-straight-month-in-november",
     "image": null,
-    "pushedAt": "2026-12-03T09:23:19.208Z"
+    "pushedAt": "2026-12-03T11:32:25.738Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/sumitomo-ceo-on-global-investment-strategy-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/charts-point-to-a-tough-road-for-us-stocks-rebound",
     "image": null,
     "pushedAt": "2026-12-03T11:28:36.892Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/tesla-s-expensive-stock-means-spacex-risks-overpaying-in-merger",
+    "title": "Tesla’s Expensive Stock Means SpaceX Risks Overpaying in Merger",
+    "titleZh": "特斯拉昂貴的股票意味著 SpaceX 在合併中面臨支付過高的風險",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/tesla-s-expensive-stock-means-spacex-risks-overpaying-in-merger",
+    "image": null,
+    "pushedAt": "2026-12-03T11:33:17.844Z"
   }
 ]
