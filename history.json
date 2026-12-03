@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
-    "title": "Trump Removes Longtime Sanctions on Azerbaijan",
-    "titleZh": "川普取消對阿塞拜疆的長期制裁",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-trump-azerbaijan-gctz/01dc-trump-azerbaijan-gctz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T19:05:52.266Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
     "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
     "titleZh": "全球暖化已經跨越了不祥的界線。至少幾天。",
@@ -3462,7 +3453,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
     "image": "https://static01.nyt.com/images/2026/10/29/multimedia/00biz-Tesla-trial-bpzm/00biz-Tesla-trial-bpzm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T18:26:29.376Z"
+    "pushedAt": "2026-12-03T20:43:44.945Z"
   },
   {
     "id": "https://www.ft.com/content/bea9758f-f430-4ea6-801c-680d7de289ef",
@@ -4515,7 +4506,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
     "image": null,
-    "pushedAt": "2026-12-03T18:26:04.157Z"
+    "pushedAt": "2026-12-03T20:43:20.417Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html",
@@ -7359,7 +7350,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8dbd31be-638d-498e-bbd3-370f70b4f722.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-03T18:26:55.122Z"
+    "pushedAt": "2026-12-03T20:44:10.601Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/blackrock-says-no-one-hedge-works-for-portfolios-now-video",
@@ -8016,7 +8007,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds",
     "image": null,
-    "pushedAt": "2026-12-03T18:28:34.979Z"
+    "pushedAt": "2026-12-03T20:44:36.061Z"
   },
   {
     "id": "https://flipso.com/p/02fde2b5a51c56dc99ff26158a888504",
@@ -8565,7 +8556,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/big-banks-see-treasury-rebound-in-2027-as-fed-concludes-hikes",
     "image": null,
-    "pushedAt": "2026-12-03T18:29:03.077Z"
+    "pushedAt": "2026-12-03T20:45:01.067Z"
   },
   {
     "id": "https://www.ft.com/content/e7fe9a3e-0e2e-4de7-adb8-4ccfaf15b5a5",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-theworld-preppers-promo-zphc/04int-theworld-preppers-promo-zphc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-03T20:42:25.012Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo",
+    "title": "Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO",
+    "titleZh": "Twitch 任命技術資深人士 Stephen Gillett 為其新任首席執行官",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo",
+    "image": null,
+    "pushedAt": "2026-12-03T20:45:27.836Z"
   }
 ]
