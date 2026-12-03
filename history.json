@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html",
-    "title": "Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban",
-    "titleZh": "桑迪·胡克家族對最高法院對 AR-15 禁令的審查作出反應",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html",
-    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/dc-sandyhook-1-tcpm/dc-sandyhook-1-tcpm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T20:12:24.709Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/amazon-to-deploy-faster-ai-chip-that-competes-with-cerebras",
     "title": "Amazon to Deploy Faster AI Chip That Competes With Cerebras",
     "titleZh": "亞馬遜將部署更快的人工智慧晶片與 Cerebras 競爭",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/labor-productivity-falls-in-canada-as-hours-worked-rise",
     "image": null,
     "pushedAt": "2026-12-03T15:24:25.858Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/caap-expresses-interest-in-operating-zambia-s-main-aiport",
+    "title": "CAAP Expresses Interest in Operating Zambia’s Main Aiport",
+    "titleZh": "CAAP 表示有興趣營運尚比亞的主要機場",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/caap-expresses-interest-in-operating-zambia-s-main-aiport",
+    "image": null,
+    "pushedAt": "2026-12-03T15:24:57.087Z"
   }
 ]
