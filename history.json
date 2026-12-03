@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4",
-    "title": "Buffett in his own words",
-    "titleZh": "用華倫‧巴菲特自己的話來說",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-02T10:07:45.618Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes",
     "title": "DOJ Sent Nvidia Subpoenas for Help in Chip Smuggling Probes",
     "titleZh": "美國司法部向 Nvidia 發出傳票，尋求晶片走私調查的協助",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure",
     "image": null,
     "pushedAt": "2026-12-03T23:17:08.223Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/western-australia-rejects-cdc-data-center-after-local-pushback",
+    "title": "Western Australia Rejects CDC Data Center After Local Pushback",
+    "titleZh": "西澳大利亞州在當地反對後拒絕 CDC 數據中心",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/western-australia-rejects-cdc-data-center-after-local-pushback",
+    "image": null,
+    "pushedAt": "2026-12-03T23:17:38.441Z"
   }
 ]
