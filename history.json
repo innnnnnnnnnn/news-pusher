@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-refinery-to-begin-trading-in-nigeria-video",
-    "title": "Dangote Refinery to Begin Trading in Nigeria (Video)",
-    "titleZh": "Dangote Refinery to Begin Trading in Nigeria (Video)",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-refinery-to-begin-trading-in-nigeria-video",
-    "image": null,
-    "pushedAt": "2026-12-01T06:21:49.865Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/top-uk-fund-goes-defensive-on-ai-risks-after-beating-peers",
-    "title": "Top UK Fund Goes Defensive on AI Risks After Beating Peers",
-    "titleZh": "Top UK Fund Goes Defensive on AI Risks After Beating Peers",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/top-uk-fund-goes-defensive-on-ai-risks-after-beating-peers",
-    "image": null,
-    "pushedAt": "2026-12-01T06:26:00.743Z"
-  },
-  {
     "id": "https://flipso.com/p/3a8579977373523b999a901c1f906172",
     "title": "Own this website 2026-12-01 06:00",
     "titleZh": "Own this website 2026-12-01 06:00",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown",
     "image": null,
     "pushedAt": "2026-12-03T05:05:15.153Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+    "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+    "titleZh": "首爾罕見的《唐卡洛斯》反映出歌劇在韓國日益增長的影響力",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-skorea-opera-01-fmcj/03int-skorea-opera-01-fmcj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T05:05:44.394Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+    "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+    "titleZh": "加拿大警告可能會暫停部分線上服務攻擊",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-canada-hacked-qclh/01int-canada-hacked-qclh-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-03T05:05:46.459Z"
   }
 ]
