@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
-    "title": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
-    "titleZh": "塞內加爾移民船在茅利塔尼亞附近傾覆，造成至少100人死亡",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-mauritania-boat-bmjq/01int-mauritania-boat-bmjq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T18:40:10.466Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/pinto-ai-investors-will-demand-proof-of-returns-in-2027-video",
     "title": "Marc Pinto Says AI Investors Will Demand Proof of Returns in 2027",
     "titleZh": "馬克·平托 (Marc Pinto) 表示人工智慧投資者將要求提供 2027 年回報證明",
@@ -7903,12 +7894,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances",
-    "title": "Nscale Pushes Planned IPO to 2027, Piling Pressure on Finances",
+    "title": "Nscale Pushes IPO Plans to 2027, Piling Pressure on Finances",
     "titleZh": "Nscale將IPO計畫延後至2027年，財務壓力加大",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances",
     "image": null,
-    "pushedAt": "2026-12-03T17:52:25.628Z"
+    "pushedAt": "2026-12-03T20:08:31.235Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/labor-productivity-falls-in-canada-as-hours-worked-rise",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/a714ef82-d551-4e19-b6a0-61424fbdd78a?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-03T20:08:01.695Z"
+  },
+  {
+    "id": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39",
+    "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+    "titleZh": "OpenAI 和 Anthropic 揭露引發美國加密警告",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-03T20:08:57.969Z"
   }
 ]
