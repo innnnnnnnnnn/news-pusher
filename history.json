@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/pizzas-arrive-at-huang-s-marathon-interview-with-us-lawmakers",
-    "title": "Pizzas Arrive at Huang’s Marathon Interview With US Lawmakers",
-    "titleZh": "披薩抵達黃氏馬拉松接受美國議員採訪",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/pizzas-arrive-at-huang-s-marathon-interview-with-us-lawmakers",
-    "image": null,
-    "pushedAt": "2026-12-02T12:42:08.968Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/australia-s-economic-growth-misses-estimates-after-rba-hikes",
     "title": "Australia’s Economic Growth Misses Estimates After RBA Hikes",
     "titleZh": "澳洲聯邦儲備銀行升息後澳洲經濟成長低於預期",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/encryption-risks-why-ai-quantum-computing-are-raising-security-fears",
     "image": null,
     "pushedAt": "2026-12-03T21:59:27.519Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html",
+    "title": "Warren Buffett Wanted Most People Investing in Index Funds",
+    "titleZh": "華倫·巴菲特希望大多數人投資指數基金",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Buffett-Index-Funds-kflg/01Biz-Buffett-Index-Funds-kflg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T21:59:54.964Z"
   }
 ]
