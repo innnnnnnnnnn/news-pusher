@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html",
-    "title": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
-    "titleZh": "眾議院通過 BAAJA 許可法案，送川普簽署",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html",
-    "image": null,
-    "pushedAt": "2026-12-02T15:39:14.294Z"
-  },
-  {
-    "id": "https://www.economist.com/leaders/2026/11/25/britain-needs-to-cut-its-mental-health-benefits-bill",
-    "title": "Britain needs to cut its mental-health benefits bill",
-    "titleZh": "英國需要削減心理健康福利法案",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/leaders/2026/11/25/britain-needs-to-cut-its-mental-health-benefits-bill",
-    "image": null,
-    "pushedAt": "2026-12-02T15:41:08.360Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96",
-    "title": "Warren Buffett, ‘Oracle’ to Legions of Investors, Dies at 96",
-    "titleZh": "一代又一代投資者的「先知」沃倫·巴菲特去世，享年 96 歲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96",
-    "image": null,
-    "pushedAt": "2026-12-02T05:17:36.936Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
     "title": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
     "titleZh": "川普選擇的難民稱他們被誤認為是白人民族主義者",
@@ -7287,7 +7260,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/robinhood-s-guild-on-bitcoin-risks-and-tech-stocks-video",
     "image": null,
-    "pushedAt": "2026-12-03T17:17:53.227Z"
+    "pushedAt": "2026-12-03T19:36:35.952Z"
   },
   {
     "id": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c",
@@ -7827,7 +7800,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/584f685f-59b6-4023-be1c-fd1cebae8554?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T17:16:56.585Z"
+    "pushedAt": "2026-12-03T19:35:44.423Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/03/donald-trump-has-some-fair-points-about-the-smithsonian",
@@ -8538,7 +8511,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-plans-redesigned-muse-charm-for-2027-sales-top-cto-s-expectations",
     "image": null,
-    "pushedAt": "2026-12-03T17:17:24.622Z"
+    "pushedAt": "2026-12-03T19:36:10.165Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/coreweave-cuts-4-3-billion-loan-cost-as-orders-top-10-billion",
     "image": null,
     "pushedAt": "2026-12-03T19:35:15.465Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/port-authority-s-1-1-billion-muni-deal-attracts-solid-demand",
+    "title": "Port Authority’s $1.1 Billion Muni Deal Attracts Solid Demand",
+    "titleZh": "港務局 11 億美元的市政交易吸引了強勁需求",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/port-authority-s-1-1-billion-muni-deal-attracts-solid-demand",
+    "image": null,
+    "pushedAt": "2026-12-03T19:37:02.194Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/sen-gallego-says-nvidia-s-jensen-huang-sold-out-his-country",
+    "title": "Sen. Gallego Says Nvidia's Jensen Huang 'Sold Out' His Country",
+    "titleZh": "參議員加萊戈稱英偉達的黃仁勳「出賣」了他的國家",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/sen-gallego-says-nvidia-s-jensen-huang-sold-out-his-country",
+    "image": null,
+    "pushedAt": "2026-12-03T19:37:06.254Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer",
+    "title": "Waymo in Talks for About $140 Billion Value in Tender Offer",
+    "titleZh": "Waymo 正在洽談價值約 1400 億美元的要約收購",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer",
+    "image": null,
+    "pushedAt": "2026-12-03T19:37:09.683Z"
   }
 ]
