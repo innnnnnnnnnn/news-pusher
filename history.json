@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/movies/michael-caine-pictures-photos.html",
-    "title": "Michael Caine: A Life in Pictures",
-    "titleZh": "麥可凱恩：影像中的生活",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-pictures-photos.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01cul-caine-lip-jpqc/01cul-caine-lip-jpqc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T10:36:48.038Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/how-hong-kong-s-family-offices-are-changing-video",
     "title": "How Hong Kong's Family Offices Are Changing",
     "titleZh": "香港家族辦公室正在發生怎樣的變化",
@@ -5847,7 +5838,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T21:26:46.208Z"
+    "pushedAt": "2026-12-03T23:38:39.235Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-nvidia-ledeall-sub-tjgk/03biz-nvidia-ledeall-sub-tjgk-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-03T23:38:12.099Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/the-close-12-3-2026-video",
+    "title": "Nvidia’s Jensen Huang Faces Congress as Chip Stocks Rally",
+    "titleZh": "隨著晶片股上漲，英偉達的黃仁勳將面對國會",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-close-12-3-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-03T23:39:05.870Z"
   }
 ]
