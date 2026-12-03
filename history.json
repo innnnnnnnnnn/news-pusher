@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/us-job-openings-rise-to-highest-in-more-than-two-years",
-    "title": "US Job Openings Rise to Highest Since 2024, Layoffs Drop",
-    "titleZh": "美國職缺升至兩年多來最高",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-job-openings-rise-to-highest-in-more-than-two-years",
-    "image": null,
-    "pushedAt": "2026-12-02T10:11:55.779Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/us-factory-activity-holds-strong-on-pickup-in-new-orders-hiring",
     "title": "US Factory Activity Holds Strong on Pickup in New Orders, Hiring",
     "titleZh": "美國工廠活動因新訂單和招聘的增加而保持強勁",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/us-data-center-trade-very-late-stage-orchard-global-video",
     "image": null,
     "pushedAt": "2026-12-03T13:06:44.113Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/openai-board-chair-sierra-founder-talks-ai-capital-video",
+    "title": "OpenAI Board Chair, Sierra Founder Talks AI Capital, Cyber Threats",
+    "titleZh": "OpenAI Board Chair, Sierra Founder Talks AI Capital, Cyber Threats",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/openai-board-chair-sierra-founder-talks-ai-capital-video",
+    "image": null,
+    "pushedAt": "2026-12-03T13:07:20.692Z"
   }
 ]
