@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/opinion-advent-calendars-are-a-business-lifeline-video",
-    "title": "Advent Calendars Are a Business Lifeline",
-    "titleZh": "降臨節日曆是企業的生命線",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/opinion-advent-calendars-are-a-business-lifeline-video",
-    "image": null,
-    "pushedAt": "2026-12-01T16:48:13.987Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html",
-    "title": "Plan to Transform India’s Parliament Passes Its First Test",
-    "titleZh": "印度議會改革計畫通過首次測試",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-india-vote-SWAP-01-htzm/01int-india-vote-SWAP-01-htzm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T14:01:52.849Z"
-  },
-  {
     "id": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434",
     "title": "Schumer promises ‘economic populism’ agenda as next US Senate leader",
     "titleZh": "民主黨再次選舉查克舒默為美國參議院領袖",
@@ -5667,7 +5649,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-dems-warfunding-pwfm/02dc-dems-warfunding-pwfm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T12:18:55.810Z"
+    "pushedAt": "2026-12-03T14:30:42.816Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/snowflake-gains-on-outlook-for-sales-greater-ai-product-use",
@@ -7755,7 +7737,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-ukraine-tactics-filatov-jkmp/03int-ukraine-tactics-filatov-jkmp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T12:19:20.673Z"
+    "pushedAt": "2026-12-03T14:31:07.747Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-s-stournaras-says-december-hike-likely-2027-path-unsure",
@@ -8412,7 +8394,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/lockheed-martin-intends-to-build-new-missile-in-europe-video",
     "image": null,
-    "pushedAt": "2026-12-03T12:16:37.123Z"
+    "pushedAt": "2026-12-03T14:29:52.176Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/hedge-funds-are-quietly-fueling-wild-swings-in-emerging-markets",
@@ -8430,7 +8412,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/03/if-europe-does-not-treat-startups-better-it-will-lose-more-to-america",
     "image": null,
-    "pushedAt": "2026-12-03T12:17:38.661Z"
+    "pushedAt": "2026-12-03T14:30:17.641Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/devco-raises-1-1-billion-fund-for-quantum-cooling-firm-bluefors",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01SCI-ENCRYPTION-QA-01-tfqw/01SCI-ENCRYPTION-QA-01-tfqw-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-03T14:29:23.665Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+    "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
+    "titleZh": "經過數月的鬥爭後，莫迪重申在印度掌權",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-india-modi-sub-qzvb/03int-india-modi-sub-qzvb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T14:33:15.514Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/etfs-to-watch-magnificent-7-minus-tesla-and-betting-on-venezuela",
+    "title": "ETFs to Watch: Magnificent 7 Minus Tesla and Betting on Venezuela",
+    "titleZh": "值得關注的 ETF：華麗的 7 減去特斯拉和押注委內瑞拉",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/etfs-to-watch-magnificent-7-minus-tesla-and-betting-on-venezuela",
+    "image": null,
+    "pushedAt": "2026-12-03T14:33:17.525Z"
   }
 ]
