@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/weather/la-school-district-open-storm.html",
-    "title": "L.A. Public Schools Will Stay Open During Storm, District Says",
-    "titleZh": "學區表示，洛杉磯公立學校將在風暴期間保持開放",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/weather/la-school-district-open-storm.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01california-storm-LAUSD-lgmt/01california-storm-LAUSD-lgmt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T14:37:51.776Z"
-  },
-  {
     "id": "https://www.ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b",
     "title": "The real challenge for Hernández de Cos at ECB",
     "titleZh": "歐洲央行埃爾南德斯·德科斯面臨的真正挑戰",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
     "image": null,
     "pushedAt": "2026-12-03T11:16:03.874Z"
+  },
+  {
+    "id": "https://www.ft.com/content/9d3218e6-88f4-4cc6-81fa-09f21315d26e",
+    "title": "Making up for Elon Musk’s vandalism of foreign aid",
+    "titleZh": "彌補伊隆馬斯克對外援的破壞行為",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/9d3218e6-88f4-4cc6-81fa-09f21315d26e?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff924af11-c129-46d8-81ce-f145ef1f76a6.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-03T11:16:38.479Z"
   }
 ]
