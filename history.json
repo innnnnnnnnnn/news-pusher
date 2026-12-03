@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/united-states/2026/11/25/do-americans-have-a-right-to-own-assault-rifles",
-    "title": "Do Americans have a right to own assault rifles?",
-    "titleZh": "美國人有權利擁有突擊步槍嗎？",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/united-states/2026/11/25/do-americans-have-a-right-to-own-assault-rifles",
-    "image": null,
-    "pushedAt": "2026-12-02T17:12:00.514Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/south-korea-to-boost-record-budget-cut-bond-sales-on-chip-boom",
     "title": "S. Korea Passes Record $622 Billion Budget, Cuts Bond Sales",
     "titleZh": "韓國將增加創紀錄的預算，並因晶片繁榮而削減債券銷售",
@@ -6477,7 +6468,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/imf-renews-warning-to-central-banks-over-fiscal-dominance",
     "image": null,
-    "pushedAt": "2026-12-03T21:10:45.277Z"
+    "pushedAt": "2026-12-03T23:21:39.029Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/european-power-tops-800-as-lack-of-wind-draws-on-gas-stockpiles",
@@ -8250,7 +8241,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-relationship-revelations-01-jbhc/03jensen-huang-live-relationship-revelations-01-jbhc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T21:11:42.400Z"
+    "pushedAt": "2026-12-03T23:22:29.076Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html",
@@ -8655,7 +8646,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/anthropic-ceo-defends-approach-to-ai-safety-amid-criticism",
     "image": null,
-    "pushedAt": "2026-12-03T21:11:13.959Z"
+    "pushedAt": "2026-12-03T23:22:03.555Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/smith-wesson-ups-target-on-higher-demand-as-gun-debate-unfolds",
     "image": null,
     "pushedAt": "2026-12-03T23:21:11.385Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/us/reporters-leaks-law-trump-doj.html",
+    "title": "Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases",
+    "titleZh": "司法部尋求修改在洩密案件中保護記者的規則",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/us/reporters-leaks-law-trump-doj.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-leak-zkvl/03dc-leak-zkvl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T23:22:53.667Z"
   }
 ]
