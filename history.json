@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-01/lng-growth-quickens-as-buyers-look-beyond-middle-east",
-    "title": "LNG Growth Quickens as Buyers Look Beyond Middle East",
-    "titleZh": "隨著買家將目光投向中東以外，液化天然氣成長加速",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/lng-growth-quickens-as-buyers-look-beyond-middle-east",
-    "image": null,
-    "pushedAt": "2026-12-01T15:02:10.434Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
     "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
     "titleZh": "能源主管表示，氣候談判破裂，但「電力時代」仍在繼續",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-pulse-12-3-2026-video",
     "image": null,
     "pushedAt": "2026-12-03T11:42:26.220Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
+    "title": "Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.",
+    "titleZh": "為什麼華爾街似乎不介意減緩人工智慧的發展",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01db-amodei-zhgk/01db-amodei-zhgk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T11:42:54.826Z"
   }
 ]
