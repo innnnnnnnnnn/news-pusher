@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html",
-    "title": "Christmas Comes Early for ‘Jimmy Kimmel Live’",
-    "titleZh": "「Jimmy Kimmel Live」的聖誕節提前到來",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html",
-    "image": null,
-    "pushedAt": "2026-12-01T16:48:43.102Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/eurogroup-chief-is-confident-france-will-pass-2027-budget",
     "title": "Eurogroup Chief Is Confident France Will Pass 2027 Budget",
     "titleZh": "歐元集團主席相信法國將通過 2027 年預算",
@@ -6585,7 +6576,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-immigration-labor-01-mkpv/04biz-immigration-labor-01-mkpv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T05:12:40.105Z"
+    "pushedAt": "2026-12-03T07:13:44.473Z"
   },
   {
     "id": "https://www.ft.com/content/4dc5cdb3-395c-4554-ac7e-4d2df6467f5a",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/beyond-nvidia-where-the-ai-boom-goes-next-video",
     "image": null,
     "pushedAt": "2026-12-03T07:13:17.629Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/turkish-inflation-quickens-for-second-straight-month-in-november",
+    "title": "Turkey Prices Quicken for Second Straight Month in November",
+    "titleZh": "11 月土耳其物價連續第二個月上漲",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/turkish-inflation-quickens-for-second-straight-month-in-november",
+    "image": null,
+    "pushedAt": "2026-12-03T07:14:11.351Z"
   }
 ]
