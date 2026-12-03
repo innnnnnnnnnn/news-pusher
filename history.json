@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system",
-    "title": "Waymo Taps AMD Chips to Power Its Autonomous Driving System",
-    "titleZh": "Waymo 利用 AMD 晶片為其自動駕駛系統提供動力",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system",
-    "image": null,
-    "pushedAt": "2026-12-01T18:48:57.799Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/bond-traders-eye-jobs-for-fed-rate-hike-path-clues-video",
     "title": "Bond Traders Eye Jobs for Fed Rate-Hike Path Clues",
     "titleZh": "債券交易員關注聯準會升息路徑線索",
@@ -8420,8 +8411,8 @@
     "titleZh": "ICE 拘留俄羅斯國家記者",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T12:13:42.233Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F00cd1bab-6dbc-482f-b91a-c46e32f7d2a1.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-03T14:24:23.474Z"
   },
   {
     "id": "https://www.ft.com/content/0d5550fd-5215-46ca-9919-bd34e180c5c9",
@@ -8429,8 +8420,8 @@
     "titleZh": "英國電力系統營運商負責人因電網緊張而辭職",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/0d5550fd-5215-46ca-9919-bd34e180c5c9?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T12:13:45.575Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F625c063a-afb9-4f79-8c7e-06e354ec02d9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-03T14:24:49.691Z"
   },
   {
     "id": "https://www.ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/c3c3c596-4c9a-45dc-86de-7cbca18ffec4?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-03T14:23:55.053Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say",
+    "title": "Nvidia’s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say.",
+    "titleZh": "眾議院議員表示，英偉達的高級律師表示黃對 Megaspeed 有更多了解。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-teter-02-ltqg/03jensen-huang-live-teter-02-ltqg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T14:25:16.612Z"
   }
 ]
