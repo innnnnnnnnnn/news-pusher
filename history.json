@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/huang-says-his-affair-didn-t-hurt-us-security-video",
-    "title": "Huang Says He Didn't Give Sensitive Info To Alleged Chinese Spy",
-    "titleZh": "黃說他沒有向被指控的中國間諜提供敏感訊息",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/huang-says-his-affair-didn-t-hurt-us-security-video",
-    "image": null,
-    "pushedAt": "2026-12-02T01:19:29.668Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/okta-boosts-outlook-as-clients-beef-up-cover-against-ai-threats",
-    "title": "Okta Falls as Weak Guidance Overshadows Solid Third Quarter",
-    "titleZh": "客戶加強防範人工智慧威脅，Okta 提升前景",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/okta-boosts-outlook-as-clients-beef-up-cover-against-ai-threats",
-    "image": null,
-    "pushedAt": "2026-12-02T07:35:49.522Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/fed-expands-bank-credit-union-use-of-payment-network-system",
     "title": "Fed Expands Bank, Credit Union Use of Payment Network System",
     "titleZh": "聯準會擴大銀行、信用合作社對支付網路系統的使用",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/46c43950-83a6-4866-8383-21bb2536f77d?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-03T17:48:53.203Z"
+  },
+  {
+    "id": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
+    "title": "China fears being caught in the crossfire of American politics",
+    "titleZh": "中國擔心陷入美國政治交火",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
+    "image": null,
+    "pushedAt": "2026-12-03T17:49:21.938Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
+    "title": "The Bukeleization of the Americas",
+    "titleZh": "美洲的布克萊化",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-theworld-bukele-01-kpbw-promo/02int-theworld-bukele-01-kpbw-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T17:49:23.868Z"
   }
 ]
