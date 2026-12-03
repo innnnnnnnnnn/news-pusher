@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/adf5c906-ad80-4dbc-be5d-350c02028c13",
-    "title": "Michael Caine, actor, 1933-2026",
-    "titleZh": "麥可凱恩，演員，1933-2026 年",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/adf5c906-ad80-4dbc-be5d-350c02028c13",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F09b29c72-696d-493b-b144-cc7dcf9f8efb.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-02T01:09:49.202Z"
-  },
-  {
     "id": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
     "title": "America’s new chip controls will hit China’s AI industry hard",
     "titleZh": "美國新的晶片管制將重創中國人工智慧產業",
@@ -501,7 +492,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
     "image": null,
-    "pushedAt": "2026-12-03T13:39:41.125Z"
+    "pushedAt": "2026-12-03T16:01:00.986Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
@@ -6148,12 +6139,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises",
-    "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
+    "title": "Yen Holds Gains After Japan, US Vow Coordination on Currencies",
     "titleZh": "隨著幹預門檻的提高，日本的日圓防禦面臨審查",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises",
     "image": null,
-    "pushedAt": "2026-12-03T13:39:15.716Z"
+    "pushedAt": "2026-12-03T16:00:36.015Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/fernandes-says-airasia-in-talks-for-1-billion-funding-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/5c37da83-4d89-42eb-a434-1697a71f0a17?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-03T15:59:40.751Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/quantum-concerns-prompt-call-to-overhaul-encryption-video",
+    "title": "Quantum Concerns Rattle Crypto, Prompt Call to Overhaul Encryption",
+    "titleZh": "量子疑慮擾亂加密貨幣，立即呼籲徹底改革加密貨幣",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/quantum-concerns-prompt-call-to-overhaul-encryption-video",
+    "image": null,
+    "pushedAt": "2026-12-03T16:01:29.492Z"
   }
 ]
