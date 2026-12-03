@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/us-construction-spending-on-data-centers-eclipses-100-billion",
-    "title": "US Construction Spending on Data Centers Eclipses $100 Billion",
-    "titleZh": "美國資料中心建設支出突破 1000 億美元",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-construction-spending-on-data-centers-eclipses-100-billion",
-    "image": null,
-    "pushedAt": "2026-12-02T11:21:45.021Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/waymo-taps-amd-chips-to-power-its-autonomous-driving-system",
     "title": "Waymo Taps AMD Chips to Power Its Autonomous Driving System",
     "titleZh": "Waymo 利用 AMD 晶片為其自動駕駛系統提供動力",
@@ -3021,7 +3012,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T12:13:15.143Z"
+    "pushedAt": "2026-12-03T14:23:28.634Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
@@ -5703,7 +5694,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html",
     "image": null,
-    "pushedAt": "2026-12-03T12:12:49.701Z"
+    "pushedAt": "2026-12-03T14:23:03.587Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/chinese-robot-firm-robotera-sees-logistics-hubs-driving-mass-humanoid-rollout",
@@ -8420,8 +8411,8 @@
     "titleZh": "艾森科特克服以色列政治障礙，努力推翻內塔尼亞胡",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T12:12:21.356Z"
+    "image": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X-v3.jpg",
+    "pushedAt": "2026-12-03T14:22:38.591Z"
   },
   {
     "id": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-fda-brenner-qwlh/01dc-fda-brenner-qwlh-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-03T14:20:52.144Z"
+  },
+  {
+    "id": "https://www.ft.com/content/c3c3c596-4c9a-45dc-86de-7cbca18ffec4",
+    "title": "Johannesburg water outage presents new mayor with first test",
+    "titleZh": "約翰尼斯堡停水為新任市長帶來首次考驗",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/c3c3c596-4c9a-45dc-86de-7cbca18ffec4?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-03T14:23:55.053Z"
   }
 ]
