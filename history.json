@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html",
-    "title": "Inside JFK’s New Terminal: Luggage Robots and Local Restaurants",
-    "titleZh": "甘迺迪國際機場新航廈內部：行李機器人和當地餐館",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/nyregion/jfk-airport-terminal-6.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01met-airport-mkvw/01met-airport-mkvw-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-02T00:46:45.051Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/lula-s-finance-chief-woos-markets-with-fiscal-discipline-pledge",
     "title": "Lula’s Finance Chief Seeks Business Truce, Vows Fiscal Rigor",
     "titleZh": "盧拉的財務主管以財政紀律承諾吸引市場",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
     "image": null,
     "pushedAt": "2026-12-03T15:37:18.887Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
+    "title": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse",
+    "titleZh": "Meta 考慮將類似手機的設備納入圍繞 Muse 構建的硬體「星座」中",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
+    "image": null,
+    "pushedAt": "2026-12-03T15:38:13.098Z"
   }
 ]
