@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-    "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-    "titleZh": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-canada-hacked-qclh/01int-canada-hacked-qclh-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-03T03:27:35.235Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-refinery-to-begin-trading-in-nigeria-video",
     "title": "Dangote Refinery to Begin Trading in Nigeria (Video)",
     "titleZh": "Dangote Refinery to Begin Trading in Nigeria (Video)",
@@ -6297,7 +6288,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/11/26/the-fall-of-chinas-most-trusted-wealth-manager",
     "image": null,
-    "pushedAt": "2026-12-03T02:53:50.687Z"
+    "pushedAt": "2026-12-03T05:04:50.410Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/11/26/mexicos-export-boom-is-real-and-disappointing",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/eu-s-top-diplomat-on-standing-up-to-russia-video",
     "image": null,
     "pushedAt": "2026-12-03T05:04:23.801Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown",
+    "title": "AI Writes Almost Half of LinkedIn Posts Despite Slop Crackdown",
+    "titleZh": "儘管嚴厲打擊，人工智慧仍撰寫了近一半的 LinkedIn 帖子",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown",
+    "image": null,
+    "pushedAt": "2026-12-03T05:05:15.153Z"
   }
 ]
