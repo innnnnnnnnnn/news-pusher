@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
-    "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
-    "titleZh": "OpenAI 的非營利組織成為美國最大的慈善機構，捐款金額達 1,670 億美元",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-openai-foundation-wqjz/01biz-openai-foundation-wqjz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T04:01:00.415Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
-    "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-    "titleZh": "對戰爭報導的新限制引發了烏克蘭新聞自由的擔憂",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
-    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-ukraine-media-zctw/29int-ukraine-media-zctw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T09:55:54.581Z"
-  },
-  {
     "id": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4",
     "title": "Buffett in his own words",
     "titleZh": "用華倫‧巴菲特自己的話來說",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/huang-s-new-revelations-on-affairs-expose-security-blindspot",
     "image": null,
     "pushedAt": "2026-12-03T23:09:25.590Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/lng-producers-bet-on-floating-export-plants-in-rush-to-market",
+    "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
+    "titleZh": "液化天然氣生產商押注浮式出口工廠急於上市",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/lng-producers-bet-on-floating-export-plants-in-rush-to-market",
+    "image": null,
+    "pushedAt": "2026-12-03T23:17:06.316Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure",
+    "title": "China Set to Map Out 2027 Economic Plans Under US Tech Pressure",
+    "titleZh": "中國將在美國科技壓力下制定2027年經濟計劃",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure",
+    "image": null,
+    "pushedAt": "2026-12-03T23:17:08.223Z"
   }
 ]
