@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
-    "title": "Michael Caine Dies at 93: Oscar-Winning Actor Appeared in More Than 100 Films",
-    "titleZh": "麥可凱恩去世：出演過 100 多部電影的奧斯卡獲獎演員",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
-    "image": "https://static01.nyt.com/images/2020/12/24/obituaries/00Caine2/00Caine2-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T10:21:57.249Z"
-  },
-  {
     "id": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc",
     "title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
     "titleZh": "英國監管機構表示，OpenAI 的前沿模型在網路能力方面邁出了“重大一步”",
@@ -6972,7 +6963,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0d3d0545-8c19-43bc-a37c-f5880257a284.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-03T12:58:02.169Z"
+    "pushedAt": "2026-12-03T15:16:45.879Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/five-takeaways-from-day-two-of-nvidia-s-trip-to-washington",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-service-sector-grows-by-most-in-nine-months-on-strong-demand",
     "image": null,
     "pushedAt": "2026-12-03T15:16:16.710Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-conciliatory-shift-follows-year-of-megaspeed-deflection",
+    "title": "Nvidia’s Conciliatory Shift Follows Year of Megaspeed Deflection",
+    "titleZh": "英偉達在高速偏轉之年之後做出的和解轉變",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-conciliatory-shift-follows-year-of-megaspeed-deflection",
+    "image": null,
+    "pushedAt": "2026-12-03T15:17:13.218Z"
   }
 ]
