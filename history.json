@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
-    "title": "China’s communists have too much faith in the stock market",
-    "titleZh": "中國共產黨對股市過於信任",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
-    "image": null,
-    "pushedAt": "2026-12-03T15:42:53.361Z"
-  },
-  {
     "id": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
     "title": "Youngsters are AI-proofing their future careers",
     "titleZh": "年輕人正在為他們未來的職業生涯提供人工智慧保障",
@@ -321,7 +312,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-ai-agent-shopping-zvhq/01biz-ai-agent-shopping-zvhq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T15:15:49.241Z"
+    "pushedAt": "2026-12-03T17:42:57.027Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/gerber-says-ai-demand-will-keep-nvidia-s-outlook-strong-video",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/2dde3c7b36055a41bd71dfc78de9f4b9",
     "image": null,
     "pushedAt": "2026-12-03T17:42:28.380Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/us/arkansas-lawyers-bar-exam-tampering.html",
+    "title": "A Bar Exam Tampering Scandal Upends Arkansas’s Legal Profession",
+    "titleZh": "律師考試篡改醜聞顛覆了阿肯色州的法律職業",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/us/arkansas-lawyers-bar-exam-tampering.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-arkansas-lawyers-vjzq/03nat-arkansas-lawyers-vjzq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T17:43:24.110Z"
   }
 ]
