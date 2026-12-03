@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/leaders/2026/11/26/america-needs-to-slash-red-tape-and-build",
-    "title": "America needs to slash red tape and build",
-    "titleZh": "美國需要削減繁文縟節並進行建設",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/leaders/2026/11/26/america-needs-to-slash-red-tape-and-build",
-    "image": null,
-    "pushedAt": "2026-12-03T05:08:36.892Z"
-  },
-  {
-    "id": "https://www.ft.com/content/a42ed141-9fc3-44f7-872e-3c4b523540f5",
-    "title": "Thames Water creditors offer government ‘golden share’ in rescue plan",
-    "titleZh": "泰晤士水務債權人向政府提供救援計劃中的“黃金份額”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a42ed141-9fc3-44f7-872e-3c4b523540f5?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-01T20:52:38.686Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/india-scales-back-emergency-dollar-window-for-state-oil-refiners",
     "title": "India Loosens Currency Curbs on State Refiners as Rupee Recovers",
     "titleZh": "印度縮減國營煉油廠的緊急美元窗口",
@@ -8510,8 +8492,8 @@
     "titleZh": "不要將我們的經濟困境歸咎於政客",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a5890d35-103c-4901-8910-4ed29c7af1c1?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T05:01:36.087Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F76af5d94-7c64-47c1-9b68-844f41447736.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-03T06:56:49.648Z"
   },
   {
     "id": "https://www.ft.com/content/9ca87a05-7c79-4256-b050-59e4977847b3",
@@ -8520,7 +8502,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/9ca87a05-7c79-4256-b050-59e4977847b3?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T05:01:40.720Z"
+    "pushedAt": "2026-12-03T06:57:13.108Z"
   },
   {
     "id": "https://www.ft.com/content/4773cec0-58ed-45bf-b656-30a035578ff1",
@@ -8529,7 +8511,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4773cec0-58ed-45bf-b656-30a035578ff1?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T05:01:44.136Z"
+    "pushedAt": "2026-12-03T06:57:36.296Z"
   },
   {
     "id": "https://www.ft.com/content/f0d515b3-ece7-46f7-b61b-4cf67ed5cac0",
@@ -8538,7 +8520,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f0d515b3-ece7-46f7-b61b-4cf67ed5cac0",
     "image": null,
-    "pushedAt": "2026-12-03T05:01:49.194Z"
+    "pushedAt": "2026-12-03T06:57:59.185Z"
   },
   {
     "id": "https://www.ft.com/content/c023eb49-9d6c-4d11-b907-fb72c5776770",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/live-blog/2026-12-03/ftse-100-live-pound-gilts-what-s-moving-uk-markets-right-now-markets-today",
     "image": null,
     "pushedAt": "2026-12-03T06:56:22.129Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/byd-on-global-growth-strategy-video",
+    "title": "BYD on Global Growth Strategy",
+    "titleZh": "比亞迪全球成長策略",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/byd-on-global-growth-strategy-video",
+    "image": null,
+    "pushedAt": "2026-12-03T06:58:25.181Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/the-china-show-12-3-2026-video",
+    "title": "BYD Bets on Stronger China Margins at Bloomberg Invest Tokyo",
+    "titleZh": "比亞迪在彭博東京投資論壇上押注中國利潤率將進一步提升",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-china-show-12-3-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-03T06:58:29.935Z"
   }
 ]
