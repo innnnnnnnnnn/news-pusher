@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
-    "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
-    "titleZh": "Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-spain-assess-01-htlk/01int-spain-assess-01-htlk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T02:06:12.976Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
-    "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
-    "titleZh": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/climate/01cli-UN-nature/01cli-UN-nature-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T02:07:58.085Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/india-eyes-early-2027-launch-of-workhorse-rocket-after-two-fails",
     "title": "India Preparing for Workhorse Rocket Launch After Two Fails",
     "titleZh": "India Eyes Early-2027 Launch of Workhorse Rocket After Two Fails",
@@ -2490,7 +2472,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-india-vote-SWAP-01-htzm/01int-india-vote-SWAP-01-htzm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T01:31:13.637Z"
+    "pushedAt": "2026-12-03T03:40:12.764Z"
   },
   {
     "id": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434",
@@ -6819,7 +6801,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8697ca66-b333-4e9b-8106-2171be3c176b.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-03T01:30:48.031Z"
+    "pushedAt": "2026-12-03T03:39:47.702Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/tpg-revamps-asia-naming-partners-as-country-heads-to-spur-deals",
@@ -6864,7 +6846,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-meta-elon-musk-s-xai-face-lawsuits-over-data-center-noise-issues",
     "image": null,
-    "pushedAt": "2026-12-03T01:30:22.371Z"
+    "pushedAt": "2026-12-03T03:39:22.223Z"
   },
   {
     "id": "https://www.ft.com/content/01981c95-b3fb-4a54-b6c6-766730987c26",
@@ -7449,7 +7431,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/11/26/young-people-are-having-less-sex-blame-helicopter-parenting",
     "image": null,
-    "pushedAt": "2026-12-03T01:29:56.185Z"
+    "pushedAt": "2026-12-03T03:38:57.413Z"
   },
   {
     "id": "https://www.ft.com/content/54f5c2c0-ad1c-478a-848f-8c790d4b7a48",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises",
     "image": null,
     "pushedAt": "2026-12-03T03:38:28.366Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/fernandes-says-airasia-in-talks-for-1-billion-funding-video",
+    "title": "Fernandes Says AirAsia in Talks for $1 Billion Funding",
+    "titleZh": "費爾南德斯稱亞洲航空正在洽談 10 億美元融資",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/fernandes-says-airasia-in-talks-for-1-billion-funding-video",
+    "image": null,
+    "pushedAt": "2026-12-03T03:40:38.675Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/mitsui-unveils-37-billion-plan-to-boost-investments-dividends",
+    "title": "Mitsui Unveils $37 Billion Plan to Boost Investments, Dividends",
+    "titleZh": "三井物產公佈 370 億美元計劃以增加投資和股息",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/mitsui-unveils-37-billion-plan-to-boost-investments-dividends",
+    "image": null,
+    "pushedAt": "2026-12-03T03:40:42.092Z"
   }
 ]
