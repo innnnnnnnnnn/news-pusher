@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/alondra-nelson-on-jensen-huang-testimony-ai-regulation-video",
-    "title": "Alondra Nelson on Jensen Huang Testimony, AI Regulation",
-    "titleZh": "Alondra Nelson 談黃仁勳的證詞、人工智慧監管",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/alondra-nelson-on-jensen-huang-testimony-ai-regulation-video",
-    "image": null,
-    "pushedAt": "2026-12-02T09:34:04.801Z"
-  },
-  {
-    "id": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9",
-    "title": "Warren Buffett, America’s legendary investor, dies at 96",
-    "titleZh": "華倫巴菲特去世，享年 96 歲",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T03:25:52.424Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/empower-ceo-on-integrating-private-assets-into-401ks-video",
-    "title": "Empower CEO on Integrating Private Assets Into 401KS",
-    "titleZh": "授權執行長將私人資產納入 401KS",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/empower-ceo-on-integrating-private-assets-into-401ks-video",
-    "image": null,
-    "pushedAt": "2026-12-01T23:29:55.125Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race",
     "title": "Ex-Anthropic Staffer Criticizes Company for Accelerating AI Race",
     "titleZh": "前 Anthropic 員工批評公司加速人工智慧競賽",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9f7e1914-a895-4c58-81c5-ccd91a27abf0.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-03T20:04:11.879Z"
+  },
+  {
+    "id": "https://www.ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48",
+    "title": "Record 2C of warming in November rings alarm on Earth’s stability, say scientists",
+    "titleZh": "科學家表示，11 月氣溫上升創紀錄的 2 攝氏度，對地球的穩定性敲響了警鐘",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-03T20:04:42.687Z"
+  },
+  {
+    "id": "https://www.ft.com/content/1226e004-32a7-4a05-ad14-1c5134eb124c",
+    "title": "Kim Jong Un’s cynical but skilful game",
+    "titleZh": "金正恩憤世嫉俗但技巧純熟的遊戲",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/1226e004-32a7-4a05-ad14-1c5134eb124c?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-03T20:04:47.228Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+    "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+    "titleZh": "伯克希爾哈撒韋公司億萬富翁投資者沃倫巴菲特去世，享年 96 歲",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01obit_buffett_warren-FINAL-fztw/01obit_buffett_warren-FINAL-fztw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T20:04:49.196Z"
   }
 ]
