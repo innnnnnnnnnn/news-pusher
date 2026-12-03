@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html",
-    "title": "French ISIS Propagandist Sentenced to 16 Years in Prison",
-    "titleZh": "法國 ISIS 宣傳員被判 16 年監禁",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/world/01int-france-islamic-state-001/01int-france-islamic-state-001-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T14:16:21.866Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html",
     "title": "Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money",
     "titleZh": "數以百萬計的川普帳戶無人認領，但孩子們已經開始收錢",
@@ -3372,7 +3363,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
     "image": null,
-    "pushedAt": "2026-12-03T14:15:56.977Z"
+    "pushedAt": "2026-12-03T16:42:10.674Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/anthropic-expands-aws-partnership-with-new-ai-tools-video",
@@ -4222,12 +4213,12 @@
   },
   {
     "id": "https://www.ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872",
-    "title": "Will Britain’s economic recovery last? Reader Q&A",
+    "title": "Will Britain’s economic recovery last? Q&A",
     "titleZh": "提交您的問題：英國的經濟復甦會持續嗎？",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T14:15:05.745Z"
+    "pushedAt": "2026-12-03T16:41:20.017Z"
   },
   {
     "id": "https://www.ft.com/content/8534960f-a206-40de-a598-5be6c3356783",
@@ -7773,7 +7764,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/imf-renews-warning-to-central-banks-over-fiscal-dominance",
     "image": null,
-    "pushedAt": "2026-12-03T14:14:14.794Z"
+    "pushedAt": "2026-12-03T16:40:54.786Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/european-power-tops-800-as-lack-of-wind-draws-on-gas-stockpiles",
@@ -7800,7 +7791,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/trump-and-tariffs",
     "image": null,
-    "pushedAt": "2026-12-03T14:15:31.763Z"
+    "pushedAt": "2026-12-03T16:41:45.361Z"
   },
   {
     "id": "https://flipso.com/p/20fd1e0617dd5620b8b8034d64b95704",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/poland-s-glapinski-sees-fuel-cap-as-key-for-potential-rate-hikes",
     "image": null,
     "pushedAt": "2026-12-03T16:40:25.883Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/odd-lots-ezra-klein-on-the-greek-tragedy-at-the-heart-of-anthropic",
+    "title": "Odd Lots: Ezra Klein on the Greek Tragedy at the Heart of Anthropic",
+    "titleZh": "奇怪的事情：埃茲拉·克萊因（Ezra Klein）談人類中心的希臘悲劇",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/odd-lots-ezra-klein-on-the-greek-tragedy-at-the-heart-of-anthropic",
+    "image": null,
+    "pushedAt": "2026-12-03T16:43:04.182Z"
   }
 ]
