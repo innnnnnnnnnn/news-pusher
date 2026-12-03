@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/trabuco-acena-ao-mercado-com-promessa-de-fiscal-video",
-    "title": "Trabuco acena ao mercado com promessa de disciplina fiscal",
-    "titleZh": "財務紀律承諾書",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/trabuco-acena-ao-mercado-com-promessa-de-fiscal-video",
-    "image": null,
-    "pushedAt": "2026-12-01T22:03:55.024Z"
-  },
-  {
     "id": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6",
     "title": "FirstFT: Tributes pour in for Warren Buffett",
     "titleZh": "FirstFT：黃仁勳表示他沒有向所謂的中國間諜提供敏感訊息",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/cftc-moves-to-add-stronger-prediction-market-advertising-rules",
     "image": null,
     "pushedAt": "2026-12-03T18:50:40.491Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html",
+    "title": "A Netflix Romance Is Caught in the Rivalry Between India and Pakistan",
+    "titleZh": "Netflix 的一部愛情片陷入了印度和巴基斯坦之間的競爭之中",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-pakistan-netflix-fcwq/01int-pakistan-netflix-fcwq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T18:51:10.348Z"
   }
 ]
