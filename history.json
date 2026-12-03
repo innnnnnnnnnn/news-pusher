@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/tdk-s-635-million-ai-bet-video",
-    "title": "TDK’s $635 Million AI Bet",
-    "titleZh": "TDK 6.35 億美元的 AI 賭注",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/tdk-s-635-million-ai-bet-video",
-    "image": null,
-    "pushedAt": "2026-12-01T18:00:36.169Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/exxon-s-oil-profits-reward-its-ceo-s-contrarian-bets-video",
     "title": "Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets",
     "titleZh": "埃克森美孚的石油暴利回報其執行長的逆勢押注",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/bessent-katayama-discuss-markets-in-call-after-latest-yen-drop",
     "image": null,
     "pushedAt": "2026-12-03T15:28:25.715Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/kroll-hired-by-venezuela-s-pdvsa-to-review-commercial-debt",
+    "title": "Kroll Hired by Venezuela’s PDVSA to Review Commercial Debt",
+    "titleZh": "委內瑞拉國家石油公司聘請克羅爾審查商業債務",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/kroll-hired-by-venezuela-s-pdvsa-to-review-commercial-debt",
+    "image": null,
+    "pushedAt": "2026-12-03T15:28:56.804Z"
   }
 ]
