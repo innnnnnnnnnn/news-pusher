@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc",
-    "title": "US borrowing costs rise to highest level in two weeks",
-    "titleZh": "美國借貸成本升至兩週來最高水平",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-02T05:27:09.779Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/stubborn-funding-costs-boost-odds-fed-will-resume-bill-purchases",
-    "title": "Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases",
-    "titleZh": "頑固的融資成本增加了聯準會恢復票據購買的可能性",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/stubborn-funding-costs-boost-odds-fed-will-resume-bill-purchases",
-    "image": null,
-    "pushedAt": "2026-12-01T21:03:32.011Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/nj-says-1-billion-pact-to-refit-ice-warehouse-defied-us-judge",
     "title": "NJ Says $1 Billion Pact to Refit ICE Warehouse Defied US Judge",
     "titleZh": "新澤西州稱 10 億美元改造 ICE 倉庫的協議違反了美國法官的要求",
@@ -5612,8 +5594,8 @@
     "titleZh": "波克夏海瑟威面臨沒有巴菲特的未來",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5880068c-16af-4db9-959f-0561d4371994?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T09:43:43.944Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd03ca741-e5f8-4b6c-a9f0-e274702497b1.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-03T16:13:56.453Z"
   },
   {
     "id": "https://www.ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/ezra-klein-on-jensen-huang-s-vision-for-ai-regulation-video",
     "image": null,
     "pushedAt": "2026-12-03T16:13:02.768Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/cliffwater-caps-fund-for-fourth-straight-quarter-as-15-want-out",
+    "title": "Cliffwater Caps Fund for Fourth Straight Quarter as 15% Want Out",
+    "titleZh": "Cliffwater 連續第四個季度限制基金規模，因為 15% 的人希望退出",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/cliffwater-caps-fund-for-fourth-straight-quarter-as-15-want-out",
+    "image": null,
+    "pushedAt": "2026-12-03T16:15:12.960Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/warren-and-huang-spar-over-past-comments-video",
+    "title": "Warren, Huang Spar Over Past Comments",
+    "titleZh": "Warren、Huang Spar 回顧過去的評論",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/warren-and-huang-spar-over-past-comments-video",
+    "image": null,
+    "pushedAt": "2026-12-03T16:15:16.821Z"
   }
 ]
