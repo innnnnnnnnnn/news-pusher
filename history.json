@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/socar-s-refinery-in-turkey-ditches-russian-crude-for-iraqi-oil",
-    "title": "Socar’s Refinery in Turkey Ditches Russian Crude for Iraqi Oil",
-    "titleZh": "土耳其Socar煉油廠放棄俄羅斯原油轉而購買伊拉克石油",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/socar-s-refinery-in-turkey-ditches-russian-crude-for-iraqi-oil",
-    "image": null,
-    "pushedAt": "2026-12-01T16:32:25.625Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/us-construction-spending-on-data-centers-eclipses-100-billion",
     "title": "US Construction Spending on Data Centers Eclipses $100 Billion",
     "titleZh": "美國資料中心建設支出突破 1000 億美元",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-dusts-off-old-tool-kit-to-stem-month-long-drop-in-peso",
     "image": null,
     "pushedAt": "2026-12-03T14:20:22.291Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html",
+    "title": "Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner",
+    "titleZh": "小羅伯特·F·甘迺迪任命薩拉·布倫納博士為代理 FDA專員",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-fda-brenner-qwlh/01dc-fda-brenner-qwlh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T14:20:52.144Z"
   }
 ]
