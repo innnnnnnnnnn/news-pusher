@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586",
-    "title": "Ford to end German car production after 100-year history",
-    "titleZh": "福特汽車公司將結束德國汽車生產100年歷史",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-02T03:23:54.093Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html",
     "title": "U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?",
     "titleZh": "美國的船隻襲擊炸毀了他們的船。船上的人怎麼了？",
@@ -474,7 +465,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-westbank-violence-01-qhmf/01int-westbank-violence-01-qhmf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T06:49:13.328Z"
+    "pushedAt": "2026-12-03T08:49:19.377Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/briefing/boat-attacks-military.html",
@@ -2274,7 +2265,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-lutnick-hfpb/01dc-lutnick-hfpb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T06:48:49.616Z"
+    "pushedAt": "2026-12-03T08:48:56.199Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
@@ -6216,7 +6207,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-jensen-gtc-01-qgpf/02biz-jensen-gtc-01-qgpf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T06:50:00.886Z"
+    "pushedAt": "2026-12-03T08:50:06.146Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html",
@@ -7350,7 +7341,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-02/travolta-says-he-almost-died-flying-his-plane-video",
     "image": null,
-    "pushedAt": "2026-12-03T06:49:36.824Z"
+    "pushedAt": "2026-12-03T08:49:42.521Z"
   },
   {
     "id": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/hong-kong-stock-exchange-proposes-longer-trading-hours-to-rival-nyse",
     "image": null,
     "pushedAt": "2026-12-03T08:48:29.865Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/vietnam-s-vng-is-said-to-tap-banks-for-300-million-us-listing",
+    "title": "Vietnam’s VNG Is Said to Tap Banks for $300 Million US Listing",
+    "titleZh": "據稱越南的 VNG 正向銀行尋求 3 億美元的資金，以利在美國上市",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/vietnam-s-vng-is-said-to-tap-banks-for-300-million-us-listing",
+    "image": null,
+    "pushedAt": "2026-12-03T08:50:32.859Z"
   }
 ]
