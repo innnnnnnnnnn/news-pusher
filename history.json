@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/c2955d86-143c-471e-8e0a-78293103c9b0",
-    "title": "UK summons Chinese ambassador over guards’ apparent use of stun guns",
-    "titleZh": "英國因警衛明顯使用電擊槍召見中國大使",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/c2955d86-143c-471e-8e0a-78293103c9b0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-02T04:53:32.517Z"
-  },
-  {
-    "id": "https://www.ft.com/content/017810de-fc54-4459-8bbe-0d81fcd5ffd5",
-    "title": "How Burnham learnt to start worrying about AI",
-    "titleZh": "「安迪現在已經抓住了這一點」：伯納姆如何學會開始擔心人工智慧",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/017810de-fc54-4459-8bbe-0d81fcd5ffd5?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd6521b84-516a-4787-b3ba-fa44f0f23ce0.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-02T04:53:56.260Z"
-  },
-  {
-    "id": "https://www.ft.com/content/aea3fc74-0e1c-4219-a29c-07ed79a07072",
-    "title": "First Citizens Bank strikes it lucky in the post-Thanksgiving bargain hunt",
-    "titleZh": "第一公民銀行在感恩節後討價還價中表現出色",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/aea3fc74-0e1c-4219-a29c-07ed79a07072?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-02T04:54:20.797Z"
-  },
-  {
-    "id": "https://flipso.com/p/ee51d2e9b31255568ce030e3baed033c",
-    "title": "Own this website 2026-12-01 16:00",
-    "titleZh": "擁有本網站 2026-12-01 16:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/ee51d2e9b31255568ce030e3baed033c",
-    "image": null,
-    "pushedAt": "2026-12-01T16:02:57.984Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-makes-history-with-africa-s-biggest-ipo-debut-video",
     "title": "Dangote Makes Historywith Africa’s BiggestDebut After Record IPO",
     "titleZh": "丹格特 (Dangote) 創造非洲最大規模首次公開發行 (IPO) 歷史（影片）",
@@ -5694,7 +5658,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-sudan-uae-quad-hkgv/02int-sudan-uae-quad-hkgv-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-03T11:56:35.244Z"
+    "pushedAt": "2026-12-03T14:03:40.051Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/blackrock-wtw-said-to-form-superfund-in-uk-pensions-push",
@@ -5712,7 +5676,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
     "image": null,
-    "pushedAt": "2026-12-03T11:56:59.753Z"
+    "pushedAt": "2026-12-03T14:04:05.031Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
@@ -6711,7 +6675,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
     "image": "https://static01.nyt.com/images/2026/12/01/climate/01cli-UN-nature/01cli-UN-nature-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T11:56:10.279Z"
+    "pushedAt": "2026-12-03T14:03:15.176Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-10-year-bond-sale-demand-in-line-with-12-month-average",
@@ -8998,5 +8962,41 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-david-rubenstein-show-john-travolta-video",
     "image": null,
     "pushedAt": "2026-12-03T14:02:46.370Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
+    "title": "Lessons for boards from Nvidia and Berkshire Hathaway",
+    "titleZh": "英偉達和伯克希爾哈撒韋公司董事會的經驗教訓",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
+    "image": null,
+    "pushedAt": "2026-12-03T14:04:33.141Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
+    "title": "What Bill Gates expects from AI",
+    "titleZh": "比爾蓋茲對人工智慧的期望",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
+    "image": null,
+    "pushedAt": "2026-12-03T14:04:36.560Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
+    "title": "Marketers are rethinking advertising for the AI age",
+    "titleZh": "行銷人員正在重新思考人工智慧時代的廣告",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
+    "image": null,
+    "pushedAt": "2026-12-03T14:04:41.323Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/stock-buybacks-soar-to-records-even-as-cash-heads-to-ai-spending",
+    "title": "Stock Buybacks Soar to Records Even as Cash Heads to AI Spending",
+    "titleZh": "儘管現金流向人工智慧支出，但股票回購飆升至創紀錄水平",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-buybacks-soar-to-records-even-as-cash-heads-to-ai-spending",
+    "image": null,
+    "pushedAt": "2026-12-03T14:04:47.971Z"
   }
 ]
