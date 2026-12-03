@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says",
-    "title": "OpenAI’s Cash Burn to Hit $45 Billion in 2026, Information Says",
-    "titleZh": "資訊顯示，2026 年 OpenAI 的現金消耗將達到 450 億美元",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/openai-s-cash-burn-to-hit-45-billion-in-2026-information-says",
-    "image": null,
-    "pushedAt": "2026-12-01T19:00:59.282Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/vanguard-s-davis-says-buy-government-bonds-as-hedge-against-ai",
     "title": "Vanguard’s Davis Says Buy Government Bonds as Hedge Against AI",
     "titleZh": "先鋒集團的戴維斯表示購買政府公債以對沖人工智慧",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/02fde2b5a51c56dc99ff26158a888504",
     "image": null,
     "pushedAt": "2026-12-03T16:20:04.924Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
+    "title": "Democrats Put Climate Policy in Stealth Mode",
+    "titleZh": "民主黨將氣候政策置於秘密模式",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01cli-newsletter-Dems-01-sub-zhcb/01cli-newsletter-Dems-01-sub-zhcb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T16:20:33.919Z"
   }
 ]
