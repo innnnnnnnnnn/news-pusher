@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/soybean-spread-flips-to-premium-on-china-sales-us-crush-pickup",
-    "title": "Soybean Spread Flips to Premium on China Sales, US Crush Pickup",
-    "titleZh": "大豆價差因中國銷售和美國壓榨回升而上漲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/soybean-spread-flips-to-premium-on-china-sales-us-crush-pickup",
-    "image": null,
-    "pushedAt": "2026-12-02T06:35:01.383Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/myr-usd-malaysian-ringgit-drops-to-one-year-low-on-chip-curbs-outflows",
     "title": "MYR/USD: Malaysian Ringgit Drops to One-Year Low on Chip Curbs, Outflows",
     "titleZh": "馬來西亞令吉/美元：因晶片限制和資金外流，馬來西亞林吉特跌至一年低點",
@@ -1095,7 +1086,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T21:20:42.158Z"
+    "pushedAt": "2026-12-03T23:31:47.710Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
@@ -3777,7 +3768,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html",
     "image": null,
-    "pushedAt": "2026-12-03T21:19:47.176Z"
+    "pushedAt": "2026-12-03T23:30:58.281Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/chinese-robot-firm-robotera-sees-logistics-hubs-driving-mass-humanoid-rollout",
@@ -6495,7 +6486,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
     "image": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X-v3.jpg",
-    "pushedAt": "2026-12-03T21:19:22.719Z"
+    "pushedAt": "2026-12-03T23:30:33.869Z"
   },
   {
     "id": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222",
@@ -7080,7 +7071,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c3c3c596-4c9a-45dc-86de-7cbca18ffec4?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T21:21:38.328Z"
+    "pushedAt": "2026-12-03T23:32:39.506Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say",
@@ -8646,7 +8637,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-nvidia-fallout-kmhp/03dc-nvidia-fallout-kmhp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T21:20:13.916Z"
+    "pushedAt": "2026-12-03T23:31:22.890Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-03/substack-pitches-advertisers-as-ai-looms-over-newsletters",
@@ -8655,7 +8646,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/substack-pitches-advertisers-as-ai-looms-over-newsletters",
     "image": null,
-    "pushedAt": "2026-12-03T21:21:09.547Z"
+    "pushedAt": "2026-12-03T23:32:13.693Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-s-pampa-energia-nears-deal-for-2-7-billion-fertilizer-plant",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/62fc1eca0705549681bed2d31112cfff",
     "image": null,
     "pushedAt": "2026-12-03T23:30:05.510Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+    "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
+    "titleZh": "俄羅斯推動廣大駁斥的法國陰謀故事",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/world/03int-russia-disinformation-001/03int-russia-disinformation-001-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T23:33:08.009Z"
   }
 ]
