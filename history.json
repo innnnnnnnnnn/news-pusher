@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/opinion-five-signs-a-bubble-is-ready-to-burst-video",
-    "title": "Five Signs a Bubble Is Ready to Burst",
-    "titleZh": "泡沫即將破裂的五個跡象",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/opinion-five-signs-a-bubble-is-ready-to-burst-video",
-    "image": null,
-    "pushedAt": "2026-12-02T18:30:58.813Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-touts-space-computers-us-production-at-dc-event-video",
     "title": "Nvidia Touts Space Computers, US Production at DC Event",
     "titleZh": "Nvidia 在 DC 活動中宣傳美國生產的太空計算機",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-relationship-revelations-01-jbhc/03jensen-huang-live-relationship-revelations-01-jbhc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-03T18:56:47.839Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html",
+    "title": "Lengthy Outages Hit Insurers Allstate and Prudential",
+    "titleZh": "長時間停電對保險公司 Allstate 和 Prudential 造成打擊",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html",
+    "image": null,
+    "pushedAt": "2026-12-03T18:57:17.025Z"
   }
 ]
