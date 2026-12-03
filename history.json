@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html",
-    "title": "Cars Keep Getting Bigger. The ‘Carspreading’ Campaign Wants to Change That.",
-    "titleZh": "汽車越來越大。 「Carspreading」運動希望改變這一現狀。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html",
-    "image": "https://static01.nyt.com/images/2026/11/29/business/29ShopTalk-carspreading-illo/29ShopTalk-carspreading-illo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T17:00:50.995Z"
-  },
-  {
     "id": "https://flipso.com/p/708f0da09da0506ba887a8ab7563ba95",
     "title": "Own this website 2026-12-02 00:00",
     "titleZh": "擁有本網站 2026-12-02 00:00",
@@ -6845,8 +6836,8 @@
     "titleZh": "ICE 拘留俄羅斯國家記者",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F00cd1bab-6dbc-482f-b91a-c46e32f7d2a1.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-03T19:12:15.693Z"
+    "image": null,
+    "pushedAt": "2026-12-03T21:23:20.213Z"
   },
   {
     "id": "https://www.ft.com/content/0d5550fd-5215-46ca-9919-bd34e180c5c9",
@@ -6855,7 +6846,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/0d5550fd-5215-46ca-9919-bd34e180c5c9?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T19:12:41.730Z"
+    "pushedAt": "2026-12-03T21:23:44.829Z"
   },
   {
     "id": "https://www.ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2",
@@ -7431,7 +7422,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-teter-02-ltqg/03jensen-huang-live-teter-02-ltqg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T19:13:05.871Z"
+    "pushedAt": "2026-12-03T21:24:09.172Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/romania-seeks-to-tap-greek-experience-to-narrow-budget-deficit",
@@ -8592,7 +8583,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F88935a51-b465-4213-95e2-e380d7fcd8d8.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-03T19:09:19.415Z"
+    "pushedAt": "2026-12-03T21:22:31.067Z"
   },
   {
     "id": "https://flipso.com/p/40801ca86ee2595a85d0356860a26c03",
@@ -8601,7 +8592,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/40801ca86ee2595a85d0356860a26c03",
     "image": null,
-    "pushedAt": "2026-12-03T19:11:46.535Z"
+    "pushedAt": "2026-12-03T21:22:55.488Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/substack-pitches-advertisers-as-ai-looms-over-newsletters",
     "image": null,
     "pushedAt": "2026-12-03T21:21:09.547Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-s-pampa-energia-nears-deal-for-2-7-billion-fertilizer-plant",
+    "title": "Argentina’s Pampa Energia Nears Deal for $2.7 Billion Fertilizer Plant",
+    "titleZh": "阿根廷 Pampa Energia 即將完成價值 27 億美元的化肥廠交易",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-s-pampa-energia-nears-deal-for-2-7-billion-fertilizer-plant",
+    "image": null,
+    "pushedAt": "2026-12-03T21:24:40.553Z"
   }
 ]
