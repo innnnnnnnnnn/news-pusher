@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/bofa-s-subramanian-sets-street-low-2027-s-p-500-target-of-7-800",
-    "title": "BofA’s Subramanian Sets Street-Low 2027 S&P 500 Target of 7,800",
-    "titleZh": "美國銀行 Subramanian 將標普 500 指數 2027 年最低目標定為 7,800 點",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/bofa-s-subramanian-sets-street-low-2027-s-p-500-target-of-7-800",
-    "image": null,
-    "pushedAt": "2026-12-01T18:37:52.290Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
     "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
     "titleZh": "在與 Alice Huang 有關的中國公司中發現受限的 Nvidia 晶片",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
     "image": null,
     "pushedAt": "2026-12-03T16:05:49.135Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
+    "title": "America’s new chip controls will hit China’s AI industry hard",
+    "titleZh": "美國新的晶片管制將重創中國人工智慧產業",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
+    "image": null,
+    "pushedAt": "2026-12-03T16:06:45.280Z"
   }
 ]
