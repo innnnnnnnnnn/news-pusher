@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/27/travel/48-hours-tokyo-layover.html",
-    "title": "48 Hours in Tokyo With an Airline Pilot",
-    "titleZh": "與航空公司飛行員一起暢遊東京 48 小時",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/27/travel/48-hours-tokyo-layover.html",
-    "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27Trav-tokyo-layover-06-tmcp/27Trav-tokyo-layover-06-tmcp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T09:49:32.386Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/pakistan-inflation-stays-above-target-despite-oil-price-relief",
     "title": "Pakistan Inflation Stays Above Target Despite Oil Price Drop",
     "titleZh": "儘管油價下跌，巴基斯坦通膨仍高於目標",
@@ -7683,7 +7674,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/88ece1d8-1b86-4f71-8226-07eeabc37271?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T09:10:25.122Z"
+    "pushedAt": "2026-12-03T11:20:21.649Z"
   },
   {
     "id": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828",
@@ -7692,7 +7683,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T09:10:50.591Z"
+    "pushedAt": "2026-12-03T11:20:46.247Z"
   },
   {
     "id": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e",
@@ -8520,7 +8511,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/hungary-s-bonds-close-in-on-czech-as-investors-bet-on-euro-path",
     "image": null,
-    "pushedAt": "2026-12-03T09:09:27.422Z"
+    "pushedAt": "2026-12-03T11:19:30.937Z"
   },
   {
     "id": "https://www.ft.com/content/9925a7f5-6b8e-42fe-8d37-d0221a12548d",
@@ -8529,7 +8520,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/9925a7f5-6b8e-42fe-8d37-d0221a12548d",
     "image": null,
-    "pushedAt": "2026-12-03T09:09:57.044Z"
+    "pushedAt": "2026-12-03T11:19:56.874Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/south-african-current-account-in-balance-as-trade-surplus-widens",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-03T11:17:41.481Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram",
+    "title": "EU Escalates Meta Probe Over AI Scams on Facebook, Instagram",
+    "titleZh": "歐盟加強對 Facebook、Instagram 人工智慧詐騙的元調查",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram",
+    "image": null,
+    "pushedAt": "2026-12-03T11:21:15.056Z"
   }
 ]
