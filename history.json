@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video",
-    "title": "Nvidia’s Huang Tells Lawmakers He Did Not Share Sensitive Info With Alice Huang",
-    "titleZh": "Nvidia 黃說他沒有與 Alice Huang 分享敏感訊息",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-huang-says-he-did-not-share-sensitive-info-video",
-    "image": null,
-    "pushedAt": "2026-12-01T19:12:50.122Z"
-  },
-  {
     "id": "https://www.economist.com/international/2026/11/27/the-war-room-newsletter-the-best-armies-in-history",
     "title": "The War Room newsletter: The best armies in history",
     "titleZh": "作戰室時事通訊：史上最棒的軍隊",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/london-stock-picker-vikram-kumar-plans-hedge-fund-relaunch-in-dubai",
     "image": null,
     "pushedAt": "2026-12-03T12:48:29.355Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+    "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+    "titleZh": "聯合國調查稱，以色列可能在與真主黨的戰爭期間在黎巴嫩犯下戰爭罪",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-un-lebanon-01-phvm/01int-un-lebanon-01-phvm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T12:48:58.314Z"
   }
 ]
