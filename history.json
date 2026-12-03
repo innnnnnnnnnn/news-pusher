@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
-    "title": "How Nvidia’s A.I. Chips Were Smuggled Into China",
-    "titleZh": "Nvidia 的 A.I.晶片被走私到中國",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
-    "image": null,
-    "pushedAt": "2026-12-03T15:25:25.807Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
     "title": "Lutnick Plans to Testify on Nvidia as Trump Expresses His Support",
     "titleZh": "參議員稱盧特尼克拒絕作證",
@@ -5892,7 +5883,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/2c864a46-d227-40c4-8404-5df95bf0ed0d?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T15:15:24.318Z"
+    "pushedAt": "2026-12-03T17:40:58.626Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/berkshire-backed-sumitomo-on-working-with-buffett-abel-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-to-the-risks-of-ai-and-war",
     "image": null,
     "pushedAt": "2026-12-03T17:35:25.258Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
+    "title": "New timeline discrepancies emerge during Jensen Huang’s testimony.",
+    "titleZh": "黃仁勳作證期間出現了新的時間線差異。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-timeline-discrepancies-top-01-mqvp/03jensen-huang-live-timeline-discrepancies-top-01-mqvp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T17:41:26.699Z"
   }
 ]
