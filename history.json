@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/south-african-gasoline-prices-set-for-biggest-drop-on-record",
-    "title": "South African Gasoline Prices Set for Biggest Drop on Record",
-    "titleZh": "南非汽油價格創下有史以來最大跌幅",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-african-gasoline-prices-set-for-biggest-drop-on-record",
-    "image": null,
-    "pushedAt": "2026-12-02T05:16:26.264Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-video",
     "title": "Nvidia’s Jensen Huang Arrives on Capitol Hill",
     "titleZh": "Nvidia 黃仁勳抵達國會山莊",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/hedge-funds-are-quietly-fueling-wild-swings-in-emerging-markets",
     "image": null,
     "pushedAt": "2026-12-03T12:17:05.211Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/12/03/if-europe-does-not-treat-startups-better-it-will-lose-more-to-america",
+    "title": "If Europe does not treat startups better, it will lose more to America",
+    "titleZh": "如果歐洲不更好地對待新創企業，它將輸給美國更多",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/12/03/if-europe-does-not-treat-startups-better-it-will-lose-more-to-america",
+    "image": null,
+    "pushedAt": "2026-12-03T12:17:38.661Z"
   }
 ]
