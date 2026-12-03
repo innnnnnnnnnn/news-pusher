@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/gerber-says-ai-demand-will-keep-nvidia-s-outlook-strong-video",
-    "title": "Ross Gerber Says AI Demand Will Keep Nvidia's Outlook Strong",
-    "titleZh": "羅斯·格伯 (Ross Gerber) 表示人工智慧需求將使 Nvidia 的前景保持強勁",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/gerber-says-ai-demand-will-keep-nvidia-s-outlook-strong-video",
-    "image": null,
-    "pushedAt": "2026-12-02T06:44:49.408Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/imax-ceo-on-dune-part-3-2027-film-lineup-super-bowl-video",
-    "title": "IMAX CEO on Dune: Part 3, 2027 Film Lineup & Super Bowl",
-    "titleZh": "IMAX 執行長談《沙丘》：2027 年電影陣容第 3 部分與超級盃",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/imax-ceo-on-dune-part-3-2027-film-lineup-super-bowl-video",
-    "image": null,
-    "pushedAt": "2026-12-02T10:48:03.883Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/regulator-warns-on-advice-risks-for-australia-managed-accounts",
     "title": "Regulator Warns on Advice Risks for Australia Managed Accounts",
     "titleZh": "監管機構就澳洲託管帳戶的建議風險發出警告",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
     "image": null,
     "pushedAt": "2026-12-03T19:18:42.738Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+    "title": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
+    "titleZh": "誰使用了人工智慧代理商在黑色星期五購物？幾乎沒有人。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-ai-agent-shopping-zvhq/01biz-ai-agent-shopping-zvhq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T19:19:11.404Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/nyc-s-one-day-60-million-anthropic-haul-shows-ai-revenue-boost",
+    "title": "NYC’s One-Day $60 Million Anthropic Haul Shows AI Revenue Boost",
+    "titleZh": "紐約市一日 6,000 萬美元人工運輸顯示人工智慧收入大幅成長",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/nyc-s-one-day-60-million-anthropic-haul-shows-ai-revenue-boost",
+    "image": null,
+    "pushedAt": "2026-12-03T19:19:15.761Z"
   }
 ]
