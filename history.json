@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-power-shortages-holding-back-african-mining-video",
-    "title": "Dangote: Power Shortages Holding Back African Mining (Video)",
-    "titleZh": "丹格特：電力短缺阻礙非洲採礦業（影片）",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-power-shortages-holding-back-african-mining-video",
-    "image": null,
-    "pushedAt": "2026-12-01T14:15:56.475Z"
-  },
-  {
     "id": "https://www.ft.com/content/53e8a407-447d-48aa-9bee-55e70f3f940f",
     "title": "Modi wins vote to expand India’s parliament as opposition cries foul",
     "titleZh": "反對派強烈抗議，莫迪贏得擴大印度議會的投票",
@@ -7620,7 +7611,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/da9dfe61-705c-400f-8105-eea82e8f4a9c?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T10:09:32.623Z"
+    "pushedAt": "2026-12-03T12:26:12.723Z"
   },
   {
     "id": "https://www.ft.com/content/e76e1a7e-42e3-486a-8f61-50f588765264",
@@ -7629,7 +7620,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e76e1a7e-42e3-486a-8f61-50f588765264?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T10:09:59.311Z"
+    "pushedAt": "2026-12-03T12:26:37.447Z"
   },
   {
     "id": "https://www.ft.com/content/2f6f5cea-7c08-493d-8760-a67393257974",
@@ -7638,7 +7629,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/2f6f5cea-7c08-493d-8760-a67393257974?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T10:10:24.126Z"
+    "pushedAt": "2026-12-03T12:27:01.968Z"
   },
   {
     "id": "https://www.ft.com/content/9d29ebc7-a545-4b7a-8720-fd628847d4bd",
@@ -8376,7 +8367,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/03biz-jensen-salesman-02-khwl/03biz-jensen-salesman-02-khwl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T10:08:59.480Z"
+    "pushedAt": "2026-12-03T12:25:23.766Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/travel/rental-car-charged-twice-avis.html",
@@ -8385,7 +8376,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/travel/rental-car-charged-twice-avis.html",
     "image": "https://static01.nyt.com/images/2026/12/03/travel/03trippedup-avis-illo/03trippedup-avis-illo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T10:09:03.865Z"
+    "pushedAt": "2026-12-03T12:25:48.303Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/modi-advisor-warns-silent-killer-inflation-may-hurt-growth",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/new-natural-gas-pipelines-will-become-the-key-test-for-us-permitting-bill",
     "image": null,
     "pushedAt": "2026-12-03T12:24:29.078Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+    "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+    "titleZh": "亞馬遜、Anthropic、谷歌和其他公司敦促針對人工智慧問題進行加密更新",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-encryption-02-lgtq/03xp-encryption-02-lgtq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T12:27:29.003Z"
   }
 ]
