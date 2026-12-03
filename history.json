@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-life-summed-up-in-less-than-3-minutes-video",
-    "title": "Warren Buffett's Life Summed Up in Less Than 3 Minutes",
-    "titleZh": "不到 3 分鐘就總結了華倫巴菲特的一生",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-life-summed-up-in-less-than-3-minutes-video",
-    "image": null,
-    "pushedAt": "2026-12-02T03:11:08.125Z"
-  },
-  {
     "id": "https://www.ft.com/content/2513416e-404e-42f3-9ccf-d6c49611fb1e",
     "title": "Sometimes 8% growth is better than 10%",
     "titleZh": "有時 8% 的成長比 10% 更好",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/danone-deputy-ceo-on-made-deal-growing-protein-demand-video",
     "image": null,
     "pushedAt": "2026-12-03T22:23:10.884Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+    "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+    "titleZh": "英偉達執行長黃仁勳在有爭議的參議院聽證會上得出的結論",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-takeaways-tqbg/03jensen-huang-live-takeaways-tqbg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T22:26:08.194Z"
   }
 ]
