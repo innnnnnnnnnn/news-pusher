@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/27/business/inflation-consumer-spending-trade-offs-holidays.html",
-    "title": "As Prices Rise, Americans Are Making Trade-Offs Rather Than Cutting Back",
-    "titleZh": "隨著價格上漲，美國人正在做出權衡而不是削減開支",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/27/business/inflation-consumer-spending-trade-offs-holidays.html",
-    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/27biz-consumer-01-tkbg/27biz-consumer-01-tkbg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T12:47:44.150Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/27/business/media/sam-bankman-fried-ftx-altruists.html",
-    "title": "2 TV Shows Take on Sam Bankman-Fried and FTX",
-    "titleZh": "山姆班克曼弗里德 (Sam Bankman-Fried) 和 FTX 的 2 部電視節目",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/27/business/media/sam-bankman-fried-ftx-altruists.html",
-    "image": null,
-    "pushedAt": "2026-12-02T08:43:40.075Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/coal-india-and-seci-weigh-joint-bid-for-actis-green-venture",
     "title": "Coal India And Seci Weigh Joint Bid for Actis’ Green Venture",
     "titleZh": "印度煤炭公司和 Seci 考慮聯合競購英聯綠色企業",
@@ -834,7 +816,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-hospital-prices--01-zghj/01biz-hospital-prices--01-zghj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T06:18:24.351Z"
+    "pushedAt": "2026-12-03T08:19:31.563Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/maia-digi-dan-williams-on-eisenkot-trump",
@@ -5145,7 +5127,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html",
     "image": "https://static01.nyt.com/images/2026/11/30/world/30int-uk-fiennes-missing-promo/30int-uk-fiennes-missing-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T06:19:35.340Z"
+    "pushedAt": "2026-12-03T08:20:17.851Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
@@ -8187,7 +8169,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/style/warren-buffett-astrid-menks-susie-buffett-marriage.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/ST-BUFFETT-OPEN-MARRIAGE-fbpm/ST-BUFFETT-OPEN-MARRIAGE-fbpm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T06:18:48.564Z"
+    "pushedAt": "2026-12-03T08:19:54.855Z"
   },
   {
     "id": "https://flipso.com/p/26cec39a2a285fdc9ff090a0d19c401a",
@@ -8998,5 +8980,23 @@
     "url": "https://flipso.com/p/506db9f4401b557a9818435343d9b0d6",
     "image": null,
     "pushedAt": "2026-12-03T08:19:04.841Z"
+  },
+  {
+    "id": "https://www.ft.com/content/206b1ddc-79a2-4788-b77b-2056b272c97b",
+    "title": "Chinese robots miss Humanoids Summit, Jensen grilled",
+    "titleZh": "中國機器人錯過人形高峰會，詹森遭拷打",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/206b1ddc-79a2-4788-b77b-2056b272c97b?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-03T08:20:43.898Z"
+  },
+  {
+    "id": "https://www.ft.com/content/ccfd6459-a670-4c48-9812-d415de38b01e",
+    "title": "Thames Water profits slide as utility pushes new rescue plan",
+    "titleZh": "隨著公用事業公司推出新的救援計劃，泰晤士水務利潤下滑",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/ccfd6459-a670-4c48-9812-d415de38b01e?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-03T08:20:47.804Z"
   }
 ]
