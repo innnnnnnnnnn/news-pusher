@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-encryption-flaws-video",
-    "title": "Anthropic Discovers Encryption Flaws",
-    "titleZh": "Anthropic 發現加密缺陷",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/anthropic-discovers-encryption-flaws-video",
-    "image": null,
-    "pushedAt": "2026-12-01T22:42:46.177Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-01/a-36b-hole-for-crypto-companies-with-no-easy-way-out-video",
-    "title": "A $36B Hole for Crypto Companies With No Easy Way Out",
-    "titleZh": "加密貨幣公司面臨 36B 美元的漏洞，沒有簡單的出路",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-01/a-36b-hole-for-crypto-companies-with-no-easy-way-out-video",
-    "image": null,
-    "pushedAt": "2026-12-01T22:47:28.036Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-01/consumers-deserve-transparent-platform-fortinksy-video",
     "title": "Consumers Deserve Transparent Platform: Fortinksy",
     "titleZh": "消費者值得擁有透明平台：Fortinksy",
@@ -4983,7 +4965,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-Israel-Orthodox-SWAP3-kbfc/02int-Israel-Orthodox-SWAP3-kbfc-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-03T14:58:10.239Z"
+    "pushedAt": "2026-12-03T17:28:29.260Z"
   },
   {
     "id": "https://www.ft.com/content/6294f840-f46d-4653-9f9e-c549f841022d",
@@ -7773,7 +7755,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Germany-Ford-02-wpgh/01Biz-Germany-Ford-02-wpgh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T14:57:45.479Z"
+    "pushedAt": "2026-12-03T17:28:04.381Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/london-stock-picker-vikram-kumar-plans-hedge-fund-relaunch-in-dubai",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03thedocket-nl-coney-cvbg/03thedocket-nl-coney-cvbg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-03T17:18:19.769Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/us-yields-climb-with-technology-shares-as-haven-demand-subsides",
+    "title": "US Yields Climb With Technology Shares as Haven Demand Subsides",
+    "titleZh": "隨著避險需求減弱，美國殖利率隨科技股攀升",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-yields-climb-with-technology-shares-as-haven-demand-subsides",
+    "image": null,
+    "pushedAt": "2026-12-03T17:28:56.336Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-surveillance-12-3-2026-video",
+    "title": "Stocks Fall Ahead of Jensen Huang's Second Day of Testimony on Capitol Hill",
+    "titleZh": "黃仁勳在國會山莊作證第二天，股市下跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-surveillance-12-3-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-03T17:29:00.022Z"
   }
 ]
