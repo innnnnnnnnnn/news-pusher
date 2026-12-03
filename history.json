@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2",
-    "title": "Inflation and interest rates tracker: see how your country compares",
-    "titleZh": "通貨膨脹和利率追蹤器：了解您所在國家/地區的比較情況",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T10:55:37.106Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-01/forget-the-greenspan-put-china-shows-what-real-market-support-is",
-    "title": "Forget the ‘Greenspan Put.’ China Shows What Real Market Support Is",
-    "titleZh": "忘掉「葛林斯潘看跌期權」吧。中國展示了什麼是真正的市場支持",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/forget-the-greenspan-put-china-shows-what-real-market-support-is",
-    "image": null,
-    "pushedAt": "2026-12-01T23:02:20.521Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-01/us-china-trade-tensions",
-    "title": "US-China trade tensions",
-    "titleZh": "中美貿易緊張局勢",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/us-china-trade-tensions",
-    "image": null,
-    "pushedAt": "2026-12-01T23:04:03.471Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-01/salesforce-ceo-marc-benioff-is-on-a-buying-binge-for-ai",
     "title": "Salesforce CEO Marc Benioff Is on a Buying Binge for AI",
     "titleZh": "Salesforce 執行長 Marc Benioff 正熱衷於人工智慧收購",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/2026/12/03/nyregion/nyc-e-bikes-safety-streets-regulations.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03met-ebike-bills-gcvt/03met-ebike-bills-gcvt-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-03T10:57:44.518Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+    "title": "Israeli Extremists Attack 2 Churches in West Bank",
+    "titleZh": "以色列極端分子襲擊約旦河西岸兩座教堂",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-westbank-violence-01-qhmf/01int-westbank-violence-01-qhmf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T10:58:12.983Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+    "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+    "titleZh": "以色列會選出新總理，還是會對伊朗有新的打擊？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T10:58:14.950Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/us-companies-announce-most-november-job-cuts-in-four-years",
+    "title": "US Companies Announce Most November Job Cuts in Four Years",
+    "titleZh": "美國公司宣布四年來最多 11 月裁員",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-companies-announce-most-november-job-cuts-in-four-years",
+    "image": null,
+    "pushedAt": "2026-12-03T10:58:19.716Z"
   }
 ]
