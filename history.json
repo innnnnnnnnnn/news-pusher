@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html",
-    "title": "16 Great Michael Caine Movies: ‘The Dark Knight’ ‘Dirty Rotten Scoundrels’ ‘The Prestige’ and More",
-    "titleZh": "邁克爾凱恩 (Michael Caine) 的 15 場精彩表演值得直播",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/arts/01cul-caine-streaming/01cul-caine-streaming-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T01:21:58.039Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
     "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
     "titleZh": "人工智慧.公司在紐約這個資源匱乏的城市爭奪空間",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-encryption-02-lgtq/03xp-encryption-02-lgtq-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-03T16:08:07.346Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+    "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+    "titleZh": "在與 Alice Huang 有關的中國公司中發現受限的 Nvidia 晶片",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Nvidia-China-01-mtjp/01Biz-Nvidia-China-01-mtjp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T16:08:36.792Z"
   }
 ]
