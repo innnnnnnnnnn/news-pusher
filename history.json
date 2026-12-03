@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
-    "title": "The 10 Best Books of 2026",
-    "titleZh": "2026 年 10 本最佳書籍",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
-    "image": "https://static01.nyt.com/images/2026/12/13/books/13TBR-BEST-BOOKS-TENBEST/13TBR-BEST-BOOKS-TENBEST-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-02T10:23:32.533Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/us/binance-drug-traffickers-iran-north-korea.html",
     "title": "Binance Executive Moved Money Tied to Drug Traffickers, Internal Records Show",
     "titleZh": "內部記錄顯示，幣安高層將與毒販有關的資金轉移",
@@ -4236,7 +4227,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-senegal-sonko-promo-klcg/02int-senegal-sonko-promo-klcg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T08:02:23.283Z"
+    "pushedAt": "2026-12-03T10:05:37.400Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
@@ -6279,7 +6270,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/11/26/hong-kongers-commemorate-the-tai-po-fire",
     "image": null,
-    "pushedAt": "2026-12-03T08:01:45.150Z"
+    "pushedAt": "2026-12-03T10:05:12.619Z"
   },
   {
     "id": "https://flipso.com/p/7eb04991284a5902bfc68c2aef9e1d0b",
@@ -8628,7 +8619,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/uk-consumers-hunt-for-bargains-and-put-more-cash-aside",
     "image": null,
-    "pushedAt": "2026-12-03T08:02:50.008Z"
+    "pushedAt": "2026-12-03T10:06:03.110Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/nippon-life-on-long-term-growth-strategy-video",
     "image": null,
     "pushedAt": "2026-12-03T10:04:44.312Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/dollar-hedging-costs-hit-eight-month-high-as-us-data-fed-loom",
+    "title": "Dollar Hedging Costs Hit Eight-Month High as US Data, Fed Loom",
+    "titleZh": "美國數據和聯準會迫在眉睫，美元對沖成本觸及八個月高點",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/dollar-hedging-costs-hit-eight-month-high-as-us-data-fed-loom",
+    "image": null,
+    "pushedAt": "2026-12-03T10:06:31.231Z"
   }
 ]
