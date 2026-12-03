@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/us/christa-pike-tennessee-execution.html",
-    "title": "Tennessee Will Move Christa Pike From Infirmary Isolation, Lawyers Say",
-    "titleZh": "律師稱，田納西州將把克里斯塔·派克從醫務室隔離中轉移出來",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/us/christa-pike-tennessee-execution.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01nat-pike-mjzh/01nat-pike-mjzh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T01:47:17.729Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
     "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
     "titleZh": "OpenAI 的非營利組織成為美國最大的慈善機構，捐款金額達 1,670 億美元",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
     "image": null,
     "pushedAt": "2026-12-03T23:08:54.675Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-03/huang-s-new-revelations-on-affairs-expose-security-blindspot",
+    "title": "Huang’s New Revelations on Affairs Expose Security Blindspot",
+    "titleZh": "黃的新爆料暴露安全盲點",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/huang-s-new-revelations-on-affairs-expose-security-blindspot",
+    "image": null,
+    "pushedAt": "2026-12-03T23:09:25.590Z"
   }
 ]
