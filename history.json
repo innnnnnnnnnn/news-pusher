@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128",
-    "title": "Eurozone inflation eases to 3.7% in November",
-    "titleZh": "歐元區11月通膨率降至3.7%",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T07:27:29.795Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/dealmakers-notch-best-november-since-99-on-tech-mega-m-a",
     "title": "Dealmakers Notch Best November Since ’99 on Tech Mega M&A",
     "titleZh": "交易撮合者創下自 99 年以來 11 月科技巨頭併購最佳表現",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp-mediumSquareAt3X-v2.jpg",
     "pushedAt": "2026-12-03T08:58:52.393Z"
+  },
+  {
+    "id": "https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html",
+    "title": "Binance Executive Tied to Drug Traffickers",
+    "titleZh": "幣安高層與毒販有聯繫",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html",
+    "image": null,
+    "pushedAt": "2026-12-03T08:59:19.439Z"
   }
 ]
