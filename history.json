@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
-    "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
-    "titleZh": "隨著風險資產復甦和石油上漲，美國 10 年期公債殖利率升至 5% 以上",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
-    "image": null,
-    "pushedAt": "2026-12-01T21:45:11.356Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/jpmorgan-s-michele-sees-good-as-it-gets-market-before-fed-hike",
     "title": "JPMorgan’s Michele Sees ‘Good-as-It-Gets’ Market Before Fed Hike",
     "titleZh": "摩根大通的米歇爾在聯準會升息之前看到了「盡善盡美」的市場",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
     "image": null,
     "pushedAt": "2026-12-03T13:04:45.540Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+    "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+    "titleZh": "以色列艾森科特準備在沒有內塔尼亞胡的情況下組成新政府",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-government-0001-bwhc/01int-israel-government-0001-bwhc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-03T13:05:13.665Z"
   }
 ]
