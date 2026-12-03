@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
-    "title": "The Next Way to Talk to A.I. Might Be Not Talking at All",
-    "titleZh": "與人工智慧對話的下一種方式可能根本不說話",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
-    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/BIZ-TACIT-1-10-twkm/BIZ-TACIT-1-10-twkm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-01T21:35:30.928Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/us/harvard-math-students-artificial-intelligence-experiment.html",
     "title": "How Harvard Math Students Are Using A.I.",
     "titleZh": "哈佛數學學生如何使用人工智慧",
@@ -2967,7 +2958,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/business/energy-environment/us-strait-of-hormuz-china.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-hormuz-beneficiaries-01-lkfh/01biz-hormuz-beneficiaries-01-lkfh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T12:35:56.935Z"
+    "pushedAt": "2026-12-03T14:50:22.028Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
@@ -2976,7 +2967,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-philippines-duterte-scene-01-czlw/02int-philippines-duterte-scene-01-czlw-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-03T12:36:22.420Z"
+    "pushedAt": "2026-12-03T14:50:46.787Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/how-buffett-s-european-advisor-helped-him-dodge-enron-video",
@@ -5019,7 +5010,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-jensen-zjbk/02dc-jensen-zjbk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T12:35:07.163Z"
+    "pushedAt": "2026-12-03T14:49:56.994Z"
   },
   {
     "id": "https://www.economist.com/business/2026/11/26/the-strange-satisfaction-of-eating-on-a-plane",
@@ -7818,7 +7809,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/toronto-home-sales-plunged-in-november-as-rate-hike-put-off-buyers",
     "image": null,
-    "pushedAt": "2026-12-03T12:34:42.242Z"
+    "pushedAt": "2026-12-03T14:49:31.952Z"
   },
   {
     "id": "https://flipso.com/p/9df825a1ec565b398d30c28c82b2a60b",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-03/us-initial-jobless-claims-fall-but-they-may-be-junk-video",
     "image": null,
     "pushedAt": "2026-12-03T14:49:03.888Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-digital-security-concerns-video",
+    "title": "Bitcoin Sinks to Two-Year Low on Digital Security Concerns",
+    "titleZh": "由於數位安全擔憂，比特幣跌至兩年低點",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-digital-security-concerns-video",
+    "image": null,
+    "pushedAt": "2026-12-03T14:51:14.631Z"
   }
 ]
