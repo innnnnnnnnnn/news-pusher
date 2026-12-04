@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-    "title": "Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia",
-    "titleZh": "在北韓向俄羅斯傾斜之際，習近平暗示與金正恩建立更密切的關係",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-china-top-sub-fqvk/01int-nkorea-china-top-sub-fqvk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T15:31:59.450Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html",
     "title": "The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary",
     "titleZh": "第四頻道的休愛德華茲紀錄片遭到強烈反對",
@@ -717,7 +708,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-ukraine-attack-new-zlgv/02int-ukraine-attack-new-zlgv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T14:19:58.989Z"
+    "pushedAt": "2026-12-04T16:42:52.854Z"
   },
   {
     "id": "https://www.ft.com/content/b43107fb-ab55-4509-a2fb-89080f0c1bc6",
@@ -1707,7 +1698,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-04T14:20:48.223Z"
+    "pushedAt": "2026-12-04T16:43:19.731Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/cvc-said-to-exit-kobayashi-buyout-plan-nssk-seeks-new-partner",
@@ -7584,7 +7575,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
     "image": null,
-    "pushedAt": "2026-12-04T14:19:10.493Z"
+    "pushedAt": "2026-12-04T16:42:25.416Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/bing-gordon-on-the-gamification-of-everything-video",
@@ -8205,7 +8196,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/features/2026-12-04/cap-haitien-is-booming-beyond-the-grip-of-haiti-s-gang-violence",
     "image": null,
-    "pushedAt": "2026-12-04T14:21:37.223Z"
+    "pushedAt": "2026-12-04T16:43:47.403Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-04/how-china-s-2027-economic-plans-may-be-shaped-by-latest-us-action",
@@ -8214,7 +8205,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/how-china-s-2027-economic-plans-may-be-shaped-by-latest-us-action",
     "image": null,
-    "pushedAt": "2026-12-04T14:22:03.155Z"
+    "pushedAt": "2026-12-04T16:44:15.207Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
@@ -8223,7 +8214,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-lebanon-hezbollah-01-tcgz/02int-lebanon-hezbollah-01-tcgz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T14:22:27.525Z"
+    "pushedAt": "2026-12-04T16:44:42.733Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-04/nvidia-s-jensen-huang-ripped-by-congress-on-chip-smuggling-extramarital-affairs",
@@ -8232,7 +8223,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/nvidia-s-jensen-huang-ripped-by-congress-on-chip-smuggling-extramarital-affairs",
     "image": null,
-    "pushedAt": "2026-12-04T14:22:51.815Z"
+    "pushedAt": "2026-12-04T16:45:11.119Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/magyar-outlines-plan-to-tap-bank-savings-for-economic-revival",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-markets-wzlt/04biz-jobs-report-markets-wzlt-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T16:41:53.049Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-04/coreweave-shows-markets-open-for-chip-debt-deals-if-not-itself",
+    "title": "CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself",
+    "titleZh": "CoreWeave 表示市場對晶片債務交易持開放態度，但其本身並非如此",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/coreweave-shows-markets-open-for-chip-debt-deals-if-not-itself",
+    "image": null,
+    "pushedAt": "2026-12-04T16:45:40.998Z"
   }
 ]
