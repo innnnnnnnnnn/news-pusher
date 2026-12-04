@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/30/travel/bunk-beds-hotels-cruises.html",
-    "title": "In Hotels and on Cruise Ships, Bunk Beds May Be the Cheaper Option",
-    "titleZh": "在飯店和遊輪上，雙層床可能是更便宜的選擇",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/travel/bunk-beds-hotels-cruises.html",
-    "image": "https://static01.nyt.com/images/2026/11/19/travel/TRAV-FRUGAL-BUNKBEDS1-03/TRAV-FRUGAL-BUNKBEDS1-03-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-03T08:15:32.712Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html",
-    "title": "‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina",
-    "titleZh": "「現在汽車更便宜了」：中國品牌如何撼動阿根廷",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html",
-    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-argentina-ev-01-ktwg/30biz-argentina-ev-01-ktwg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T08:15:55.958Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html",
-    "title": "What Taiwan Can Teach America About Building a Chip Industry",
-    "titleZh": "關於建立晶片產業，台灣可以教美國甚麼",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html",
-    "image": "https://static01.nyt.com/images/2026/11/02/multimedia/02biz-taiwan-chips-01-fhzl/02biz-taiwan-chips-01-fhzl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T23:59:32.456Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/why-dangote-s-nigeria-refinery-ipo-is-such-a-big-deal-for-africa",
     "title": "Why Dangote’s Nigeria Refinery IPO Is Such a Big Deal for Africa",
     "titleZh": "為什麼丹格特的尼日利亞煉油廠首次公開發行對非洲來說如此重要",
@@ -6126,7 +6099,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/Biz-Saudi-Attacks-01-zpmq/Biz-Saudi-Attacks-01-zpmq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T08:04:43.606Z"
+    "pushedAt": "2026-12-04T10:08:19.595Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
     "image": "https://static01.nyt.com/images/2026/12/04/business/00huang-family/00huang-family-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T10:07:53.529Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/opinion/warren-buffett-tax-the-rich.html",
+    "title": "Warren Buffett Was Right. Warren Buffett Was Wrong.",
+    "titleZh": "華倫·巴菲特是對的。華倫·巴菲特錯了。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/opinion/warren-buffett-tax-the-rich.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/opinion/04sarin-image/04sarin-image-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T10:08:47.228Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
+    "title": "The Real Way A.I. Is Going to Ruin Our Lives",
+    "titleZh": "真正的人工智慧之路會毀掉我們的生活",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/opinion/04tarnoff-still/04tarnoff-still-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T10:08:52.705Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-04/global-growth-resilient-but-ai-risks-to-test-buffers-oecd-says",
+    "title": "Global Growth Resilient But AI Risks to Test Buffers, OECD Says",
+    "titleZh": "經合組織表示，全球成長具有彈性，但人工智慧面臨考驗緩衝的風險",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/global-growth-resilient-but-ai-risks-to-test-buffers-oecd-says",
+    "image": null,
+    "pushedAt": "2026-12-04T10:08:58.200Z"
   }
 ]
