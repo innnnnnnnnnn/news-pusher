@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/podcasts/the-daily/encore-episode-what-warren-buffett-understood-about-capitalism.html",
-    "title": "Encore Episode: What Warren Buffett Understood About Capitalism",
-    "titleZh": "安可集：華倫巴菲特對資本主義的理解",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/podcasts/the-daily/encore-episode-what-warren-buffett-understood-about-capitalism.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02thedaily-buffett-encore-copy/02thedaily-buffett-encore-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T23:21:22.364Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
     "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
     "titleZh": "Nvidia 透過首席合規官和追蹤軟體加強晶片控制",
@@ -186,7 +177,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-Buffett-Philanthropy-kwcm/02biz-Buffett-Philanthropy-kwcm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T15:16:31.030Z"
+    "pushedAt": "2026-12-04T17:39:01.971Z"
   },
   {
     "id": "https://www.economist.com/business/2026/11/26/chinese-cities-want-to-become-token-factories-for-the-world",
@@ -8623,12 +8614,12 @@
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
-    "title": "Declining Payrolls and Falling Unemployment? Get Used to It.",
+    "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
     "titleZh": "工資下降和失業率下降？習慣它。",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-labor-market-qlmc/04biz-jobs-report-labor-market-qlmc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T15:19:23.150Z"
+    "pushedAt": "2026-12-04T17:39:28.760Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/blackrock-s-rieder-debt-boom-creating-investor-nirvana-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-alice-VERSION-SWAP-bvlf/03jensen-huang-live-alice-VERSION-SWAP-bvlf-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T17:38:31.903Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-s-crisis-of-faith-grows-over-ai-threat-video",
+    "title": "Crypto’s Crisis of Faith Grows Over AI Threat",
+    "titleZh": "Crypto’s Crisis of Faith Grows Over AI Threat",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-s-crisis-of-faith-grows-over-ai-threat-video",
+    "image": null,
+    "pushedAt": "2026-12-04T17:39:57.902Z"
   }
 ]
