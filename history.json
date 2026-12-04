@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/bea9758f-f430-4ea6-801c-680d7de289ef",
-    "title": "England’s flawed curriculum shake-up",
-    "titleZh": "英國有缺陷的課程改革",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/bea9758f-f430-4ea6-801c-680d7de289ef?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T03:11:41.337Z"
-  },
-  {
     "id": "https://www.ft.com/content/f7e9d98b-f8f7-4a51-a8e0-f341b557bd3d",
     "title": "UK fiscal watchdog open to revising up productivity if AI boost is proven",
     "titleZh": "如果人工智慧的推動得到證實，英國財政監管機構將願意調整生產力",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-immigration-labor-01-mkpv/04biz-immigration-labor-01-mkpv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T17:33:11.520Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
+    "title": "California Judge Likely to Rule Against Tesla in Racism Case",
+    "titleZh": "California Judge Likely to Rule Against Tesla in Racism Case",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
+    "image": "https://static01.nyt.com/images/2026/10/29/multimedia/00biz-Tesla-trial-bpzm/00biz-Tesla-trial-bpzm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T17:33:43.517Z"
   }
 ]
