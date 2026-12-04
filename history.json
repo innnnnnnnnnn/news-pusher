@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819",
-    "title": "Death of a law firm",
-    "titleZh": "韋爾的沒落",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc2d43a8e-c158-426f-95d1-a98cd8400e09.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-03T03:22:28.933Z"
-  },
-  {
     "id": "https://www.ft.com/content/05d3cec9-19c3-4b49-aa0a-00810c2fdd9f",
     "title": "The spectacular rise and fall of Enron",
     "titleZh": "安然公司的輝煌興衰",
@@ -6396,7 +6387,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week",
     "image": null,
-    "pushedAt": "2026-12-04T01:04:55.298Z"
+    "pushedAt": "2026-12-04T03:08:54.006Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/turkey-to-drop-immunity-for-banks-handling-fund-liquidations",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout",
     "image": null,
     "pushedAt": "2026-12-04T02:37:43.279Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-04/gulf-states-press-ahead-with-megaprojects-video",
+    "title": "Gulf States Press Ahead With Megaprojects (Video)",
+    "titleZh": "海灣國家推動大型計畫（影片）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/gulf-states-press-ahead-with-megaprojects-video",
+    "image": null,
+    "pushedAt": "2026-12-04T03:09:18.657Z"
   }
 ]
