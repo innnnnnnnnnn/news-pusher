@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/zip-shares-slump-on-payment-firm-s-plan-to-spin-off-us-business",
-    "title": "Zip Shares Slump on Payment Firm’s Plan to Spin Off US Business",
-    "titleZh": "支付公司計劃剝離美國業務，Zip 股價暴跌",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/zip-shares-slump-on-payment-firm-s-plan-to-spin-off-us-business",
-    "image": null,
-    "pushedAt": "2026-12-02T05:36:38.630Z"
-  },
-  {
-    "id": "https://flipso.com/p/f557505bdf725a9795dd358ba6d06c3c",
-    "title": "Own this website 2026-12-02 03:00",
-    "titleZh": "擁有本網站 2026-12-02 03:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/f557505bdf725a9795dd358ba6d06c3c",
-    "image": null,
-    "pushedAt": "2026-12-02T03:42:36.799Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/weather/ventura-county-thousand-oaks-rain.html",
     "title": "In Hard-Hit Ventura County, Thousand Oaks Gets More Than 10 Inches of Rain",
     "titleZh": "在受災嚴重的文圖拉縣，千橡市降雨量超過 10 英寸",
@@ -5190,7 +5172,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T22:13:22.073Z"
+    "pushedAt": "2026-12-04T00:26:50.594Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/five-takeaways-from-day-two-of-nvidia-s-trip-to-washington",
@@ -6612,7 +6594,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
     "image": null,
-    "pushedAt": "2026-12-03T22:13:46.141Z"
+    "pushedAt": "2026-12-04T00:27:15.541Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/economist-sahm-sees-good-jobs-picture-fed-rate-tension-video",
@@ -7215,7 +7197,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-service-sector-grows-by-most-in-nine-months-on-strong-demand",
     "image": null,
-    "pushedAt": "2026-12-03T22:12:56.371Z"
+    "pushedAt": "2026-12-04T00:26:26.780Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-conciliatory-shift-follows-year-of-megaspeed-deflection",
@@ -7863,7 +7845,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
     "image": null,
-    "pushedAt": "2026-12-03T22:12:31.900Z"
+    "pushedAt": "2026-12-04T00:26:01.794Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/huang-says-he-had-a-security-clearance-but-that-he-did-not-report-his-affair-with-a-chinese-executive",
@@ -8682,7 +8664,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion",
     "image": null,
-    "pushedAt": "2026-12-03T22:14:14.624Z"
+    "pushedAt": "2026-12-04T00:27:40.215Z"
   },
   {
     "id": "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/cantor-backed-bgc-alerts-singapore-police-over-unusual-trades",
     "image": null,
     "pushedAt": "2026-12-04T00:23:07.751Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/arts/music/kyiv-ukraine-russia-airstrikes-opera-house.html",
+    "title": "In Kyiv’s Cultural Heart, Shattered Windows and Broken Lives",
+    "titleZh": "在基輔的文化中心，破碎的窗戶和破碎的生活",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/arts/music/kyiv-ukraine-russia-airstrikes-opera-house.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03cul-ukraine-opera-mvpw/03cul-ukraine-opera-mvpw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T00:28:06.757Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
+    "title": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
+    "titleZh": "美國逮捕俄羅斯記者後，莫斯科警告要報復",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-russia-arrest-vwhb/03dc-russia-arrest-vwhb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T00:28:11.264Z"
   }
 ]
