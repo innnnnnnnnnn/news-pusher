@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-02/us-companies-added-76-000-jobs-in-november-adp-video",
-    "title": "US Companies Added 76,000 Jobs in November: ADP",
-    "titleZh": "ADP：美國企業 11 月新增就業 76,000 個",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-02/us-companies-added-76-000-jobs-in-november-adp-video",
-    "image": null,
-    "pushedAt": "2026-12-02T13:40:14.272Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/us-companies-added-76-000-jobs-in-november-adp-data-show",
     "title": "US Companies Added 76,000 Jobs in November, ADP Data Show",
     "titleZh": "ADP 數據顯示，美國企業 11 月新增就業 76,000 個",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/mozambique-says-paris-club-debt-talks-reach-advanced-stage",
     "image": null,
     "pushedAt": "2026-12-04T11:17:11.090Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html",
+    "title": "What Warren Buffett Meant for Business, Markets and More",
+    "titleZh": "華倫·巴菲特對商業、市場等意味著什麼",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02db-buffett-jlcf/02db-buffett-jlcf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T11:17:40.978Z"
   }
 ]
