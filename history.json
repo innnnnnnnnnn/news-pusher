@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html",
-    "title": "On Trump and Nvidia, Rubio Walks a Delicate Line",
-    "titleZh": "盧比歐在川普和英偉達問題上採取了微妙的路線",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-rubio-tfbz/02dc-rubio-tfbz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T09:27:27.169Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html",
     "title": "How the Trump Administration’s Plans Could Shake Up School Meals",
     "titleZh": "川普政府的計畫如何改變學校膳食",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/higher-employment-makes-the-boc-s-job-easier-canada-daily",
     "image": null,
     "pushedAt": "2026-12-04T22:49:25.628Z"
+  },
+  {
+    "id": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+    "title": "The Aftermath of a Strike in Central Kyiv",
+    "titleZh": "基輔市中心罷工的後果",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+    "image": null,
+    "pushedAt": "2026-12-04T22:49:53.728Z"
   }
 ]
