@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/spain-data-center-rules-put-67-billion-at-risk-woodmac-says",
-    "title": "Spain Data Center Rules Put €67 Billion at Risk, WoodMac Says",
-    "titleZh": "WoodMac 表示，西班牙資料中心規則使 670 億歐元面臨風險",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/spain-data-center-rules-put-67-billion-at-risk-woodmac-says",
-    "image": null,
-    "pushedAt": "2026-12-02T17:04:54.121Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/david-rubenstein-reflects-on-warren-buffett-s-legacy-video",
     "title": "David Rubenstein Reflects on Warren Buffett's Legacy",
     "titleZh": "大衛魯賓斯坦反思華倫巴菲特的遺產",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/how-china-s-2027-economic-plans-may-be-shaped-by-latest-us-action",
     "image": null,
     "pushedAt": "2026-12-04T12:01:20.131Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+    "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+    "titleZh": "黎巴嫩解除真主黨武裝的努力蔓延到貝魯特街頭",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-lebanon-hezbollah-01-tcgz/02int-lebanon-hezbollah-01-tcgz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T12:01:48.192Z"
   }
 ]
