@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/theater/adrienne-kennedy-dead.html",
-    "title": "Adrienne Kennedy Has Died. Her Fierce Plays Challenged Audiences.",
-    "titleZh": "艾德麗安·甘迺迪去世。她激烈的表演挑戰了觀眾。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/theater/adrienne-kennedy-dead.html",
-    "image": "https://static01.nyt.com/images/2021/02/08/obituaries/Kennedy_Adrienne-01/Kennedy_Adrienne-01-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T22:27:37.132Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
     "title": "A White House Ally Could Soon Assume Watchdog Role",
     "titleZh": "白宮盟友很快就會承擔監督者的角色",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-04/bitcoin-s-rout-rattles-crypto-s-pioneers-wall-street-video",
     "image": null,
     "pushedAt": "2026-12-04T22:05:48.643Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
+    "title": "Spain’s election shows how bad housing policy poisons politics",
+    "titleZh": "西班牙大選顯示糟糕的房屋政策如何毒害政治",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
+    "image": null,
+    "pushedAt": "2026-12-04T22:06:18.344Z"
   }
 ]
