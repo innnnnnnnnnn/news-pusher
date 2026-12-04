@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/ubs-faces-fresh-scrutiny-over-us-bank-charter-after-fincen-fine",
-    "title": "UBS Faces Fresh Scrutiny Over US Bank Charter After FinCEN Fine",
-    "titleZh": "FinCEN 罰款後瑞銀面臨美國銀行牌照新審查",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/ubs-faces-fresh-scrutiny-over-us-bank-charter-after-fincen-fine",
-    "image": null,
-    "pushedAt": "2026-12-02T15:45:14.896Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-jensen-huang-arrives-at-gtc-plans-to-speak-at-event",
     "title": "Nvidia’s Huang Feted at GTC While Company Lawyer Gets Probed",
     "titleZh": "Nvidia 的 Jensen Huang 抵達 GTC，計劃在活動中發表演講",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls",
     "image": null,
     "pushedAt": "2026-12-04T13:44:45.441Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html",
+    "title": "Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends",
+    "titleZh": "華倫巴菲特和比爾蓋茲：不匹配的億萬富翁，好朋友",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/02Biz-Buffett-Gates-01-wzvl/02Biz-Buffett-Gates-01-wzvl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T13:45:14.088Z"
   }
 ]
