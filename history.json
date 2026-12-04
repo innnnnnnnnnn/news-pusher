@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/softbank-bat-headline-1-5-billion-equity-deal-boom-in-india",
-    "title": "SoftBank, BAT Headline $1.5 Billion Equity Deal Boom in India",
-    "titleZh": "軟銀和英美菸草成為印度 15 億美元股權交易熱潮的頭條新聞",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/softbank-bat-headline-1-5-billion-equity-deal-boom-in-india",
-    "image": null,
-    "pushedAt": "2026-12-02T09:57:32.541Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-02/lunate-targets-new-fundraise-video",
-    "title": "Lunate Targets New Fundraise",
-    "titleZh": "Lunate 瞄準新的籌款目標",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-02/lunate-targets-new-fundraise-video",
-    "image": null,
-    "pushedAt": "2026-12-02T09:58:47.621Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/insight-with-haslinda-amin-12-1-2026-video",
     "title": "Warren Buffett's Legacy in Asia and the AI Era",
     "titleZh": "華倫巴菲特在亞洲和人工智慧時代的遺產",
@@ -4182,7 +4164,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-skorea-opera-01-fmcj/03int-skorea-opera-01-fmcj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T03:04:51.555Z"
+    "pushedAt": "2026-12-04T05:10:08.451Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/what-jensen-huang-and-nvidia-said-about-megaspeed-a-timeline",
     "image": null,
     "pushedAt": "2026-12-04T05:09:42.246Z"
+  },
+  {
+    "id": "https://www.ft.com/content/69d78ca3-af26-4334-bc81-4f43d74b1b73",
+    "title": "Credit insurers pull cover on UK housebuilder Vistry",
+    "titleZh": "信用保險公司不再為英國房屋建築商 Vistry 提供保險",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/69d78ca3-af26-4334-bc81-4f43d74b1b73?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-04T05:10:35.412Z"
+  },
+  {
+    "id": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92",
+    "title": "Gold Fields goes against the commodity M&A rule book",
+    "titleZh": "Gold Fields 違反大宗商品併購規則手冊",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-04T05:10:40.273Z"
   }
 ]
