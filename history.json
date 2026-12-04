@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
-    "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
-    "titleZh": "艾森科特推翻內塔尼亞胡的能力可能依賴兩位拉比",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-Israel-Orthodox-SWAP3-kbfc/02int-Israel-Orthodox-SWAP3-kbfc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T20:53:25.714Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
-    "title": "Where Chinese A.I. Goes From Here",
-    "titleZh": "中國人工智慧從這裡開始",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-theworld-huawei-cqkj-promo/03int-theworld-huawei-cqkj-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T19:02:14.234Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
     "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
     "titleZh": "黎巴嫩逮捕被控化學武器攻擊的前敘利亞將軍",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-meta-s-design-chief-on-the-new-muse-charm",
     "image": null,
     "pushedAt": "2026-12-04T20:01:49.976Z"
+  },
+  {
+    "id": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3",
+    "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+    "titleZh": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-04T20:02:21.676Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+    "title": "Jensen Huang’s Testimony Reveals Blind Spot on China",
+    "titleZh": "Jensen Huang’s Testimony Reveals Blind Spot on China",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-HUANG-ASSESS-pgzf/04dc-HUANG-ASSESS-pgzf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T20:02:26.205Z"
   }
 ]
