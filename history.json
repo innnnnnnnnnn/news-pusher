@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-open-interest-12-2-2026-video",
-    "title": "Huang Reverses China Chip Denials, Remembering Warren Buffett",
-    "titleZh": "黃扭轉對中國晶片的否認，紀念沃倫·巴菲特",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-open-interest-12-2-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-02T20:55:46.706Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/us-copper-imports-plunge-as-tariff-driven-trade-loses-steam",
     "title": "US Copper Imports Plunge as Trade Flows Shift Toward China",
     "titleZh": "隨著貿易流向中國轉移，美國銅進口大幅下降",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/business/economy/heres-the-latest.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-lmpg/04biz-jobs-report-lmpg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T17:34:44.669Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html",
+    "title": "U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds",
+    "titleZh": "U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-population-fmql/02xp-population-fmql-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T17:35:16.566Z"
   }
 ]
