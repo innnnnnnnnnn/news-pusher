@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f7e9d98b-f8f7-4a51-a8e0-f341b557bd3d",
-    "title": "UK fiscal watchdog open to revising up productivity if AI boost is proven",
-    "titleZh": "如果人工智慧的推動得到證實，英國財政監管機構將願意調整生產力",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f7e9d98b-f8f7-4a51-a8e0-f341b557bd3d?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T03:12:39.219Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html",
-    "title": "U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds",
-    "titleZh": "報告發現，由於移民減少，2026 年美國人口將減少",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-population-fmql/02xp-population-fmql-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T16:40:56.032Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-open-interest-12-2-2026-video",
     "title": "Huang Reverses China Chip Denials, Remembering Warren Buffett",
     "titleZh": "黃扭轉對中國晶片的否認，紀念沃倫·巴菲特",
@@ -8646,7 +8628,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-arch-zjqt/04dc-arch-zjqt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T15:12:31.905Z"
+    "pushedAt": "2026-12-04T17:34:14.519Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/us-consumer-sentiment-rises-to-10-month-high-on-economic-outlook",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
     "image": "https://static01.nyt.com/images/2026/10/29/multimedia/00biz-Tesla-trial-bpzm/00biz-Tesla-trial-bpzm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T17:33:43.517Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-pinned",
+    "title": "Here’s the latest.",
+    "titleZh": "Here’s the latest.",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-pinned",
+    "image": null,
+    "pushedAt": "2026-12-04T17:34:41.131Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/business/economy/heres-the-latest.html",
+    "title": "Here’s the latest.",
+    "titleZh": "Here’s the latest.",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/business/economy/heres-the-latest.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-lmpg/04biz-jobs-report-lmpg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T17:34:44.669Z"
   }
 ]
