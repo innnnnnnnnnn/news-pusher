@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/5395d353-4b3e-457d-8455-1f6850d619aa",
-    "title": "The power of the pollera",
-    "titleZh": "波萊拉的力量",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5395d353-4b3e-457d-8455-1f6850d619aa",
-    "image": null,
-    "pushedAt": "2026-12-02T09:30:28.637Z"
-  },
-  {
     "id": "https://www.ft.com/content/f46c6435-365c-41e3-866e-84f205931184",
     "title": "Warren Buffett dies at 96",
     "titleZh": "華倫巴菲特去世，享年 96 歲",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/india-bond-traders-divided-over-the-size-of-rbi-s-rate-hike",
     "image": null,
     "pushedAt": "2026-12-04T02:33:01.913Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-04/conduent-faces-bid-for-board-control-by-darwin-deason-s-trust",
+    "title": "Conduent Faces Bid for Board Control by Darwin Deason’s Trust",
+    "titleZh": "Conduent 面臨達爾文迪森信託公司董事會控制權的競購",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/conduent-faces-bid-for-board-control-by-darwin-deason-s-trust",
+    "image": null,
+    "pushedAt": "2026-12-04T02:33:31.486Z"
   }
 ]
