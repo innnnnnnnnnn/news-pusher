@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
-    "title": "Salesforce Falls After Failing to Calm Fears Over AI, Deals",
-    "titleZh": "Salesforce 公佈的前景未達預期，加劇了人們的不安",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
-    "image": null,
-    "pushedAt": "2026-12-03T23:18:06.505Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
     "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
     "titleZh": "大學理事會稱駭客使用人工智慧存取學生帳戶的工具",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-china-cyber-kvzh/04dc-china-cyber-kvzh-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T20:38:02.826Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
+    "title": "Meat is getting more expensive—except pork",
+    "titleZh": "肉類變得越來越貴——除了豬肉",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
+    "image": null,
+    "pushedAt": "2026-12-04T20:38:31.742Z"
   }
 ]
