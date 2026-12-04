@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-    "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
-    "titleZh": "黎巴嫩逮捕被控化學武器攻擊的前敘利亞將軍",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-Lebanon-Enforcer-vblh/30int-Lebanon-Enforcer-vblh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T20:53:17.226Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
     "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
     "titleZh": "隨著霍爾木茲戰事升級，伊朗正在襲擊船隻和美國無人機",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-HUANG-ASSESS-pgzf/04dc-HUANG-ASSESS-pgzf-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T20:02:26.205Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
+    "title": "Where Chinese A.I. Goes From Here",
+    "titleZh": "Where Chinese A.I. Goes From Here",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-theworld-huawei-cqkj-promo/03int-theworld-huawei-cqkj-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T20:02:58.211Z"
   }
 ]
