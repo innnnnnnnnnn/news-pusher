@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video",
-    "title": "Warren Buffett's Japan Investment Legacy",
-    "titleZh": "華倫巴菲特的日本投資遺產",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video",
-    "image": null,
-    "pushedAt": "2026-12-02T06:47:19.468Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope",
-    "title": "China Bond Yields Resume Grind Lower on Weak Data, Rate-Cut Hope",
-    "titleZh": "由於數據疲軟和降息希望，中國債券殖利率繼續走低",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope",
-    "image": null,
-    "pushedAt": "2026-12-02T06:48:53.399Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields",
     "title": "Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields",
     "titleZh": "印尼債券 18 個月以來最大程度吸引外國需求，主要靠收益率",
@@ -3210,7 +3192,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-Buffett-Philanthropy-kwcm/02biz-Buffett-Philanthropy-kwcm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T21:53:17.043Z"
+    "pushedAt": "2026-12-04T00:01:55.421Z"
   },
   {
     "id": "https://www.economist.com/business/2026/11/26/chinese-cities-want-to-become-token-factories-for-the-world",
@@ -6585,7 +6567,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T21:53:41.575Z"
+    "pushedAt": "2026-12-04T00:02:20.772Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-brief-12-03-2026-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-sinking-stock-takes-a-toll-on-morale-among-employees",
     "image": null,
     "pushedAt": "2026-12-04T00:01:27.349Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/us/politics/trump-pardons-clean-air-act-violators-drug-offenders.html",
+    "title": "Trump Pardons Clean Air Act Violators, Drug Offenders",
+    "titleZh": "川普赦免清潔空氣法違規者和毒品犯罪者",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-pardons-clean-air-act-violators-drug-offenders.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-pardons-cbhj/03dc-pardons-cbhj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T00:02:48.502Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
+    "title": "Judge Blocks Washington State’s Transgender Sports Ban for Now",
+    "titleZh": "法官暫時阻止華盛頓州的跨性別運動禁令",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-washington-trans-1-kgvt/03nat-washington-trans-1-kgvt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T00:02:52.358Z"
   }
 ]
