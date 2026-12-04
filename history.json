@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
-    "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
-    "titleZh": "挪威執政黨罷免諾貝爾和平獎委員會主席",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-norway-nobels-01-qmcj/02int-norway-nobels-01-qmcj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T15:34:48.663Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/buffett-s-lessons-are-too-powerful-to-fade-away-levin-video",
     "title": "Buffett's Lessons Are Too Powerful to Fade Away Says Levin",
     "titleZh": "萊文說巴菲特的教訓太強大了，無法消失",
@@ -2076,7 +2067,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a5890d35-103c-4901-8910-4ed29c7af1c1?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-04T13:39:48.011Z"
+    "pushedAt": "2026-12-04T16:06:47.465Z"
   },
   {
     "id": "https://www.ft.com/content/9ca87a05-7c79-4256-b050-59e4977847b3",
@@ -2949,7 +2940,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-04T13:38:10.009Z"
+    "pushedAt": "2026-12-04T16:05:06.796Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/ezra-klein-on-ai-infrastructure-and-abundance",
@@ -3417,7 +3408,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
     "image": null,
-    "pushedAt": "2026-12-04T13:37:45.588Z"
+    "pushedAt": "2026-12-04T16:04:41.376Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
@@ -6405,7 +6396,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/01cul-inter-alia-1-vtqm/01cul-inter-alia-1-vtqm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T13:39:23.377Z"
+    "pushedAt": "2026-12-04T16:06:22.797Z"
   },
   {
     "id": "https://flipso.com/p/e600ed7a1d675821901df5b02341551c",
@@ -7377,7 +7368,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/arts/television/late-night-jensen-huang-affair.html",
     "image": null,
-    "pushedAt": "2026-12-04T13:38:34.326Z"
+    "pushedAt": "2026-12-04T16:05:32.373Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/swiss-re-plans-1-billion-additional-share-buyback",
@@ -8182,12 +8173,12 @@
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-    "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+    "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
     "titleZh": "黑海航運襲擊威脅全球糧食供應",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-black-sea-food-01-jgfw/04int-black-sea-food-01-jgfw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T13:38:58.809Z"
+    "pushedAt": "2026-12-04T16:05:57.851Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-04/apple-google-deepseek-warn-of-encryption-risks-from-ai-discoveries",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html",
     "image": null,
     "pushedAt": "2026-12-04T16:04:12.370Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-04/ai-posts-are-all-over-linkedin-despite-slop-crackdown-video",
+    "title": "AI Posts Are All Over LinkedIn Despite Slop Crackdown (Video)",
+    "titleZh": "儘管嚴厲打擊，人工智慧貼文遍布 LinkedIn（影片）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-posts-are-all-over-linkedin-despite-slop-crackdown-video",
+    "image": null,
+    "pushedAt": "2026-12-04T16:07:14.139Z"
   }
 ]
