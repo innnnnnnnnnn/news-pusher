@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-02/new-opportunities-in-private-equity-video",
-    "title": "New Opportunities in Private Equity",
-    "titleZh": "私募股權的新機遇",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-02/new-opportunities-in-private-equity-video",
-    "image": null,
-    "pushedAt": "2026-12-02T16:18:28.304Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/is-there-another-warren-buffett-like-investor-out-there-video",
     "title": "Is There Another Warren Buffett-Like Investor Out There?",
     "titleZh": "是否有另一個像華倫巴菲特那樣的投資者？",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
     "image": null,
     "pushedAt": "2026-12-04T13:52:53.979Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion",
+    "title": "The world’s least likely AI champion",
+    "titleZh": "世界上最不可能成為人工智慧冠軍的人",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion",
+    "image": null,
+    "pushedAt": "2026-12-04T13:53:22.532Z"
   }
 ]
