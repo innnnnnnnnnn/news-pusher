@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/091616f2-1584-438d-8c47-8c7a485a0833",
-    "title": "In Paris, leftwing economists feel they are winning the battle",
-    "titleZh": "在巴黎，左翼經濟學家認為他們正在贏得這場戰鬥",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/091616f2-1584-438d-8c47-8c7a485a0833",
-    "image": null,
-    "pushedAt": "2026-12-04T07:32:30.678Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/eu-to-end-gas-storage-targets-in-shift-to-market-led-system",
-    "title": "EU to End Gas-Storage Targets in Shift to Market-Led System",
-    "titleZh": "歐盟將結束天然氣儲存目標，轉向市場主導系統",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/eu-to-end-gas-storage-targets-in-shift-to-market-led-system",
-    "image": null,
-    "pushedAt": "2026-12-02T13:40:43.622Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-02/ai-shows-more-signs-of-upending-banks-back-offices-in-places-like-india",
     "title": "AI Shows More Signs of Upending Banks’ Back Offices in Places Like India",
     "titleZh": "人工智慧在印度等地顯示出更多顛覆銀行後台的跡象",
@@ -4776,7 +4758,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03thedaily-alice-huang3-czmw/03thedaily-alice-huang3-czmw-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-04T07:00:16.207Z"
+    "pushedAt": "2026-12-04T08:59:35.608Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
@@ -4785,7 +4767,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
     "image": null,
-    "pushedAt": "2026-12-04T07:00:39.677Z"
+    "pushedAt": "2026-12-04T08:59:59.026Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
@@ -5077,12 +5059,12 @@
   },
   {
     "id": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222",
-    "title": "ICE detains Russian state TV journalist",
+    "title": "ICE detains Russian state TV journalist in Washington",
     "titleZh": "ICE 拘留俄羅斯國家記者",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-04T01:48:47.178Z"
+    "pushedAt": "2026-12-04T08:59:12.321Z"
   },
   {
     "id": "https://www.ft.com/content/0d5550fd-5215-46ca-9919-bd34e180c5c9",
@@ -5433,7 +5415,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/11/29/taiwans-ruling-party-gains-in-local-elections",
     "image": null,
-    "pushedAt": "2026-12-04T07:01:02.761Z"
+    "pushedAt": "2026-12-04T09:00:22.320Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html",
@@ -7278,7 +7260,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/df8c250a-769e-49da-8363-a0224258cfb8?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb0bfe059-57d0-42ec-9d83-ea3d014da7eb.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-04T07:01:26.137Z"
+    "pushedAt": "2026-12-04T09:00:45.802Z"
   },
   {
     "id": "https://flipso.com/p/bc6354565a2957489645ca8623fd7e90",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/34ee4101-a3ee-4ea7-999a-afea8b807b57",
     "image": null,
     "pushedAt": "2026-12-04T08:58:46.247Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-04/bing-gordon-on-the-gamification-of-everything",
+    "title": "Bing Gordon on the Gamification of Everything",
+    "titleZh": "Bing Gordon 談一切的遊戲化",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/bing-gordon-on-the-gamification-of-everything",
+    "image": null,
+    "pushedAt": "2026-12-04T09:01:12.140Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/audio/2026-12-04/odd-lots-gordon-on-the-gamification-of-everything-podcast",
+    "title": "Odd Lots: Gordon on the Gamification of Everything (Podcast)",
+    "titleZh": "奇怪的事情：戈登談一切的遊戲化（Podcast）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/audio/2026-12-04/odd-lots-gordon-on-the-gamification-of-everything-podcast",
+    "image": null,
+    "pushedAt": "2026-12-04T09:01:19.137Z"
   }
 ]
