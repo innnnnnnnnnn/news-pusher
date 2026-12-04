@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/05d3cec9-19c3-4b49-aa0a-00810c2fdd9f",
-    "title": "The spectacular rise and fall of Enron",
-    "titleZh": "安然公司的輝煌興衰",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/05d3cec9-19c3-4b49-aa0a-00810c2fdd9f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-02T11:31:54.137Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
     "title": "Pedro Sánchez Loses Re-election in Spain to Conservatives",
     "titleZh": "佩德羅·桑切斯在西班牙連任中輸給保守黨",
@@ -528,7 +519,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-buffett-diet-hwmg/02xp-buffett-diet-hwmg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T01:06:08.974Z"
+    "pushedAt": "2026-12-04T03:10:33.680Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html",
@@ -1905,7 +1896,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/02Biz-Buffett-Gates-01-wzvl/02Biz-Buffett-Gates-01-wzvl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T01:05:44.981Z"
+    "pushedAt": "2026-12-04T03:10:09.131Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/ubs-faces-fresh-scrutiny-over-us-bank-charter-after-fincen-fine",
@@ -5793,7 +5784,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/03/mongolias-president-resigns-but-is-not-quitting-the-arena",
     "image": null,
-    "pushedAt": "2026-12-04T01:05:20.182Z"
+    "pushedAt": "2026-12-04T03:09:45.446Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-03/charts-point-to-a-tough-road-for-us-stocks-rebound",
@@ -7017,7 +7008,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
     "image": null,
-    "pushedAt": "2026-12-04T01:06:34.190Z"
+    "pushedAt": "2026-12-04T03:10:58.234Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
@@ -7602,7 +7593,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-jensen-scene-1-zwhp/03biz-jensen-scene-1-zwhp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T01:06:59.182Z"
+    "pushedAt": "2026-12-04T03:11:23.060Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/style/jensen-huang-nvidia-insults.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-04/gulf-states-press-ahead-with-megaprojects-video",
     "image": null,
     "pushedAt": "2026-12-04T03:09:18.657Z"
+  },
+  {
+    "id": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f",
+    "title": "Korean stocks rally towards bull market as AI trade recovers",
+    "titleZh": "隨著人工智慧貿易的復甦，韓國股市走向牛市",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-04T03:11:49.766Z"
   }
 ]
