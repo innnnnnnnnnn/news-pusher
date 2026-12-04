@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/weather/california-rain-totals-storm.html",
-    "title": "California Storm’s Rain Totals Set Records in Los Angeles and Beyond",
-    "titleZh": "加州風暴的降雨總量創下了洛杉磯及其他地區的記錄",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/weather/california-rain-totals-storm.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02wea-californiarain-zghc/02wea-californiarain-zghc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T17:22:17.431Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/vistra-diamondback-plan-2-3-billion-data-center-in-west-texas",
     "title": "Vistra, Diamondback Plan $2.3 Billion Data Center in West Texas",
     "titleZh": "Vistra、Diamondback 計畫斥資 23 億美元在德州西部建造資料中心",
@@ -5460,7 +5451,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-gop-nvidia-01-ktgf/03dc-gop-nvidia-01-ktgf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T09:39:38.332Z"
+    "pushedAt": "2026-12-04T12:08:35.436Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/alice-schroeder-on-warren-buffett-s-legacy",
@@ -8349,7 +8340,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/uk-housebuilding-posts-sharpest-drop-in-almost-a-year-pmi-shows",
     "image": null,
-    "pushedAt": "2026-12-04T09:39:12.493Z"
+    "pushedAt": "2026-12-04T12:08:10.836Z"
   },
   {
     "id": "https://www.ft.com/content/c0dffc84-262d-44d4-85e6-2b367d1a828a",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/13385607-f507-4ccb-b8dc-66bb5190fd19?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-04T12:07:42.894Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-04/the-opening-trade-12-04-2026-video",
+    "title": "Bitcoin Extends Losses, OpenAI Report Revives Payoff Fears",
+    "titleZh": "比特幣擴大損失，OpenAI 報告重燃回報擔憂",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-opening-trade-12-04-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-04T12:09:04.015Z"
   }
 ]
