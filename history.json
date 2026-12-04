@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html",
-    "title": "She Asked 27 Former Boko Haram Members How the Group Uses A.I. Their Answers Scared Her.",
-    "titleZh": "人工智慧.有恐怖主義問題",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html",
-    "image": null,
-    "pushedAt": "2026-12-02T23:37:42.040Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
     "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
     "titleZh": "英偉達首席律師將在國會閉門作證",
@@ -3525,7 +3516,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
     "image": null,
-    "pushedAt": "2026-12-04T04:54:49.359Z"
+    "pushedAt": "2026-12-04T06:52:37.920Z"
   },
   {
     "id": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0",
@@ -5082,7 +5073,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-westbank-violence-01-qhmf/01int-westbank-violence-01-qhmf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T04:54:01.034Z"
+    "pushedAt": "2026-12-04T06:51:50.680Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
@@ -5091,7 +5082,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T04:54:25.736Z"
+    "pushedAt": "2026-12-04T06:52:14.050Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/us-companies-announce-most-november-job-cuts-in-four-years",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/3f0535df-5489-4a49-b7b0-9e5dcbf7df1c?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-04T06:51:23.872Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-04/the-asia-trade-12-4-2026-video",
+    "title": "Jensen Huang Grilled by US Senate Over Chips, Infidelity",
+    "titleZh": "黃仁勳因薯條、不忠問題被美國參議院拷打",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-asia-trade-12-4-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-04T06:53:02.575Z"
   }
 ]
