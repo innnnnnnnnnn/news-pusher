@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/8534960f-a206-40de-a598-5be6c3356783",
-    "title": "Prudent banking is undermining our national security",
-    "titleZh": "審慎的銀行業正在損害我們的國家安全",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/8534960f-a206-40de-a598-5be6c3356783",
-    "image": null,
-    "pushedAt": "2026-12-03T04:57:36.484Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
     "title": "Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia",
     "titleZh": "在北韓向俄羅斯傾斜之際，習近平暗示與金正恩建立更密切的關係",
@@ -141,7 +132,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-population-fmql/02xp-population-fmql-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T14:18:21.855Z"
+    "pushedAt": "2026-12-04T16:40:56.032Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-open-interest-12-2-2026-video",
@@ -690,7 +681,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-theworld-huawei-cqkj-promo/03int-theworld-huawei-cqkj-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T14:17:32.971Z"
+    "pushedAt": "2026-12-04T16:40:00.967Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
@@ -7584,7 +7575,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-nepal-deaths-ktwv/04xp-nepal-deaths-ktwv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T14:18:46.245Z"
+    "pushedAt": "2026-12-04T16:41:23.388Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
@@ -8178,16 +8169,16 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-strategies-buffett-pgth/02biz-strategies-buffett-pgth-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T14:17:07.841Z"
+    "pushedAt": "2026-12-04T16:39:33.563Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-    "title": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
+    "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
     "titleZh": "「問題是為什麼」：隨著俄羅斯放大嘲笑的文字記錄，歐洲思考動機",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04-int-UK-RUSSIA-DIPLO-1-cvfk/04-int-UK-RUSSIA-DIPLO-1-cvfk-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-04T14:17:57.289Z"
+    "pushedAt": "2026-12-04T16:40:28.671Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-data-key-for-fed-rate-path-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
     "image": null,
     "pushedAt": "2026-12-04T16:37:10.318Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+    "title": "Stocks Drop on Jobs and Tech Sector Worries",
+    "titleZh": "受就業與科技產業憂慮影響，股市下跌",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-markets-wzlt/04biz-jobs-report-markets-wzlt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T16:41:53.049Z"
   }
 ]
