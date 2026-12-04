@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/c8258293-fcb7-49c6-acde-5c637aeb08c8",
-    "title": "Dozens die in Iran from alcohol poisoning",
-    "titleZh": "伊朗數十人因酒精中毒死亡",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/c8258293-fcb7-49c6-acde-5c637aeb08c8",
-    "image": null,
-    "pushedAt": "2026-12-02T19:49:26.153Z"
-  },
-  {
     "id": "https://www.ft.com/content/2a7480f8-22ac-4955-9714-a3c4a90a2814",
     "title": "UK envoy reassured Trump officials over Burnham’s AI push",
     "titleZh": "英國特使就伯納姆的人工智慧推動向川普官員保證",
@@ -5568,7 +5559,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-service-sector-grows-by-most-in-nine-months-on-strong-demand",
     "image": null,
-    "pushedAt": "2026-12-04T08:38:07.908Z"
+    "pushedAt": "2026-12-04T10:47:39.721Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-conciliatory-shift-follows-year-of-megaspeed-deflection",
@@ -7035,7 +7026,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion",
     "image": null,
-    "pushedAt": "2026-12-04T08:38:31.087Z"
+    "pushedAt": "2026-12-04T10:48:05.078Z"
   },
   {
     "id": "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
@@ -7359,7 +7350,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/arts/music/kyiv-ukraine-russia-airstrikes-opera-house.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03cul-ukraine-opera-mvpw/03cul-ukraine-opera-mvpw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T08:38:54.475Z"
+    "pushedAt": "2026-12-04T10:48:30.397Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
@@ -7710,7 +7701,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/conduent-faces-bid-for-board-control-by-darwin-deason-s-trust",
     "image": null,
-    "pushedAt": "2026-12-04T08:37:21.200Z"
+    "pushedAt": "2026-12-04T10:47:15.134Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-investors-ignore-huang-senate-drama-with-earnings-booming",
@@ -8619,7 +8610,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/brookfield-faces-uk-tax-challenge-over-inter-company-loans",
     "image": null,
-    "pushedAt": "2026-12-04T08:36:54.324Z"
+    "pushedAt": "2026-12-04T10:46:50.692Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/jefferies-wood-calls-year-end-stock-rally-after-ai-chip-rout",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-fed-wvpc/04biz-jobs-report-fed-wvpc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T10:46:21.782Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-s-radev-says-another-rate-hike-is-a-real-possibility",
+    "title": "ECB’s Radev Says Another Rate Hike Is a Real Possibility",
+    "titleZh": "歐洲央行拉德夫稱再次升息確實有可能",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-s-radev-says-another-rate-hike-is-a-real-possibility",
+    "image": null,
+    "pushedAt": "2026-12-04T10:48:58.344Z"
   }
 ]
