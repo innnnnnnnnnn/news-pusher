@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/business/2026/11/26/the-strange-satisfaction-of-eating-on-a-plane",
-    "title": "The strange satisfaction of eating on a plane",
-    "titleZh": "在飛機上吃飯有種奇怪的滿足感",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/11/26/the-strange-satisfaction-of-eating-on-a-plane",
-    "image": null,
-    "pushedAt": "2026-12-03T12:35:32.375Z"
-  },
-  {
-    "id": "https://www.ft.com/content/2f7a77f4-6c4b-4c5d-9d7f-44bf60311958",
-    "title": "Elliott wants Northern Star to open $26bn takeover talks with Gold Fields",
-    "titleZh": "艾利歐特希望 Northern Star 與 Gold Fields 展開 260 億美元的收購談判",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/2f7a77f4-6c4b-4c5d-9d7f-44bf60311958?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T21:52:20.980Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html",
     "title": "Warren Buffett Didn’t Need His Name on a Building",
     "titleZh": "華倫巴菲特不需要在建築物上寫下他的名字",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-spain-sanchez-01-zlwb/02int-spain-sanchez-01-zlwb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T18:13:08.282Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
+    "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress",
+    "titleZh": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-jensen-zjbk/02dc-jensen-zjbk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T18:13:39.562Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+    "title": "Bitcoin Slides Below $50,000 on AI-Driven Encryption Fears",
+    "titleZh": "Bitcoin Slides Below $50,000 on AI-Driven Encryption Fears",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+    "image": null,
+    "pushedAt": "2026-12-04T18:13:44.437Z"
   }
 ]
