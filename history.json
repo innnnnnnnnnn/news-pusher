@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html",
-    "title": "Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison",
-    "titleZh": "一位總統候選人被剝奪了學位，但在監獄中獲得了另一個學位",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html",
-    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-turkey-opposition-01-tkcb/30int-turkey-opposition-01-tkcb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T17:25:05.863Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/nasdaq-what-investors-can-expect-from-24-hour-trading-video",
     "title": "Nasdaq CEO: What Investors Can Expect From 24-Hour Trading",
     "titleZh": "納斯達克執行長：投資者對 24 小時交易有何期待",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T18:26:49.885Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-04/covenant-raises-500-million-to-scale-missile-production-video",
+    "title": "Covenant Raises $500 Million to Scale Missile Production",
+    "titleZh": "Covenant Raises $500 Million to Scale Missile Production",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/covenant-raises-500-million-to-scale-missile-production-video",
+    "image": null,
+    "pushedAt": "2026-12-04T18:27:20.752Z"
   }
 ]
