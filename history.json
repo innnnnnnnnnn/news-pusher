@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/us/politics/smithsonian-asian-american-pacific-islander-museum.html",
-    "title": "Commission Pushes to Create a National Museum on Asian American History",
-    "titleZh": "委員會推動成立亞裔美國人歷史國家博物館",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/us/politics/smithsonian-asian-american-pacific-islander-museum.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02nat-asian-museum-mvbj/02nat-asian-museum-mvbj-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-02T10:51:14.225Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-02/mitsui-osk-ceo-sees-shift-to-shorter-tanker-deals-video",
-    "title": "Mitsui OSK CEO Sees Shift to Shorter Tanker Deals",
-    "titleZh": "Mitsui OSK執行長認為轉向較短的油輪交易",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-02/mitsui-osk-ceo-sees-shift-to-shorter-tanker-deals-video",
-    "image": null,
-    "pushedAt": "2026-12-02T06:55:09.306Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
     "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
     "titleZh": "隨著德國極右派接近掌權，間諜頭目採取行動保護國家機密",
@@ -3822,7 +3804,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-03T22:46:07.066Z"
+    "pushedAt": "2026-12-04T01:01:53.370Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/why-australia-doesn-t-have-us-style-30-year-fixed-rate-mortgages",
@@ -7854,7 +7836,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03cli-permitting-trump-wind-01-fqkz/03cli-permitting-trump-wind-01-fqkz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T22:46:31.252Z"
+    "pushedAt": "2026-12-04T01:02:17.570Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-reform-law.html",
@@ -7863,7 +7845,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-reform-law.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02nat-tribes-permitting-1-ztcf/02nat-tribes-permitting-1-ztcf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T22:46:55.799Z"
+    "pushedAt": "2026-12-04T01:02:42.446Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-says-he-doesn-t-know-details-of-sec-conversations",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-legal-exposure-for-jensen-huang-and-nvidia-video",
     "image": null,
     "pushedAt": "2026-12-04T01:01:26.265Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb",
+    "title": "Korean Stocks Rise 20% in Seven Sessions as Chipmakers Climb",
+    "titleZh": "隨著晶片製造商股價上漲，韓國股市連續七個交易日上漲 20%",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb",
+    "image": null,
+    "pushedAt": "2026-12-04T01:03:08.635Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-04/inside-china-s-ai-love-doll-factories-video",
+    "title": "Inside China’s AI Love Doll Factories",
+    "titleZh": "中國人工智慧娃娃工廠內部",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/inside-china-s-ai-love-doll-factories-video",
+    "image": null,
+    "pushedAt": "2026-12-04T01:03:13.211Z"
   }
 ]
