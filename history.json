@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html",
-    "title": "Best Movies of 2026",
-    "titleZh": "2026 年最佳電影",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html",
-    "image": null,
-    "pushedAt": "2026-12-03T09:16:55.878Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/us/politics/federal-election-commission-paralysis.html",
     "title": "Why a Toothless U.S. Agency Could Offer an ‘Open Invitation to Corruption’",
     "titleZh": "2028 年競選臨近，聯邦競選監督機構步履蹣跚",
@@ -2913,7 +2904,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-tureen-mvth/02xp-tureen-mvth-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T05:49:45.192Z"
+    "pushedAt": "2026-12-04T07:52:41.474Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/opinion/warren-buffett-death.html",
@@ -7683,7 +7674,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-04T05:49:21.959Z"
+    "pushedAt": "2026-12-04T07:52:17.932Z"
   },
   {
     "id": "https://flipso.com/p/62fc1eca0705549681bed2d31112cfff",
@@ -8641,12 +8632,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-s-prabowo-seeks-to-contain-deadly-unrest-in-papua",
-    "title": "Indonesia’s Prabowo Seeks to Contain Deadly Unrest in Papua",
+    "title": "Prabowo Seeks to Contain Papua Unrest as Deaths Climb to 62",
     "titleZh": "印尼普拉博沃尋求遏制巴布亞的致命騷亂",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-s-prabowo-seeks-to-contain-deadly-unrest-in-papua",
     "image": null,
-    "pushedAt": "2026-12-04T05:48:55.072Z"
+    "pushedAt": "2026-12-04T07:51:54.496Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/eu-revamps-merger-guidelines-to-allow-more-big-deals-to-rival-us-china",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-04/huang-s-knowledge-of-chip-diversion-concerning-video",
     "image": null,
     "pushedAt": "2026-12-04T07:51:01.644Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-04/singaravelu-nvidia-s-governance-overshadow-fundamentals-video",
+    "title": "Singaravelu: Nvidia’s Governance Overshadow Fundamentals",
+    "titleZh": "Singaravelu：英偉達的治理掩蓋了基本面",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/singaravelu-nvidia-s-governance-overshadow-fundamentals-video",
+    "image": null,
+    "pushedAt": "2026-12-04T07:53:08.156Z"
   }
 ]
