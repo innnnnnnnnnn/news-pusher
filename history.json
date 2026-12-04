@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/revolut-backer-balderton-seeks-to-raise-1-5-billion-for-funds",
-    "title": "Revolut Backer Balderton Seeks to Raise $1.5 Billion for Funds",
-    "titleZh": "Revolut 支持者 Balderton 尋求籌集 15 億美元資金",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/revolut-backer-balderton-seeks-to-raise-1-5-billion-for-funds",
-    "image": null,
-    "pushedAt": "2026-12-02T15:17:44.472Z"
-  },
-  {
     "id": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851",
     "title": "Warren Buffett versus the world’s mightiest hedge funds",
     "titleZh": "華倫巴菲特如何與世界上最強大的對沖基金抗衡？",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/magazine/vichy-france-national-rally.html",
     "image": "https://static01.nyt.com/images/2026/12/13/magazine/13mag-context-PROMO/13mag-context-PROMO-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T10:57:38.695Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+    "title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+    "titleZh": "Uber 和現代汽車開始在拉斯維加斯推出無人駕駛計程車",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+    "image": null,
+    "pushedAt": "2026-12-04T10:58:07.218Z"
   }
 ]
