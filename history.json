@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/70376dd9-66f5-4c85-8886-b872e396bbe0",
-    "title": "Lack of AI stocks helps London’s FTSE 100 outpace Wall Street",
-    "titleZh": "人工智慧股票的缺乏幫助倫敦富時 100 指數超越華爾街",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/70376dd9-66f5-4c85-8886-b872e396bbe0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T04:08:33.041Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/vinfast-s-third-quarter-loss-widens-amid-overseas-cost-pressures",
-    "title": "VinFast Loss Widens as Global Ambitions Test Finances",
-    "titleZh": "VinFast第三季虧損因海外成本壓力而擴大",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/vinfast-s-third-quarter-loss-widens-amid-overseas-cost-pressures",
-    "image": null,
-    "pushedAt": "2026-12-03T03:32:50.666Z"
-  },
-  {
-    "id": "https://flipso.com/p/3dbfee52f0ea50aebf0d7b56d85c7f27",
-    "title": "Own this website 2026-12-02 12:00",
-    "titleZh": "擁有本網站 2026-12-02 12:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/3dbfee52f0ea50aebf0d7b56d85c7f27",
-    "image": null,
-    "pushedAt": "2026-12-02T12:10:56.568Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/boata-penciled-three-fed-hikes-before-2027-end-video",
     "title": "Boata: Penciled Three Fed Hikes Before 2027 End",
     "titleZh": "博阿塔：2027 年底前聯準會將升息三次",
@@ -6684,7 +6657,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-pentagon-budget-lkzc/03dc-pentagon-budget-lkzc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T08:00:24.512Z"
+    "pushedAt": "2026-12-04T10:01:41.174Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
@@ -7440,7 +7413,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-nvidia-ledeall-sub-tjgk/03biz-nvidia-ledeall-sub-tjgk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T08:00:48.090Z"
+    "pushedAt": "2026-12-04T10:02:04.486Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/the-close-12-3-2026-video",
@@ -8403,7 +8376,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/95fa1e73-acfe-4cb2-aafd-48bea2a665a8?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-04T08:01:26.943Z"
+    "pushedAt": "2026-12-04T10:02:27.900Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/helena-kennedy-on-uk-s-weinstein-moment",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-backs-listing-of-large-shadow-lenders-to-cut-risks",
     "image": null,
     "pushedAt": "2026-12-04T10:01:14.857Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html",
+    "title": "How to Get Your Ski Gear to the Mountain",
+    "titleZh": "如何將滑雪裝備帶到山上",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/travel/04trav101-pack-skis-illo/04trav101-pack-skis-illo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T10:02:53.037Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html",
+    "title": "‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.",
+    "titleZh": "加密貨幣產業的夢想「代幣化」股票已登陸華爾街",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00biz-stocktokens-cbqz/00biz-stocktokens-cbqz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T10:03:01.182Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html",
+    "title": "Don’t Count Out ‘Bloomies’",
+    "titleZh": "不要指望“Bloomies”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04ST-BLOOMINGDALES-body-01-wjqg/04ST-BLOOMINGDALES-body-01-wjqg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T10:03:06.536Z"
   }
 ]
