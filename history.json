@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872",
-    "title": "Will Britain’s economic recovery last? Q&A",
-    "titleZh": "提交您的問題：英國的經濟復甦會持續嗎？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T18:56:20.093Z"
-  },
-  {
     "id": "https://www.ft.com/content/8534960f-a206-40de-a598-5be6c3356783",
     "title": "Prudent banking is undermining our national security",
     "titleZh": "審慎的銀行業正在損害我們的國家安全",
@@ -609,7 +600,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
     "image": null,
-    "pushedAt": "2026-12-04T14:10:32.003Z"
+    "pushedAt": "2026-12-04T16:35:51.901Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/huang-says-nvidia-chips-diverted-to-china-video",
@@ -4695,7 +4686,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01cli-newsletter-Dems-01-sub-zhcb/01cli-newsletter-Dems-01-sub-zhcb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T14:12:58.270Z"
+    "pushedAt": "2026-12-04T16:36:42.608Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jonathan-bennett.html",
@@ -8169,7 +8160,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04themorning-nl-TOP-01-klbc/04themorning-nl-TOP-01-klbc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T14:10:57.163Z"
+    "pushedAt": "2026-12-04T16:36:17.056Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-growth-boom-gives-rbi-room-to-get-tough-on-inflation",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02-biz-kalshi-ny-01-vkhm/02-biz-kalshi-ny-01-vkhm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T16:35:23.702Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
+    "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Weigh on Investors",
+    "titleZh": "OpenAI 擔憂後，英偉達股價下滑，10 季度業績緩慢給投資者帶來壓力",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
+    "image": null,
+    "pushedAt": "2026-12-04T16:37:10.318Z"
   }
 ]
