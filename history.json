@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-02/the-ai-accomplice-video",
-    "title": "The AI Accomplice | Trailer",
-    "titleZh": "人工智慧的幫兇",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-02/the-ai-accomplice-video",
-    "image": null,
-    "pushedAt": "2026-12-03T02:36:32.405Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/incoming-ecb-leaders-unsure-how-transformative-ai-shapes-economy",
     "title": "Incoming ECB Leaders Unsure How Transformative AI Shapes Economy",
     "titleZh": "即將上任的歐洲央行領導人不確定變革性人工智慧如何塑造經濟",
@@ -5689,12 +5680,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
-    "title": "Gold Trims Losses as Yields Fall After Surprise Drop in US Jobs",
+    "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
     "titleZh": "人工智慧驅動的加密貨幣潰敗重振避險需求，黃金維持上漲",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
     "image": null,
-    "pushedAt": "2026-12-04T16:23:07.994Z"
+    "pushedAt": "2026-12-04T18:45:48.377Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/crypto-s-crisis-of-faith-deepens-as-ai-threatens-to-crack-code",
@@ -6495,7 +6486,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-04T16:23:34.066Z"
+    "pushedAt": "2026-12-04T18:46:14.333Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/trump-s-chips-solar-materials-policy-exposes-reshoring-struggle",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/style/bloomingdales-department-store.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04ST-BLOOMINGDALES-body-01-wjqg/04ST-BLOOMINGDALES-body-01-wjqg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T18:42:32.429Z"
+  },
+  {
+    "id": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0",
+    "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
+    "titleZh": "John Bolton sentenced to six months in prison for mishandling classified documents",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5663b602-4e91-4312-9e64-f76c222217b0.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-04T18:46:44.577Z"
   }
 ]
