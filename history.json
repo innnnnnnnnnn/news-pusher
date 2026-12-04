@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-02/anthropic-expands-aws-partnership-with-new-ai-tools-video",
-    "title": "Anthropic Expands AWS Partnership With New AI Tools",
-    "titleZh": "Anthropic 透過新的 AI 工具擴大 AWS 合作夥伴關係",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-02/anthropic-expands-aws-partnership-with-new-ai-tools-video",
-    "image": null,
-    "pushedAt": "2026-12-02T16:28:41.930Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html",
     "title": "Jack Smith to Write Book About His Investigations of Trump as Special Counsel",
     "titleZh": "傑克史密斯將寫書講述他作為特別檢察官對川普的調查",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/opec-chief-warns-group-s-critics-against-seeking-its-demise",
     "image": null,
     "pushedAt": "2026-12-04T11:48:56.512Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
+    "title": "The Democrats’ plans to help Ukraine",
+    "titleZh": "民主黨幫助烏克蘭的計劃",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
+    "image": null,
+    "pushedAt": "2026-12-04T11:49:25.740Z"
   }
 ]
