@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-02/keep-an-eye-on-this-number",
-    "title": "Keep an Eye on This Number",
-    "titleZh": "密切關注這個數字",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/keep-an-eye-on-this-number",
-    "image": null,
-    "pushedAt": "2026-12-02T19:50:47.649Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/macron-rallies-european-firms-to-challenge-us-and-china-in-ai",
     "title": "Macron Rallies European Firms to Challenge US and China in AI",
     "titleZh": "馬克宏召集歐洲企業在人工智慧領域挑戰美國和中國",
@@ -6360,7 +6351,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2712144a-34e9-4b43-b424-b701b916a099.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-04T16:11:09.246Z"
+    "pushedAt": "2026-12-04T18:36:08.194Z"
   },
   {
     "id": "https://www.ft.com/content/a55467c2-e5f4-49f5-b6c4-ea10746763cb",
@@ -6369,7 +6360,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a55467c2-e5f4-49f5-b6c4-ea10746763cb?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-04T16:11:35.425Z"
+    "pushedAt": "2026-12-04T18:36:34.164Z"
   },
   {
     "id": "https://www.ft.com/content/7c9279a5-b9dc-4d53-ac09-b2d5e135cc7b",
@@ -8052,7 +8043,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls",
     "image": null,
-    "pushedAt": "2026-12-04T16:12:01.979Z"
+    "pushedAt": "2026-12-04T18:37:01.025Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-04/wall-street-is-preparing-for-a-stock-market-that-never-sleeps",
     "image": null,
     "pushedAt": "2026-12-04T18:35:38.202Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-04/middle-east-oil-recovery-suffers-setback-from-attacks-on-tankers",
+    "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
+    "titleZh": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/middle-east-oil-recovery-suffers-setback-from-attacks-on-tankers",
+    "image": null,
+    "pushedAt": "2026-12-04T18:37:28.163Z"
   }
 ]
