@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html",
-    "title": "Jack Smith to Write Book About His Investigations of Trump as Special Counsel",
-    "titleZh": "傑克史密斯將寫書講述他作為特別檢察官對川普的調查",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02dc-smith-kfpv/02dc-smith-kfpv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T18:58:17.115Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html",
     "title": "At a Lunch With Warren Buffett, Lessons About Index Funds",
     "titleZh": "與巴菲特共進午餐，分享指數型基金的經驗教訓",
@@ -1446,7 +1437,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/02/get-a-move-on-gadi-eisenkot",
     "image": null,
-    "pushedAt": "2026-12-04T09:30:44.618Z"
+    "pushedAt": "2026-12-04T11:51:09.196Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/huang-says-nvidia-chips-diverted-to-china-video",
@@ -6513,7 +6504,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-trump-azerbaijan-gctz/01dc-trump-azerbaijan-gctz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T09:28:48.827Z"
+    "pushedAt": "2026-12-04T11:49:53.384Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
@@ -6522,7 +6513,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/2026-el-nino-tracker-globalairanom-dec2026/2026-el-nino-tracker-globalairanom-dec2026-mediumSquareAt3X-v3.png",
-    "pushedAt": "2026-12-04T09:29:35.097Z"
+    "pushedAt": "2026-12-04T11:50:17.837Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/carney-s-bill-to-fast-track-major-projects-passes-house-despite-climate-backlash",
@@ -7215,7 +7206,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
     "image": "https://static01.nyt.com/images/2026/11/25/multimedia/00pol-dems-house-260-gbmz/00pol-dems-house-260-gbmz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T09:29:58.126Z"
+    "pushedAt": "2026-12-04T11:50:43.180Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html",
@@ -7232,8 +7223,8 @@
     "titleZh": "英偉達執行長黃仁勳在參議院作證的六個關鍵時刻",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F42f5cc01-49ae-45ac-b7b3-f54299a52848.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-04T09:31:08.777Z"
+    "image": null,
+    "pushedAt": "2026-12-04T11:51:33.786Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
     "image": null,
     "pushedAt": "2026-12-04T11:49:25.740Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html",
+    "title": "On the Grill",
+    "titleZh": "在烤架上",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04themorning-nl-TOP-01-klbc/04themorning-nl-TOP-01-klbc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T11:52:00.385Z"
   }
 ]
