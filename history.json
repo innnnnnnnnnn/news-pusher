@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-surveillance-12-2-2026-video",
-    "title": "Nvidia Boss Admits Advanced Chips Were Diverted to China",
-    "titleZh": "英偉達老闆承認先進晶片被轉移到中國",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-surveillance-12-2-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-02T17:14:33.768Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html",
     "title": "Independent Scientists Find No Lead Contamination After Iowa Army Blast",
     "titleZh": "獨立科學家發現愛荷華州軍隊爆炸後沒有鉛污染",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-04/everybody-s-business-ai-is-about-to-take-over-christmas-video",
     "image": null,
     "pushedAt": "2026-12-04T15:15:36.205Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+    "title": "Declining Payrolls and Falling Unemployment? Get Used to It.",
+    "titleZh": "工資下降和失業率下降？習慣它。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-labor-market-qlmc/04biz-jobs-report-labor-market-qlmc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T15:19:23.150Z"
   }
 ]
