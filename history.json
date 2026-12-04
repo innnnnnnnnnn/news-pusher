@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
-    "title": "The Democrats’ plans to help Ukraine",
-    "titleZh": "民主黨幫助烏克蘭的計劃",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
-    "image": null,
-    "pushedAt": "2026-12-04T09:49:29.663Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/anthropic-expands-aws-partnership-with-new-ai-tools-video",
     "title": "Anthropic Expands AWS Partnership With New AI Tools",
     "titleZh": "Anthropic 透過新的 AI 工具擴大 AWS 合作夥伴關係",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
     "image": null,
     "pushedAt": "2026-12-04T11:47:06.898Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-04/opec-chief-warns-group-s-critics-against-seeking-its-demise",
+    "title": "OPEC Chief Warns Group’s Critics Against Seeking Its Demise",
+    "titleZh": "歐佩克主席警告該組織的批評者不要尋求其滅亡",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/opec-chief-warns-group-s-critics-against-seeking-its-demise",
+    "image": null,
+    "pushedAt": "2026-12-04T11:48:56.512Z"
   }
 ]
