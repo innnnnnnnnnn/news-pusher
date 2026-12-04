@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
-    "title": "Jensen Huang in the Hot Seat",
-    "titleZh": "黃仁勳陷入困境",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
-    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30db-huang-hmjl/30db-huang-hmjl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T10:49:13.120Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/anthropic-s-rapid-500-billion-rally-shows-leadership-potential",
-    "title": "Anthropic’s Rapid $500 Billion Rally Shows Leadership Potential",
-    "titleZh": "Anthropic 的 5000 億美元快速上漲顯示了領導潛力",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/anthropic-s-rapid-500-billion-rally-shows-leadership-potential",
-    "image": null,
-    "pushedAt": "2026-12-02T15:23:12.812Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/warren-buffett-invested-little-in-india-but-inspired-many",
     "title": "Warren Buffett Invested Little in India, But Inspired Many",
     "titleZh": "華倫巴菲特在印度投資很少，但啟發了許多人",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/live-blog/2026-12-04/us-employment-report-for-november-live-updates",
     "image": null,
     "pushedAt": "2026-12-04T12:44:49.595Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-04/trump-claims-fed-s-warsh-called-him-to-praise-us-economy-video",
+    "title": "Trump Claims Fed’s Warsh Called Him to Praise US Economy",
+    "titleZh": "川普聲稱聯準會沃什打電話給他是為了讚揚美國經濟",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/trump-claims-fed-s-warsh-called-him-to-praise-us-economy-video",
+    "image": null,
+    "pushedAt": "2026-12-04T12:45:18.847Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-04/ai-encryption-threats-spark-crypto-rout-video",
+    "title": "AI Encryption Threats Spark Crypto Rout",
+    "titleZh": "人工智慧加密威脅引發加密貨幣潰敗",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-encryption-threats-spark-crypto-rout-video",
+    "image": null,
+    "pushedAt": "2026-12-04T12:45:23.832Z"
   }
 ]
