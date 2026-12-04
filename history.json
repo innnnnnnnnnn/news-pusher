@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users",
-    "title": "OpenAI Rolls Out Its Always-On Agent, Dots, to More Users",
-    "titleZh": "OpenAI 向更多用戶推出其永遠在線的代理 Dots",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users",
-    "image": null,
-    "pushedAt": "2026-12-02T16:52:41.793Z"
-  },
-  {
     "id": "https://www.ft.com/content/7f016661-172d-4dad-b9c7-19f8c8ff4ebb",
     "title": "Tusk accuses former Polish government of tapping his phone",
     "titleZh": "圖斯克指責波蘭前政府竊聽他的電話",
@@ -357,7 +348,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion",
     "image": null,
-    "pushedAt": "2026-12-04T09:34:43.180Z"
+    "pushedAt": "2026-12-04T11:56:21.608Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/new-opportunities-in-private-equity-video",
@@ -1509,7 +1500,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-theworld-huawei-cqkj-promo/03int-theworld-huawei-cqkj-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T09:35:06.322Z"
+    "pushedAt": "2026-12-04T11:56:47.415Z"
   },
   {
     "id": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-strategies-buffett-pgth/02biz-strategies-buffett-pgth-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T11:55:29.412Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+    "title": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
+    "titleZh": "「問題是為什麼」：隨著俄羅斯放大嘲笑的文字記錄，歐洲思考動機",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04-int-UK-RUSSIA-DIPLO-1-cvfk/04-int-UK-RUSSIA-DIPLO-1-cvfk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T11:57:13.304Z"
   }
 ]
