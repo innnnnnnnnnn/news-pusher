@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-    "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
-    "titleZh": "隨著川普威脅徵收更多關稅，加拿大試圖拯救一家汽車廠",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28CANADA-TARIFFS-AUTOS-01-twfv/28CANADA-TARIFFS-AUTOS-01-twfv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T05:57:01.637Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
     "title": "Silicon Valley’s Spying Problem Goes Beyond Nvidia",
     "titleZh": "矽谷的人工智慧巨頭成為間諜的懸賞目標",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/oil-glut-seen-by-macquarie-as-banks-line-up-to-flag-2027-surplus",
     "image": null,
     "pushedAt": "2026-12-04T06:55:04.740Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+    "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+    "titleZh": "立法者稱，黃仁勳和 Nvidia 律師 Tim Teter 提供了相互矛盾的訊息",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-nvidia-sub-pczk/02biz-nvidia-sub-pczk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T06:55:31.447Z"
   }
 ]
