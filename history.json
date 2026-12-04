@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
-    "title": "A White House Ally Could Soon Assume Watchdog Role",
-    "titleZh": "白宮盟友很快就會承擔監督者的角色",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
-    "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-budget-oversight-01-kmqh/30dc-budget-oversight-01-kmqh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T13:07:49.179Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/travolta-says-he-almost-died-flying-his-plane-video",
     "title": "John Travolta Says He Almost Died Flying His Plane",
     "titleZh": "約翰屈伏塔說他在駕駛飛機時差點喪命",
@@ -8583,7 +8574,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-meta-s-design-chief-on-the-new-muse-charm",
     "image": null,
-    "pushedAt": "2026-12-04T20:01:49.976Z"
+    "pushedAt": "2026-12-04T22:20:25.174Z"
   },
   {
     "id": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3",
@@ -8591,8 +8582,8 @@
     "titleZh": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-04T20:02:21.676Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F69379813-e9ae-456d-9a0b-76ad3c318204.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-04T22:20:51.239Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
     "image": null,
     "pushedAt": "2026-12-04T22:06:18.344Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-money-12-4-2026-video",
+    "title": "Buffett's Legacy, Consumer Myths, Overnight Trading",
+    "titleZh": "巴菲特的遺產、消費者神話、隔夜交易",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-money-12-4-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-04T22:21:20.708Z"
   }
 ]
