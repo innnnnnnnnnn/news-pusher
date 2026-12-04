@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-news-now-video",
-    "title": "Bloomberg News Now",
-    "titleZh": "彭博新聞現在",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-news-now-video",
-    "image": null,
-    "pushedAt": "2026-12-02T14:45:00.608Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html",
-    "title": "The World’s Largest Wildlife Crossing Is Opening Near Los Angeles",
-    "titleZh": "世界上最大的野生動物過境點在洛杉磯附近開放",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02nat-wildlife-crossing-ztpj/02nat-wildlife-crossing-ztpj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-02T19:48:59.151Z"
-  },
-  {
     "id": "https://www.ft.com/content/c8258293-fcb7-49c6-acde-5c637aeb08c8",
     "title": "Dozens die in Iran from alcohol poisoning",
     "titleZh": "伊朗數十人因酒精中毒死亡",
@@ -6225,7 +6207,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
     "image": null,
-    "pushedAt": "2026-12-04T08:36:04.875Z"
+    "pushedAt": "2026-12-04T10:45:27.291Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
@@ -6234,7 +6216,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
     "image": null,
-    "pushedAt": "2026-12-04T08:36:27.866Z"
+    "pushedAt": "2026-12-04T10:45:52.274Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/huang-says-he-had-a-security-clearance-but-that-he-did-not-report-his-affair-with-a-chinese-executive",
@@ -7926,7 +7908,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
     "image": null,
-    "pushedAt": "2026-12-04T08:35:41.749Z"
+    "pushedAt": "2026-12-04T10:45:02.760Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-delivers-bigger-than-forecast-half-point-hike",
@@ -8628,7 +8610,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-04/kospi-reversal-sets-stage-for-deeper-slide-mliv-video",
     "image": null,
-    "pushedAt": "2026-12-04T08:35:13.010Z"
+    "pushedAt": "2026-12-04T10:44:36.532Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/brookfield-faces-uk-tax-challenge-over-inter-company-loans",
@@ -8998,5 +8980,23 @@
     "url": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
     "image": null,
     "pushedAt": "2026-12-04T10:44:08.262Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
+    "title": "Here’s the latest.",
+    "titleZh": "這是最新的。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-lmpg/04biz-jobs-report-lmpg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T10:46:17.802Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+    "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
+    "titleZh": "穩固的勞動力市場使聯準會能夠靈活地關注通膨",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-fed-wvpc/04biz-jobs-report-fed-wvpc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T10:46:21.782Z"
   }
 ]
