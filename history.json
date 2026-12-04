@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html",
-    "title": "At a Lunch With Warren Buffett, Lessons About Index Funds",
-    "titleZh": "與巴菲特共進午餐，分享指數型基金的經驗教訓",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02biz-strategies-buffett-pgth/02biz-strategies-buffett-pgth-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T10:31:17.945Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/fed-shouldn-t-let-the-economy-rip-bill-dudley-video",
     "title": "Fed Shouldn’t Let the Economy ‘Rip’: Bill Dudley",
     "titleZh": "比爾·達德利：美聯儲不應讓經濟“撕裂”",
@@ -2031,7 +2022,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
     "image": null,
-    "pushedAt": "2026-12-04T09:33:56.553Z"
+    "pushedAt": "2026-12-04T11:54:10.022Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/02/leopold-aschenbrenners-letter-is-wacky-and-important",
@@ -2040,7 +2031,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/02/leopold-aschenbrenners-letter-is-wacky-and-important",
     "image": null,
-    "pushedAt": "2026-12-04T09:34:19.607Z"
+    "pushedAt": "2026-12-04T11:54:35.627Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/australia-watchdog-fines-broker-shaw-and-partners-for-deal-leaks",
@@ -5523,7 +5514,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01cli-newsletter-Dems-01-sub-zhcb/01cli-newsletter-Dems-01-sub-zhcb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T09:32:46.509Z"
+    "pushedAt": "2026-12-04T11:52:55.641Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jonathan-bennett.html",
@@ -5532,7 +5523,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jonathan-bennett.html",
     "image": null,
-    "pushedAt": "2026-12-04T09:33:09.740Z"
+    "pushedAt": "2026-12-04T11:53:21.352Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/bp-rejects-german-proposal-for-handing-back-costly-wind-leases",
@@ -8407,12 +8398,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/rbc-s-calvasina-sees-path-to-8050-for-s-p-next-year-video",
-    "title": "RBC's Calvasina Sees Path to 8050 for S&P Next Year (Video)",
+    "title": "RBC's Calvasina Sees Path to 8050 for S&P Next Year",
     "titleZh": "加拿大皇家銀行 (RBC) 的卡爾瓦西納 (Calvasina) 預計標普明年將邁向 8050 點（影片）",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-04/rbc-s-calvasina-sees-path-to-8050-for-s-p-next-year-video",
     "image": null,
-    "pushedAt": "2026-12-04T09:31:33.066Z"
+    "pushedAt": "2026-12-04T11:52:30.160Z"
   },
   {
     "id": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04themorning-nl-TOP-01-klbc/04themorning-nl-TOP-01-klbc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-04T11:52:00.385Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-growth-boom-gives-rbi-room-to-get-tough-on-inflation",
+    "title": "India’s Growth Boom Gives RBI Room to Get Tough on Inflation",
+    "titleZh": "印度的經濟繁榮為印度央行嚴厲打擊通膨提供了空間",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-growth-boom-gives-rbi-room-to-get-tough-on-inflation",
+    "image": null,
+    "pushedAt": "2026-12-04T11:55:01.446Z"
   }
 ]
