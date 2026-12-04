@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html",
-    "title": "Omaha Remembers Warren Buffett’s Humble Life and Legacy",
-    "titleZh": "奧馬哈的每個人都有一個華倫巴菲特的故事。其中許多都是真的。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/us/02nat-omaha-buffett-1/02nat-omaha-buffett-1-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T10:23:22.597Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html",
     "title": "Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison",
     "titleZh": "一位總統候選人被剝奪了學位，但在監獄中獲得了另一個學位",
@@ -7134,7 +7125,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/091616f2-1584-438d-8c47-8c7a485a0833",
     "image": null,
-    "pushedAt": "2026-12-04T16:03:20.573Z"
+    "pushedAt": "2026-12-04T18:26:21.749Z"
   },
   {
     "id": "https://flipso.com/p/5cffa1e64b065f56b1ce9165089a93b9",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html",
     "image": null,
     "pushedAt": "2026-12-04T18:25:51.774Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+    "title": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest",
+    "titleZh": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T18:26:49.885Z"
   }
 ]
