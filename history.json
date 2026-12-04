@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact",
-    "title": "Robots will have a staggering economic impact",
-    "titleZh": "機器人將產生驚人的經濟影響",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact",
-    "image": null,
-    "pushedAt": "2026-12-03T10:14:00.528Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-02/investor-concern-over-tapering-of-ai-trade-video",
     "title": "Investor Concern Over Tapering of AI Trade",
     "titleZh": "投資者對人工智慧貿易逐漸減少的擔憂",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/9d4a35ac-37e3-4fc8-a038-4a5129a5ce8b?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-04T14:52:08.323Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
+    "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+    "titleZh": "儘管就業成長乏力，聯準會仍關注通膨",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-fed-wvpc/04biz-jobs-report-fed-wvpc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-04T14:52:37.779Z"
   }
 ]
