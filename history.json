@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/arts/television/josh-johnson-jensen-huang-foreign-affairs.html",
-    "title": "Josh Johnson Riffs on Jensen Huang’s ‘Foreign Affairs’",
-    "titleZh": "喬許‧強森 (Josh Johnson) 暢談黃仁勳的《外交事務》",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/arts/television/josh-johnson-jensen-huang-foreign-affairs.html",
-    "image": null,
-    "pushedAt": "2026-12-03T15:47:05.778Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/live-blog/2026-12-03/ftse-100-live-pound-gilts-what-s-moving-uk-markets-right-now-markets-today",
     "title": "FTSE 100 to Hold Near Record, Pound Slips Below $1.30",
     "titleZh": "富時 100 指數接近歷史最高水平，英鎊跌破 1.30 美元",
@@ -555,7 +546,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
     "image": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-05T14:25:52.726Z"
+    "pushedAt": "2026-12-05T16:30:39.078Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/nippon-life-on-long-term-growth-strategy-video",
@@ -1788,7 +1779,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-india-modi-sub-qzvb/03int-india-modi-sub-qzvb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-05T14:25:27.453Z"
+    "pushedAt": "2026-12-05T16:30:13.359Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/etfs-to-watch-magnificent-7-minus-tesla-and-betting-on-venezuela",
@@ -6216,7 +6207,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
     "image": null,
-    "pushedAt": "2026-12-05T14:26:42.309Z"
+    "pushedAt": "2026-12-05T16:31:04.773Z"
   },
   {
     "id": "https://www.ft.com/content/a5a44550-b6e6-4ec9-81e1-3afdf3765d7f",
@@ -6243,7 +6234,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-fed-wvpc/04biz-jobs-report-fed-wvpc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-05T14:27:07.189Z"
+    "pushedAt": "2026-12-05T16:31:29.733Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/us-jobs-report-november-2026-key-takeaways-on-employment-payrolls",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video",
     "image": null,
     "pushedAt": "2026-12-05T16:29:45.131Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+    "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+    "titleZh": "尖！彭博社針對冒險者的每週新聞測驗",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+    "image": null,
+    "pushedAt": "2026-12-05T16:31:58.006Z"
   }
 ]
