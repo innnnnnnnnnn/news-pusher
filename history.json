@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/copper-advances-for-third-day-as-ai-trade-regains-momentum",
-    "title": "Copper Extends Recovery in Choppy Trading as Markets Swing",
-    "titleZh": "隨著人工智慧貿易恢復勢頭，銅價連續第三天上漲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/copper-advances-for-third-day-as-ai-trade-regains-momentum",
-    "image": null,
-    "pushedAt": "2026-12-03T20:56:20.145Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/housing-may-be-europe-s-most-dangerous-political-fault-line",
     "title": "Housing May Be Europe’s Most Dangerous Political Fault Line",
     "titleZh": "住房可能是歐洲最危險的政治斷層線",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/cbfc3c280c575221a74cfd100c42f448",
     "image": null,
     "pushedAt": "2026-12-05T12:02:46.761Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+    "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+    "titleZh": "英國間諜頭目表示，全球衝突正在融合，結束起來更加困難",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-05T12:04:10.798Z"
   }
 ]
