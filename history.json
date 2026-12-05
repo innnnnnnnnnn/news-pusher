@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/live-blog/2026-12-03/ftse-100-live-pound-gilts-what-s-moving-uk-markets-right-now-markets-today",
-    "title": "FTSE 100 to Hold Near Record, Pound Slips Below $1.30",
-    "titleZh": "富時 100 指數接近歷史最高水平，英鎊跌破 1.30 美元",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/live-blog/2026-12-03/ftse-100-live-pound-gilts-what-s-moving-uk-markets-right-now-markets-today",
-    "image": null,
-    "pushedAt": "2026-12-03T06:56:22.129Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-03/byd-on-global-growth-strategy-video",
-    "title": "BYD on Global Growth Strategy",
-    "titleZh": "比亞迪全球成長策略",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/byd-on-global-growth-strategy-video",
-    "image": null,
-    "pushedAt": "2026-12-03T06:58:25.181Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/the-china-show-12-3-2026-video",
     "title": "BYD Bets on Stronger China Margins at Bloomberg Invest Tokyo",
     "titleZh": "比亞迪在彭博東京投資論壇上押注中國利潤率將進一步提升",
@@ -2652,7 +2634,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/46c43950-83a6-4866-8383-21bb2536f77d?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-05T15:04:34.910Z"
+    "pushedAt": "2026-12-05T17:06:11.509Z"
   },
   {
     "id": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
     "image": null,
     "pushedAt": "2026-12-05T16:31:58.006Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html",
+    "title": "The Americans Who Are Giving Up on Polarized Politics",
+    "titleZh": "放棄兩極化政治的美國人",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/00nat-mutual-aid-politics-01-zpvh/00nat-mutual-aid-politics-01-zpvh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-05T17:06:39.210Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html",
+    "title": "Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post",
+    "titleZh": "面對年輕的挑戰者，88 歲的瑪克辛沃特斯 (Maxine Waters) 力爭保住自己的職位",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/dc-waters-1-pkmz/dc-waters-1-pkmz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-05T17:06:44.988Z"
   }
 ]
