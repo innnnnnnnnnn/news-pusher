@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/housing-may-be-europe-s-most-dangerous-political-fault-line",
-    "title": "Housing May Be Europe’s Most Dangerous Political Fault Line",
-    "titleZh": "住房可能是歐洲最危險的政治斷層線",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/housing-may-be-europe-s-most-dangerous-political-fault-line",
-    "image": null,
-    "pushedAt": "2026-12-03T13:36:21.571Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-03/eu-s-top-diplomat-on-standing-up-to-russia-video",
-    "title": "EU's Top Diplomat on Standing Up to Russia",
-    "titleZh": "歐盟首席外交官談到如何對抗俄羅斯",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/eu-s-top-diplomat-on-standing-up-to-russia-video",
-    "image": null,
-    "pushedAt": "2026-12-03T07:05:14.897Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown",
     "title": "AI Writes Almost Half of LinkedIn Posts Despite Slop Crackdown",
     "titleZh": "儘管嚴厲打擊，人工智慧仍撰寫了近一半的 LinkedIn 帖子",
@@ -1986,7 +1968,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
     "image": null,
-    "pushedAt": "2026-12-05T09:57:19.795Z"
+    "pushedAt": "2026-12-05T12:05:03.808Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/stock-buybacks-soar-to-records-even-as-cash-heads-to-ai-spending",
@@ -2022,7 +2004,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
     "image": null,
-    "pushedAt": "2026-12-05T09:58:11.157Z"
+    "pushedAt": "2026-12-05T12:05:53.153Z"
   },
   {
     "id": "https://www.ft.com/content/91aeba3b-6bfb-4ba9-9973-b62e212ec603",
@@ -8115,7 +8097,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick",
     "image": null,
-    "pushedAt": "2026-12-05T09:57:44.482Z"
+    "pushedAt": "2026-12-05T12:05:28.669Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/the-close-12-4-2026-video",
@@ -8268,7 +8250,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/266e9e90-5b04-42f7-bc0b-34858ab56b83?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-05T09:56:54.733Z"
+    "pushedAt": "2026-12-05T12:04:38.651Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-05T12:04:10.798Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html",
+    "title": "Grand Theft Chips",
+    "titleZh": "俠盜獵車手晶片",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html",
+    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dowd-hpjq/05dowd-hpjq-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-05T12:06:20.780Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html",
+    "title": "Did Jensen Huang Help Washington Find Its Backbone?",
+    "titleZh": "黃仁勳幫助華盛頓找到脊梁了嗎？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html",
+    "image": "https://static01.nyt.com/images/2026/12/05/opinion/05opinions-roundtable-image/05opinions-roundtable-image-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-05T12:06:24.413Z"
   }
 ]
