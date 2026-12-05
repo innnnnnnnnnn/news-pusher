@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc",
-    "title": "Tech firms and US warn of urgent encryption threat",
-    "titleZh": "科技公司與美國政府警告加密技術面臨迫在眉睫的威脅",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-04T00:26:50.594Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/five-takeaways-from-day-two-of-nvidia-s-trip-to-washington",
     "title": "Five Takeaways From Day Two of Nvidia’s Trip to Washington",
     "titleZh": "英偉達華盛頓之行第二天的五個收穫",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
     "image": null,
     "pushedAt": "2026-12-05T16:01:40.146Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html",
+    "title": "The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.",
+    "titleZh": "中央情報局沒有殺死肯尼迪它實際上所做的已經夠糟糕的了。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html",
+    "image": null,
+    "pushedAt": "2026-12-05T16:06:49.840Z"
   }
 ]
