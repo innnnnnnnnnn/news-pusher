@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/us-snubs-imf-world-bank-chiefs-from-trump-s-g20-leaders-summit",
-    "title": "US Snubs IMF, World Bank Chiefs From Trump’s G20 Summit",
-    "titleZh": "美國拒絕出席川普 G20 領袖峰會",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-snubs-imf-world-bank-chiefs-from-trump-s-g20-leaders-summit",
-    "image": null,
-    "pushedAt": "2026-12-04T09:42:23.331Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-03/byd-says-china-is-a-tough-gym-before-competing-abroad-video",
-    "title": "BYD Says China Is a 'Tough Gym' Before Competing Abroad",
-    "titleZh": "比亞迪表示，在海外競爭之前，中國是一個“艱難的健身房”",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/byd-says-china-is-a-tough-gym-before-competing-abroad-video",
-    "image": null,
-    "pushedAt": "2026-12-03T07:22:14.850Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
-    "title": "Risky AI Financing Draws Chinese Warning After Market Tumult",
-    "titleZh": "中國央行行長表示為國家人工智慧提供良好的融資",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
-    "image": null,
-    "pushedAt": "2026-12-04T09:32:23.071Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
-    "title": "A $3.1 Billion AI Chip Loan Stalls Despite Nvidia Backstop",
-    "titleZh": "儘管有 Nvidia 的支持，價值 31 億美元的 AI 晶片貸款仍被擱置",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
-    "image": null,
-    "pushedAt": "2026-12-04T06:52:37.920Z"
-  },
-  {
     "id": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0",
     "title": "US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’",
     "titleZh": "美國議員抨擊英偉達總法律顧問“無知得令人震驚”",
@@ -8998,5 +8962,41 @@
     "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-waltz-asda/04dc-waltz-asda-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-05T05:02:55.514Z"
+  },
+  {
+    "id": "https://www.ft.com/content/a7e56085-8e78-461b-89e6-eade8a3d022c",
+    "title": "Re-industrialising Britain means quantum not ‘nostalgia’, says Reynolds",
+    "titleZh": "雷諾茲表示，英國的再工業化意味著量子而不是“懷舊”",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/a7e56085-8e78-461b-89e6-eade8a3d022c?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-05T05:03:26.112Z"
+  },
+  {
+    "id": "https://www.ft.com/content/8e542f4d-81ec-4c02-9ec0-6dde82889b84",
+    "title": "‘Stab in the back’: Renault clashes with Paris over EU car parts rules",
+    "titleZh": "「背後捅刀」：雷諾與巴黎就歐盟汽車零件規則發生衝突",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/8e542f4d-81ec-4c02-9ec0-6dde82889b84?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-05T05:03:30.348Z"
+  },
+  {
+    "id": "https://www.ft.com/content/e71c5c0c-6472-4d09-907d-8f2cf1492a75",
+    "title": "Britain regularly exceeded electricity trading limits with European neighbours",
+    "titleZh": "英國經常超越與歐洲鄰國的電力交易限制",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/e71c5c0c-6472-4d09-907d-8f2cf1492a75?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-05T05:03:35.527Z"
+  },
+  {
+    "id": "https://www.ft.com/content/e08aca74-6498-4647-8fdc-7971c89f66d6",
+    "title": "UK pharma bill set to fall despite deal with Trump to spend more",
+    "titleZh": "儘管與川普達成協議增加支出，英國藥品法案仍將下降",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/e08aca74-6498-4647-8fdc-7971c89f66d6?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-05T05:03:41.066Z"
   }
 ]
