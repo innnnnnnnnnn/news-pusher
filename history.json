@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-03/sumitomo-ceo-on-global-investment-strategy-video",
-    "title": "Sumitomo CEO on Global Investment Strategy",
-    "titleZh": "住友執行長談全球投資策略",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/sumitomo-ceo-on-global-investment-strategy-video",
-    "image": null,
-    "pushedAt": "2026-12-03T07:20:32.614Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/how-ai-is-changing-the-cyber-threat-landscape-video",
     "title": "How AI Is Changing the Cyber Threat Landscape",
     "titleZh": "人工智慧如何改變網路威脅格局",
@@ -8034,7 +8025,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5868c85c-f597-4442-8d4a-68bd8ce7f5f5",
     "image": null,
-    "pushedAt": "2026-12-05T17:18:31.911Z"
+    "pushedAt": "2026-12-05T19:26:14.625Z"
   },
   {
     "id": "https://www.ft.com/content/10685c0e-7a31-4c75-a3a0-cc34aaad4751",
@@ -8043,7 +8034,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/10685c0e-7a31-4c75-a3a0-cc34aaad4751?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-05T17:18:59.028Z"
+    "pushedAt": "2026-12-05T19:26:39.444Z"
   },
   {
     "id": "https://www.ft.com/content/f27d8e29-11fb-40b7-937c-4ed893c36cd1",
@@ -8529,7 +8520,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-05T17:18:06.539Z"
+    "pushedAt": "2026-12-05T19:25:49.375Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-gitmo-hasan-top-art-01-hpjf/05dc-gitmo-hasan-top-art-01-hpjf-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-05T18:30:35.643Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+    "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+    "titleZh": "胡德堡槍手尼達爾·哈桑被行刑隊處決",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-05T19:27:07.029Z"
   }
 ]
