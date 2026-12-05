@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-    "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-    "titleZh": "加拿大警告可能會暫停部分線上服務攻擊",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-canada-hacked-qclh/01int-canada-hacked-qclh-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-04T09:20:34.925Z"
-  },
-  {
     "id": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b",
     "title": "Buffett family foundations face $8bn annual giveaway",
     "titleZh": "「一個美妙的挑戰」：華倫巴菲特的家族基金會面臨 80 億美元的年度贈品",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-05/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover",
     "image": null,
     "pushedAt": "2026-12-05T12:37:33.863Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+    "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+    "titleZh": "首爾罕見的《唐卡洛斯》反映出歌劇在韓國日益增長的影響力",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-skorea-opera-01-fmcj/03int-skorea-opera-01-fmcj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-05T12:38:02.357Z"
   }
 ]
