@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin",
-    "title": "Amazon Buys 120 More Rocket Launches From Bezos’ Blue Origin",
-    "titleZh": "亞馬遜從貝佐斯的藍色起源公司購買了 120 枚火箭發射器",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin",
-    "image": null,
-    "pushedAt": "2026-12-03T12:56:47.760Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown",
     "title": "Thames Creditors Sweeten Bid to Avoid State Control",
     "titleZh": "泰晤士河債權人加緊出價以避免國家控制",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-06T06:23:23.139Z"
+  },
+  {
+    "id": "https://www.economist.com/international/2026/12/03/in-search-of-an-ethics-of-ai-on-the-battlefield",
+    "title": "In search of an ethics of AI on the battlefield",
+    "titleZh": "尋找戰場上人工智慧的道德規範",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/international/2026/12/03/in-search-of-an-ethics-of-ai-on-the-battlefield",
+    "image": null,
+    "pushedAt": "2026-12-06T06:23:52.749Z"
   }
 ]
