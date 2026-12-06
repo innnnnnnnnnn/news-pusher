@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/blue-owl-sees-wealth-investors-coming-back-to-private-credit",
-    "title": "Blue Owl Sees Wealth Investors Coming Back to Private Credit",
-    "titleZh": "藍貓頭鷹看到財富投資者重返私人信貸",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/blue-owl-sees-wealth-investors-coming-back-to-private-credit",
-    "image": null,
-    "pushedAt": "2026-12-03T15:08:54.507Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/ai-risks-unite-tech-giants-on-encryption-overhaul-video",
     "title": "AI Risks Unite Tech Giants on Encryption Overhaul",
     "titleZh": "人工智慧創投聯合科技巨頭進行加密改革",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/03/business/economy/quartz-countertop-ban-california-osha.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-osha-quartz-wgvc/03biz-osha-quartz-wgvc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-06T22:35:14.708Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+    "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+    "titleZh": "哈利和梅根再次被拒絕提供納稅人資助的安全保障",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-uk-royals-01-hlmt/03int-uk-royals-01-hlmt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T22:35:43.449Z"
   }
 ]
