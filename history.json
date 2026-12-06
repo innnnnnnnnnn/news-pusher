@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/dollar-hedging-costs-hit-eight-month-high-as-us-data-fed-loom",
-    "title": "Dollar Hedging Costs Hit Eight-Month High as US Data, Fed Loom",
-    "titleZh": "美國數據和聯準會迫在眉睫，美元對沖成本觸及八個月高點",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/dollar-hedging-costs-hit-eight-month-high-as-us-data-fed-loom",
-    "image": null,
-    "pushedAt": "2026-12-03T10:06:31.231Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html",
-    "title": "To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him",
-    "titleZh": "黃仁勳剛剛證明了為什麼他不適合這份工作",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/opinion/03cass/03cass-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T17:06:13.487Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html",
-    "title": "I’m Warren Buffett’s Son. How Much Does One Person Need?",
-    "titleZh": "我是華倫‧巴菲特的兒子。一個人需要多少？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html",
-    "image": null,
-    "pushedAt": "2026-12-03T23:46:11.656Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
     "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
     "titleZh": "Leo Reich 表示 Z 世代沒有真正的問題（這很有趣）",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-06T05:09:34.264Z"
+  },
+  {
+    "id": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077",
+    "title": "Pablo Hernández de Cos is the right choice for the ECB",
+    "titleZh": "巴勃羅·埃爾南德斯·德科斯是歐洲央行的正確選擇",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-06T05:10:03.854Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+    "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+    "titleZh": "烏克蘭能否打破前線僵局？這些指揮官有一個計劃。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-ukraine-tactics-filatov-jkmp/03int-ukraine-tactics-filatov-jkmp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T05:10:06.246Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+    "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+    "titleZh": "不尋常的訂單幫助二手書商維持生計，引發了人工智慧的問題模型訓練",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+    "image": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-06T05:10:09.742Z"
   }
 ]
