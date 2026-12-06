@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-03/the-pulse-12-3-2026-video",
-    "title": "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
-    "titleZh": "美國立法者稱黃仁勳與英偉達頂尖律師發生矛盾",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-pulse-12-3-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-03T11:42:26.220Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
     "title": "Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.",
     "titleZh": "為什麼華爾街似乎不介意減緩人工智慧的發展",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/7bd7a57f-2c6a-45a2-a309-85cddc13a251?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-06T11:07:59.931Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+    "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
+    "titleZh": "以色列艾森科特在最後期限臨近之際為組成政府做出最後努力",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-Israel-Deadline-01-tqfp/06int-Israel-Deadline-01-tqfp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T11:08:28.900Z"
   }
 ]
