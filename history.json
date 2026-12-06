@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/965076ed-78e9-4ea7-94c6-652ad029d9bd",
-    "title": "Can AI ask good questions?",
-    "titleZh": "人工智慧能提出好問題嗎？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/965076ed-78e9-4ea7-94c6-652ad029d9bd?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-04T00:39:28.492Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/us-data-center-trade-very-late-stage-orchard-global-video",
     "title": "US Data Center Trade 'Very Late Stage:' Orchard Global",
     "titleZh": "美國資料中心貿易處於「非常後期」 Orchard Global",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
     "image": null,
     "pushedAt": "2026-12-06T16:11:51.502Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+    "title": "Is AI to blame for the graduate recession?",
+    "titleZh": "人工智慧是畢業生衰退的罪魁禍首嗎？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+    "image": null,
+    "pushedAt": "2026-12-06T16:12:19.355Z"
   }
 ]
