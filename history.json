@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/hungary-s-bonds-close-in-on-czech-as-investors-bet-on-euro-path",
-    "title": "Hungary’s Bonds Close In on Czech as Investors Bet on Euro Path",
-    "titleZh": "投資者押注歐元路徑，匈牙利債券逼近捷克債券",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/hungary-s-bonds-close-in-on-czech-as-investors-bet-on-euro-path",
-    "image": null,
-    "pushedAt": "2026-12-03T11:19:30.937Z"
-  },
-  {
-    "id": "https://www.ft.com/content/9925a7f5-6b8e-42fe-8d37-d0221a12548d",
-    "title": "Worthwhile Canadian core inflation initiative",
-    "titleZh": "有價值的加拿大核心通膨舉措",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/9925a7f5-6b8e-42fe-8d37-d0221a12548d",
-    "image": null,
-    "pushedAt": "2026-12-04T00:59:21.771Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/south-african-current-account-in-balance-as-trade-surplus-widens",
     "title": "South Africa Current Account Balanced, Trade Surplus Widens",
     "titleZh": "南非經常帳平衡，貿易順差擴大",
@@ -2184,7 +2166,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
     "image": null,
-    "pushedAt": "2026-12-06T03:13:07.958Z"
+    "pushedAt": "2026-12-06T05:06:21.954Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
@@ -4956,7 +4938,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
     "image": null,
-    "pushedAt": "2026-12-06T03:12:16.083Z"
+    "pushedAt": "2026-12-06T05:05:32.377Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
@@ -7440,7 +7422,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-tureen-mvth/02xp-tureen-mvth-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T03:11:50.938Z"
+    "pushedAt": "2026-12-06T05:05:06.909Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html",
@@ -8880,7 +8862,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3dd918ca-96f1-411c-82fb-02266c68574c",
     "image": null,
-    "pushedAt": "2026-12-06T03:12:42.836Z"
+    "pushedAt": "2026-12-06T05:05:57.189Z"
   },
   {
     "id": "https://flipso.com/p/f0e11b58c5f85a5b8558d69e376c8b17",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-06T05:04:39.126Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
+    "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
+    "titleZh": "我父親生鏽的步槍和印度對槍枝失去的熱愛",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
+    "image": "https://static01.nyt.com/images/2026/08/25/world/00int-india-guns-promo/00int-india-guns-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T05:06:48.380Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
+    "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
+    "titleZh": "這個酒吧為那些看起來未成年的人提供卡片。 55歲以下，即。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/world/04Int-Stockholm-bar-dispatch-top-art/04Int-Stockholm-bar-dispatch-top-art-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T05:06:53.710Z"
   }
 ]
