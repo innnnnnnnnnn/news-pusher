@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html",
-    "title": "Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner",
-    "titleZh": "小羅伯特·F·甘迺迪任命薩拉·布倫納博士為代理 FDA專員",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01dc-fda-brenner-qwlh/01dc-fda-brenner-qwlh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T16:50:35.110Z"
-  },
-  {
     "id": "https://www.ft.com/content/c3c3c596-4c9a-45dc-86de-7cbca18ffec4",
     "title": "Johannesburg water outage presents new mayor with first test",
     "titleZh": "約翰尼斯堡停水為新任市長帶來首次考驗",
@@ -8268,7 +8259,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-06T18:46:31.405Z"
+    "pushedAt": "2026-12-06T20:39:23.149Z"
   },
   {
     "id": "https://www.ft.com/content/7bd7a57f-2c6a-45a2-a309-85cddc13a251",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/2026-nov-biz-promos-bitcoin/2026-nov-biz-promos-bitcoin-mediumSquareAt3X.png",
     "pushedAt": "2026-12-06T20:38:55.430Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
+    "title": "NSA Mulls Curbs on AI-Powered Cryptography Work, Reuters Says",
+    "titleZh": "路透社稱，美國國家安全局正在考慮限制人工智慧加密工作",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
+    "image": null,
+    "pushedAt": "2026-12-06T20:39:51.254Z"
   }
 ]
