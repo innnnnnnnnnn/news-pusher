@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennet.html",
-    "title": "Israel’s Eisenkot Overcomes Political Snag in Effort to Oust Netanyahu",
-    "titleZh": "以色列艾森科特克服政治障礙，努力推翻內塔尼亞胡",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennet.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T12:02:48.545Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-03/amazon-google-play-the-long-game-to-rival-nvidia-on-ai-chips",
     "title": "Amazon, Google Play the Long Game to Rival Nvidia on AI Chips",
     "titleZh": "亞馬遜、谷歌在人工智慧晶片上與英偉達展開持久戰",
@@ -5289,7 +5280,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-labor-market-qlmc/04biz-jobs-report-labor-market-qlmc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T10:37:57.045Z"
+    "pushedAt": "2026-12-06T12:25:33.081Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/blackrock-s-rieder-debt-boom-creating-investor-nirvana-video",
@@ -5658,7 +5649,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-alice-VERSION-SWAP-bvlf/03jensen-huang-live-alice-VERSION-SWAP-bvlf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T10:37:33.443Z"
+    "pushedAt": "2026-12-06T12:25:09.545Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-s-crisis-of-faith-grows-over-ai-threat-video",
@@ -7764,7 +7755,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
     "image": null,
-    "pushedAt": "2026-12-06T10:37:10.339Z"
+    "pushedAt": "2026-12-06T12:24:46.137Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-05/apple-s-first-product-red-collection-in-years-leaves-some-fans-wanting-more",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/30aa0a623f06548b8f2b31c16aa39100",
     "image": null,
     "pushedAt": "2026-12-06T12:24:19.994Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-06/south-africa-s-transnet-declares-force-majeure-after-cyberattack",
+    "title": "South Africa’s Transnet Declares Force Majeure After Cyberattack",
+    "titleZh": "南非的 Transnet 在遭受網路攻擊後宣布不可抗力",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/south-africa-s-transnet-declares-force-majeure-after-cyberattack",
+    "image": null,
+    "pushedAt": "2026-12-06T12:25:58.711Z"
   }
 ]
