@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-03/decoding-japan-s-financial-markets-in-transition-video",
-    "title": "Decoding Japan’s Financial Markets in Transition",
-    "titleZh": "解讀轉型中的日本金融市場",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/decoding-japan-s-financial-markets-in-transition-video",
-    "image": null,
-    "pushedAt": "2026-12-03T08:38:26.058Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/norway-s-wealth-fund-backs-shareholder-vote-on-microsoft-msft-ai-emissions",
     "title": "Norway’s Wealth Fund Backs Shareholder Vote on Microsoft (MSFT) AI Emissions",
     "titleZh": "挪威財富基金支持股東對微軟 (MSFT) 人工智慧排放進行投票",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
     "image": null,
     "pushedAt": "2026-12-06T00:51:44.416Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+    "title": "China Tested a Space-Based Weapon, U.S. Official Says",
+    "titleZh": "美國官員稱中國測試了天基武器",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-china-space-weapon-gftz/05dc-china-space-weapon-gftz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T00:57:44.881Z"
   }
 ]
