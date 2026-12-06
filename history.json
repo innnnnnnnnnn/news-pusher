@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
-    "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
-    "titleZh": "Leo Reich 表示 Z 世代沒有真正的問題（這很有趣）",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/03cul-leo-reich-kfvz-cover/03cul-leo-reich-kfvz-cover-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-06T04:37:23.344Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
     "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
     "titleZh": "黃仁勳如何作為矽谷最強大的交易撮合者運作",
@@ -5793,7 +5784,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html",
     "image": null,
-    "pushedAt": "2026-12-06T03:15:38.465Z"
+    "pushedAt": "2026-12-06T05:11:28.092Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/consumers-feeling-better-but-frustrated-umich-s-hsu-video",
@@ -6738,7 +6729,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-sudan-uae-quad-hkgv/02int-sudan-uae-quad-hkgv-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-06T03:14:48.609Z"
+    "pushedAt": "2026-12-06T05:10:37.676Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
@@ -8124,7 +8115,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T03:15:13.602Z"
+    "pushedAt": "2026-12-06T05:11:03.331Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
@@ -8799,7 +8790,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/8cc6a9b17c40567daabbf17c60881720",
     "image": null,
-    "pushedAt": "2026-12-06T03:16:04.816Z"
+    "pushedAt": "2026-12-06T05:11:52.735Z"
   },
   {
     "id": "https://www.ft.com/content/1a74595f-4979-4376-b155-1807d113f43a",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
     "image": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png",
     "pushedAt": "2026-12-06T05:10:09.742Z"
+  },
+  {
+    "id": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+    "title": "Mathematicians must emerge from the stages of AI grief",
+    "titleZh": "數學家必須擺脫人工智慧悲傷的階段",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc7d83f1c-b8a4-4430-813f-e208cb6394cf.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-06T05:12:20.039Z"
   }
 ]
