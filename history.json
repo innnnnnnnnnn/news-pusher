@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/c3c3c596-4c9a-45dc-86de-7cbca18ffec4",
-    "title": "Johannesburg water outage presents new mayor with first test",
-    "titleZh": "約翰尼斯堡停水為新任市長帶來首次考驗",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/c3c3c596-4c9a-45dc-86de-7cbca18ffec4?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-04T01:47:07.623Z"
-  },
-  {
     "id": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say",
     "title": "Nvidia’s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say.",
     "titleZh": "眾議院議員表示，英偉達的高級律師表示黃對 Megaspeed 有更多了解。",
@@ -3804,7 +3795,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04daily-nvidia-hearing-gjvz/04daily-nvidia-hearing-gjvz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T18:56:16.380Z"
+    "pushedAt": "2026-12-06T20:48:54.128Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey",
@@ -4677,7 +4668,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/silicon-valleys-spying-problem-goes-beyond-nvidia",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-spies-VERSION-lvwt/03jensen-huang-live-spies-VERSION-lvwt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T18:55:49.706Z"
+    "pushedAt": "2026-12-06T20:48:30.068Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-shares-fall-on-report-of-delayed-10-q-filing-video",
@@ -8412,7 +8403,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F204db73a-34f0-45b0-a584-b3cbcf6579d6.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-06T18:54:34.945Z"
+    "pushedAt": "2026-12-06T20:47:17.279Z"
   },
   {
     "id": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8",
@@ -8421,7 +8412,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-06T18:54:59.391Z"
+    "pushedAt": "2026-12-06T20:47:41.292Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
@@ -8430,7 +8421,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
     "image": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X-v3.jpg",
-    "pushedAt": "2026-12-06T18:55:25.168Z"
+    "pushedAt": "2026-12-06T20:48:05.563Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
     "image": null,
     "pushedAt": "2026-12-06T20:39:51.254Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
+    "title": "Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
+    "titleZh": "舒默的退休讓奧卡西奧-科爾特斯陷入困境：競選參議員還是總統？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06pol-aoc-seat-top-02-fglh/06pol-aoc-seat-top-02-fglh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T20:49:20.040Z"
   }
 ]
