@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-digital-security-concerns-video",
-    "title": "Bitcoin Sinks to Two-Year Low on Digital Security Concerns",
-    "titleZh": "由於數位安全擔憂，比特幣跌至兩年低點",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/bitcoin-hits-two-year-low-on-digital-security-concerns-video",
-    "image": null,
-    "pushedAt": "2026-12-03T14:51:14.631Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/debt-shy-guatemala-urged-to-spend-its-way-to-investment-grade",
-    "title": "Debt-Shy Guatemala Urged to Spend Its Way to Investment Grade",
-    "titleZh": "債務匱乏的危地馬拉敦促其努力達到投資級別",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/debt-shy-guatemala-urged-to-spend-its-way-to-investment-grade",
-    "image": null,
-    "pushedAt": "2026-12-03T14:54:42.211Z"
-  },
-  {
     "id": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-general-counsel-suggests-chinese-military-companies-helped-shape-us-chip-rules-lawmakers-say",
     "title": "Nvidia’s general counsel suggests Chinese military companies helped shape U.S. chip rules, lawmakers say.",
     "titleZh": "立法者表示，英偉達總法律顧問表示，中國軍工公司協助制定了美國晶片規則。",
@@ -4857,7 +4839,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-alice-VERSION-SWAP-bvlf/03jensen-huang-live-alice-VERSION-SWAP-bvlf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T20:03:49.464Z"
+    "pushedAt": "2026-12-06T21:53:31.367Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-s-crisis-of-faith-grows-over-ai-threat-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.economist.com/united-states/2026/12/03/donald-trumps-china-policy-satisfies-neither-hawks-nor-doves",
     "image": null,
     "pushedAt": "2026-12-06T21:53:04.052Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html",
+    "title": "U.S. to Buy Delaney Hall Detention Center in Newark, Records Show",
+    "titleZh": "記錄顯示，美國將購買紐瓦克的德萊尼霍爾拘留中心",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06met-delaney-kvlp/06met-delaney-kvlp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T21:53:59.684Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
+    "title": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says",
+    "titleZh": "BI表示，由於新的晶片限制，中國與美國的人工智慧差距可能會擴大",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
+    "image": null,
+    "pushedAt": "2026-12-06T21:54:05.685Z"
   }
 ]
