@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128",
-    "title": "Eurozone inflation eases to 3.7% in November",
-    "titleZh": "歐元區 11 月份通貨膨脹率降至 3.7%",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-06T03:51:52.348Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/ezra-klein-on-ai-infrastructure-and-abundance",
-    "title": "Ezra Klein on AI, Infrastructure and Abundance",
-    "titleZh": "Ezra Klein 談人工智慧、基礎設施和豐富性",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/ezra-klein-on-ai-infrastructure-and-abundance",
-    "image": null,
-    "pushedAt": "2026-12-03T11:09:25.785Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/audio/2026-12-03/odd-lots-ezra-klein-on-bottlenecks-and-the-ai-boom-podcast",
     "title": "Odd Lots: Ezra Klein on Bottlenecks and the AI Boom (Podcast)",
     "titleZh": "《奇數股》：以斯拉·克萊因 (Ezra Klein) 談瓶頸與人工智慧的蓬勃發展（Podcast）",
@@ -4092,7 +4074,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-06T01:55:19.894Z"
+    "pushedAt": "2026-12-06T04:01:01.571Z"
   },
   {
     "id": "https://www.ft.com/content/f81d5092-889b-482d-ba59-d24ca04f8852",
@@ -6090,7 +6072,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
     "image": "https://static01.nyt.com/images/2026/12/04/world/04int-uk-king-AI-placeholder-pool/04int-uk-king-AI-placeholder-pool-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T01:55:43.325Z"
+    "pushedAt": "2026-12-06T04:01:26.483Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/ukraine-s-ex-defense-chief-plans-to-raise-1-billion-for-startup",
@@ -8529,7 +8511,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F27792cd6-146d-4bde-86f6-a6c62fbe6b43.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-06T01:54:55.754Z"
+    "pushedAt": "2026-12-06T04:00:36.567Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-05/ebay-bets-on-gen-z-and-the-resale-market-video",
@@ -8998,5 +8980,23 @@
     "url": "https://flipso.com/p/8cc6a9b17c40567daabbf17c60881720",
     "image": null,
     "pushedAt": "2026-12-06T03:16:04.816Z"
+  },
+  {
+    "id": "https://www.ft.com/content/1a74595f-4979-4376-b155-1807d113f43a",
+    "title": "Reunite with North Korea? The ministry with an impossible job",
+    "titleZh": "與北韓重新統一？部會的工作是不可能完成的",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/1a74595f-4979-4376-b155-1807d113f43a",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F70a9b322-20c6-4a4a-9d71-8dcab8d6a065.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-06T04:01:54.902Z"
+  },
+  {
+    "id": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4",
+    "title": "Singapore on the hunt for energy security deals",
+    "titleZh": "新加坡尋求能源安全協議",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd501be3b-e500-4f24-b32a-40d460ac17a0.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-06T04:02:01.858Z"
   }
 ]
