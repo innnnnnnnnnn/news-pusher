@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-rival-majestic-wins-600-million-in-orders-for-ai-server",
-    "title": "Nvidia Rival Majestic Wins $600 Million in Orders for AI Server",
-    "titleZh": "Nvidia 競爭對手 Majestic 贏得 6 億美元 AI 伺服器訂單",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-rival-majestic-wins-600-million-in-orders-for-ai-server",
-    "image": null,
-    "pushedAt": "2026-12-03T14:12:09.460Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html",
     "title": "Colorado Starts an Effort to Provide Health Care Cost Transparency",
     "titleZh": "科羅拉多州開始努力提供醫療成本透明度",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/cfc26cd0d5835bf8973e78f945e9bfc8",
     "image": null,
     "pushedAt": "2026-12-06T11:32:54.248Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/chuck-schumer-retiring-2028",
+    "title": "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
+    "titleZh": "舒默將於2028年退休，結束近半世紀的任期",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/chuck-schumer-retiring-2028",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-schumer-print1-hvzm/06dc-schumer-print1-hvzm-mediumSquareAt3X-v3.jpg",
+    "pushedAt": "2026-12-06T12:08:15.601Z"
   }
 ]
