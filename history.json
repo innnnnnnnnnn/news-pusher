@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
-    "title": "What Did North Korea’s Kim Jong-un Get in Beijing?",
-    "titleZh": "北韓金正恩在北京得到了什麼？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-assess-01-mvtq/01int-nkorea-assess-01-mvtq-mediumSquareAt3X-v4.jpg",
-    "pushedAt": "2026-12-04T20:31:55.827Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/the-fed-isn-t-coming-to-save-this-market-amoroso-says-video",
     "title": "The Fed Isn’t Coming to Save This Market, Amoroso Says",
     "titleZh": "阿莫羅索表示，聯準會不會來拯救這個市場",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/fb81a21b9c1d58bc8cde2decf7ae5df8",
     "image": null,
     "pushedAt": "2026-12-06T17:25:06.692Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws",
+    "title": "In prepared remarks, Jensen Huang says he and Nvidia broke no laws.",
+    "titleZh": "黃仁勳在事先準備好的演講中表示，他和英偉達沒有違反任何法律。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-opening-statement-wkvl/03jensen-huang-live-opening-statement-wkvl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T17:25:36.809Z"
   }
 ]
