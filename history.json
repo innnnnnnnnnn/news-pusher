@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c",
-    "title": "The AI dilemma: should I speed or should I slow?",
-    "titleZh": "人工智慧的困境：我應該加快速度還是放慢速度？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-04T00:02:20.772Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-brief-12-03-2026-video",
     "title": "Bitcoin Hits Two-Year Low on AI Security Fears; Huang Faces Public Senate Hearing",
     "titleZh": "人工智慧安全疑慮導致比特幣跌至兩年低點；黃面對參議院公開聽證會",
@@ -8286,7 +8277,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-06T12:49:27.643Z"
+    "pushedAt": "2026-12-06T14:42:47.254Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
@@ -8295,7 +8286,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-ukraine-tactics-filatov-jkmp/03int-ukraine-tactics-filatov-jkmp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T12:49:52.275Z"
+    "pushedAt": "2026-12-06T14:43:11.677Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia-committed-crimes",
     "image": null,
     "pushedAt": "2026-12-06T14:39:49.471Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
+    "title": "AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds",
+    "titleZh": "人工智慧聊天機器人引導散戶投資 Vanguard 的 VTI 和其他指數基金",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
+    "image": null,
+    "pushedAt": "2026-12-06T14:43:38.331Z"
   }
 ]
