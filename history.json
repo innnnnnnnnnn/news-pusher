@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2",
-    "title": "Inflation and interest rates tracker: see how your country compares",
-    "titleZh": "通貨膨脹和利率追蹤器：了解您所在國家/地區的比較情況",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-04T04:56:48.020Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
     "title": "The Woman at the Center of the Nvidia Spy Saga",
     "titleZh": "Nvidia 間諜傳奇中心的女人",
@@ -8520,7 +8511,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage",
     "image": null,
-    "pushedAt": "2026-12-06T08:21:32.121Z"
+    "pushedAt": "2026-12-06T10:07:27.540Z"
   },
   {
     "id": "https://flipso.com/p/89aaa4bfbf2f5d8081b315aaaefdc6dc",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-sqft-retail-media-01-qzmc/06biz-sqft-retail-media-01-qzmc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-06T10:07:01.051Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+    "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+    "titleZh": "厄爾尼諾現象正在削弱抵禦氣候暖化的重要自然防禦機制",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T10:08:16.370Z"
   }
 ]
