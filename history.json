@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/sweden-suspends-approval-of-new-data-center-grid-connections",
-    "title": "Sweden Suspends Approval of New Data Center Grid Connections",
-    "titleZh": "瑞典暫停核准新資料中心電網連接",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/sweden-suspends-approval-of-new-data-center-grid-connections",
-    "image": null,
-    "pushedAt": "2026-12-03T12:58:28.902Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
     "title": "S&P 500 Erases Losses as Huang’s ‘Hurricane’ Testimony Continues",
     "titleZh": "黃仁勳即將作證，期貨滑落，加密貨幣恐懼加劇",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-06/advent-calendars-have-become-a-holiday-gold-mine-video",
     "image": null,
     "pushedAt": "2026-12-06T15:27:33.294Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html",
+    "title": "Round 2 in Washington for Jensen Huang",
+    "titleZh": "黃仁勳在華盛頓舉行第二輪比賽",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03db-huang-klqh/03db-huang-klqh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T15:28:03.230Z"
   }
 ]
