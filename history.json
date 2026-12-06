@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/91aeba3b-6bfb-4ba9-9973-b62e212ec603",
-    "title": "The UAE tries to distance itself from Sudan",
-    "titleZh": "阿聯酋能否與蘇丹戰爭保持距離？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/91aeba3b-6bfb-4ba9-9973-b62e212ec603?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-03T19:01:34.979Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
     "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
     "titleZh": "由於對人工智慧的恐懼，加密貨幣價格暴跌攻擊加密系統",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-theworld-ukraine-01-tghp-promo/07int-theworld-ukraine-01-tghp-promo-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-06T20:28:23.213Z"
+  },
+  {
+    "id": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
+    "title": "China’s local governments rely ever more on arbitrary fines",
+    "titleZh": "中國地方政府越來越依賴任意罰款",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
+    "image": null,
+    "pushedAt": "2026-12-06T20:28:53.193Z"
   }
 ]
