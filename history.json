@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/stellantis-ceo-seeks-more-cost-cuts-to-tame-surge-in-inflation",
-    "title": "Stellantis CEO Seeks More Cost Cuts to Tame Surge in Inflation",
-    "titleZh": "Stellantis執行長尋求進一步削減成本以遏制通膨飆升",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/stellantis-ceo-seeks-more-cost-cuts-to-tame-surge-in-inflation",
-    "image": null,
-    "pushedAt": "2026-12-03T14:59:26.426Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
     "title": "Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI",
     "titleZh": "Nvidia 支援的 Baseten 籌集 30 億美元幫助企業運行人工智慧",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says",
     "image": null,
     "pushedAt": "2026-12-06T22:00:24.947Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-general-counsel-suggests-chinese-military-companies-helped-shape-us-chip-rules-lawmakers-say",
+    "title": "Nvidia’s general counsel suggests Chinese military companies helped shape U.S. chip rules, lawmakers say.",
+    "titleZh": "立法者表示，英偉達總法律顧問表示，中國軍工公司協助制定了美國晶片規則。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-general-counsel-suggests-chinese-military-companies-helped-shape-us-chip-rules-lawmakers-say",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-chips-top-01-hbgj/03jensen-huang-live-chips-top-01-hbgj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T22:00:55.308Z"
   }
 ]
