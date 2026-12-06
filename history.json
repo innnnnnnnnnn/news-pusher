@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-    "title": "Is OPEC about to implode?",
-    "titleZh": "歐佩克即將崩潰嗎？",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-    "image": null,
-    "pushedAt": "2026-12-06T09:34:48.268Z"
-  },
-  {
     "id": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
     "title": "Diversifying supply chains is hard—just ask Europe",
     "titleZh": "供應鏈多元化很難——問問歐洲就知道了",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
     "image": null,
     "pushedAt": "2026-12-06T10:13:52.427Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
+    "title": "The Woman at the Center of the Nvidia Spy Saga",
+    "titleZh": "Nvidia 間諜傳奇中心的女人",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03thedaily-alice-huang3-czmw/03thedaily-alice-huang3-czmw-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-06T10:14:18.715Z"
   }
 ]
