@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
-    "title": "DeepSeek May Limit Open-Source Releases Citing Safety Issues",
-    "titleZh": "DeepSeek 可能以安全問題為由限制開源版本",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
-    "image": null,
-    "pushedAt": "2026-12-03T18:00:33.796Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
     "title": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse",
     "titleZh": "Meta 考慮將類似手機的設備納入圍繞 Muse 構建的硬體「星座」中",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-06/doj-conducting-criminal-probe-against-alice-huang-cbs-says",
     "image": null,
     "pushedAt": "2026-12-06T23:52:04.657Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
+    "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
+    "titleZh": "中國男子被指控在東京火車站將學生推死",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-Japan-subway-kjtl/03int-Japan-subway-kjtl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-06T23:52:34.607Z"
   }
 ]
