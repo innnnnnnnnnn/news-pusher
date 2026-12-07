@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
-    "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
-    "titleZh": "俄羅斯推動廣大駁斥的法國陰謀故事",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/world/03int-russia-disinformation-001/03int-russia-disinformation-001-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T09:09:19.978Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-ipo-delivers-1-billion-income-tax-boost-to-california",
     "title": "Anthropic IPO Gave $1 Billion Income Tax Boost to California",
     "titleZh": "Anthropic IPO 為加州帶來 10 億美元的所得稅提升",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/record-coffee-crop-in-brazil-may-fail-to-rebuild-exchange-stocks",
     "image": null,
     "pushedAt": "2026-12-07T10:45:59.664Z"
+  },
+  {
+    "id": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e",
+    "title": "FirstFT: Crypto crash",
+    "titleZh": "FirstFT：加密貨幣崩潰",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-07T10:46:29.165Z"
   }
 ]
