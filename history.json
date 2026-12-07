@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/jpmorgan-signals-qualtrics-loan-to-stay-hung-after-low-bids",
-    "title": "JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bids",
-    "titleZh": "摩根大通表示 Qualtrics 貸款在出價較低後仍將保持「懸而未決」狀態",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/jpmorgan-signals-qualtrics-loan-to-stay-hung-after-low-bids",
-    "image": null,
-    "pushedAt": "2026-12-03T19:07:33.582Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
     "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
     "titleZh": "敘利亞軍官在沙烏地阿拉伯事件中喪生",
@@ -33,7 +24,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
     "image": "https://static01.nyt.com/images/2026/11/29/multimedia/Biz-Saudi-Attacks-01-zpmq/Biz-Saudi-Attacks-01-zpmq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T01:37:22.057Z"
+    "pushedAt": "2026-12-07T03:31:08.864Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
@@ -5136,7 +5127,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-Israel-Orthodox-SWAP3-kbfc/02int-Israel-Orthodox-SWAP3-kbfc-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-07T01:36:57.193Z"
+    "pushedAt": "2026-12-07T03:30:44.381Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
@@ -6108,7 +6099,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T01:36:32.529Z"
+    "pushedAt": "2026-12-07T03:30:20.229Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
@@ -8839,12 +8830,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
-    "title": "LG Energy Halts Global Production After Cyberattack; Shares Drop",
+    "title": "LG Energy Suspends Global Battery Output After Cyberattack",
     "titleZh": "LG能源因網路攻擊而停止全球生產；股價下跌",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
     "image": null,
-    "pushedAt": "2026-12-07T01:37:49.991Z"
+    "pushedAt": "2026-12-07T03:31:33.348Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/lg-suspends-global-battery-output-after-cyberattack-video",
     "image": null,
     "pushedAt": "2026-12-07T03:29:52.752Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/malaysia-resumes-search-for-flight-mh370-missing-since-2014",
+    "title": "Malaysia Resumes Search for Flight MH370 Missing Since 2014",
+    "titleZh": "馬來西亞恢復搜尋 2014 年以來失蹤的 MH370 航班",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/malaysia-resumes-search-for-flight-mh370-missing-since-2014",
+    "image": null,
+    "pushedAt": "2026-12-07T03:31:59.850Z"
   }
 ]
