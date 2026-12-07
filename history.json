@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
-    "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
-    "titleZh": "冰島如何在冰冷的水域中競相拯救水手免於災難",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
-    "image": null,
-    "pushedAt": "2026-12-06T19:22:51.273Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/bing-gordon-on-the-gamification-of-everything-video",
     "title": "Bing Gordon on the Gamification of Everything",
     "titleZh": "Bing Gordon 談一切的遊戲化",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/lilly-s-next-obesity-shot-outperformed-zepbound-video",
     "image": null,
     "pushedAt": "2026-12-07T17:54:08.053Z"
+  },
+  {
+    "id": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+    "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+    "titleZh": "尼泊爾官方公佈的夏季洪水死亡人數已超過 5,000 人",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-nepal-deaths-ktwv/04xp-nepal-deaths-ktwv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T17:54:36.503Z"
   }
 ]
