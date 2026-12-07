@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-04/the-asia-trade-12-4-2026-video",
-    "title": "Jensen Huang Grilled by US Senate Over Chips, Infidelity",
-    "titleZh": "黃仁勳因薯條、不忠問題被美國參議院拷打",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-asia-trade-12-4-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-04T06:53:02.575Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/oil-glut-seen-by-macquarie-as-banks-line-up-to-flag-2027-surplus",
     "title": "Oil Glut Seen by Macquarie After Year of ‘Head-Spinning’ Twists",
     "titleZh": "麥格理認為石油過剩，銀行排隊等待 2027 年盈餘",
@@ -8636,8 +8627,8 @@
     "titleZh": "人工智慧加密警告引發美國企業界的“恐慌和混亂”",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T13:36:39.194Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff2a598e9-206e-4612-851c-ca7b3707b307.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-07T15:52:10.662Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
@@ -8646,7 +8637,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04spain-immigrant-01-zhpf/04spain-immigrant-01-zhpf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T13:37:08.554Z"
+    "pushedAt": "2026-12-07T15:52:34.705Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/spacex-tesla-call-off-talks-for-merger-video",
     "image": null,
     "pushedAt": "2026-12-07T15:51:42.727Z"
+  },
+  {
+    "id": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177",
+    "title": "SpaceX-Tesla is still more ‘when’ than ‘if’",
+    "titleZh": "SpaceX-特斯拉更多的是“何時”而不是“如果”",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6675141f-33d5-45ee-a15a-c4043d2b2d29.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-07T15:53:03.290Z"
   }
 ]
