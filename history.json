@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-03/berkshire-after-buffett-video",
-    "title": "Berkshire After Buffett",
-    "titleZh": "巴菲特之後的伯克希爾哈撒韋",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/berkshire-after-buffett-video",
-    "image": null,
-    "pushedAt": "2026-12-03T20:49:23.656Z"
-  },
-  {
     "id": "https://www.ft.com/content/2136e7bc-6d94-47cb-8eac-799c66076242",
     "title": "Scotland promises ‘world’s highest tax on private jets’",
     "titleZh": "蘇格蘭承諾“對私人飛機徵世界上最高的稅”",
@@ -3354,7 +3345,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/04adviser/04adviser-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T02:57:06.148Z"
+    "pushedAt": "2026-12-07T05:08:29.830Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/unemployment-rate-is-what-matters-to-economist-dutta-video",
@@ -8205,7 +8196,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
     "image": null,
-    "pushedAt": "2026-12-07T02:57:55.885Z"
+    "pushedAt": "2026-12-07T05:08:53.692Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes",
     "image": null,
     "pushedAt": "2026-12-07T05:08:02.650Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
+    "title": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
+    "titleZh": "想要養寵物但沒有空間或金錢？中國有一個租賃應用程式。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
+    "image": null,
+    "pushedAt": "2026-12-07T05:09:21.217Z"
   }
 ]
