@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
-    "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
-    "titleZh": "從共產主義波蘭偷偷故事的方法不只一種",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
-    "image": "https://static01.nyt.com/images/2026/09/22/multimedia/00-PROJECTS-175-EYEWITNESS-POLAND-lmkt/00-PROJECTS-175-EYEWITNESS-POLAND-lmkt-mediumSquareAt3X-v3.jpg",
-    "pushedAt": "2026-12-07T07:44:55.660Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/features/2026-12-03/us-stock-exchanges-prepare-for-23-hour-trading-as-wall-street-warns-of-risks",
     "title": "US Stock Exchanges Prepare for 23-Hour Trading as Wall Street Warns of Risks",
     "titleZh": "華爾街警告風險，美國證券交易所準備23小時交易",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/garg-23-hour-trading-will-mean-faster-market-reaction-video",
     "image": null,
     "pushedAt": "2026-12-07T09:11:55.763Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-07/steinbach-global-real-estate-recovery-underway-video",
+    "title": "Steinbach: Global Real Estate Recovery Underway (Video)",
+    "titleZh": "斯坦巴赫：全球房地產復甦正在進行中（影片）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-07/steinbach-global-real-estate-recovery-underway-video",
+    "image": null,
+    "pushedAt": "2026-12-07T09:13:13.182Z"
   }
 ]
