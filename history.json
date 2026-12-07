@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout",
-    "title": "Nvidia Issuing One-Time Stock Grants to Some Workers After Rout",
-    "titleZh": "英偉達慘敗後向部分員工發放一次性股票補助",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-issuing-one-time-stock-grants-to-some-workers-after-rout",
-    "image": null,
-    "pushedAt": "2026-12-04T02:54:23.536Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/us/justice-dept-seeks-to-revise-rule-shielding-reporters-in-leak-cases.html",
-    "title": "Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases",
-    "titleZh": "司法部尋求修改在洩密案件中保護記者的規則",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/us/justice-dept-seeks-to-revise-rule-shielding-reporters-in-leak-cases.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-leak-zkvl/03dc-leak-zkvl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T22:42:44.945Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
     "title": "Mississippi Republicans Approve Redrawn State Supreme Court Map",
     "titleZh": "密西西比州共和黨人批准重新繪製的州最高法院地圖",
@@ -6081,7 +6063,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
     "image": "https://static01.nyt.com/images/2026/12/02/03cul-leo-reich-kfvz-cover/03cul-leo-reich-kfvz-cover-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-07T08:00:51.275Z"
+    "pushedAt": "2026-12-07T10:01:13.054Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
@@ -6090,7 +6072,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/03biz-jensen-salesman-02-khwl/03biz-jensen-salesman-02-khwl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T08:01:43.412Z"
+    "pushedAt": "2026-12-07T10:01:38.654Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/03/travel/rental-car-charged-twice-avis.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
     "image": "https://static01.nyt.com/images/2026/12/07/world/middleeast/Thumb1/Thumb1-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-07T09:56:26.984Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
+    "title": "Can A.I. Help Houses Go Up Faster?",
+    "titleZh": "人工智慧可以嗎？幫助房子漲得更快？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-AIPermit-hqzf/01biz-AIPermit-hqzf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T10:02:06.988Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
+    "title": "These Classic Cars Also Have a Secret Weapon",
+    "titleZh": "這些經典汽車也有一個秘密武器",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/business/wheels-retromod-3/wheels-retromod-3-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T10:02:12.086Z"
   }
 ]
