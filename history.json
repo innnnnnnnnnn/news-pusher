@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-    "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
-    "titleZh": "黑海航運襲擊威脅全球糧食供應",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-black-sea-food-01-jgfw/04int-black-sea-food-01-jgfw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T21:17:29.645Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-04/apple-google-deepseek-warn-of-encryption-risks-from-ai-discoveries",
     "title": "Apple, Google, DeepSeek Warn of Encryption Risks From AI Discoveries",
     "titleZh": "蘋果、谷歌和 DeepSeek 警告人工智慧發現帶來的加密風險",
@@ -8673,7 +8664,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
     "image": "https://static01.nyt.com/images/2026/12/06/business/06strategies-illo/06strategies-illo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T19:22:45.203Z"
+    "pushedAt": "2026-12-07T21:25:47.940Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
@@ -8682,7 +8673,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
     "image": "https://static01.nyt.com/images/2026/12/04/business/00huang-family/00huang-family-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T19:23:12.485Z"
+    "pushedAt": "2026-12-07T21:26:11.413Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-open-interest-12-7-2026-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06nat-florida-plane-crash-hmlc/06nat-florida-plane-crash-hmlc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-07T21:25:21.300Z"
+  },
+  {
+    "id": "https://www.ft.com/content/e3e021bf-7020-427b-8918-4780b28b7f5a",
+    "title": "UK demands India ‘immediately’ resolve whisky trade dispute",
+    "titleZh": "英國要求印度「立即」解決威士忌貿易爭端",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/e3e021bf-7020-427b-8918-4780b28b7f5a?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbc26cea0-2ef4-4eb8-8012-aaf800cd86f4.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-07T21:26:39.028Z"
   }
 ]
