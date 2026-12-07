@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey",
-    "title": "Economists See Fed Hiking Twice Over Coming Months: Survey",
-    "titleZh": "調查：經濟學家預計聯準會未來幾個月升息兩次",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey",
-    "image": null,
-    "pushedAt": "2026-12-05T13:34:00.427Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/heavy-rains-hurt-arabica-prospects-in-brazil-s-coffee-heartland",
     "title": "Heavy Rains Hurt Arabica Prospects in Brazil’s Coffee Heartland",
     "titleZh": "大雨損害了巴西咖啡中心地帶阿拉比卡咖啡的前景",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/success-of-extended-hours-depends-on-liquidity-newton-video-mxdr0l1o",
     "image": null,
     "pushedAt": "2026-12-07T20:58:00.030Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+    "title": "The Public Interrogation of Jensen Huang",
+    "titleZh": "黃仁勳的公開審訊",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04daily-nvidia-hearing-gjvz/04daily-nvidia-hearing-gjvz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T20:58:27.941Z"
   }
 ]
