@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/us/reporters-leaks-law-trump-doj.html",
-    "title": "Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases",
-    "titleZh": "司法部尋求修改在洩密案件中保護記者的規則",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/us/reporters-leaks-law-trump-doj.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-leak-zkvl/03dc-leak-zkvl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T23:22:53.667Z"
-  },
-  {
     "id": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e",
     "title": "FirstFT: Crypto crash",
     "titleZh": "FirstFT：黃仁勳因英偉達醜聞而受到參議員的猛烈抨擊",
@@ -8007,7 +7998,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/901e233d-866b-4ea8-aa46-ca83f254997b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T08:33:27.878Z"
+    "pushedAt": "2026-12-07T10:40:39.658Z"
   },
   {
     "id": "https://www.ft.com/content/4e725da6-c730-402a-bd89-bf7327fc5954",
@@ -8430,7 +8421,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
     "image": "https://static01.nyt.com/images/2026/12/04/04vid-Gonzalez-32554-cover/04vid-Gonzalez-32554-cover-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T08:34:13.829Z"
+    "pushedAt": "2026-12-07T10:41:05.210Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/brighthouse-ends-talks-on-4-1-billion-sale-to-aquarian",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/abu-dhabi-s-xrg-eyes-us-natural-gas-deals-from-fields-to-trading",
     "image": null,
     "pushedAt": "2026-12-07T10:39:44.085Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/euro-zone-economy-driven-by-consumer-and-government-spending",
+    "title": "Euro-Zone Economy Driven by Consumer and Government Spending",
+    "titleZh": "消費者與政府支出推動歐元區經濟",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/euro-zone-economy-driven-by-consumer-and-government-spending",
+    "image": null,
+    "pushedAt": "2026-12-07T10:41:32.452Z"
   }
 ]
