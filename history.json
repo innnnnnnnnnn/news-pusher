@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
-    "title": "The Democrats’ plans to help Ukraine",
-    "titleZh": "民主黨幫助烏克蘭的計劃",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
-    "image": null,
-    "pushedAt": "2026-12-07T19:49:21.713Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html",
     "title": "On the Grill",
     "titleZh": "在烤架上",
@@ -438,7 +429,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/04adviser/04adviser-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T19:39:39.572Z"
+    "pushedAt": "2026-12-07T21:43:38.596Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/unemployment-rate-is-what-matters-to-economist-dutta-video",
@@ -1347,7 +1338,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
     "image": null,
-    "pushedAt": "2026-12-07T19:39:15.775Z"
+    "pushedAt": "2026-12-07T21:43:15.223Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-tech-12-04-2026-video",
@@ -6045,7 +6036,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
     "image": null,
-    "pushedAt": "2026-12-07T19:38:52.447Z"
+    "pushedAt": "2026-12-07T21:42:51.434Z"
   },
   {
     "id": "https://www.ft.com/content/46c43950-83a6-4866-8383-21bb2536f77d",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
     "image": null,
     "pushedAt": "2026-12-07T21:42:24.798Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+    "title": "Nvidia Board Asked If Top Lawyer Would Resign When CEO Came Back",
+    "titleZh": "英偉達董事會詢問執行長回歸後頂尖律師是否會辭職",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+    "image": null,
+    "pushedAt": "2026-12-07T21:44:05.896Z"
   }
 ]
