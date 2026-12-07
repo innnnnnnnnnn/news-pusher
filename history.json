@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
-    "title": "Here’s the latest.",
-    "titleZh": "這是最新的。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-lmpg/04biz-jobs-report-lmpg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T15:32:31.375Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
-    "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
-    "titleZh": "穩固的勞動力市場使聯準會能夠靈活地關注通膨",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-fed-wvpc/04biz-jobs-report-fed-wvpc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T13:08:09.594Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-s-radev-says-another-rate-hike-is-a-real-possibility",
-    "title": "ECB’s Radev Says Another Rate Hike Is a Real Possibility",
-    "titleZh": "歐洲央行拉德夫稱再次升息確實有可能",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-s-radev-says-another-rate-hike-is-a-real-possibility",
-    "image": null,
-    "pushedAt": "2026-12-04T22:32:22.771Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/france-to-miss-deficit-and-economic-growth-targets-oecd-says",
     "title": "France to Miss Deficit and Growth Targets, OECD Says",
     "titleZh": "經合組織稱法國將達不到赤字和成長目標",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/bofa-says-buy-dollar-dips-as-fx-positioning-remains-light",
     "image": null,
     "pushedAt": "2026-12-07T19:45:51.646Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
+    "title": "Jensen Huang’s testimony raises tricky new questions for Nvidia",
+    "titleZh": "黃仁勳的證詞給英偉達提出了一個棘手的新問題",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
+    "image": null,
+    "pushedAt": "2026-12-07T19:46:18.765Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-07/data-center-capex-growth-heads-for-big-slowdown-video",
+    "title": "Data Center Capex Growth Heads for Big Slowdown",
+    "titleZh": "數據中心資本支出成長將大幅放緩",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-07/data-center-capex-growth-heads-for-big-slowdown-video",
+    "image": null,
+    "pushedAt": "2026-12-07T19:46:23.746Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-spacex-partnerships-survive-merger-collapse-video",
+    "title": "Tesla-SpaceX Merger Collapse Leaves Investors at Crossroads",
+    "titleZh": "特斯拉與 SpaceX 合併失敗讓投資人處於十字路口",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-spacex-partnerships-survive-merger-collapse-video",
+    "image": null,
+    "pushedAt": "2026-12-07T19:46:25.647Z"
   }
 ]
