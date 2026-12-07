@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39",
-    "title": "The incredible inefficiency of global trade",
-    "titleZh": "全球貿易效率低得令人難以置信",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T12:51:22.147Z"
-  },
-  {
     "id": "https://www.ft.com/content/f81d5092-889b-482d-ba59-d24ca04f8852",
     "title": "Is France heading for a debt crisis? With Alexandra Roulet",
     "titleZh": "法國正在走向債務危機嗎？與亞歷珊卓·魯萊特",
@@ -5487,7 +5478,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/03/mongolias-president-resigns-but-is-not-quitting-the-arena",
     "image": null,
-    "pushedAt": "2026-12-07T12:24:59.798Z"
+    "pushedAt": "2026-12-07T14:33:56.106Z"
   },
   {
     "id": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/russia-business-lobby-head-open-to-lifting-nabiullina-term-limit",
     "image": null,
     "pushedAt": "2026-12-07T14:33:29.013Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+    "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+    "titleZh": "黃仁勳如何為價值數十億的英偉達股票避稅",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-huang-tax-01-qzmk/07biz-huang-tax-01-qzmk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T14:34:23.610Z"
   }
 ]
