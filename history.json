@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets",
-    "title": "Treasuries Rally as Traders Pare Fed-Hike Bets on Weak Jobs Data",
-    "titleZh": "就業報告疲軟削弱聯準會升息押注後公債上漲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets",
-    "image": null,
-    "pushedAt": "2026-12-04T20:51:26.775Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-losses-outweigh-paper-profits-for-first-time-since-2023",
     "title": "Bitcoin Losses Outweigh Paper Profits for First Time Since 2023",
     "titleZh": "自 2023 年以來，比特幣損失首次超過帳面利潤",
@@ -3336,7 +3327,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T21:28:27.966Z"
+    "pushedAt": "2026-12-07T23:33:24.286Z"
   },
   {
     "id": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128",
@@ -4461,7 +4452,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T21:27:34.464Z"
+    "pushedAt": "2026-12-07T23:32:37.123Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
@@ -6535,12 +6526,12 @@
   },
   {
     "id": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a",
-    "title": "Nvidia shares fall 7% after delay to quarterly report",
+    "title": "Nvidia shares fall 6% after delay to quarterly report",
     "titleZh": "在推遲發布季度報告後，英偉達股價在盤前交易中下跌 3.5%",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F73741acc-b3cd-49ec-9d36-35610ed58077.png?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-07T21:29:16.457Z"
+    "pushedAt": "2026-12-07T23:33:48.338Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/abu-dhabi-s-xrg-eyes-us-natural-gas-deals-from-fields-to-trading",
@@ -8583,7 +8574,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-slides-on-china-scrutiny-closing-bell-video",
     "image": null,
-    "pushedAt": "2026-12-07T21:28:00.981Z"
+    "pushedAt": "2026-12-07T23:33:01.009Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/chase-auto-ceo-on-rates-and-the-2027-car-market-outlook-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-teter-surprised-by-huang-s-non-answers-video",
     "image": null,
     "pushedAt": "2026-12-07T23:32:10.702Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
+    "title": "Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips",
+    "titleZh": "英偉達因擔心走私晶片而阻止了一些超微型交易",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
+    "image": null,
+    "pushedAt": "2026-12-07T23:34:15.650Z"
   }
 ]
