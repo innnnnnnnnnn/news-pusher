@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html",
-    "title": "Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends",
-    "titleZh": "華倫巴菲特和比爾蓋茲：不匹配的億萬富翁，好朋友",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/02Biz-Buffett-Gates-01-wzvl/02Biz-Buffett-Gates-01-wzvl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-05T09:37:08.069Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets",
     "title": "Treasuries Rally as Traders Pare Fed-Hike Bets on Weak Jobs Data",
     "titleZh": "就業報告疲軟削弱聯準會升息押注後公債上漲",
@@ -8241,7 +8232,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
     "image": "https://static01.nyt.com/images/2026/12/06/business/06strategies-illo/06strategies-illo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T21:25:47.940Z"
+    "pushedAt": "2026-12-07T23:30:31.331Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
@@ -8250,7 +8241,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
     "image": "https://static01.nyt.com/images/2026/12/04/business/00huang-family/00huang-family-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T21:26:11.413Z"
+    "pushedAt": "2026-12-07T23:30:55.873Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-open-interest-12-7-2026-video",
@@ -8565,7 +8556,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06nat-florida-plane-crash-hmlc/06nat-florida-plane-crash-hmlc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T21:25:21.300Z"
+    "pushedAt": "2026-12-07T23:30:07.679Z"
   },
   {
     "id": "https://www.ft.com/content/e3e021bf-7020-427b-8918-4780b28b7f5a",
@@ -8574,7 +8565,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e3e021bf-7020-427b-8918-4780b28b7f5a?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbc26cea0-2ef4-4eb8-8012-aaf800cd86f4.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-07T21:26:39.028Z"
+    "pushedAt": "2026-12-07T23:31:20.789Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
@@ -8583,7 +8574,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-black-sea-food-01-jgfw/04int-black-sea-food-01-jgfw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T21:27:08.092Z"
+    "pushedAt": "2026-12-07T23:31:44.468Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-slides-on-china-scrutiny-closing-bell-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/ecuador-finds-drugs-in-containers-owned-by-president-s-family-company",
     "image": null,
     "pushedAt": "2026-12-07T23:28:04.317Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-teter-surprised-by-huang-s-non-answers-video",
+    "title": "Nvidia's Teter Surprised by CEO Huang's Non-Answers",
+    "titleZh": "英偉達執行長泰特對黃仁勳的不回答感到驚訝",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-teter-surprised-by-huang-s-non-answers-video",
+    "image": null,
+    "pushedAt": "2026-12-07T23:32:10.702Z"
   }
 ]
