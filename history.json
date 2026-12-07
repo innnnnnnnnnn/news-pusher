@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html",
-    "title": "On the Grill",
-    "titleZh": "在烤架上",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04themorning-nl-TOP-01-klbc/04themorning-nl-TOP-01-klbc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T21:17:39.428Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-growth-boom-gives-rbi-room-to-get-tough-on-inflation",
     "title": "India’s Growth Boom Gives RBI Room to Get Tough on Inflation",
     "titleZh": "印度的經濟繁榮為印度央行嚴厲打擊通膨提供了空間",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
     "image": null,
     "pushedAt": "2026-12-07T21:44:05.896Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
+    "title": "The Democrats’ plans to help Ukraine",
+    "titleZh": "民主黨幫助烏克蘭的計劃",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
+    "image": null,
+    "pushedAt": "2026-12-07T21:44:32.847Z"
   }
 ]
