@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/amundi-s-mortier-says-europe-is-not-dead-for-ai-investors",
-    "title": "Amundi’s Mortier Says ‘Europe Is Not Dead’ for AI Investors",
-    "titleZh": "Amundi 的 Mortier 表示，對於人工智慧投資者來說，“歐洲並未消亡”",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/amundi-s-mortier-says-europe-is-not-dead-for-ai-investors",
-    "image": null,
-    "pushedAt": "2026-12-04T17:46:32.310Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-brief-12-04-2026-video",
     "title": "Stocks Fall After OpenAI Slowdown Report; Huang's Bruising Testimony; Jobs Report",
     "titleZh": "OpenAI 放緩報告後股市下跌；黃的瘀傷證詞；工作報告",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/active-fixed-income-to-revive-in-2027-allspring-ceo-video",
     "image": null,
     "pushedAt": "2026-12-07T22:50:30.948Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html",
+    "title": "Congress Isn’t Done With Jensen Huang",
+    "titleZh": "國會還沒有結束黃仁勳的決定",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04db-huang-vlhm/04db-huang-vlhm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T22:50:58.789Z"
   }
 ]
