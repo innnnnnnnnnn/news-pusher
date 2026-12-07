@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ef6f325b-83fc-45f8-989c-34ec0adeeebd",
-    "title": "Distillers face up to a global whisky problem",
-    "titleZh": "釀酒商面臨全球威士忌問題",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ef6f325b-83fc-45f8-989c-34ec0adeeebd?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T11:22:54.688Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
-    "title": "Korean Won Advances to Two-Year High, Defying Dollar Strength",
-    "titleZh": "韓元升值至兩年高位，無視美元走強",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength",
-    "image": null,
-    "pushedAt": "2026-12-04T03:57:08.250Z"
-  },
-  {
-    "id": "https://www.ft.com/content/82445675-6c87-4cfa-9113-627f209dca0b",
-    "title": "Tata Steel forced to redraw acquisition of APL Apollo",
-    "titleZh": "塔塔鋼鐵被迫重新考慮收購APL Apollo",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/82445675-6c87-4cfa-9113-627f209dca0b?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-04T12:38:41.572Z"
-  },
-  {
     "id": "https://www.ft.com/content/f92c9a54-ef34-48c0-a7be-270175eb9f02",
     "title": "India’s parliament is getting bigger. Will that make it more democratic?",
     "titleZh": "印度議會規模越來越大。這會讓它更民主嗎？",
@@ -7026,7 +6999,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
     "image": null,
-    "pushedAt": "2026-12-07T08:49:48.156Z"
+    "pushedAt": "2026-12-07T11:57:07.902Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025",
@@ -7503,7 +7476,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a42fa967-73ae-47e3-bf9c-f6e9a8d30624?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F28cd1818-218f-4638-8e4f-69c6d4f96b56.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-07T09:46:14.524Z"
+    "pushedAt": "2026-12-07T11:57:32.992Z"
   },
   {
     "id": "https://flipso.com/p/767c2cc410f457ceb0654c12fbbaab7b",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-terminates-talks-with-spacex-on-combination",
     "image": null,
     "pushedAt": "2026-12-07T11:56:39.950Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/briefing/the-cost-of-living.html",
+    "title": "The Cost of Living",
+    "titleZh": "生活成本",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/briefing/the-cost-of-living.html",
+    "image": null,
+    "pushedAt": "2026-12-07T11:57:59.050Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/albania-urges-review-of-allegations-over-ukraine-s-libya-attack",
+    "title": "Albania Urges Review of Allegations Over Ukraine’s Libya Attack",
+    "titleZh": "阿爾巴尼亞敦促審查有關烏克蘭襲擊利比亞的指控",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/albania-urges-review-of-allegations-over-ukraine-s-libya-attack",
+    "image": null,
+    "pushedAt": "2026-12-07T11:58:03.817Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms",
+    "title": "Tesla Ends Talks to Combine With SpaceX, Unable to Agree Terms",
+    "titleZh": "特斯拉結束與 SpaceX 的合併談判，但未能就條款達成協議",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms",
+    "image": null,
+    "pushedAt": "2026-12-07T11:58:09.390Z"
   }
 ]
