@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-04/how-warren-buffett-forced-a-rethink-within-japan-s-trading-houses",
-    "title": "How Warren Buffett Forced a Rethink Within Japan’s Trading Houses",
-    "titleZh": "華倫‧巴菲特如何迫使日本貿易公司重新思考",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/how-warren-buffett-forced-a-rethink-within-japan-s-trading-houses",
-    "image": null,
-    "pushedAt": "2026-12-04T14:29:23.267Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
-    "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
-    "titleZh": "OpenAI 收入擔憂、美國就業報告迫在眉睫，期貨下跌",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
-    "image": null,
-    "pushedAt": "2026-12-05T14:29:41.286Z"
-  },
-  {
     "id": "https://www.ft.com/content/3f4cd809-8f46-44d5-88a7-4cbb188db03d",
     "title": "China steps up to avoid UN climate science body running out of funding",
     "titleZh": "中國加緊努力避免聯合國氣候科學機構資金耗盡",
@@ -528,7 +510,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-labor-market-qlmc/04biz-jobs-report-labor-market-qlmc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T20:35:30.877Z"
+    "pushedAt": "2026-12-07T22:37:39.173Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/blackrock-s-rieder-debt-boom-creating-investor-nirvana-video",
@@ -897,7 +879,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-alice-VERSION-SWAP-bvlf/03jensen-huang-live-alice-VERSION-SWAP-bvlf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T20:34:14.378Z"
+    "pushedAt": "2026-12-07T22:36:28.161Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-s-crisis-of-faith-grows-over-ai-threat-video",
@@ -6396,7 +6378,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-theworld-preppers-promo-zphc/04int-theworld-preppers-promo-zphc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T20:34:38.190Z"
+    "pushedAt": "2026-12-07T22:36:52.219Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/freedom-holding-ceo-sees-good-chance-of-settling-with-sec",
@@ -8673,7 +8655,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html",
     "image": null,
-    "pushedAt": "2026-12-07T20:35:03.936Z"
+    "pushedAt": "2026-12-07T22:37:15.595Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/success-of-extended-hours-depends-on-liquidity-newton-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/vance-defends-his-role-in-huang-reinstatement-video",
     "image": null,
     "pushedAt": "2026-12-07T22:36:01.300Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/tractor-maker-agco-says-results-to-be-impacted-by-cyber-attack",
+    "title": "Tractor Maker AGCO Says Results to Be Impacted by Cyber Attack",
+    "titleZh": "拖拉機製造商愛科表示業績將受到網路攻擊的影響",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/tractor-maker-agco-says-results-to-be-impacted-by-cyber-attack",
+    "image": null,
+    "pushedAt": "2026-12-07T22:38:06.816Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/uk-to-kick-off-one-of-world-s-strictest-social-media-bans-in-may",
+    "title": "UK to Kick Off One of World’s Strictest Social Media Bans in May",
+    "titleZh": "英國將於五月啟動世界上最嚴格的社群媒體禁令之一",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-to-kick-off-one-of-world-s-strictest-social-media-bans-in-may",
+    "image": null,
+    "pushedAt": "2026-12-07T22:38:11.550Z"
   }
 ]
