@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
-    "title": "Latest Oil Market News and Analysis for Dec. 4",
-    "titleZh": "12 月 4 日最新石油市場新聞與分析",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
-    "image": null,
-    "pushedAt": "2026-12-04T21:40:24.838Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/huang-s-new-revelations-on-affairs-expose-security-blindspot",
-    "title": "Huang’s New Revelations on Affairs Expose Security Blindspot",
-    "titleZh": "黃的新爆料暴露安全盲點",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/huang-s-new-revelations-on-affairs-expose-security-blindspot",
-    "image": null,
-    "pushedAt": "2026-12-04T03:32:38.952Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/lng-producers-bet-on-floating-export-plants-in-rush-to-market",
     "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
     "titleZh": "液化天然氣生產商押注浮式出口工廠急於上市",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
     "image": "https://static01.nyt.com/images/2026/12/07/science/07SCI-UNKNOWNS-EXOLIFE-01/07SCI-UNKNOWNS-EXOLIFE-01-mediumSquareAt3X-v2.jpg",
     "pushedAt": "2026-12-07T10:06:37.835Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+    "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+    "titleZh": "隨著聯準會準備再次升息，關於 2027 年升息步伐的爭論加深",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-fed-flpb/07dc-fed-flpb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T10:07:08.016Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html",
+    "title": "Food Banks Need Protein, Too. Will a Herd of Bison Help?",
+    "titleZh": "食物銀行也需要蛋白質。一群野牛會幫忙嗎？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09FD-food-bank-bison-cover1-cbgm/07FD-food-bank-bison-cover1-cbgm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T10:07:11.630Z"
   }
 ]
