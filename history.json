@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/eu-revamps-merger-guidelines-to-allow-more-big-deals-to-rival-us-china",
-    "title": "EU Revamps Merger Guidelines to Allow More Big Deals to Rival US, China",
-    "titleZh": "歐盟修改合併準則，允許更多大型交易與美國和中國競爭",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/eu-revamps-merger-guidelines-to-allow-more-big-deals-to-rival-us-china",
-    "image": null,
-    "pushedAt": "2026-12-04T05:50:58.275Z"
-  },
-  {
-    "id": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8",
-    "title": "Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax",
-    "titleZh": "巴拿馬與沙烏地阿拉伯和美國聯合抵制全球航運碳稅",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-04T19:19:47.683Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/walmart-offers-to-buy-flipkart-employees-stock-as-ipo-delayed",
     "title": "Walmart Offers to Buy Flipkart Staff’s Stock as IPO Delayed",
     "titleZh": "由於 IPO 推遲，沃爾瑪提出購買 Flipkart 員工股票",
@@ -1104,7 +1086,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
     "image": null,
-    "pushedAt": "2026-12-07T13:16:44.996Z"
+    "pushedAt": "2026-12-07T15:27:05.710Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html",
@@ -6450,7 +6432,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/06int-eisenkot-ledeall/06int-eisenkot-ledeall-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-07T13:17:10.232Z"
+    "pushedAt": "2026-12-07T15:27:29.204Z"
   },
   {
     "id": "https://flipso.com/p/cd4e3e6cddaf524381f4fb758336f51c",
@@ -7728,7 +7710,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/us-diesel-falls-below-5-50-for-the-first-time-since-august",
     "image": null,
-    "pushedAt": "2026-12-07T13:15:44.529Z"
+    "pushedAt": "2026-12-07T15:25:52.859Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/insight-with-haslinda-amin-12-7-2026-video",
@@ -8709,7 +8691,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/hsbc-sees-year-end-rally-after-idiosyncratic-selloff-video",
     "image": null,
-    "pushedAt": "2026-12-07T13:16:13.028Z"
+    "pushedAt": "2026-12-07T15:26:18.266Z"
   },
   {
     "id": "https://flipso.com/p/b03d45327de85493a2341e6c2516c5fc",
@@ -8718,7 +8700,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/b03d45327de85493a2341e6c2516c5fc",
     "image": null,
-    "pushedAt": "2026-12-07T13:16:16.334Z"
+    "pushedAt": "2026-12-07T15:26:41.889Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-brief-12-07-2026-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-07T15:25:24.156Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises",
+    "title": "Lula Plans Tighter Spending Caps as Brazil Debt Rises",
+    "titleZh": "隨著巴西債務上升，盧拉計劃收緊支出上限",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises",
+    "image": null,
+    "pushedAt": "2026-12-07T15:27:54.802Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/janus-plans-multi-billion-dollar-push-into-second-lien-mortgages",
+    "title": "Janus Plans Multi-Billion Dollar Push Into Second-Lien Mortgages",
+    "titleZh": "Janus計劃斥資數十億美元進軍第二留置權抵押貸款",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/janus-plans-multi-billion-dollar-push-into-second-lien-mortgages",
+    "image": null,
+    "pushedAt": "2026-12-07T15:27:59.077Z"
   }
 ]
