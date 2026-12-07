@@ -1,50 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/2136e7bc-6d94-47cb-8eac-799c66076242",
-    "title": "Scotland promises ‘world’s highest tax on private jets’",
-    "titleZh": "蘇格蘭承諾“對私人飛機徵世界上最高的稅”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/2136e7bc-6d94-47cb-8eac-799c66076242?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-04T03:28:05.601Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/01/business/media/puck-tina-brown-fresh-hell-newsletter.html",
-    "title": "Puck Buys Tina Brown’s Fresh Hell Newsletter",
-    "titleZh": "帕克買下了蒂娜·布朗的新鮮地獄通訊",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/business/media/puck-tina-brown-fresh-hell-newsletter.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/TINA-BROWN-PUCK-1-tlpk/TINA-BROWN-PUCK-1-tlpk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T09:38:24.358Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
-    "title": "Oregon Supreme Court Upholds Limits on Gun Magazine Capacity",
-    "titleZh": "俄勒岡州最高法院維持對槍枝彈匣容量的限制",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-oregon-guncontrol-1-hvkl/03nat-oregon-guncontrol-1-hvkl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T09:42:46.913Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/cftc-moves-to-add-stronger-prediction-market-advertising-rules",
-    "title": "CFTC Moves to Add Stronger Prediction Market Advertising Rules",
-    "titleZh": "CFTC 採取行動增加更強的預測市場廣告規則",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/cftc-moves-to-add-stronger-prediction-market-advertising-rules",
-    "image": null,
-    "pushedAt": "2026-12-03T21:05:00.789Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html",
-    "title": "A Netflix Romance Is Caught in the Rivalry Between India and Pakistan",
-    "titleZh": "Netflix 的一部愛情片陷入了印度和巴基斯坦之間的競爭之中",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-pakistan-netflix-fcwq/01int-pakistan-netflix-fcwq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-05T09:58:36.095Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/opinion/rubio-trump-presidency-ozturk-iran.html",
     "title": "Marco Rubio Has Disqualified Himself From the Presidency",
     "titleZh": "馬可·盧比歐取消了自己的總統職位資格",
@@ -5865,7 +5820,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T03:09:10.440Z"
+    "pushedAt": "2026-12-07T05:18:28.944Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html",
@@ -7674,7 +7629,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-opening-statement-wkvl/03jensen-huang-live-opening-statement-wkvl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T03:07:56.682Z"
+    "pushedAt": "2026-12-07T05:17:42.913Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video",
@@ -7764,7 +7719,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
     "image": null,
-    "pushedAt": "2026-12-07T03:08:45.921Z"
+    "pushedAt": "2026-12-07T05:18:05.942Z"
   },
   {
     "id": "https://flipso.com/p/776e0ee2f8345b948de9069fb67bfbeb",
@@ -8998,5 +8953,50 @@
     "url": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
     "image": null,
     "pushedAt": "2026-12-07T05:09:21.217Z"
+  },
+  {
+    "id": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8",
+    "title": "Greg Brockman: OpenAI’s leader-in-waiting",
+    "titleZh": "Greg Brockman：OpenAI 的候任領導者",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-07T05:18:54.220Z"
+  },
+  {
+    "id": "https://www.ft.com/content/5bfeb0af-cdc2-40d8-8c0f-72a7ccfb6ddf",
+    "title": "Will AI kill the fine art of bank dealmaking?",
+    "titleZh": "人工智慧會扼殺銀行交易的藝術嗎？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/5bfeb0af-cdc2-40d8-8c0f-72a7ccfb6ddf?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-07T05:18:58.998Z"
+  },
+  {
+    "id": "https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a",
+    "title": "Hospitals weigh the side effects of AI adoption",
+    "titleZh": "醫院權衡採用人工智慧的副作用",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-07T05:19:04.713Z"
+  },
+  {
+    "id": "https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5",
+    "title": "Europe’s carmakers in AI face off with Chinese",
+    "titleZh": "歐洲人工智慧汽車製造商與中國汽車製造商正面交鋒",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-07T05:19:09.861Z"
+  },
+  {
+    "id": "https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a",
+    "title": "AI breaks new ground in world of mining",
+    "titleZh": "人工智慧在採礦領域開闢新天地",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-07T05:19:14.878Z"
   }
 ]
