@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/french-industrial-production-jumps-more-than-expected",
-    "title": "French Industrial Production Jumps More Than Expected",
-    "titleZh": "法國工業生產躍升超預期",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/french-industrial-production-jumps-more-than-expected",
-    "image": null,
-    "pushedAt": "2026-12-04T12:23:22.711Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-04/uk-pound-below-1-30-points-to-unusually-weak-december",
     "title": "UK Pound Below $1.30 Points to Unusually Weak December",
     "titleZh": "英鎊跌破 1.30 美元，12 月異常疲軟",
@@ -4443,7 +4434,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T14:59:07.126Z"
+    "pushedAt": "2026-12-07T17:09:10.779Z"
   },
   {
     "id": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128",
@@ -5568,7 +5559,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T14:58:43.334Z"
+    "pushedAt": "2026-12-07T17:08:46.920Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/stocks-slide-as-pressure-on-nvidia-keeps-mounting-video",
     "image": null,
     "pushedAt": "2026-12-07T17:08:19.992Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/opinion/kevin-warsh-fed-interest-rates.html",
+    "title": "What on Earth Is Kevin Warsh Talking About?",
+    "titleZh": "凱文沃什到底在說什麼？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/opinion/kevin-warsh-fed-interest-rates.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/opinion/07wessel/07wessel-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T17:09:35.119Z"
   }
 ]
