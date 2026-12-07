@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3f0535df-5489-4a49-b7b0-9e5dcbf7df1c",
-    "title": "Indonesia and MSCI",
-    "titleZh": "印尼和 MSCI",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3f0535df-5489-4a49-b7b0-9e5dcbf7df1c?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-04T15:49:57.676Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/the-asia-trade-12-4-2026-video",
     "title": "Jensen Huang Grilled by US Senate Over Chips, Infidelity",
     "titleZh": "黃仁勳因薯條、不忠問題被美國參議院拷打",
@@ -528,7 +519,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00biz-stocktokens-cbqz/00biz-stocktokens-cbqz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T13:35:42.345Z"
+    "pushedAt": "2026-12-07T15:50:27.078Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html",
@@ -8096,8 +8087,8 @@
     "titleZh": "中國暗示2027年將實施寬鬆財政政策",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc99d548f-9fa6-4dc0-8e31-f539a909f9a9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-07T13:36:07.992Z"
+    "image": null,
+    "pushedAt": "2026-12-07T15:50:51.293Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/warsh-keeps-fed-watchers-guessing-as-his-colleagues-fill-void",
@@ -8636,8 +8627,8 @@
     "titleZh": "加密貨幣公司加速應對人工智慧安全威脅的計劃",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T13:36:36.216Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F00c04b94-eac5-4473-8f97-25c3d509e8ac.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-07T15:51:16.640Z"
   },
   {
     "id": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/revlon-seeks-deal-to-refinance-1-5-billion-loan-at-hefty-cost",
     "image": null,
     "pushedAt": "2026-12-07T15:49:59.317Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-07/spacex-tesla-call-off-talks-for-merger-video",
+    "title": "SpaceX and Tesla Call Off Talks for Would-Be Blockbuster Merger",
+    "titleZh": "SpaceX 和特斯拉取消了這次轟動一時的合併談判",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-07/spacex-tesla-call-off-talks-for-merger-video",
+    "image": null,
+    "pushedAt": "2026-12-07T15:51:42.727Z"
   }
 ]
