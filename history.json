@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-03/coons-calls-for-lutnick-to-resign-over-nvidia-exports-video",
-    "title": "Sen. Coons Calls for Sec. Lutnick to Resign Over Nvidia Exports",
-    "titleZh": "參議員庫恩斯呼籲國務卿。盧特尼克因英偉達出口問題辭職",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/coons-calls-for-lutnick-to-resign-over-nvidia-exports-video",
-    "image": null,
-    "pushedAt": "2026-12-03T22:21:27.224Z"
-  },
-  {
     "id": "https://www.ft.com/content/a714ef82-d551-4e19-b6a0-61424fbdd78a",
     "title": "BoE needs a broader range of experience on rate-setting panel, say economists",
     "titleZh": "經濟學家表示，英國央行需要在利率制定小組方面擁有更廣泛的經驗",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/russia-tests-landing-system-for-long-delayed-crewed-spacecraft",
     "image": null,
     "pushedAt": "2026-12-07T07:05:49.654Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+    "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+    "titleZh": "梵蒂岡報告警告天主教宗教團體成員容易受到虐待",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/world/03int-vatican-abuse-03/03int-vatican-abuse-03-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T07:06:16.535Z"
   }
 ]
