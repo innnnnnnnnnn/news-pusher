@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/bc6354565a2957489645ca8623fd7e90",
-    "title": "Own this website 2026-12-03 21:00",
-    "titleZh": "擁有本網站 2026-12-03 21:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/bc6354565a2957489645ca8623fd7e90",
-    "image": null,
-    "pushedAt": "2026-12-03T21:51:03.277Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-03/why-ukraine-is-bracing-for-its-toughest-winter-video",
-    "title": "Why Ukraine Is Bracing For Its Toughest Winter",
-    "titleZh": "為什麼烏克蘭正在準備迎接最艱難的冬天",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/why-ukraine-is-bracing-for-its-toughest-winter-video",
-    "image": null,
-    "pushedAt": "2026-12-04T02:14:55.348Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/encryption-risks-why-ai-quantum-computing-are-raising-security-fears",
     "title": "Encryption Risks: Why AI, Quantum Computing Are Raising Security Fears",
     "titleZh": "加密風險：為什麼人工智慧、量子運算引發安全性擔憂",
@@ -5307,7 +5289,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T07:07:28.419Z"
+    "pushedAt": "2026-12-07T09:00:12.552Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html",
@@ -8447,8 +8429,8 @@
     "titleZh": "Greg Brockman：OpenAI 的候任領導者",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T07:08:19.340Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa6d85749-6b5b-41d5-a1c4-fd8fc275f8aa.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-07T09:00:39.128Z"
   },
   {
     "id": "https://www.ft.com/content/5bfeb0af-cdc2-40d8-8c0f-72a7ccfb6ddf",
@@ -8457,7 +8439,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5bfeb0af-cdc2-40d8-8c0f-72a7ccfb6ddf?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T07:08:42.525Z"
+    "pushedAt": "2026-12-07T09:01:04.875Z"
   },
   {
     "id": "https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a",
@@ -8466,7 +8448,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T07:09:05.416Z"
+    "pushedAt": "2026-12-07T09:01:30.055Z"
   },
   {
     "id": "https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-pboc-adds-gold-to-reserves-in-november-as-prices-slump",
     "image": null,
     "pushedAt": "2026-12-07T08:59:44.642Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography",
+    "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+    "titleZh": "為什麼每個人都對後量子密碼學敲響警鐘",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography",
+    "image": null,
+    "pushedAt": "2026-12-07T09:01:57.034Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/audio/2026-12-07/odd-lots-how-ai-affects-post-quantum-cryptography-podcast",
+    "title": "Odd Lots: How AI Affects Post-Quantum Cryptography (Podcast)",
+    "titleZh": "奇怪的事情：人工智慧如何影響後量子密碼學（Podcast）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/audio/2026-12-07/odd-lots-how-ai-affects-post-quantum-cryptography-podcast",
+    "image": null,
+    "pushedAt": "2026-12-07T09:02:02.632Z"
   }
 ]
