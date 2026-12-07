@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html",
-    "title": "Democrats’ 2028 Presidential Primary Has a Wild-Card State",
-    "titleZh": "民主黨 2028 年總統初選存在外卡州",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-onpolitics01-photo-jkwf/03pol-onpolitics01-photo-jkwf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T09:30:21.500Z"
-  },
-  {
     "id": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49",
     "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
     "titleZh": "英偉達執行長黃仁勳在參議院作證的六個關鍵時刻",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/polymarket-betting-soldier-faces-gamble-at-insider-trading-trial",
     "image": null,
     "pushedAt": "2026-12-07T11:45:42.494Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/accenture-terminates-americas-ceo-over-personal-relationship",
+    "title": "Accenture Terminates Americas CEO Over Personal Relationship",
+    "titleZh": "埃森哲因個人關係解僱美洲區首席執行官",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/accenture-terminates-americas-ceo-over-personal-relationship",
+    "image": null,
+    "pushedAt": "2026-12-07T11:46:12.302Z"
   }
 ]
