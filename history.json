@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
-    "title": "The Real Way A.I. Is Going to Ruin Our Lives",
-    "titleZh": "真正的人工智慧之路會毀掉我們的生活",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/opinion/04tarnoff-still/04tarnoff-still-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T09:57:02.874Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/global-growth-resilient-but-ai-risks-to-test-buffers-oecd-says",
     "title": "Global Growth Resilient But AI Risks to Test Buffers, OECD Says",
     "titleZh": "經合組織表示，全球成長具有彈性，但人工智慧面臨考驗緩衝的風險",
@@ -4092,7 +4083,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T17:09:10.779Z"
+    "pushedAt": "2026-12-07T19:24:02.784Z"
   },
   {
     "id": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128",
@@ -5217,7 +5208,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T17:08:46.920Z"
+    "pushedAt": "2026-12-07T19:23:39.173Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
@@ -6216,7 +6207,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07russia-americans-01-vtzl/07russia-americans-01-vtzl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T17:10:28.553Z"
+    "pushedAt": "2026-12-07T19:25:14.668Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
@@ -6234,7 +6225,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T17:10:52.656Z"
+    "pushedAt": "2026-12-07T19:25:38.951Z"
   },
   {
     "id": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67",
@@ -7296,7 +7287,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F73741acc-b3cd-49ec-9d36-35610ed58077.png?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-07T17:10:04.487Z"
+    "pushedAt": "2026-12-07T19:24:51.319Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/abu-dhabi-s-xrg-eyes-us-natural-gas-deals-from-fields-to-trading",
@@ -8655,7 +8646,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/opinion/kevin-warsh-fed-interest-rates.html",
     "image": "https://static01.nyt.com/images/2026/12/07/opinion/07wessel/07wessel-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T17:09:35.119Z"
+    "pushedAt": "2026-12-07T19:24:26.236Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-hires-russell-reynolds-to-find-its-first-ever-chief-compliance-officer",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
     "image": "https://static01.nyt.com/images/2026/12/04/business/00huang-family/00huang-family-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-07T19:23:12.485Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-open-interest-12-7-2026-video",
+    "title": "Tesla, SpaceX Merger Fails as Nvidia Scrutiny Mounts",
+    "titleZh": "英偉達審查加劇，特斯拉與 SpaceX 合併失敗",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-open-interest-12-7-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-07T19:26:05.019Z"
   }
 ]
