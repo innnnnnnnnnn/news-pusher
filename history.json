@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/thai-inflation-slows-to-3-1-easing-pressure-on-central-bank",
-    "title": "Thai Inflation Slows to 3.1%, Easing Pressure for Rate Hikes",
-    "titleZh": "泰國通膨放緩至3.1%，緩解BOT壓力",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/thai-inflation-slows-to-3-1-easing-pressure-on-central-bank",
-    "image": null,
-    "pushedAt": "2026-12-04T12:24:39.521Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month",
     "title": "Copper Retreats as AI Jitters, Weak US Jobs Data Hit Markets",
     "titleZh": "隨著更廣泛的市場拋售結束，銅價下跌",
@@ -132,7 +123,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04spain-immigrant-01-zhpf/04spain-immigrant-01-zhpf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T10:27:07.944Z"
+    "pushedAt": "2026-12-07T12:45:08.908Z"
   },
   {
     "id": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac",
@@ -6540,7 +6531,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cul-kencen-images-gbfz/06cul-kencen-images-gbfz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T10:28:01.854Z"
+    "pushedAt": "2026-12-07T12:46:00.011Z"
   },
   {
     "id": "https://www.economist.com/asia/2026/12/03/the-evacuation-of-a-tiny-atoll-worries-china-hawks",
@@ -7287,7 +7278,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-copper-spread-flares-again-in-warning-of-tight-market",
     "image": null,
-    "pushedAt": "2026-12-07T08:20:15.706Z"
+    "pushedAt": "2026-12-07T12:44:43.497Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/vietnam-says-919-million-trump-tower-project-planned-in-hanoi",
@@ -7791,7 +7782,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ff557d31-9771-42ee-84bf-537e103ec800?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T10:27:35.613Z"
+    "pushedAt": "2026-12-07T12:45:34.412Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/turkey-pledges-harsher-penalties-in-wake-of-fund-crisis",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/goldman-s-oppenheimer-sees-hyperscalers-as-defensive-ai-plays",
     "image": null,
     "pushedAt": "2026-12-07T12:43:49.893Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+    "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+    "titleZh": "尋求貿易協議的越南公佈了耗資 9.19 億美元的川普大樓計劃",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-vietnam-trump-01-kbtq/07int-vietnam-trump-01-kbtq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T12:46:51.036Z"
   }
 ]
