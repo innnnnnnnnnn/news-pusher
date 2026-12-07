@@ -1,59 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b",
-    "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
-    "titleZh": "銀行準備支付數十億美元的帳單以加速網路安全改革",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fcdd4f660-49f1-43a9-b510-45dd1ec19805.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-04T07:06:12.193Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html",
-    "title": "Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar",
-    "titleZh": "川普將簽署 BAAJA 許可法案，以遏制對風能和太陽能的攻擊",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03cli-permitting-trump-wind-01-fqkz/03cli-permitting-trump-wind-01-fqkz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T03:06:28.382Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-reform-law.html",
-    "title": "‘We Feel Betrayed’: Native Americans See Permitting Bill as an Affront",
-    "titleZh": "「我們感到被背叛」：美洲原住民認為許可法案是一種侮辱",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-reform-law.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02nat-tribes-permitting-1-ztcf/02nat-tribes-permitting-1-ztcf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T03:06:51.985Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-says-he-doesn-t-know-details-of-sec-conversations",
-    "title": "Nvidia’s Huang Says He Doesn’t Know Details of SEC Conversations",
-    "titleZh": "Nvidia 黃說他不知道 SEC 談話的細節",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-says-he-doesn-t-know-details-of-sec-conversations",
-    "image": null,
-    "pushedAt": "2026-12-03T20:35:29.049Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
-    "title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
-    "titleZh": "英偉達的黃仁勳在參議院聽證會上面臨公開譴責",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-jensen-scene-1-zwhp/03biz-jensen-scene-1-zwhp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-04T09:24:52.400Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/style/jensen-huang-nvidia-insults.html",
-    "title": "Jensen Huang’s Insult Vocabulary",
-    "titleZh": "黃仁勳的侮辱詞彙",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/style/jensen-huang-nvidia-insults.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03ST-HUANG-INSULTS-vmkc/03ST-HUANG-INSULTS-vmkc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T20:39:45.496Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/big-banks-see-treasury-rebound-in-2027-as-fed-concludes-hikes",
     "title": "Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes",
     "titleZh": "隨著聯準會升息，大銀行預計 2027 年公債將反彈",
@@ -8998,5 +8944,59 @@
     "url": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-india-women-01-bctv/07int-india-women-01-bctv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-07T05:05:56.373Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-to-the-risks-of-ai-and-war",
+    "title": "The world must wake up to the risks of AI and war",
+    "titleZh": "世界必須認識到人工智慧和戰爭的風險",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-to-the-risks-of-ai-and-war",
+    "image": null,
+    "pushedAt": "2026-12-07T05:06:23.943Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+    "title": "China’s communists have too much faith in the stock market",
+    "titleZh": "中國共產黨對股市過於信任",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+    "image": null,
+    "pushedAt": "2026-12-07T05:06:25.872Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+    "title": "Youngsters are AI-proofing their future careers",
+    "titleZh": "年輕人正在為他們未來的職業生涯提供人工智慧保障",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+    "image": null,
+    "pushedAt": "2026-12-07T05:06:28.832Z"
+  },
+  {
+    "id": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
+    "title": "China fears being caught in the crossfire of American politics",
+    "titleZh": "中國擔心陷入美國政治交火",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics",
+    "image": null,
+    "pushedAt": "2026-12-07T05:06:33.054Z"
+  },
+  {
+    "id": "https://www.ft.com/content/46c43950-83a6-4866-8383-21bb2536f77d",
+    "title": "Could AI fix the public finances?",
+    "titleZh": "人工智慧可以修復公共財政嗎？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/46c43950-83a6-4866-8383-21bb2536f77d?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-07T05:06:36.099Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade",
+    "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+    "titleZh": "富查伊拉附近油輪遇襲對石油運輸貿易構成威脅",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade",
+    "image": null,
+    "pushedAt": "2026-12-07T05:06:40.130Z"
   }
 ]
