@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
-    "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
-    "titleZh": "黃仁勳卸任和回歸 Nvidia 首席執行官的時間表",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-timeline-jcbl/03jensen-huang-live-timeline-jcbl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T03:32:27.594Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/megaspeed-tried-to-hide-some-servers-from-nvidia-ceo-huang-says",
     "title": "Megaspeed Tried to Hide Some Servers From Nvidia, CEO Huang Says",
     "titleZh": "執行長黃說，Megaspeed 試圖向 Nvidia 隱藏一些伺服器",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/chinaamc-and-ifast-ceos-on-new-singapore-listed-etfs-video",
     "image": null,
     "pushedAt": "2026-12-07T03:57:33.885Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+    "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+    "titleZh": "胡塞武裝襲擊石油和金融目標，沙烏地阿拉伯為經濟而戰",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/Biz-Saudi-Attacks-01-zpmq/Biz-Saudi-Attacks-01-zpmq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T03:58:01.522Z"
   }
 ]
