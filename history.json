@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/tycoon-dangote-set-for-1-24-billion-payout-after-refinery-ipo",
-    "title": "Tycoon Dangote Set for $1.24 Billion Payout After Refinery IPO",
-    "titleZh": "煉油廠首次公開發行後，大亨丹格特將支付 12.4 億美元",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/tycoon-dangote-set-for-1-24-billion-payout-after-refinery-ipo",
-    "image": null,
-    "pushedAt": "2026-12-04T04:08:55.915Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/ubs-s-zuercher-rate-hike-cycle-nearing-end-video",
     "title": "UBS's Zuercher: Rate-Hike Cycle Nearing End",
     "titleZh": "瑞銀Zuercher：升息週期接近尾聲",
@@ -7340,8 +7331,8 @@
     "titleZh": "英國明年將最終在數位轉型中廢除紙股",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3af02ff4-2e0f-4468-8686-d31a0c927d39?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5210947d-1003-4e3a-87ff-51dc73380356.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-07T10:39:16.714Z"
+    "image": null,
+    "pushedAt": "2026-12-07T12:57:20.746Z"
   },
   {
     "id": "https://www.ft.com/content/e8062af8-e092-423e-8df7-d340ba21d77d",
@@ -7359,7 +7350,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/901e233d-866b-4ea8-aa46-ca83f254997b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T10:40:39.658Z"
+    "pushedAt": "2026-12-07T12:57:45.849Z"
   },
   {
     "id": "https://www.ft.com/content/4e725da6-c730-402a-bd89-bf7327fc5954",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00israel-blog-process-vwbm/00israel-blog-process-vwbm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-07T12:56:52.467Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
+    "title": "Gaming Out the Fates of SpaceX and Tesla",
+    "titleZh": "SpaceX 和 Tesla 的命運博弈",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07db-musk-spcx-klqf/07db-musk-spcx-klqf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T12:58:13.314Z"
   }
 ]
