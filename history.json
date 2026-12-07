@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
-    "title": "America’s new chip controls will hit China’s AI industry hard",
-    "titleZh": "美國新的晶片管制將重創中國人工智慧產業",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
-    "image": null,
-    "pushedAt": "2026-12-06T23:10:35.881Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
     "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
     "titleZh": "亞馬遜、Anthropic、谷歌和其他公司敦促針對人工智慧問題進行加密更新",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-salaries-rise-at-slowest-pace-in-six-months-recruiters-say",
     "image": null,
     "pushedAt": "2026-12-07T00:19:22.128Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+    "title": "Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes",
+    "titleZh": "交易員評估聯準會升息意願，金價持穩",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+    "image": null,
+    "pushedAt": "2026-12-07T00:19:51.914Z"
   }
 ]
