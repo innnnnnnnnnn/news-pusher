@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/chile-s-soaring-labor-costs-exacerbate-monetary-policy-dilemma",
-    "title": "Chile’s Soaring Labor Costs Deepen Monetary Policy Dilemma",
-    "titleZh": "智利勞動成本飆升加劇貨幣政策困境",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/chile-s-soaring-labor-costs-exacerbate-monetary-policy-dilemma",
-    "image": null,
-    "pushedAt": "2026-12-05T14:40:38.021Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/king-charles-gathers-nvidia-anthropic-in-push-for-ai-guardrails",
     "title": "King Charles Gathers Nvidia, Anthropic in AI Guardrails Push",
     "titleZh": "查爾斯國王召集 Nvidia 和 Anthropic 共同推動人工智慧護欄",
@@ -1959,7 +1950,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T20:40:42.184Z"
+    "pushedAt": "2026-12-07T22:45:06.628Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
@@ -7106,8 +7097,8 @@
     "titleZh": "特斯拉與 SpaceX 結束合併談判",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F19ac89b8-e464-48da-96e2-afac2dde2a60.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-07T20:40:18.457Z"
+    "image": null,
+    "pushedAt": "2026-12-07T22:44:42.287Z"
   },
   {
     "id": "https://www.ft.com/content/ef6f325b-83fc-45f8-989c-34ec0adeeebd",
@@ -7944,7 +7935,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T20:41:05.786Z"
+    "pushedAt": "2026-12-07T22:45:30.204Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/what-matters-more-for-markets-cpi-or-fed-decision-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-trillion-dollar-homecoming-trade-unravels-in-six-weeks",
     "image": null,
     "pushedAt": "2026-12-07T22:44:15.528Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+    "title": "Stock markets are tuning out Trump on tariffs",
+    "titleZh": "股市對川普的關稅不感興趣",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+    "image": null,
+    "pushedAt": "2026-12-07T22:45:54.638Z"
   }
 ]
