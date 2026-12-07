@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-03/bombardier-business-jet-sets-speed-record-video",
-    "title": "Bombardier Business Jet Sets Speed Record",
-    "titleZh": "龐巴迪公務機創下速度紀錄",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/bombardier-business-jet-sets-speed-record-video",
-    "image": null,
-    "pushedAt": "2026-12-03T23:20:10.570Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-03/anthropic-ceo-defends-approach-to-ai-safety-amid-criticism",
     "title": "Anthropic CEO Defends Approach to AI Safety Amid Criticism",
     "titleZh": "Anthropic 執行長在批評中捍衛人工智慧安全方法",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/tech-turmoil-to-roll-into-this-week-3-minutes-mliv-video",
     "image": null,
     "pushedAt": "2026-12-07T08:21:51.736Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks",
+    "title": "Vestas Shares Plunge After Another Wind Turbine Blade Breaks",
+    "titleZh": "又一個風力渦輪機葉片斷裂後，維斯塔斯股價暴跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks",
+    "image": null,
+    "pushedAt": "2026-12-07T08:42:56.411Z"
   }
 ]
