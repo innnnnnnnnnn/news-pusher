@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat",
-    "title": "Inflation Dip Gives Philippine Central Bank Room to Slow Hikes",
-    "titleZh": "由於升息和石油回落，菲律賓通膨率降至 7.4%",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat",
-    "image": null,
-    "pushedAt": "2026-12-04T05:20:51.601Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
     "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
     "titleZh": "隨著德國極右派接近掌權，間諜頭目採取行動保護國家機密",
@@ -771,7 +762,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/831bedc8-ff28-429e-aea4-5e5646debc29?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T09:26:42.290Z"
+    "pushedAt": "2026-12-07T11:35:19.541Z"
   },
   {
     "id": "https://www.ft.com/content/5477cfa0-a925-47c0-8b84-f6a5504a19ce",
@@ -2364,7 +2355,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-timeline-discrepancies-top-01-mqvp/03jensen-huang-live-timeline-discrepancies-top-01-mqvp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T09:27:07.319Z"
+    "pushedAt": "2026-12-07T11:35:44.858Z"
   },
   {
     "id": "https://flipso.com/p/a82b5108f97651a18ed52776b8e2be11",
@@ -4506,7 +4497,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05xp-nvidia-takeaways-ghwp/05xp-nvidia-takeaways-ghwp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T09:27:33.562Z"
+    "pushedAt": "2026-12-07T11:36:10.151Z"
   },
   {
     "id": "https://www.ft.com/content/f5f4f524-c74d-41a4-bfbe-d43eb7082e86",
@@ -8182,12 +8173,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/emerging-market-stocks-decline-for-second-day-on-tech-concerns",
-    "title": "Emerging-Market Stocks Decline for Second Day on Tech Concerns",
+    "title": "Tech Rout Drags EM Stock Benchmark Lower, Masks Gains Elsewhere",
     "titleZh": "由於科技擔憂，新興市場股市連續第二天下跌",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/emerging-market-stocks-decline-for-second-day-on-tech-concerns",
     "image": null,
-    "pushedAt": "2026-12-07T07:01:45.708Z"
+    "pushedAt": "2026-12-07T11:34:54.244Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/the-china-show-12-7-2026-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/anthropic-s-amodei-sees-global-slowdown-in-ai-development-coming",
     "image": null,
     "pushedAt": "2026-12-07T11:34:25.866Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
+    "title": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
+    "titleZh": "歷史表明，艾森科特在新政府投票選出之前不應該慶祝",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
+    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/00israel-blog-1990-vwpg/00israel-blog-1990-vwpg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T11:36:38.364Z"
   }
 ]
