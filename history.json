@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/d513c37d-8b67-4868-841f-0090d0a98ee0",
-    "title": "Burnham was asked if he would stay Catholic as prime minister",
-    "titleZh": "伯納姆被問到身為首相是否會繼續信仰天主教",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d513c37d-8b67-4868-841f-0090d0a98ee0?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9c149349-c5fb-4bbd-90b1-2f9510940064.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-04T06:02:10.370Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
     "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
     "titleZh": "胡塞武裝襲擊石油和金融目標，沙烏地阿拉伯為經濟而戰",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/nyse-president-on-23-hour-trading-day-video",
     "image": null,
     "pushedAt": "2026-12-07T03:53:32.028Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+    "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+    "titleZh": "敘利亞軍官在沙烏地阿拉伯事件中喪生",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+    "image": null,
+    "pushedAt": "2026-12-07T03:54:00.974Z"
   }
 ]
