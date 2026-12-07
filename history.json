@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/meta-plans-redesigned-muse-charm-for-2027-sales-top-cto-s-expectations",
-    "title": "Meta Plans Redesigned Muse Charm for 2027, Sales Top CTO’s Expectations",
-    "titleZh": "Meta計劃在2027年重新設計Muse Charm，銷售量超出CTO預期",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-plans-redesigned-muse-charm-for-2027-sales-top-cto-s-expectations",
-    "image": null,
-    "pushedAt": "2026-12-03T19:36:10.165Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
-    "title": "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure",
-    "titleZh": "在 AR-15 案件中，艾米·科尼·巴雷特 (Amy Coney Barrett) 法官成為關鍵人物",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03thedocket-nl-coney-cvbg/03thedocket-nl-coney-cvbg-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-04T10:28:46.726Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/us-yields-climb-with-technology-shares-as-haven-demand-subsides",
     "title": "US Yields Climb With Tech Shares as Haven Demand Subsides",
     "titleZh": "隨著避險需求減弱，美國殖利率隨科技股攀升",
@@ -8821,12 +8803,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/indian-market-bulls-retain-upper-hand-after-rate-hike-video",
-    "title": "Indian Market Bulls Retain Upper Hand After Rate Hike (Video)",
+    "title": "India's Stock Market Bulls Retain Upper Hand After Rate Hike",
     "titleZh": "印度市場多頭在升息後保持優勢（影片）",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/indian-market-bulls-retain-upper-hand-after-rate-hike-video",
     "image": null,
-    "pushedAt": "2026-12-07T02:55:49.746Z"
+    "pushedAt": "2026-12-07T05:03:32.622Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-starts-23-hour-trading-5-days-a-week-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/vietnam-says-919-million-trump-tower-project-planned-in-hanoi",
     "image": null,
     "pushedAt": "2026-12-07T05:01:52.494Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
+    "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
+    "titleZh": "相信他們會在俄羅斯過更好生活的美國人",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07russia-americans-01-vtzl/07russia-americans-01-vtzl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T05:03:58.614Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
+    "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
+    "titleZh": "英國無人機製造商飛向天空並陷入繁文縟節",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-uk-drones-2-ltvj/04int-uk-drones-2-ltvj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T05:04:03.918Z"
   }
 ]
