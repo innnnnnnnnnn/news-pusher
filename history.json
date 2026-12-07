@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/features/2026-12-03/us-stock-exchanges-prepare-for-23-hour-trading-as-wall-street-warns-of-risks",
-    "title": "US Stock Exchanges Prepare for 23-Hour Trading as Wall Street Warns of Risks",
-    "titleZh": "華爾街警告風險，美國證券交易所準備23小時交易",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/features/2026-12-03/us-stock-exchanges-prepare-for-23-hour-trading-as-wall-street-warns-of-risks",
-    "image": null,
-    "pushedAt": "2026-12-04T02:21:59.073Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-03/need-human-judgement-to-asses-ai-says-ayanna-howard-video",
-    "title": "Need 'Human Judgement' to Asses AI, Says Ayanna Howard Spelman College President",
-    "titleZh": "艾安娜·霍華德·斯佩爾曼學院院長表示，需要「人類判斷」來評估人工智慧",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-03/need-human-judgement-to-asses-ai-says-ayanna-howard-video",
-    "image": null,
-    "pushedAt": "2026-12-04T02:25:36.857Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/energy-transfer-urges-us-to-clear-oracle-s-ai-gas-pipeline",
     "title": "Energy Transfer Urges US to Clear Oracle’s AI Gas Pipeline",
     "titleZh": "Energy Transfer 敦促美國清理 Oracle 的 AI 天然氣管道",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-07/steinbach-global-real-estate-recovery-underway-video",
     "image": null,
     "pushedAt": "2026-12-07T09:13:13.182Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
+    "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
+    "titleZh": "從共產主義波蘭偷偷故事的方法不只一種",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
+    "image": "https://static01.nyt.com/images/2026/09/22/multimedia/00-PROJECTS-175-EYEWITNESS-POLAND-lmkt/00-PROJECTS-175-EYEWITNESS-POLAND-lmkt-mediumSquareAt3X-v3.jpg",
+    "pushedAt": "2026-12-07T09:13:41.622Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-07/du-toit-see-generational-opportunity-independent-of-ai-video",
+    "title": "Du Toit: See Generational Opportunity Independent of AI (Video)",
+    "titleZh": "Du Toit：看到獨立於人工智慧的世代機會（影片）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-07/du-toit-see-generational-opportunity-independent-of-ai-video",
+    "image": null,
+    "pushedAt": "2026-12-07T09:13:43.843Z"
   }
 ]
