@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/845fb0f2-6718-4c79-9fa0-0f7b5bac19fd",
-    "title": "UK housebuilders are paying the price for fire safety foot-dragging",
-    "titleZh": "英國房屋建築商正為消防安全拖延付出代價",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/845fb0f2-6718-4c79-9fa0-0f7b5bac19fd?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-05T05:00:13.415Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/uk-stock-market-faces-threat-as-listed-shares-shrink-says-shore",
-    "title": "UK Stock Market Faces Threat as Listed Shares Shrink, Says Shore",
-    "titleZh": "肖爾表示，隨著上市股票縮水，英國股市面臨威脅",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/uk-stock-market-faces-threat-as-listed-shares-shrink-says-shore",
-    "image": null,
-    "pushedAt": "2026-12-04T13:16:56.374Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/brookfield-nears-deal-for-stake-in-gulf-eyewear-retailer-eyewa",
-    "title": "Brookfield Nears Deal for Stake in Gulf Eyewear Retailer Eyewa",
-    "titleZh": "Brookfield 即將完成海灣眼鏡零售商 Eyewa 的股權交易",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/brookfield-nears-deal-for-stake-in-gulf-eyewear-retailer-eyewa",
-    "image": null,
-    "pushedAt": "2026-12-04T13:23:10.187Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html",
     "title": "After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom",
     "titleZh": "西班牙大選後，清潔能源繁榮的“不確定時刻”",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
     "image": null,
     "pushedAt": "2026-12-07T23:09:57.033Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html",
+    "title": "Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls",
+    "titleZh": "萬斯為黃仁勳辯護並呼籲國會加強出口管制",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-vance-kclp/07dc-vance-kclp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T23:10:26.175Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html",
+    "title": "Trump Team Raised Over $250 Million in His First Year From Secret Donors",
+    "titleZh": "川普團隊在第一年就從秘密捐助者籌集了超過 2.5 億美元",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07pol-trump-dark-money-gfcj/07pol-trump-dark-money-gfcj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T23:10:29.920Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots",
+    "title": "OpenAI Says Canadian School Shooter Used Grok, Other AI Chatbots",
+    "titleZh": "OpenAI 稱加拿大校園槍擊案兇手使用了 Grok 和其他人工智慧聊天機器人",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots",
+    "image": null,
+    "pushedAt": "2026-12-07T23:10:35.223Z"
   }
 ]
