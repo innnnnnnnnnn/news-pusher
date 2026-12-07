@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
-    "title": "Mississippi Republicans Approve Redrawn State Supreme Court Map",
-    "titleZh": "密西西比州共和黨人批准重新繪製的州最高法院地圖",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-miss-redistricting-qwlb/03nat-miss-redistricting-qwlb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-03T22:42:48.920Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes",
     "title": "Bank Groups to Drop Lawsuit Against Fed Over Stress Tests",
     "titleZh": "壓力測試改變後銀行集團將放棄對聯準會的訴訟",
@@ -5055,7 +5046,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
     "image": null,
-    "pushedAt": "2026-12-07T08:03:31.344Z"
+    "pushedAt": "2026-12-07T10:03:58.661Z"
   },
   {
     "id": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a",
@@ -6963,7 +6954,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-trump-assess-vltw/06dc-trump-assess-vltw-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-07T08:02:06.379Z"
+    "pushedAt": "2026-12-07T10:02:41.230Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
@@ -6972,7 +6963,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
     "image": null,
-    "pushedAt": "2026-12-07T08:03:04.618Z"
+    "pushedAt": "2026-12-07T10:03:33.579Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
@@ -7768,12 +7759,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/stanchart-restores-mobile-banking-services-after-major-outage",
-    "title": "StanChart Outage Persists as Security Measures Put in Place",
+    "title": "StanChart Suffers Extended Online Bank Outage After Cyberattacks",
     "titleZh": "渣打銀行在重大故障後恢復行動銀行服務",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/stanchart-restores-mobile-banking-services-after-major-outage",
     "image": null,
-    "pushedAt": "2026-12-07T08:02:29.912Z"
+    "pushedAt": "2026-12-07T10:03:08.043Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/moore-threads-shares-rise-as-lockup-of-1-2-billion-ipo-expires",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
     "image": "https://static01.nyt.com/images/2026/12/01/business/wheels-retromod-3/wheels-retromod-3-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-07T10:02:12.086Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/uk-startup-reveals-new-satellite-images-as-iran-war-boosts-need",
+    "title": "UK Startup Reveals New Satellite Images as Iran War Boosts Need",
+    "titleZh": "伊朗戰爭增加了需求，英國新創公司展示了新的衛星圖像",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-startup-reveals-new-satellite-images-as-iran-war-boosts-need",
+    "image": null,
+    "pushedAt": "2026-12-07T10:04:51.203Z"
   }
 ]
