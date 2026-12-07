@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a",
-    "title": "Trump nominee to oversee Radio Free Europe omitted from Senate list",
-    "titleZh": "川普提名監督自由歐洲電台的人被排除在參議院名單之外",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Feec23d8d-ebbb-4426-a337-0f79dd42af40.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-04T03:12:42.014Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html",
-    "title": "Prepping Goes Mainstream",
-    "titleZh": "準備工作成為主流",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-theworld-preppers-promo-zphc/04int-theworld-preppers-promo-zphc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T06:57:21.119Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo",
-    "title": "Twitch Names Tech Veteran Stephen Gillett as New CEO",
-    "titleZh": "Twitch 任命技術資深人士 Stephen Gillett 為其新任首席執行官",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo",
-    "image": null,
-    "pushedAt": "2026-12-04T03:16:42.918Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
     "title": "Trump Removes Longtime Sanctions on Azerbaijan",
     "titleZh": "川普取消對阿塞拜疆的長期制裁",
@@ -3534,7 +3507,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-alice-VERSION-SWAP-bvlf/03jensen-huang-live-alice-VERSION-SWAP-bvlf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T05:51:22.974Z"
+    "pushedAt": "2026-12-07T07:41:04.056Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-s-crisis-of-faith-grows-over-ai-threat-video",
@@ -7926,7 +7899,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
     "image": null,
-    "pushedAt": "2026-12-07T05:52:33.222Z"
+    "pushedAt": "2026-12-07T07:41:27.087Z"
   },
   {
     "id": "https://flipso.com/p/afd9570af6cc5fa590019fd6a2a7773c",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/bofa-india-trading-head-urges-rbi-to-ease-banks-dollar-strain",
     "image": null,
     "pushedAt": "2026-12-07T07:35:36.052Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
+    "title": "AI Threats to Markets Are Becoming Real, Indian Regulator Says",
+    "titleZh": "印度監管機構表示，人工智慧對市場的威脅正在成為現實",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
+    "image": null,
+    "pushedAt": "2026-12-07T07:41:52.582Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-s-23-hour-day-begins-tech-stocks-dominate-video",
+    "title": "Wall Street’s 23-Hour Trading Day Begins, Tech Stocks Dominate",
+    "titleZh": "華爾街23小時交易日開始，科技股佔主導地位",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-s-23-hour-day-begins-tech-stocks-dominate-video",
+    "image": null,
+    "pushedAt": "2026-12-07T07:41:56.431Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/koc-to-acquire-guntner-in-1-8-billion-data-center-cooling-bet",
+    "title": "Koc to Acquire Güntner in $1.8 Billion Data Center Cooling Bet",
+    "titleZh": "Koc 將以 18 億美元的資料中心冷卻賭注收購昆騰",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/koc-to-acquire-guntner-in-1-8-billion-data-center-cooling-bet",
+    "image": null,
+    "pushedAt": "2026-12-07T07:42:00.637Z"
   }
 ]
