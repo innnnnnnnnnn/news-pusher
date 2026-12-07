@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/walmart-offers-to-buy-flipkart-employees-stock-as-ipo-delayed",
-    "title": "Walmart Offers to Buy Flipkart Staff’s Stock as IPO Delayed",
-    "titleZh": "由於 IPO 推遲，沃爾瑪提出購買 Flipkart 員工股票",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/walmart-offers-to-buy-flipkart-employees-stock-as-ipo-delayed",
-    "image": null,
-    "pushedAt": "2026-12-04T17:26:29.318Z"
-  },
-  {
-    "id": "https://www.ft.com/content/95fa1e73-acfe-4cb2-aafd-48bea2a665a8",
-    "title": "India warns on inflation and makes biggest rate rise in four years",
-    "titleZh": "印度升息半個百分點",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/95fa1e73-acfe-4cb2-aafd-48bea2a665a8?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-04T14:39:18.294Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/helena-kennedy-on-uk-s-weinstein-moment",
     "title": "Helena Kennedy on UK’s Weinstein Moment",
     "titleZh": "海倫娜甘迺迪談英國韋恩斯坦時刻",
@@ -1122,7 +1104,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04-int-UK-RUSSIA-DIPLO-1-cvfk/04-int-UK-RUSSIA-DIPLO-1-cvfk-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-07T13:18:00.828Z"
+    "pushedAt": "2026-12-07T15:28:50.276Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-data-key-for-fed-rate-path-video",
@@ -5118,7 +5100,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
     "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05int-china-informants-jhfc/05int-china-informants-jhfc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T13:17:35.559Z"
+    "pushedAt": "2026-12-07T15:28:26.650Z"
   },
   {
     "id": "https://flipso.com/p/11f10ccef2245d128c6be2a0c7c97320",
@@ -8160,7 +8142,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07thedaily-elnino-jkzl/07thedaily-elnino-jkzl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T13:18:28.084Z"
+    "pushedAt": "2026-12-07T15:29:15.017Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/hyperscalers-offer-defensive-play-goldman-sachs-says-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/janus-plans-multi-billion-dollar-push-into-second-lien-mortgages",
     "image": null,
     "pushedAt": "2026-12-07T15:27:59.077Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/arts/notre-dame-paris-stained-glass-windows.html",
+    "title": "Notre-Dame Cathedral’s Stained-Glass Windows Are Unveiled",
+    "titleZh": "巴黎聖母院的彩色玻璃窗揭幕",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/arts/notre-dame-paris-stained-glass-windows.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07cul-notre-dame-promo-bmzk/07cul-notre-dame-promo-bmzk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T15:29:40.442Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/robusta-falls-for-third-day-on-vietnam-brazil-supply-outlook",
+    "title": "Robusta Falls for Third Day on Vietnam, Brazil Supply Outlook",
+    "titleZh": "越南、巴西供應前景影響羅布斯塔價格連續第三天下跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/robusta-falls-for-third-day-on-vietnam-brazil-supply-outlook",
+    "image": null,
+    "pushedAt": "2026-12-07T15:29:44.811Z"
   }
 ]
