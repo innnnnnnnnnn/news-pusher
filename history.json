@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/94f4dca1-b01d-4878-bdaa-72dd6fd0b1fa",
-    "title": "Burnham’s AI tipping point",
-    "titleZh": "Burnham 的人工智慧臨界點",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/94f4dca1-b01d-4878-bdaa-72dd6fd0b1fa?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-05T03:35:48.016Z"
-  },
-  {
     "id": "https://www.ft.com/content/53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a",
     "title": "Anthropic refuses to provide MPs with ‘serious’ report",
     "titleZh": "查爾斯國王支持伯納姆的人工智慧安全“契約”",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors",
     "image": null,
     "pushedAt": "2026-12-07T23:46:08.480Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion",
+    "title": "The world’s least likely AI champion",
+    "titleZh": "世界上最不可能成為人工智慧冠軍的人",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion",
+    "image": null,
+    "pushedAt": "2026-12-07T23:48:35.124Z"
   }
 ]
