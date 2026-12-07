@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-losses-outweigh-paper-profits-for-first-time-since-2023",
-    "title": "Bitcoin Losses Outweigh Paper Profits for First Time Since 2023",
-    "titleZh": "自 2023 年以來，比特幣損失首次超過帳面利潤",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-losses-outweigh-paper-profits-for-first-time-since-2023",
-    "image": null,
-    "pushedAt": "2026-12-04T16:17:49.854Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
     "title": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
     "titleZh": "空頭回補讓交易者懷疑反彈是否注定失敗",
@@ -5451,7 +5442,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07russia-americans-01-vtzl/07russia-americans-01-vtzl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T21:29:39.915Z"
+    "pushedAt": "2026-12-07T23:34:42.186Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
@@ -5469,7 +5460,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-07T21:30:03.723Z"
+    "pushedAt": "2026-12-07T23:35:06.128Z"
   },
   {
     "id": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
     "image": null,
     "pushedAt": "2026-12-07T23:34:15.650Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
+    "title": "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations",
+    "titleZh": "資金削減迫使住房監管機構結束 150 項詐欺調查",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-pulte-budgetcuts-bkvf/07biz-pulte-budgetcuts-bkvf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T23:35:32.916Z"
   }
 ]
