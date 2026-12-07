@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/reports/business-whisky",
-    "title": "The Business of Whisky",
-    "titleZh": "威士忌業務",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/reports/business-whisky?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-04T12:40:03.894Z"
-  },
-  {
     "id": "https://www.ft.com/content/33f68380-774e-4ff4-ae91-d49b650ea904",
     "title": "Norway’s Feddie distillery takes the road less travelled",
     "titleZh": "挪威的 Feddie 釀酒廠走的是人跡罕至的道路",
@@ -6594,7 +6585,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
     "image": null,
-    "pushedAt": "2026-12-07T09:47:57.217Z"
+    "pushedAt": "2026-12-07T12:01:38.444Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/trump-administration-shines-a-light-on-an-intriguing-fed-treasury-idea",
     "image": null,
     "pushedAt": "2026-12-07T12:01:10.384Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation",
+    "title": "AI Video Startup Higgsfield Nears $15 Billion Valuation",
+    "titleZh": "AI 影片新創公司 Higgsfield 估值接近 150 億美元",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation",
+    "image": null,
+    "pushedAt": "2026-12-07T12:02:08.229Z"
   }
 ]
