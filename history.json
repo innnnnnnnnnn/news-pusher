@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/germans-face-biggest-increase-in-energy-bills-since-2022",
-    "title": "Germans Face Biggest Increase in Energy Bills Since 2022",
-    "titleZh": "德國人面臨自 2022 年以來能源帳單最大增幅",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/germans-face-biggest-increase-in-energy-bills-since-2022",
-    "image": null,
-    "pushedAt": "2026-12-04T11:15:13.793Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-04/crypto-is-melting-down-in-the-face-of-an-existential-threat",
     "title": "Crypto Is Melting Down in the Face of an Existential Threat",
     "titleZh": "面對生存威脅，加密貨幣正在崩潰",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/561e878dba645556838ffa47dbab3e41",
     "image": null,
     "pushedAt": "2026-12-07T21:14:56.933Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
+    "title": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
+    "titleZh": "女子與十幾歲的女兒交換衣服越獄",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07xp-mom-escape2-pfhw/07xp-mom-escape2-pfhw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-07T21:15:50.824Z"
   }
 ]
