@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/business/2026/11/30/bartleby-newsletter-your-best-manager",
-    "title": "Bartleby newsletter: Your best manager",
-    "titleZh": "巴特比電子報：您最好的經理",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/11/30/bartleby-newsletter-your-best-manager",
-    "image": null,
-    "pushedAt": "2026-12-07T14:47:56.666Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/nasdaq-ignored-pump-and-dump-risks-on-microcap-ipos-sec-says",
     "title": "Nasdaq Ignored Pump-and-Dump Risks on Microcap IPOs, SEC Says",
     "titleZh": "美國證券交易委員會稱納斯達克忽略了微型股IPO的拉高拋售風險",
@@ -3381,7 +3372,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/business/retirement-illness-cystic-fibrosis.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/00bizsun-retiring-survive-02-gvzh/00bizsun-retiring-survive-02-gvzh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T00:12:33.277Z"
+    "pushedAt": "2026-12-08T02:15:05.674Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html",
@@ -3390,7 +3381,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-kohls-rebound-fchp/06biz-kohls-rebound-fchp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T00:12:57.555Z"
+    "pushedAt": "2026-12-08T02:15:30.058Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/silicon-valleys-spying-problem-goes-beyond-nvidia",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-spies-VERSION-lvwt/03jensen-huang-live-spies-VERSION-lvwt-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T02:14:38.273Z"
+  },
+  {
+    "id": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a",
+    "title": "Trump threatens to cut military aid to Ukraine",
+    "titleZh": "川普威脅要削減對烏克蘭的軍事援助",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1d700545-be0d-4f69-9589-481b3185e20b.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-08T02:15:58.937Z"
   }
 ]
