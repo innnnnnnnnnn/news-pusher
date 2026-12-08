@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
-    "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
-    "titleZh": "人工智慧.儘管努力阻止兒童接觸玩具，但玩具仍然很容易購買",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-ai-toy-debacle-1/03xp-ai-toy-debacle-1-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T20:59:01.596Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
-    "title": "Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement",
-    "titleZh": "蘋果討論 AI Agent 應用商店，探索仿皮革 TechWoven 替代品",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
-    "image": null,
-    "pushedAt": "2026-12-07T06:24:31.066Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-06/opinion-the-secret-to-ferrari-s-future-video",
     "title": "The Secret to Ferrari’s Future",
     "titleZh": "法拉利未來的秘密",
@@ -6585,7 +6567,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T20:00:19.141Z"
+    "pushedAt": "2026-12-08T22:15:20.715Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/cybersecurity-stocks-are-ai-winners-as-hacks-expose-safety-risks",
@@ -7502,8 +7484,8 @@
     "titleZh": "愛沙尼亞警告北約國家只能抵擋俄羅斯空襲一周",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/796863ea-f80e-49d4-be4f-fef64f0feb29?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F892e7cff-68b2-4275-afb9-5a08c00a3cec.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-08T20:00:44.165Z"
+    "image": null,
+    "pushedAt": "2026-12-08T22:15:45.497Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/warsh-could-reshape-fed-communications-jpm-s-herr-video",
@@ -8358,7 +8340,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/03/chinas-obsession-with-celebrity-beauty-may-have-gone-too-far",
     "image": null,
-    "pushedAt": "2026-12-08T20:01:42.709Z"
+    "pushedAt": "2026-12-08T22:16:10.631Z"
   },
   {
     "id": "https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html",
@@ -8367,7 +8349,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html",
     "image": null,
-    "pushedAt": "2026-12-08T20:01:45.868Z"
+    "pushedAt": "2026-12-08T22:16:35.792Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08biz-401k-alternatives-sub-mqcg/08biz-401k-alternatives-sub-mqcg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T22:14:52.231Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
+    "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
+    "titleZh": "AOC 在社交媒體上分享她的想法後做出了重大的參議院決定",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-aoc-ambivalence-whkg/08pol-aoc-ambivalence-whkg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T22:17:01.951Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html",
+    "title": "Incoming Democrats Flex Their Muscle in Congress, Demanding Changes",
+    "titleZh": "新上任的民主黨人在國會展現實力，要求變革",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-freshmen-bqzm/08dc-freshmen-bqzm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T22:17:05.211Z"
   }
 ]
