@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
-    "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
-    "titleZh": "大型科技公司的借貸放緩讓美國債券投資者鬆了一口氣",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
-    "image": null,
-    "pushedAt": "2026-12-06T15:24:10.218Z"
-  },
-  {
     "id": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6",
     "title": "US military executes Fort Hood murderer by firing squad",
     "titleZh": "美軍行刑隊處決胡德堡兇手",
@@ -6468,7 +6459,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
     "image": null,
-    "pushedAt": "2026-12-08T14:12:07.732Z"
+    "pushedAt": "2026-12-08T16:42:33.507Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/japan-30-year-bond-sale-sees-firmer-demand-than-12-month-average-mxe5josa",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
     "image": null,
     "pushedAt": "2026-12-08T16:42:06.371Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "title": "U.S. Accuses Megaspeed of Illegally Diverting Technology to China",
+    "titleZh": "美國指責Megaspeed非法向中國轉移技術",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T16:43:05.200Z"
   }
 ]
