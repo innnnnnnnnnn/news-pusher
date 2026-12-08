@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
-    "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
-    "titleZh": "受就業與科技產業憂慮影響，股市下跌",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
-    "image": null,
-    "pushedAt": "2026-12-08T02:09:34.024Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/coreweave-shows-markets-open-for-chip-debt-deals-if-not-itself",
     "title": "CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself",
     "titleZh": "CoreWeave 表示市場對晶片債務交易持開放態度，但其本身並非如此",
@@ -4974,7 +4965,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07russia-americans-01-vtzl/07russia-americans-01-vtzl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T01:42:35.525Z"
+    "pushedAt": "2026-12-08T03:41:31.759Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
@@ -4992,7 +4983,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T01:43:01.209Z"
+    "pushedAt": "2026-12-08T03:41:56.332Z"
   },
   {
     "id": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67",
@@ -6054,7 +6045,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T01:41:44.587Z"
+    "pushedAt": "2026-12-08T03:40:43.109Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/abu-dhabi-s-xrg-eyes-us-natural-gas-deals-from-fields-to-trading",
@@ -8520,7 +8511,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
     "image": null,
-    "pushedAt": "2026-12-08T01:42:10.698Z"
+    "pushedAt": "2026-12-08T03:41:07.466Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
@@ -8529,7 +8520,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-pulte-budgetcuts-bkvf/07biz-pulte-budgetcuts-bkvf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T01:43:25.636Z"
+    "pushedAt": "2026-12-08T03:42:21.278Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-copper-imports-jumped-in-november-as-arbitrage-window-open",
     "image": null,
     "pushedAt": "2026-12-08T03:40:15.040Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html",
+    "title": "The Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.",
+    "titleZh": "醫院讓一名臨產婦出院。她在優步車裡生下了孩子。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00met-obstetrician-hvlj/00met-obstetrician-hvlj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T03:42:47.100Z"
   }
 ]
