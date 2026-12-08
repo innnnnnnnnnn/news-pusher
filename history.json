@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
-    "title": "Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?",
-    "titleZh": "數以百萬計的胚胎在冷凍庫中未被使用。他們該怎麼辦？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
-    "image": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-embryos-1/20mag-embryos-1-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-06T22:24:20.627Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/05/nyregion/mayor-mamdani-appearance-injury-physique.html",
     "title": "The Political Weight of Being Mayor Mamdani: Some People Notice Everything",
     "titleZh": "馬姆達尼市長的政治影響力：有些人注意到一切",
@@ -5352,7 +5343,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-venezuela-security-kvlc/07int-venezuela-security-kvlc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T18:18:36.569Z"
+    "pushedAt": "2026-12-08T20:42:05.224Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/australian-business-confidence-deteriorates-as-economy-weakens",
@@ -6099,7 +6090,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T18:19:24.719Z"
+    "pushedAt": "2026-12-08T20:42:31.006Z"
   },
   {
     "id": "https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-theworld-ai-rogue-plht-promo/09int-theworld-ai-rogue-plht-promo-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T20:41:35.356Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-08/us-soldier-heads-to-trial-over-polymarket-bets-video",
+    "title": "US Soldier Heads to Trial Over Polymarket Bets",
+    "titleZh": "美國士兵因多市場投注而受審",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-08/us-soldier-heads-to-trial-over-polymarket-bets-video",
+    "image": null,
+    "pushedAt": "2026-12-08T20:42:58.757Z"
   }
 ]
