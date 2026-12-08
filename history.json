@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/6544b52b-e122-4bd0-b7b2-bbe972438e4f",
-    "title": "US gun sales surge after Democratic sweep of midterm elections",
-    "titleZh": "民主黨大獲全勝中期選舉後美國槍枝銷量激增",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/6544b52b-e122-4bd0-b7b2-bbe972438e4f",
-    "image": null,
-    "pushedAt": "2026-12-06T10:59:46.464Z"
-  },
-  {
     "id": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd",
     "title": "How Buffett’s outperformance peaked and faded",
     "titleZh": "巴菲特的優異表現如何達到頂峰和消退",
@@ -1941,7 +1932,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
     "image": null,
-    "pushedAt": "2026-12-08T11:35:00.783Z"
+    "pushedAt": "2026-12-08T13:43:32.356Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
@@ -3957,7 +3948,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-AIPermit-hqzf/01biz-AIPermit-hqzf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T11:34:12.888Z"
+    "pushedAt": "2026-12-08T13:42:44.442Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
@@ -3966,7 +3957,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
     "image": "https://static01.nyt.com/images/2026/12/01/business/wheels-retromod-3/wheels-retromod-3-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T11:34:36.848Z"
+    "pushedAt": "2026-12-08T13:43:08.128Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/uk-startup-reveals-new-satellite-images-as-iran-war-boosts-need",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/chevron-ceo-on-blue-texas-permitting-oil-market-video",
     "image": null,
     "pushedAt": "2026-12-08T13:42:17.895Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/canada-trade-surplus-narrows-as-us-aircraft-exports-fall",
+    "title": "Canada Trade Surplus Narrows as US Aircraft Exports Fall",
+    "titleZh": "隨著美國飛機出口下降，加拿大貿易順差縮小",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/canada-trade-surplus-narrows-as-us-aircraft-exports-fall",
+    "image": null,
+    "pushedAt": "2026-12-08T13:43:58.670Z"
   }
 ]
