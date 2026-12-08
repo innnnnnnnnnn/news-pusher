@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f5f4f524-c74d-41a4-bfbe-d43eb7082e86",
-    "title": "The dispute rocking Major League Baseball",
-    "titleZh": "這場爭議震撼了美國職棒大聯盟",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f5f4f524-c74d-41a4-bfbe-d43eb7082e86?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T04:33:13.071Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
     "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
     "titleZh": "沙烏地阿拉伯下調 2027 年 1 月至亞洲的所有石油價格",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/autozone-delivers-strongest-beat-since-2024-as-gas-prices-fall",
     "image": null,
     "pushedAt": "2026-12-08T13:18:03.162Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
+    "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
+    "titleZh": "黃仁勳閉門國會證詞的五點",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
+    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05xp-nvidia-takeaways-ghwp/05xp-nvidia-takeaways-ghwp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T13:18:30.524Z"
   }
 ]
