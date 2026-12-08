@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
-    "title": "We Outlawed Animal Cruelty. Except Where It’s Most Common.",
-    "titleZh": "我們宣布虐待動物為非法。除了最常見的地方。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/opinion/04eks-bollard-image01/04eks-bollard-image01-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-05T11:13:21.245Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
     "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
     "titleZh": "Nvidia 列出了通訊和控制的內部故障",
@@ -5145,7 +5136,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
     "image": null,
-    "pushedAt": "2026-12-08T08:55:28.647Z"
+    "pushedAt": "2026-12-08T11:00:28.257Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/us-backed-congo-copper-miner-chemaf-is-finalizing-gemcorp-loan",
@@ -7728,7 +7719,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/reports/north-america-innovative-lawyers?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T08:56:21.854Z"
+    "pushedAt": "2026-12-08T11:00:52.629Z"
   },
   {
     "id": "https://www.ft.com/content/9076931b-263b-48d6-9778-e56b5c2f59a9",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/cybersecurity-stocks-are-ai-winners-as-hacks-expose-safety-risks",
     "image": null,
     "pushedAt": "2026-12-08T11:00:01.494Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
+    "title": "The Secret Money Behind Trump’s D.C. Makeover",
+    "titleZh": "川普華盛頓改造背後的秘密資金",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08daily-dc-tiktok-funds-c-photo-kfhw/08daily-dc-tiktok-funds-c-photo-kfhw-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-08T11:01:18.156Z"
   }
 ]
