@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/us-jobs-report-november-2026-key-takeaways-on-employment-payrolls",
-    "title": "US Jobs Report November 2026: Key Takeaways on Employment, Payrolls",
-    "titleZh": "2026 年 11 月美國就業報告：就業、薪資要點",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-jobs-report-november-2026-key-takeaways-on-employment-payrolls",
-    "image": null,
-    "pushedAt": "2026-12-05T14:27:31.829Z"
-  },
-  {
     "id": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
     "title": "New timeline discrepancies emerge during Jensen Huang’s testimony.",
     "titleZh": "黃仁勳作證期間出現了新的時間線差異。",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/417e4b23ff5d55d1b48a855f9a683710",
     "image": null,
     "pushedAt": "2026-12-08T00:41:27.984Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
+    "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+    "titleZh": "儘管就業成長乏力，聯準會仍關注通膨",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-fed-wvpc/04biz-jobs-report-fed-wvpc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T00:41:56.258Z"
   }
 ]
