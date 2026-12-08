@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-    "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
-    "titleZh": "厄爾尼諾現象正在削弱抵禦氣候暖化的重要自然防禦機制",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T19:32:28.805Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
     "title": "China’s Moore Threads Delivers 20,000 GPUs for AI Cluster",
     "titleZh": "中國摩爾線程為AI集群提供2萬塊GPU",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
     "image": null,
     "pushedAt": "2026-12-08T20:21:24.004Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html",
+    "title": "Babylist Expands to Stores and Media to Compete in the Momfluencer Era",
+    "titleZh": "Babylist 擴展到商店和媒體，在媽媽影響力時代展開競爭",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-sqft-retail-media-01-qzmc/06biz-sqft-retail-media-01-qzmc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T20:21:54.957Z"
   }
 ]
