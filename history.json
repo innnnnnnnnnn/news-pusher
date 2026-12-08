@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html",
-    "title": "Three Writers Debate Ultraprocessed Food",
-    "titleZh": "三位作家爭論超加工食品",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html",
-    "image": null,
-    "pushedAt": "2026-12-05T11:01:28.015Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
     "title": "We Outlawed Animal Cruelty. Except Where It’s Most Common.",
     "titleZh": "我們宣布虐待動物為非法。除了最常見的地方。",
@@ -5955,7 +5946,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-warren-01-lvbc/07dc-warren-01-lvbc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T08:51:27.132Z"
+    "pushedAt": "2026-12-08T10:57:37.907Z"
   },
   {
     "id": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461",
@@ -5964,7 +5955,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T08:53:30.468Z"
+    "pushedAt": "2026-12-08T10:58:24.572Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/what-matters-more-for-markets-cpi-or-fed-decision-video",
@@ -7026,7 +7017,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
     "image": null,
-    "pushedAt": "2026-12-08T08:55:05.156Z"
+    "pushedAt": "2026-12-08T10:59:35.772Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/big-take-how-bad-was-the-jobs-report-really-video",
@@ -7611,7 +7602,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
     "image": "https://static01.nyt.com/images/2026/12/04/world/04int-uk-king-AI-placeholder-pool/04int-uk-king-AI-placeholder-pool-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T08:54:41.552Z"
+    "pushedAt": "2026-12-08T10:59:11.952Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
@@ -7728,7 +7719,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
     "image": null,
-    "pushedAt": "2026-12-08T08:53:54.286Z"
+    "pushedAt": "2026-12-08T10:58:48.398Z"
   },
   {
     "id": "https://www.ft.com/reports/north-america-innovative-lawyers",
@@ -8628,7 +8619,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/bonds-offer-alternative-to-stocks-swings-3-minutes-mliv-video",
     "image": null,
-    "pushedAt": "2026-12-08T08:51:52.629Z"
+    "pushedAt": "2026-12-08T10:58:01.151Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/airline-profit-set-to-decline-in-2027-on-record-jet-fuel-bill",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T10:57:11.429Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/cybersecurity-stocks-are-ai-winners-as-hacks-expose-safety-risks",
+    "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks",
+    "titleZh": "駭客暴露安全風險，網路安全股票成為人工智慧贏家",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/cybersecurity-stocks-are-ai-winners-as-hacks-expose-safety-risks",
+    "image": null,
+    "pushedAt": "2026-12-08T11:00:01.494Z"
   }
 ]
