@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
-    "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
-    "titleZh": "軍事處決大規模槍擊案導致胡德堡的反對派關閉",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
-    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-fthood-scene-jvtq/05nat-fthood-scene-jvtq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T16:05:26.189Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-05/china-s-new-high-speed-train-clears-tests-at-400-km-per-hour",
     "title": "China’s New High-Speed Train Clears Tests at 400 Km per Hour",
     "titleZh": "中國新型高鐵通過時速400公里測試",
@@ -3165,7 +3156,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-AIPermit-hqzf/01biz-AIPermit-hqzf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T16:10:49.267Z"
+    "pushedAt": "2026-12-08T18:32:16.048Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
@@ -8641,12 +8632,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-shares-quickly-fall-to-session-low-leading-banks-lower",
-    "title": "JPMorgan Shares Quickly Fall to Session Low Leading Banks Lower",
+    "title": "JPMorgan Sees ‘No Evidence’ of Data Breach After Stock Drop",
     "titleZh": "摩根大通股價迅速跌至盤中低點，導致銀行股走低",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-shares-quickly-fall-to-session-low-leading-banks-lower",
     "image": null,
-    "pushedAt": "2026-12-08T16:10:22.129Z"
+    "pushedAt": "2026-12-08T18:31:51.997Z"
   },
   {
     "id": "https://www.ft.com/content/e471ce12-2bb0-43f9-aeee-5b2509a45fd9",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/tr5de897t?ref=rss",
     "image": "https://cdn.flipso.com/p/tr5de897t_square.jpg",
     "pushedAt": "2026-12-08T18:31:23.564Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-joins-race-to-save-crypto-from-existential-ai-threat",
+    "title": "Wall Street Joins Race to Save Crypto From Existential AI Threat",
+    "titleZh": "華爾街加入拯救加密貨幣免受人工智慧威脅的競賽",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-joins-race-to-save-crypto-from-existential-ai-threat",
+    "image": null,
+    "pushedAt": "2026-12-08T18:32:43.824Z"
   }
 ]
