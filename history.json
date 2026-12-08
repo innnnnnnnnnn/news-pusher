@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077",
-    "title": "Pablo Hernández de Cos is the right choice for the ECB",
-    "titleZh": "巴勃羅·埃爾南德斯·德科斯是歐洲央行的正確選擇",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T04:24:38.860Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-    "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-    "titleZh": "烏克蘭能否打破前線僵局？這些指揮官有一個計劃。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-ukraine-tactics-filatov-jkmp/03int-ukraine-tactics-filatov-jkmp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T09:58:12.561Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
     "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
     "titleZh": "不尋常的訂單幫助二手書商維持生計，引發了人工智慧的問題模型訓練",
@@ -3309,7 +3291,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-who-is-eisenkot-cpmv/00israel-blog-who-is-eisenkot-cpmv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T17:21:59.382Z"
+    "pushedAt": "2026-12-08T19:42:15.070Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/south-east-water-is-speaking-to-investors-for-sterling-bond-sale",
@@ -5212,12 +5194,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
-    "title": "US Stock Bounce Fades as Nvidia, JPMorgan Decline: Markets Wrap",
+    "title": "Stocks Stage Cautious Comeback as Nvidia Whipsaws: Markets Wrap",
     "titleZh": "英偉達陷入困境擾亂人工智慧交易，亞洲股市下跌：市場結束",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
     "image": null,
-    "pushedAt": "2026-12-08T17:21:35.223Z"
+    "pushedAt": "2026-12-08T19:41:51.018Z"
   },
   {
     "id": "https://flipso.com/p/ec08c3c9910f5c43a5f0fed07d6b2559",
@@ -6585,7 +6567,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-spacex-lawsuit-hktw/07biz-spacex-lawsuit-hktw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T17:21:10.361Z"
+    "pushedAt": "2026-12-08T19:41:24.720Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/oil-holds-decline-even-as-tankers-attacked-near-hormuz-video",
@@ -7188,7 +7170,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-israel-haredim-1-lhvt/08int-israel-haredim-1-lhvt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T17:22:24.404Z"
+    "pushedAt": "2026-12-08T19:42:39.701Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/ai-breakthroughs-threaten-digital-security-video",
     "image": null,
     "pushedAt": "2026-12-08T19:40:57.898Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-08/quantum-crypto-risk-is-surmountable-challenge-narula-video",
+    "title": "Quantum Crypto Risk Is ‘Surmountable’ Challenge: Narula",
+    "titleZh": "納魯拉：量子加密風險是「可以克服的」挑戰",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-08/quantum-crypto-risk-is-surmountable-challenge-narula-video",
+    "image": null,
+    "pushedAt": "2026-12-08T19:43:08.381Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/nikita-bier-x-product-boss-under-musk-unveils-new-agentic-firm",
+    "title": "Nikita Bier, X Product Boss Under Musk, Unveils New Agentic Firm",
+    "titleZh": "馬斯克領導下的 X 產品負責人尼基塔比爾 (Nikita Bier) 推出新代理公司",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/nikita-bier-x-product-boss-under-musk-unveils-new-agentic-firm",
+    "image": null,
+    "pushedAt": "2026-12-08T19:43:11.968Z"
   }
 ]
