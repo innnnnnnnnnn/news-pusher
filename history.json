@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f",
-    "title": "Airtel Money shows London still has emerging-market pull",
-    "titleZh": "Airtel Money顯示倫敦仍具有新興市場的吸引力",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-06T14:53:16.362Z"
-  },
-  {
     "id": "https://www.ft.com/content/bf2fa932-a292-4104-991a-f292009eeab6",
     "title": "How the UK government’s favourite housebuilder was pushed to the brink",
     "titleZh": "英國政府最喜愛的房屋建築商是如何被推向崩潰邊緣的",
@@ -8493,16 +8484,16 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/opinion/israel-next-prime-minister-eisenkot.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08stephens-wjhl/08stephens-wjhl-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-08T10:06:01.947Z"
+    "pushedAt": "2026-12-08T12:02:23.349Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html",
-    "title": "I Ran the Commerce Department. Howard Lutnick Is Giving China an Edge.",
+    "title": "Blame Howard Lutnick",
     "titleZh": "我負責商務部。霍华德·勒特尼克正在为中国带来优势。",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08raimondo-zfbk/08raimondo-zfbk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T10:06:06.525Z"
+    "pushedAt": "2026-12-08T12:02:46.778Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html",
@@ -8511,7 +8502,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00xp-meal-boxes-tmcp/00xp-meal-boxes-tmcp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T10:06:11.610Z"
+    "pushedAt": "2026-12-08T12:03:10.580Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html",
@@ -8520,7 +8511,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08biz-europe-ev-01-bzph/08biz-europe-ev-01-bzph-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T10:06:16.097Z"
+    "pushedAt": "2026-12-08T12:03:34.063Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
@@ -8529,7 +8520,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-indonesia-freedom-tpzb/08int-indonesia-freedom-tpzb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T10:06:44.804Z"
+    "pushedAt": "2026-12-08T12:03:57.559Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/currie-says-gas-oil-markets-underestimate-hormuz-risks-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/eu-and-china-trade-relationship",
     "image": null,
     "pushedAt": "2026-12-08T12:01:56.856Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-08/macron-fears-biased-ai-bots-may-influence-french-election",
+    "title": "Macron Fears Biased AI Bots May Influence French Election",
+    "titleZh": "馬克宏擔心有偏見的人工智慧機器人可能會影響法國大選",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/macron-fears-biased-ai-bots-may-influence-french-election",
+    "image": null,
+    "pushedAt": "2026-12-08T12:04:22.907Z"
   }
 ]
