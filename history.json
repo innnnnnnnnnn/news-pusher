@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
-    "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
-    "titleZh": "聯準會和加拿大央行將啟動年底一輪升息",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
-    "image": null,
-    "pushedAt": "2026-12-07T16:17:35.918Z"
-  },
-  {
     "id": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a",
     "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
     "titleZh": "阿波羅就創始人涉嫌甜心稅收協議的訴訟達成和解",
@@ -663,7 +654,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T14:39:58.238Z"
+    "pushedAt": "2026-12-08T17:10:15.668Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/canada-s-apartment-rental-vacancies-hit-highest-level-since-1997",
     "image": null,
     "pushedAt": "2026-12-08T17:09:47.449Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+    "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+    "titleZh": "卡達油輪遭襲事件再次敲響海灣地區風險警報",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/08biz-iran-qatar-04-qlvb/08biz-iran-qatar-04-qlvb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T17:10:42.938Z"
   }
 ]
