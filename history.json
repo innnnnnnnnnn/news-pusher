@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html",
-    "title": "The Tragic Last Stop in a Bus Driver’s Joyful Life",
-    "titleZh": "公車司機快樂人生的悲慘終點站",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-bus-driver-gvjw/04nat-bus-driver-gvjw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-05T04:12:03.628Z"
-  },
-  {
     "id": "https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139",
     "title": "Moscow summons UK and French envoys over alleged Macron-Burnham call",
     "titleZh": "俄羅斯召見英國和法國大使，就據稱的馬克宏與伯恩翰通話一事進行交涉。",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/cholamandalam-is-said-to-plan-540-million-share-sale-next-week",
     "image": null,
     "pushedAt": "2026-12-08T04:46:00.497Z"
+  },
+  {
+    "id": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+    "title": "How A.I. Is Transforming Schools in China",
+    "titleZh": "人工智慧如何改變中國的學校",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+    "image": null,
+    "pushedAt": "2026-12-08T05:01:58.954Z"
   }
 ]
