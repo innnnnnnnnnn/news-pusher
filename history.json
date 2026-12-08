@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e",
-    "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
-    "titleZh": "埃里克·特朗普加入紐約對沖基金瞄準“特殊情況”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T05:00:40.079Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-05/ebay-bets-on-gen-z-and-the-resale-market-video",
     "title": "eBay Bets on Gen Z and the Resale Market",
     "titleZh": "eBay 押注 Z 世代和轉售市場",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-skorea-newjeans-01-gztp/08int-skorea-newjeans-01-gztp-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T15:48:11.711Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
+    "title": "If This Planet Has Life, It May Be Close Enough to Visit",
+    "titleZh": "如果這顆行星有生命，它可能離我們夠近，可以造訪",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
+    "image": null,
+    "pushedAt": "2026-12-08T15:48:40.350Z"
   }
 ]
