@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
-    "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
-    "titleZh": "能源法案的失敗迫使綠色團體重新思考他們的策略",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00cli-movement-01-ghwv/00cli-movement-01-ghwv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T16:39:29.031Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html",
     "title": "How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law",
     "titleZh": "民主黨如何阻止加強紐約強暴法的努力",
@@ -726,7 +717,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/03/lessons-for-boards-from-nvidia-and-berkshire-hathaway",
     "image": null,
-    "pushedAt": "2026-12-08T18:17:48.362Z"
+    "pushedAt": "2026-12-08T20:39:46.166Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
@@ -735,7 +726,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
     "image": null,
-    "pushedAt": "2026-12-08T18:18:12.148Z"
+    "pushedAt": "2026-12-08T20:40:36.268Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/crypto-security-an-engineering-problem-like-y2k-narula-video",
     "image": null,
     "pushedAt": "2026-12-08T20:39:15.887Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/australia-private-credit-flows-sink-65-as-sector-loses-luster",
+    "title": "Australia Private Credit Flows Sink 65% as Sector Loses Luster",
+    "titleZh": "澳洲私人信貸流量下降 65%，產業黯淡",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/australia-private-credit-flows-sink-65-as-sector-loses-luster",
+    "image": null,
+    "pushedAt": "2026-12-08T20:41:05.032Z"
   }
 ]
