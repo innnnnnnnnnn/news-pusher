@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-04/how-the-nyse-is-preparing-to-let-stocks-trade-all-night-video",
-    "title": "How the NYSE Is Preparing to Let Stocks Trade All Night",
-    "titleZh": "紐約證券交易所如何準備讓股票全天候交易",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-04/how-the-nyse-is-preparing-to-let-stocks-trade-all-night-video",
-    "image": null,
-    "pushedAt": "2026-12-04T17:56:11.789Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html",
-    "title": "Can You Kill Democracy? Spain’s Government Invites You to Try.",
-    "titleZh": "您能扼殺民主嗎？西班牙政府邀請您試試看。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html",
-    "image": null,
-    "pushedAt": "2026-12-06T20:29:20.733Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-04/consumers-feeling-better-but-frustrated-umich-s-hsu-video",
-    "title": "Consumers Feeling Better But Still Frustrated About Prices, UMich's Hsu Says",
-    "titleZh": "密西根大學的 Hsu 表示，消費者感覺好多了，但仍然對價格感到沮喪",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-04/consumers-feeling-better-but-frustrated-umich-s-hsu-video",
-    "image": null,
-    "pushedAt": "2026-12-05T15:06:45.953Z"
-  },
-  {
     "id": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/silicon-valleys-spying-problem-goes-beyond-nvidia",
     "title": "Silicon Valley’s spying problem goes beyond Nvidia.",
     "titleZh": "矽谷的間諜問題不僅限於英偉達。",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-labor-market-qlmc/04biz-jobs-report-labor-market-qlmc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T02:03:54.338Z"
+  },
+  {
+    "id": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+    "title": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
+    "titleZh": "英偉達法律負責人與晶片走私連結的客戶審查保持距離",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-08T02:04:26.348Z"
+  },
+  {
+    "id": "https://www.ft.com/content/49b61140-3351-4ace-b822-b15e1e1bf599",
+    "title": "Walmart is reshaping its India business",
+    "titleZh": "沃爾瑪正在重塑其印度業務",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/49b61140-3351-4ace-b822-b15e1e1bf599?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-08T02:04:31.658Z"
+  },
+  {
+    "id": "https://www.ft.com/content/381f2744-0869-4a33-9f81-0eb82ed26235",
+    "title": "US state department hack shuts down payment system",
+    "titleZh": "美國國務院駭客關閉支付系統",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/381f2744-0869-4a33-9f81-0eb82ed26235?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-08T02:04:34.679Z"
   }
 ]
