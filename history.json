@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-legal-risks-grow-as-shares-slide-video",
-    "title": "Nvidia’s Legal Risks Grow as Shares Slide",
-    "titleZh": "英偉達的法律風險隨著股價下跌而增加",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-legal-risks-grow-as-shares-slide-video",
-    "image": null,
-    "pushedAt": "2026-12-06T13:14:04.981Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-05/bitcoin-s-security-faces-a-test-from-new-technology-video",
     "title": "Bitcoin’s Security Faces a Test From New Technology",
     "titleZh": "比特幣安全面臨新技術考驗",
@@ -4857,7 +4848,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises",
     "image": null,
-    "pushedAt": "2026-12-08T12:52:03.386Z"
+    "pushedAt": "2026-12-08T15:07:08.424Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/janus-plans-multi-billion-dollar-push-into-second-lien-mortgages",
@@ -6702,7 +6693,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-trade-surplus-swells-closer-to-record-despite-import-surge",
     "image": null,
-    "pushedAt": "2026-12-08T12:51:39.832Z"
+    "pushedAt": "2026-12-08T15:06:43.765Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/albemarle-takes-2-6-billion-hit-after-australia-plant-shutdown",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/gfl-environmental-s-dovigi-faces-questioning-under-oath-in-secure-probe",
     "image": null,
     "pushedAt": "2026-12-08T15:06:16.754Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+    "title": "Far-Right Party Takes Power in a German State, a First Since World War II",
+    "titleZh": "極右翼政黨在德國掌權，這是二戰以來的首次",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T15:07:35.584Z"
   }
 ]
