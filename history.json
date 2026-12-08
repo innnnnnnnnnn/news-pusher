@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
-    "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
-    "titleZh": "首爾罕見的《唐卡洛斯》反映出歌劇在韓國日益增長的影響力",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-skorea-opera-01-fmcj/03int-skorea-opera-01-fmcj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T09:28:49.544Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
     "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
     "titleZh": "美國職棒大聯盟又是一次痛苦的停工。這次華爾街是個玩家。",
@@ -1086,7 +1077,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/business/boss-pto-advice.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06Workfriend-zcvg/06Workfriend-zcvg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T12:31:22.469Z"
+    "pushedAt": "2026-12-08T14:35:04.306Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/06/business/retirement-illness-cystic-fibrosis.html",
@@ -6396,7 +6387,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
     "image": null,
-    "pushedAt": "2026-12-08T12:32:09.849Z"
+    "pushedAt": "2026-12-08T14:35:52.663Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors",
@@ -6711,7 +6702,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/silicon-valleys-spying-problem-goes-beyond-nvidia",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-spies-VERSION-lvwt/03jensen-huang-live-spies-VERSION-lvwt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T12:31:46.361Z"
+    "pushedAt": "2026-12-08T14:35:28.459Z"
   },
   {
     "id": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/us-trade-deficit-widens-on-surge-in-tech-goods-video",
     "image": null,
     "pushedAt": "2026-12-08T14:24:19.693Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-08/microsoft-seeks-limits-on-ai-model-development-video",
+    "title": "Microsoft Seeks Government Limits on AI Model Development",
+    "titleZh": "微軟尋求政府限制人工智慧模型開發",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-08/microsoft-seeks-limits-on-ai-model-development-video",
+    "image": null,
+    "pushedAt": "2026-12-08T14:36:19.240Z"
   }
 ]
