@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-05/midwest-steel-hub-gets-more-pollution-under-trump",
-    "title": "Midwest Steel Hub Gets More Pollution Under Trump",
-    "titleZh": "川普治下的中西部鋼鐵中心污染加劇",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-05/midwest-steel-hub-gets-more-pollution-under-trump",
-    "image": null,
-    "pushedAt": "2026-12-06T13:23:15.245Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-05/trump-puts-chips-at-center-of-national-security-video",
     "title": "Trump Puts Chips at Center of National Security",
     "titleZh": "川普將籌碼置於國家安全中心",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/new-york-times-sues-spacex-s-ai-unit-for-copyright-infringement",
     "image": null,
     "pushedAt": "2026-12-08T15:12:13.658Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
+    "title": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
+    "titleZh": "攻擊衛星的新影像凸顯了中國在太空領域的快速進步",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
+    "image": null,
+    "pushedAt": "2026-12-08T15:18:27.263Z"
   }
 ]
