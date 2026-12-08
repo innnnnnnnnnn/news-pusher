@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-04/wall-street-is-preparing-for-a-stock-market-that-never-sleeps",
-    "title": "Wall Street Is Preparing for a Stock Market That Never Sleeps",
-    "titleZh": "Wall Street Is Preparing for a Stock Market That Never Sleeps",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-04/wall-street-is-preparing-for-a-stock-market-that-never-sleeps",
-    "image": null,
-    "pushedAt": "2026-12-04T20:58:27.166Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-04/middle-east-oil-recovery-suffers-setback-from-attacks-on-tankers",
-    "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
-    "titleZh": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-04/middle-east-oil-recovery-suffers-setback-from-attacks-on-tankers",
-    "image": null,
-    "pushedAt": "2026-12-04T18:37:28.163Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
-    "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
-    "titleZh": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/dc-bolton-mjhp/dc-bolton-mjhp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-05T09:39:35.515Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/04/style/bloomingdales-department-store.html",
     "title": "Don’t Count Out ‘Bloomie’s’",
     "titleZh": "Don’t Count Out ‘Bloomie’s’",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-lmpg/04biz-jobs-report-lmpg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T05:07:34.388Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
+    "title": "Christine Lagarde Lands a New Job Running the Davos Forum",
+    "titleZh": "克里斯蒂娜·拉加德 (Christine Lagarde) 找到了管理達沃斯論壇的新工作",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00biz-lagarde-wef-zkbm/00biz-lagarde-wef-zkbm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T05:08:01.618Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-08/rba-holds-cash-rate-at-18-year-high-of-4-85-video",
+    "title": "RBA Holds Cash Rate at 18-Year High of 4.85%",
+    "titleZh": "澳洲央行將現金利率維持在 18 年高點 4.85%",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-08/rba-holds-cash-rate-at-18-year-high-of-4-85-video",
+    "image": null,
+    "pushedAt": "2026-12-08T05:08:05.961Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-08/australia-s-economy-weakens-as-rba-battles-inflation-video",
+    "title": "Australia's Economy Weakens as RBA Battles Inflation",
+    "titleZh": "澳洲央行對抗通膨導致澳洲經濟疲軟",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-08/australia-s-economy-weakens-as-rba-battles-inflation-video",
+    "image": null,
+    "pushedAt": "2026-12-08T05:08:11.094Z"
   }
 ]
