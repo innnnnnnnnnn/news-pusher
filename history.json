@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-    "title": "Is OPEC about to implode?",
-    "titleZh": "歐佩克即將崩潰嗎？",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-    "image": null,
-    "pushedAt": "2026-12-08T19:34:32.350Z"
-  },
-  {
     "id": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
     "title": "Diversifying supply chains is hard—just ask Europe",
     "titleZh": "供應鏈多元化很難——問問歐洲就知道了",
@@ -7556,8 +7547,8 @@
     "titleZh": "人工智慧正在告訴我們密碼學的真相",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F43d610c9-6eaf-4b8f-8617-25646ee44700.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-08T18:05:45.183Z"
+    "image": null,
+    "pushedAt": "2026-12-08T20:25:35.813Z"
   },
   {
     "id": "https://flipso.com/p/l6j2nn5t2",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/we-work-with-issuers-fairmint-ceo-delanoue-video",
     "image": null,
     "pushedAt": "2026-12-08T20:25:05.126Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+    "title": "Kenyan High Court Voids Health Deal With U.S.",
+    "titleZh": "肯亞高等法院宣布與美國的健康協議無效",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-kenya-health-1-qcth/08int-kenya-health-1-qcth-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T20:26:04.157Z"
   }
 ]
