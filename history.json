@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/11f10ccef2245d128c6be2a0c7c97320",
-    "title": "Own this website 2026-12-06 08:00",
-    "titleZh": "擁有本網站 2026-12-06 08:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/11f10ccef2245d128c6be2a0c7c97320",
-    "image": null,
-    "pushedAt": "2026-12-06T09:58:35.970Z"
-  },
-  {
-    "id": "https://flipso.com/p/48354a2318b55554af47f6c25aba61df",
-    "title": "Own this website 2026-12-06 09:00",
-    "titleZh": "擁有本網站 2026-12-06 09:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/48354a2318b55554af47f6c25aba61df",
-    "image": null,
-    "pushedAt": "2026-12-06T09:29:37.298Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
     "title": "Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending a Nearly Half-Century Run",
     "titleZh": "舒默將於2028年退休，結束近半世紀的任期",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-tech-12-08-2026-video",
     "image": null,
     "pushedAt": "2026-12-08T20:09:24.272Z"
+  },
+  {
+    "id": "https://www.economist.com/international/2026/12/03/in-search-of-an-ethics-of-ai-on-the-battlefield",
+    "title": "In search of an ethics of AI on the battlefield",
+    "titleZh": "尋找戰場上人工智慧的道德規範",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/international/2026/12/03/in-search-of-an-ethics-of-ai-on-the-battlefield",
+    "image": null,
+    "pushedAt": "2026-12-08T20:09:56.069Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+    "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+    "titleZh": "中國公民必須把一切都告訴共產黨嗎？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+    "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05int-china-informants-jhfc/05int-china-informants-jhfc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T20:09:59.948Z"
   }
 ]
