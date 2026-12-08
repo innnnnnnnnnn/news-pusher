@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-05/china-s-new-high-speed-train-clears-tests-at-400-km-per-hour",
-    "title": "China’s New High-Speed Train Clears Tests at 400 Km per Hour",
-    "titleZh": "中國新型高鐵通過時速400公里測試",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-s-new-high-speed-train-clears-tests-at-400-km-per-hour",
-    "image": null,
-    "pushedAt": "2026-12-06T08:47:34.655Z"
-  },
-  {
-    "id": "https://flipso.com/p/8cc6a9b17c40567daabbf17c60881720",
-    "title": "Own this website 2026-12-06 03:00",
-    "titleZh": "擁有本網站 2026-12-06 03:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/8cc6a9b17c40567daabbf17c60881720",
-    "image": null,
-    "pushedAt": "2026-12-06T05:11:52.735Z"
-  },
-  {
-    "id": "https://www.ft.com/content/1a74595f-4979-4376-b155-1807d113f43a",
-    "title": "Reunite with North Korea? The ministry with an impossible job",
-    "titleZh": "與北韓重新統一？部會的工作是不可能完成的",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/1a74595f-4979-4376-b155-1807d113f43a",
-    "image": null,
-    "pushedAt": "2026-12-06T15:22:04.486Z"
-  },
-  {
     "id": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4",
     "title": "Singapore on the hunt for energy security deals",
     "titleZh": "新加坡尋求能源安全協議",
@@ -924,7 +897,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-ai-toy-debacle-1/03xp-ai-toy-debacle-1-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T16:12:53.416Z"
+    "pushedAt": "2026-12-08T18:34:24.626Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
@@ -1140,7 +1113,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
     "image": null,
-    "pushedAt": "2026-12-08T16:11:37.299Z"
+    "pushedAt": "2026-12-08T18:33:36.086Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/06/chinas-mighty-oil-majors-have-had-a-rollercoaster-year",
@@ -3165,7 +3138,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
     "image": "https://static01.nyt.com/images/2026/12/01/business/wheels-retromod-3/wheels-retromod-3-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T16:11:13.465Z"
+    "pushedAt": "2026-12-08T18:33:11.102Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/uk-startup-reveals-new-satellite-images-as-iran-war-boosts-need",
@@ -8205,7 +8178,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/canada-trade-surplus-narrows-as-us-aircraft-exports-fall",
     "image": null,
-    "pushedAt": "2026-12-08T16:12:04.203Z"
+    "pushedAt": "2026-12-08T18:33:59.935Z"
   },
   {
     "id": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
@@ -8646,7 +8619,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e471ce12-2bb0-43f9-aeee-5b2509a45fd9?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T16:13:20.568Z"
+    "pushedAt": "2026-12-08T18:34:48.554Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/bessent-hints-us-moves-spur-iran-retaliation-risk-gives-warning",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-joins-race-to-save-crypto-from-existential-ai-threat",
     "image": null,
     "pushedAt": "2026-12-08T18:32:43.824Z"
+  },
+  {
+    "id": "https://www.ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241",
+    "title": "America’s demographic turning point",
+    "titleZh": "美國的人口轉折點",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-08T18:35:15.180Z"
+  },
+  {
+    "id": "https://www.ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee",
+    "title": "Scotland sets out plans to ‘significantly limit’ new data centres",
+    "titleZh": "蘇格蘭制定了「大幅限制」新資料中心的計劃",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-08T18:35:18.793Z"
+  },
+  {
+    "id": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf",
+    "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
+    "titleZh": "美國證券交易委員會指控券商涉嫌與中國「拉高拋售」計畫有關的詐欺行為",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-08T18:35:24.933Z"
   }
 ]
