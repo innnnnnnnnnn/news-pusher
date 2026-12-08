@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
-    "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
-    "titleZh": "川普政府誓言在機場對峙中挽救約翰·韋恩的名譽",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-wayne-fmkg/04dc-wayne-fmkg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-05T09:35:53.890Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
     "title": "Huang’s Security Clearance Was Revoked After His Resignation From Nvidia",
     "titleZh": "黃仁勳從英偉達辭職後，他的安全許可被撤銷",
@@ -2085,7 +2076,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
     "image": null,
-    "pushedAt": "2026-12-08T08:32:03.175Z"
+    "pushedAt": "2026-12-08T10:37:22.958Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html",
@@ -2094,7 +2085,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-sqft-retail-media-01-qzmc/06biz-sqft-retail-media-01-qzmc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T08:32:26.686Z"
+    "pushedAt": "2026-12-08T10:37:46.850Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
@@ -2103,7 +2094,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T08:32:50.368Z"
+    "pushedAt": "2026-12-08T10:38:12.263Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
@@ -5964,7 +5955,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
     "image": null,
-    "pushedAt": "2026-12-08T08:31:09.156Z"
+    "pushedAt": "2026-12-08T10:36:34.892Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/hedge-funds-that-piled-into-ai-stocks-face-fallout-video",
@@ -8727,7 +8718,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
     "image": "https://static01.nyt.com/images/2026/09/06/multimedia/08int-germany-afd-siegmund-VERSION/06int-germany-siegmund-1-vcpk-mediumSquareAt3X-v3.jpg",
-    "pushedAt": "2026-12-08T08:31:36.615Z"
+    "pushedAt": "2026-12-08T10:36:58.284Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/rbi-said-to-reduce-offshore-currency-defense-after-rupee-rally",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/klm-cancels-92-flights-over-holidays-with-planes-out-of-service",
     "image": null,
     "pushedAt": "2026-12-08T10:36:08.246Z"
+  },
+  {
+    "id": "https://www.ft.com/content/9a8bdfaf-c81c-4391-8c8f-f61e394fbd02",
+    "title": "Audi clashes with workers over plan to cut 12,500 jobs",
+    "titleZh": "奧迪因裁員12,500人計畫與工人發生衝突",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/9a8bdfaf-c81c-4391-8c8f-f61e394fbd02?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-08T10:38:37.559Z"
   }
 ]
