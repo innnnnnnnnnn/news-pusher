@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
-    "title": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
-    "titleZh": "法官站在華盛頓和維吉尼亞一邊，擱置川普的凱旋門",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-arch-zjqt/04dc-arch-zjqt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-05T02:43:37.038Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-04/us-consumer-sentiment-rises-to-10-month-high-on-economic-outlook",
     "title": "US Consumer Sentiment Rises to 10-Month High on Outlook",
     "titleZh": "受經濟前景影響，美國消費者信心升至 10 個月高點",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T01:12:22.933Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+    "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+    "titleZh": "Meta 終止資料中心專案的保密協議",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+    "image": "https://static01.nyt.com/images/2026/11/10/multimedia/10BIZ-META-NDA-1-tpwm/10BIZ-META-NDA-1-tpwm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T01:12:54.000Z"
   }
 ]
