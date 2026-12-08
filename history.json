@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094",
-    "title": "The mighty dollar is back",
-    "titleZh": "美元的「收益率至上」如何擺脫空頭",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T11:26:52.800Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
     "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
     "titleZh": "我父親生鏽的步槍和印度對槍枝失去的熱愛",
@@ -699,7 +690,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T16:24:55.044Z"
+    "pushedAt": "2026-12-08T18:45:28.823Z"
   },
   {
     "id": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e",
@@ -3174,7 +3165,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/Israel-Eisenkot-ljkf/Israel-Eisenkot-ljkf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T16:25:19.559Z"
+    "pushedAt": "2026-12-08T18:45:52.696Z"
   },
   {
     "id": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a",
@@ -4470,7 +4461,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/07/china-is-opening-up-to-the-world-30-days-at-a-time",
     "image": null,
-    "pushedAt": "2026-12-08T16:25:43.494Z"
+    "pushedAt": "2026-12-08T18:46:16.750Z"
   },
   {
     "id": "https://flipso.com/p/b153cb5bf9685a099654e33ee88965c4",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/banks-seek-to-offload-final-piece-of-stuck-pellera-software-debt",
     "image": null,
     "pushedAt": "2026-12-08T18:45:01.452Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
+    "title": "US Says Chinese CEO Acted on Megaspeed Behalf to Divert AI Chips",
+    "titleZh": "美國稱中國CEO代表Megaspeed轉移人工智慧晶片",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
+    "image": null,
+    "pushedAt": "2026-12-08T18:46:43.364Z"
   }
 ]
