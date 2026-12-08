@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
-    "title": "China Tested a Space-Based Weapon, U.S. Official Says",
-    "titleZh": "美國官員稱中國測試了天基武器",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
-    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-china-space-weapon-gftz/05dc-china-space-weapon-gftz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T10:39:07.037Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
     "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
     "titleZh": "美股近 24 小時交易：亞洲投資者需要了解什麼",
@@ -7701,7 +7692,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/top-warsh-adviser-takes-helm-of-fed-s-anti-redlining-overhaul",
     "image": null,
-    "pushedAt": "2026-12-08T15:37:23.374Z"
+    "pushedAt": "2026-12-08T18:04:02.405Z"
   },
   {
     "id": "https://flipso.com/p/61d71c6e81c1547bb3e15fe7efa1694a",
@@ -7710,7 +7701,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/61d71c6e81c1547bb3e15fe7efa1694a",
     "image": null,
-    "pushedAt": "2026-12-08T15:37:47.245Z"
+    "pushedAt": "2026-12-08T18:04:26.543Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08met-nypd-subway-bphv/08met-nypd-subway-bphv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T18:03:34.831Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai",
+    "title": "Canva Unveils New AI Agent in Bid to Defend Business From OpenAI",
+    "titleZh": "Canva 推出新的 AI 代理，以防禦 OpenAI 的業務",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai",
+    "image": null,
+    "pushedAt": "2026-12-08T18:04:53.324Z"
   }
 ]
