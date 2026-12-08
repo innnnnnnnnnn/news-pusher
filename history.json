@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
-    "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
-    "titleZh": "沙烏地阿拉伯下調 2027 年 1 月至亞洲的所有石油價格",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
-    "image": null,
-    "pushedAt": "2026-12-05T23:32:10.659Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
     "title": "MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’",
     "titleZh": "軍情六處負責人敦促人工智慧危機熱線應對“前所未有的危險”",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05xp-nvidia-takeaways-ghwp/05xp-nvidia-takeaways-ghwp-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T13:18:30.524Z"
+  },
+  {
+    "id": "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
+    "title": "AI is telling us the truth about cryptography",
+    "titleZh": "人工智慧正在告訴我們密碼學的真相",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff8f0b5f9-b98b-47db-9b84-a8942634cac6.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-08T13:19:01.504Z"
   }
 ]
