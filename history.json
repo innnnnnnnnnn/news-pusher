@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4",
-    "title": "Singapore on the hunt for energy security deals",
-    "titleZh": "新加坡尋求能源安全協議",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T10:07:11.484Z"
-  },
-  {
     "id": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128",
     "title": "Eurozone inflation eases to 3.7% in November",
     "titleZh": "歐元區11月通膨率降至3.7%",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-08T18:35:24.933Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography",
+    "title": "Anthropic Bans Its Claude AI From Attempts to Break Cryptography",
+    "titleZh": "Anthropic 禁止其 Claude AI 嘗試破解密碼學",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography",
+    "image": null,
+    "pushedAt": "2026-12-08T18:38:45.930Z"
   }
 ]
