@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
-    "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
-    "titleZh": "華爾街週刊 |詹森的第二個任期、丹佛住房悖論、巴菲特的持久教訓",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
-    "image": null,
-    "pushedAt": "2026-12-05T14:52:48.704Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-    "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-    "titleZh": "當局稱巴基斯坦叛亂分子襲擊大型採礦計畫並劫持人質",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T08:52:43.169Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
-    "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
-    "titleZh": "F-16 噴射機墜入霍爾木茲海峽後，空軍飛行員獲救",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-pilot-lwcp/04dc-pilot-lwcp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-05T08:51:47.959Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html",
     "title": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says",
     "titleZh": "佳士得稱，一枚銀蓋碗以近 1,600 萬美元成交，創紀錄",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/2026/12/07/upshot/college-educated-workers-falling-behind.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/2026-10-19-college-workers-index/2026-10-19-college-workers-index-mediumSquareAt3X-v3.png",
     "pushedAt": "2026-12-08T10:56:11.991Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+    "title": "Unpacking Warren Buffett’s remarkable record",
+    "titleZh": "揭秘華倫巴菲特的非凡紀錄",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+    "image": null,
+    "pushedAt": "2026-12-08T10:56:38.716Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/02/leopold-aschenbrenners-letter-is-wacky-and-important",
+    "title": "Leopold Aschenbrenner’s letter is wacky—and important",
+    "titleZh": "利奧波德·阿申布倫納的信很古怪，但很重要",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/02/leopold-aschenbrenners-letter-is-wacky-and-important",
+    "image": null,
+    "pushedAt": "2026-12-08T10:56:40.649Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/cvc-modivo-plan-off-price-venture-to-build-european-champion",
+    "title": "CVC, Modivo Plan Off-Price Venture to Build European Champion",
+    "titleZh": "CVC 和 Modivo 計劃低價合資打造歐洲冠軍",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/cvc-modivo-plan-off-price-venture-to-build-european-champion",
+    "image": null,
+    "pushedAt": "2026-12-08T10:56:44.178Z"
   }
 ]
