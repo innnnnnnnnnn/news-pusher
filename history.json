@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/5868c85c-f597-4442-8d4a-68bd8ce7f5f5",
-    "title": "How panettone conquered Christmas",
-    "titleZh": "Panettone 如何征服聖誕節",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5868c85c-f597-4442-8d4a-68bd8ce7f5f5",
-    "image": null,
-    "pushedAt": "2026-12-06T03:24:07.187Z"
-  },
-  {
     "id": "https://www.ft.com/content/10685c0e-7a31-4c75-a3a0-cc34aaad4751",
     "title": "The improbable maths of Elon Musk’s mega-merger",
     "titleZh": "伊隆馬斯克的大型合併的不可思議的數學",
@@ -2427,7 +2418,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T10:05:11.331Z"
+    "pushedAt": "2026-12-08T12:00:34.148Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/sonatel-of-senegal-takes-35-stake-in-gambian-operator-comium",
     "image": null,
     "pushedAt": "2026-12-08T12:00:07.161Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/briefing/the-best-performances.html",
+    "title": "The Best Performances",
+    "titleZh": "最佳表演",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/briefing/the-best-performances.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08themorning-morris-performance/08themorning-morris-performance-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-08T12:01:01.641Z"
   }
 ]
