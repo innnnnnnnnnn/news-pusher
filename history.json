@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6",
-    "title": "US military executes Fort Hood murderer by firing squad",
-    "titleZh": "美軍行刑隊處決胡德堡兇手",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-06T11:36:53.069Z"
-  },
-  {
     "id": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a",
     "title": "Mercedes workers agree longer hours to avoid closure of German plants",
     "titleZh": "梅賽德斯工人同意延長工作時間以避免德國工廠關閉",
@@ -2445,7 +2436,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T14:12:31.880Z"
+    "pushedAt": "2026-12-08T16:43:33.534Z"
   },
   {
     "id": "https://www.ft.com/content/9cf34871-3b7b-448b-a044-91ad3858f542",
@@ -2454,7 +2445,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/9cf34871-3b7b-448b-a044-91ad3858f542?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T14:12:55.923Z"
+    "pushedAt": "2026-12-08T16:43:57.369Z"
   },
   {
     "id": "https://www.ft.com/content/0cac3789-29e3-4f9f-bf3d-14d603713ddf",
@@ -4155,7 +4146,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00israel-blog-process-vwbm/00israel-blog-process-vwbm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T14:14:16.660Z"
+    "pushedAt": "2026-12-08T16:45:14.467Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
@@ -4434,7 +4425,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-deportation-report-lqwk/07int-deportation-report-lqwk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T14:14:40.445Z"
+    "pushedAt": "2026-12-08T16:45:38.937Z"
   },
   {
     "id": "https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45",
@@ -8520,16 +8511,16 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4002ff29-c14d-4ef2-bd78-a844d51e3b9b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T14:13:21.607Z"
+    "pushedAt": "2026-12-08T16:44:24.803Z"
   },
   {
     "id": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0",
-    "title": "US unveils final rules opening up retirement funds to private equity",
+    "title": "US announces final rules opening up retirement funds to private equity",
     "titleZh": "美國公佈向私募股權開放退休基金的最終規則",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T14:13:25.841Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F845dfcd7-f563-4ffe-95db-184dd1669fcf.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-08T16:44:50.310Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/mauritius-urges-early-talks-for-extended-us-africa-trade-deal",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T16:43:05.200Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-threatens-devastating-response-if-iran-attacks-video-mxexgaz4",
+    "title": "Bessent Warns Iran of 'Devastating Response' If Tehran Attacks",
+    "titleZh": "貝森特警告伊朗，如果德黑蘭發動襲擊，伊朗將做出“毀滅性反應”",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-threatens-devastating-response-if-iran-attacks-video-mxexgaz4",
+    "image": null,
+    "pushedAt": "2026-12-08T16:46:06.220Z"
   }
 ]
