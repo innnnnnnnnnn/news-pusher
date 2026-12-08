@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/a82b5108f97651a18ed52776b8e2be11",
-    "title": "Own this website 2026-12-04 15:00",
-    "titleZh": "擁有本網站 2026-12-04 15:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/a82b5108f97651a18ed52776b8e2be11",
-    "image": null,
-    "pushedAt": "2026-12-04T17:19:44.361Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-puts-hold-on-fed-hikes-blackrock-s-rieder-video",
     "title": "Jobs Report Puts Hold on Fed Rate Hikes, BlackRock's Rieder Says",
     "titleZh": "貝萊德的里德表示，就業報告暫停聯準會升息",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/china-repeats-vow-to-support-stocks-real-estate-video",
     "image": null,
     "pushedAt": "2026-12-08T00:46:11.904Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
+    "title": "New timeline discrepancies emerge during Jensen Huang’s testimony.",
+    "titleZh": "黃仁勳作證期間出現了新的時間線差異。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-timeline-discrepancies-top-01-mqvp/03jensen-huang-live-timeline-discrepancies-top-01-mqvp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T00:46:39.486Z"
   }
 ]
