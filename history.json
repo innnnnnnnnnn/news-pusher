@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html",
-    "title": "Man Dies After Brooklyn Subway Attack: What We Know",
-    "titleZh": "布魯克林地鐵襲擊後男子死亡：我們所知道的",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06xp-subway-wwk-01-fpct/06xp-subway-wwk-01-fpct-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T09:35:12.237Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
     "title": "Could Change Affordable Housing in America",
     "titleZh": "可能改變美國的經濟適用房",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/lululemon-trims-outlook-turnaround-may-take-more-time-video",
     "image": null,
     "pushedAt": "2026-12-08T21:37:00.882Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-are-well-advised",
+    "title": "Not all America’s new chip curbs are well-advised",
+    "titleZh": "並非所有美國新的晶片限制措施都是明智的",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-are-well-advised",
+    "image": null,
+    "pushedAt": "2026-12-08T21:37:31.672Z"
   }
 ]
