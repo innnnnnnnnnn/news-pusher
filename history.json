@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/a5a44550-b6e6-4ec9-81e1-3afdf3765d7f",
-    "title": "We know what works in schools: this government plan is not it",
-    "titleZh": "我們知道什麼對學校有效：政府計畫不是這樣",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a5a44550-b6e6-4ec9-81e1-3afdf3765d7f",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbc08dd85-016c-4732-9714-b547de8b0526.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-05T04:15:38.862Z"
-  },
-  {
     "id": "https://www.ft.com/content/9d4a35ac-37e3-4fc8-a038-4a5129a5ce8b",
     "title": "Hizbollah stages protests across Lebanon over disarmament drive",
     "titleZh": "真主黨在黎巴嫩各地就裁軍運動舉行抗議活動",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/trump-administration-moves-to-boost-cyber-threat-reporting",
     "image": null,
     "pushedAt": "2026-12-08T00:16:49.723Z"
+  },
+  {
+    "id": "https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
+    "title": "Kim Jong Un wants China’s blessing of North Korea’s nukes",
+    "titleZh": "金正恩希望中國支持北韓擁有核武",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
+    "image": null,
+    "pushedAt": "2026-12-08T00:17:18.164Z"
   }
 ]
