@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
-    "title": "The U.A.E. Quits Group Aiming to End Sudan’s War",
-    "titleZh": "阿聯酋退出旨在結束蘇丹戰爭的組織",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-sudan-uae-quad-hkgv/02int-sudan-uae-quad-hkgv-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-07T04:25:49.815Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
     "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
     "titleZh": "據稱，中國在人工智慧的幫助下攻擊了多個美國機構",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/australia-s-housing-downturn-may-get-worse-video",
     "image": null,
     "pushedAt": "2026-12-08T07:47:42.120Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/afc-invests-306-million-in-african-power-developer-gridworks",
+    "title": "AFC Invests $306 Million in African Power Developer Gridworks",
+    "titleZh": "非洲金融公司 (AFC) 向非洲電力開發商 Gridworks 投資 3.06 億美元",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/afc-invests-306-million-in-african-power-developer-gridworks",
+    "image": null,
+    "pushedAt": "2026-12-08T07:48:12.931Z"
   }
 ]
