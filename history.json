@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/8a2e6cf02c9351e9afb1d582c3fbe92a",
-    "title": "Own this website 2026-12-05 08:00",
-    "titleZh": "擁有本網站 2026-12-05 08:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/8a2e6cf02c9351e9afb1d582c3fbe92a",
-    "image": null,
-    "pushedAt": "2026-12-05T10:20:43.067Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
     "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
     "titleZh": "黃仁勳閉門國會證詞的五點",
@@ -7421,8 +7412,8 @@
     "titleZh": "美國正與嘉能可和第一量子商談建設銅冶煉廠",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T11:11:37.199Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F217e144d-47a1-439f-9b2a-fd07cdb8ead3.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-08T13:14:42.359Z"
   },
   {
     "id": "https://www.ft.com/content/40eaf444-b401-4868-bc3f-8422bed90bfc",
@@ -7431,7 +7422,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/40eaf444-b401-4868-bc3f-8422bed90bfc",
     "image": null,
-    "pushedAt": "2026-12-08T11:12:28.674Z"
+    "pushedAt": "2026-12-08T13:15:06.453Z"
   },
   {
     "id": "https://www.ft.com/content/0a9fa810-0730-4018-927c-c833ceea26b5",
@@ -8574,7 +8565,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F65d7dd33-a4bf-47db-8d60-39deb52c713f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-08T11:12:54.278Z"
+    "pushedAt": "2026-12-08T13:15:31.116Z"
   },
   {
     "id": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17",
@@ -8583,7 +8574,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T11:12:57.630Z"
+    "pushedAt": "2026-12-08T13:15:55.981Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/top-warsh-adviser-takes-helm-of-fed-s-anti-redlining-overhaul",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout",
     "image": null,
     "pushedAt": "2026-12-08T13:14:15.557Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html",
+    "title": "What Did Jensen Huang Know, and When?",
+    "titleZh": "黃仁勳什麼時候知道什麼？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08db-teter-lhwf/08db-teter-lhwf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T13:16:22.368Z"
   }
 ]
