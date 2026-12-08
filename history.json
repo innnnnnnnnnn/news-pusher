@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
-    "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
-    "titleZh": "Skydance 任命了新的聯合執行長有人稱他為終結者。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/BIZ-SKYDANCE-1-01-gpkm/BIZ-SKYDANCE-1-01-gpkm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T13:53:48.194Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
     "title": "Trump’s Defense Vision Meets a Divided Congress",
     "titleZh": "川普的國防願景與分裂的國會相遇",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T14:44:27.596Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+    "title": "Executives at Nvidia Customer Were in Contact With China’s Spy Agency",
+    "titleZh": "Nvidia 客戶的高層與中國間諜機構保持聯繫",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+    "image": "https://static01.nyt.com/images/2026/11/12/multimedia/07dc-megaspeed/07dc-megaspeed-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T15:03:42.163Z"
   }
 ]
