@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
-    "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
-    "titleZh": "邁阿密金融業的成長填充了新的塔樓：美國銀行的 Kiremidjian",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
-    "image": null,
-    "pushedAt": "2026-12-06T12:53:58.747Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
     "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
     "titleZh": "1兆美元基金如何考慮為幾代人進行投資",
@@ -6845,8 +6836,8 @@
     "titleZh": "中國走私者透過歐洲改變人工智慧晶片路線",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T13:07:39.499Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fcd734d76-b258-4988-933a-53cc251bb2b8.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-08T15:29:12.502Z"
   },
   {
     "id": "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590",
@@ -6855,7 +6846,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T13:08:03.461Z"
+    "pushedAt": "2026-12-08T15:29:37.121Z"
   },
   {
     "id": "https://www.ft.com/content/873be29d-359f-4240-be3b-e9d1faeae3b8",
@@ -6927,7 +6918,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/015d06d2-d185-48b6-8678-7bae8c433eef?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T13:10:25.433Z"
+    "pushedAt": "2026-12-08T15:30:01.865Z"
   },
   {
     "id": "https://www.ft.com/content/a8edfb3c-68ec-4f33-8f73-94ab2bbf256c",
@@ -7683,7 +7674,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/riksbank-it-chief-eklund-resigns-after-graft-probe-launched",
     "image": null,
-    "pushedAt": "2026-12-08T13:07:13.720Z"
+    "pushedAt": "2026-12-08T15:28:48.061Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/token-volume-is-problem-in-ai-trade-bofa-s-raedler-says-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07cul-kimmelman-kennedy-04-lqfp/07cul-kimmelman-kennedy-04-lqfp-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T15:28:20.114Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/business/media/new-york-times-letterboxd-330-million.html",
+    "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+    "titleZh": "紐約時報公司將以 3.3 億美元收購 Letterboxd",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/business/media/new-york-times-letterboxd-330-million.html",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/LETTERBOXD-nyt-kpgv/LETTERBOXD-nyt-kpgv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T15:30:26.732Z"
   }
 ]
