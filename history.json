@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e64603fc-e859-48e8-bc61-95d37fa89998",
-    "title": "After a meteoric rise, crowds in England’s top women’s football league are falling",
-    "titleZh": "英格蘭頂級女子足球聯賽的觀眾人數在急劇上升後正在下降",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e64603fc-e859-48e8-bc61-95d37fa89998?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-06T05:26:23.804Z"
-  },
-  {
     "id": "https://www.ft.com/content/811117c3-0a33-4e75-b286-816b93fe50d7",
     "title": "If you’re changing your shopping habits due to inflation, why not your portfolio?",
     "titleZh": "如果您因通貨膨脹而改變購物習慣，為什麼不改變您的投資組合呢？",
@@ -2859,7 +2850,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/06int-eisenkot-ledeall/06int-eisenkot-ledeall-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-08T10:24:28.393Z"
+    "pushedAt": "2026-12-08T12:21:15.429Z"
   },
   {
     "id": "https://flipso.com/p/cd4e3e6cddaf524381f4fb758336f51c",
@@ -3030,7 +3021,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T10:23:35.170Z"
+    "pushedAt": "2026-12-08T12:20:28.439Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/india-closing-auction-reset-faces-market-test-after-rocky-start",
@@ -6945,7 +6936,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports",
     "image": null,
-    "pushedAt": "2026-12-08T10:24:52.354Z"
+    "pushedAt": "2026-12-08T12:21:39.283Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
@@ -6954,7 +6945,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/04adviser/04adviser-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T10:25:15.991Z"
+    "pushedAt": "2026-12-08T12:22:03.508Z"
   },
   {
     "id": "https://www.bloomberg.com/news/features/2026-12-08/bloomberg-africa-startups-to-watch-list-2027-how-to-apply",
@@ -8501,8 +8492,8 @@
     "titleZh": "韓國央行行長為面對人工智慧繁榮而不斷上升的利率辯護",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F07ff52fe-bf49-4ed6-b715-74f35d6822eb.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-08T10:24:01.736Z"
+    "image": null,
+    "pushedAt": "2026-12-08T12:20:51.920Z"
   },
   {
     "id": "https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/the-opening-trade-12-08-2026-video",
     "image": null,
     "pushedAt": "2026-12-08T12:20:01.444Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities",
+    "title": "Microsoft Seeks Legal Limits on ‘Most Dangerous’ AI Capabilities",
+    "titleZh": "微軟尋求對「最危險」人工智慧功能的法律限制",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities",
+    "image": null,
+    "pushedAt": "2026-12-08T12:22:28.190Z"
   }
 ]
