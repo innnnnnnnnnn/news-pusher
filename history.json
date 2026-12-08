@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
-    "title": "Kim Jong Un wants China’s blessing of North Korea’s nukes",
-    "titleZh": "金正恩希望中國支持北韓擁有核武",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/china/2026/12/02/kim-jong-un-wants-chinas-blessing-of-north-koreas-nukes",
-    "image": null,
-    "pushedAt": "2026-12-07T22:22:32.961Z"
-  },
-  {
     "id": "https://www.ft.com/content/a5a44550-b6e6-4ec9-81e1-3afdf3765d7f",
     "title": "We know what works in schools: this government plan is not it",
     "titleZh": "我們知道什麼對學校有效：政府計畫不是這樣",
@@ -3606,7 +3597,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-overnight-trading-zhtp/06biz-overnight-trading-zhtp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T22:06:52.009Z"
+    "pushedAt": "2026-12-08T00:14:40.438Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
@@ -3615,7 +3606,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
     "image": null,
-    "pushedAt": "2026-12-07T22:07:38.702Z"
+    "pushedAt": "2026-12-08T00:15:30.444Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html",
@@ -3624,7 +3615,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-sqft-retail-media-01-qzmc/06biz-sqft-retail-media-01-qzmc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T22:08:02.019Z"
+    "pushedAt": "2026-12-08T00:15:54.922Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
@@ -3633,7 +3624,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T22:08:25.795Z"
+    "pushedAt": "2026-12-08T00:16:19.952Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
@@ -7494,7 +7485,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
     "image": null,
-    "pushedAt": "2026-12-07T22:07:15.350Z"
+    "pushedAt": "2026-12-08T00:15:06.121Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/hedge-funds-that-piled-into-ai-stocks-face-fallout-video",
@@ -8547,7 +8538,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04-int-UK-RUSSIA-DIPLO-1-cvfk/04-int-UK-RUSSIA-DIPLO-1-cvfk-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-07T22:06:25.274Z"
+    "pushedAt": "2026-12-08T00:14:14.578Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
     "image": null,
     "pushedAt": "2026-12-08T00:10:23.572Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/trump-administration-moves-to-boost-cyber-threat-reporting",
+    "title": "Trump Administration Moves to Boost Cyber Threat Reporting",
+    "titleZh": "川普政府採取措施加強網路威脅報告",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/trump-administration-moves-to-boost-cyber-threat-reporting",
+    "image": null,
+    "pushedAt": "2026-12-08T00:16:49.723Z"
   }
 ]
