@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e2be06a4-71d0-4119-8c47-4cf8c29f7789",
-    "title": "David Ellison’s prized Warner Bros is having a bad year at the box office",
-    "titleZh": "大衛艾里森備受推崇的華納兄弟今年票房慘淡",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e2be06a4-71d0-4119-8c47-4cf8c29f7789?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T08:07:49.858Z"
-  },
-  {
     "id": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6",
     "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
     "titleZh": "川普在伊朗的時間已經不多了，因為民主黨誓言要取消對他的戰爭的資助",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/navan-hikes-outlook-as-companies-step-up-travel-to-chase-revenue",
     "image": null,
     "pushedAt": "2026-12-08T21:08:47.261Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+    "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+    "titleZh": "以色列艾森科特在最後期限臨近時推動組成政府",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-Israel-Deadline-01-tqfp/06int-Israel-Deadline-01-tqfp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T21:09:19.738Z"
   }
 ]
