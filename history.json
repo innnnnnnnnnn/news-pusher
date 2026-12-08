@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
-    "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
-    "titleZh": "Uncrustables 宣布可能會短缺。提示恐慌。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-crustables-kjcv/04xp-crustables-kjcv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T12:38:35.886Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
     "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
     "titleZh": "一些私人醫療保險計劃的新上限將美國老年人拒之門外",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/chinese-developer-cr-land-seeks-up-to-3-billion-in-rights-issue",
     "image": null,
     "pushedAt": "2026-12-08T13:26:12.151Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+    "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+    "titleZh": "為什麼岡比亞獨特的大理石投票系統面臨不確定的未來",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Gambia-marbles-PROMO/05int-Gambia-marbles-PROMO-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T13:26:40.532Z"
   }
 ]
