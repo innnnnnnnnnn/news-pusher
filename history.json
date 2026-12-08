@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd",
-    "title": "A Wall Street flame-thrower learns the art of diplomacy",
-    "titleZh": "華爾街火焰噴射器學習外交藝術",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T06:18:16.271Z"
-  },
-  {
     "id": "https://www.ft.com/content/7bd7a57f-2c6a-45a2-a309-85cddc13a251",
     "title": "Dubai releases British businessman detained for 18 years",
     "titleZh": "杜拜釋放被拘留18年的英國商人",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08nat-james-taylor-qlwv/08nat-james-taylor-qlwv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T21:01:42.280Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/12/03/mongolias-president-resigns-but-is-not-quitting-the-arena",
+    "title": "Mongolia’s president resigns—but is not quitting the arena",
+    "titleZh": "蒙古總統辭職——但並未退出舞台",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/12/03/mongolias-president-resigns-but-is-not-quitting-the-arena",
+    "image": null,
+    "pushedAt": "2026-12-08T21:02:11.768Z"
   }
 ]
