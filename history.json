@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html",
-    "title": "How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law",
-    "titleZh": "民主黨如何阻止加強紐約強暴法的努力",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/03met-cornell-rape-law-01-kwhp/03met-cornell-rape-law-01-kwhp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T20:34:15.303Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
     "title": "Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?",
     "titleZh": "數以百萬計的胚胎在冷凍庫中未被使用。他們該怎麼辦？",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/australia-private-credit-flows-sink-65-as-sector-loses-luster",
     "image": null,
     "pushedAt": "2026-12-08T20:41:05.032Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
+    "title": "A.I. Encryption Alarm Bells",
+    "titleZh": "人工智慧.加密警鐘",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-theworld-ai-rogue-plht-promo/09int-theworld-ai-rogue-plht-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T20:41:35.356Z"
   }
 ]
