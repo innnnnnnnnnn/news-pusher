@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
-    "title": "Where Chinese A.I. Goes From Here",
-    "titleZh": "Where Chinese A.I. Goes From Here",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-theworld-huawei-cqkj-promo/03int-theworld-huawei-cqkj-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T04:04:04.010Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/only-stocks-in-my-retirement-account-pensionbee-ceo-video",
     "title": "Only Stocks in My Retirement Account: PensionBee CEO",
     "titleZh": "Only Stocks in My Retirement Account: PensionBee CEO",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/oil-supertankers-bound-for-fujairah-u-turn-after-recent-attacks",
     "image": null,
     "pushedAt": "2026-12-08T07:16:06.949Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/german-production-slumps-most-since-2024-on-car-industry-woes",
+    "title": "German Production Slumps Most Since 2024 on Car Industry Woes",
+    "titleZh": "由於汽車產業陷入困境，德國產量出現 2024 年以來最大跌幅",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/german-production-slumps-most-since-2024-on-car-industry-woes",
+    "image": null,
+    "pushedAt": "2026-12-08T07:20:36.498Z"
   }
 ]
