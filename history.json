@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
-    "title": "China’s AI entrepreneurs are trying to leave the country",
-    "titleZh": "中國的人工智慧企業家正試圖離開這個國家",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/china/2026/11/30/chinas-ai-entrepreneurs-are-trying-to-leave-the-country",
-    "image": null,
-    "pushedAt": "2026-12-07T20:22:44.839Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-04/netskope-ceo-on-ai-s-impact-on-the-cybersecurity-sector-video",
     "title": "Netskope CEO on AI’s Impact on the Cybersecurity Sector",
     "titleZh": "Netskope 執行長談人工智慧對網路安全領域的影響",
@@ -2724,7 +2715,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-ai-toy-debacle-1/03xp-ai-toy-debacle-1-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T07:32:46.253Z"
+    "pushedAt": "2026-12-08T09:32:23.845Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
@@ -7746,7 +7737,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T07:33:09.954Z"
+    "pushedAt": "2026-12-08T09:32:47.597Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/namibia-sonangol-agree-to-develop-walvis-bay-oil-supply-base",
     "image": null,
     "pushedAt": "2026-12-08T09:31:57.181Z"
+  },
+  {
+    "id": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be",
+    "title": "US tech stocks steady after Nvidia sparks sell-off",
+    "titleZh": "英偉達引發拋售後美國科技股持穩",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe9fd6c94-1fc0-419a-a00d-74dc1f15cbb1.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-08T09:33:13.105Z"
   }
 ]
