@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html",
-    "title": "Grand Theft Chips",
-    "titleZh": "俠盜獵車手晶片",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html",
-    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dowd-hpjq/05dowd-hpjq-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-06T00:22:07.660Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html",
-    "title": "Jensen Huang Is Republicans’ Get-Out-of-Trump-Free Card",
-    "titleZh": "黃仁勳幫助華盛頓找到脊梁了嗎？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-congress.html",
-    "image": "https://static01.nyt.com/images/2026/12/05/opinion/05opinions-roundtable-image/05opinions-roundtable-image-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-05T21:13:54.871Z"
-  },
-  {
     "id": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698",
     "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
     "titleZh": "「華倫‧巴菲特的小鎮」：奧馬哈為當地英雄哀悼",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/084a131b-ddaf-4cc2-9105-fc43d66080fc?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-08T14:19:33.196Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+    "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+    "titleZh": "英國間諜頭目表示，全球衝突正在融合，結束起來更加困難",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T14:20:00.217Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/saudi-arabia-to-resume-oil-loadings-from-mediterranean-in-days",
+    "title": "Saudi Arabia to Resume Oil Loadings From Mediterranean in Days",
+    "titleZh": "沙烏地阿拉伯將在幾天內恢復從地中海裝載石油",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/saudi-arabia-to-resume-oil-loadings-from-mediterranean-in-days",
+    "image": null,
+    "pushedAt": "2026-12-08T14:20:05.961Z"
   }
 ]
