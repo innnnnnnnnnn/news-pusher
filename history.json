@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-    "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-    "titleZh": "不尋常的訂單幫助二手書商維持生計，引發了人工智慧的問題模型訓練",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-    "image": "https://static01.nyt.com/images/2026/11/30/pageoneplus/00xp-aibooks/00xp-aibooks-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-06T09:07:12.033Z"
-  },
-  {
-    "id": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
-    "title": "Mathematicians must emerge from the stages of AI grief",
-    "titleZh": "數學家必須擺脫人工智慧悲傷的階段",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc7d83f1c-b8a4-4430-813f-e208cb6394cf.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-06T12:51:31.533Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
     "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
     "titleZh": "Leo Reich 表示 Z 世代沒有真正的問題（這很有趣）",
@@ -3318,7 +3300,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/00israel-blog-1990-vwpg/00israel-blog-1990-vwpg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T17:22:48.322Z"
+    "pushedAt": "2026-12-08T19:43:39.184Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan",
@@ -8637,7 +8619,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
     "image": "https://static01.nyt.com/images/2026/11/25/multimedia/FARM-AGENTS-1-04-tqmj/FARM-AGENTS-1-04-tqmj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T17:23:39.153Z"
+    "pushedAt": "2026-12-08T19:44:03.652Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/nikita-bier-x-product-boss-under-musk-unveils-new-agentic-firm",
     "image": null,
     "pushedAt": "2026-12-08T19:43:11.968Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut",
+    "title": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut",
+    "titleZh": "由於聯準會被迫降息，羅森伯格預計到 2027 年底 10 年期利率將達到 4%",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut",
+    "image": null,
+    "pushedAt": "2026-12-08T19:44:55.022Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-08/amazon-s-robot-revolution-is-just-beginning-video",
+    "title": "Amazon's Robot Revolution Is Just Beginning",
+    "titleZh": "亞馬遜的機器人革命才剛開始",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-08/amazon-s-robot-revolution-is-just-beginning-video",
+    "image": null,
+    "pushedAt": "2026-12-08T19:45:00.543Z"
   }
 ]
