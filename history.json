@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2",
-    "title": "The concert that pitted a hardline cleric against Iran’s president",
-    "titleZh": "強硬派神職人員與伊朗總統之間的音樂會",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1e9bc065-9e50-468d-b8e2-3627fc597d40.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-06T20:25:51.871Z"
-  },
-  {
     "id": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077",
     "title": "Pablo Hernández de Cos is the right choice for the ECB",
     "titleZh": "巴勃羅·埃爾南德斯·德科斯是歐洲央行的正確選擇",
@@ -2301,7 +2292,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T17:18:08.897Z"
+    "pushedAt": "2026-12-08T19:39:41.800Z"
   },
   {
     "id": "https://www.ft.com/content/686d7255-7ffd-4e83-b1af-cce3c80dac2f",
@@ -3831,7 +3822,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html",
     "image": null,
-    "pushedAt": "2026-12-08T17:20:46.359Z"
+    "pushedAt": "2026-12-08T19:40:30.708Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-and-spacex-terminate-merger-discussions-video",
@@ -8632,12 +8623,12 @@
   },
   {
     "id": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122",
-    "title": "US says Super Micro executive conspired with Megaspeed to smuggle Nvidia chips",
+    "title": "US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
     "titleZh": "美國稱超微型高階主管與 Megaspeed 合謀走私 Nvidia 晶片",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T17:17:16.748Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd80fbdd2-fb4b-493f-a025-d4d1fe498714.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-08T19:39:17.985Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images",
@@ -8646,7 +8637,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images",
     "image": null,
-    "pushedAt": "2026-12-08T17:19:49.396Z"
+    "pushedAt": "2026-12-08T19:40:06.418Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-surveillance-12-8-2026-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round",
     "image": null,
     "pushedAt": "2026-12-08T19:38:49.498Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-08/ai-breakthroughs-threaten-digital-security-video",
+    "title": "AI Breakthroughs Threaten Digital Security",
+    "titleZh": "人工智慧突破威脅數位安全",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-08/ai-breakthroughs-threaten-digital-security-video",
+    "image": null,
+    "pushedAt": "2026-12-08T19:40:57.898Z"
   }
 ]
