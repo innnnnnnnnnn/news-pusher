@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-05/bloomberg-this-weekend-12-05-2026-video",
-    "title": "What Huang Said Behind Closed Doors, Live at Reagan National Defense Forum",
-    "titleZh": "黃在雷根國防論壇閉門現場所說的話",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-05/bloomberg-this-weekend-12-05-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-06T15:45:15.533Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html",
     "title": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
     "titleZh": "關塔那摩律師如何在尼達爾哈桑的最後一次法庭聽證會上結束",
@@ -3498,7 +3489,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
     "image": "https://static01.nyt.com/images/2026/12/07/science/07SCI-UNKNOWNS-EXOLIFE-01/07SCI-UNKNOWNS-EXOLIFE-01-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-08T13:48:55.614Z"
+    "pushedAt": "2026-12-08T16:19:28.295Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
@@ -3507,7 +3498,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-fed-flpb/07dc-fed-flpb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T13:49:19.475Z"
+    "pushedAt": "2026-12-08T16:19:52.101Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html",
@@ -5478,7 +5469,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04daily-nvidia-hearing-gjvz/04daily-nvidia-hearing-gjvz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T13:48:32.015Z"
+    "pushedAt": "2026-12-08T16:19:04.209Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/investors-seeking-income-turn-to-active-etfs-framsted-video",
@@ -5959,12 +5950,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots",
-    "title": "OpenAI Says Canadian School Shooter Used Grok, Other AI Chatbots",
+    "title": "OpenAI Says Canada School Shooter Used Grok, Other Chatbots",
     "titleZh": "OpenAI 稱加拿大校園槍擊案兇手使用了 Grok 和其他人工智慧聊天機器人",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots",
     "image": null,
-    "pushedAt": "2026-12-08T09:41:16.949Z"
+    "pushedAt": "2026-12-08T16:18:39.890Z"
   },
   {
     "id": "https://flipso.com/p/521ab57b4514527bb93ea71bdecbfdb9",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video",
     "image": null,
     "pushedAt": "2026-12-08T16:18:12.386Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/polygon-s-uk-units-enter-insolvency-after-split-from-core-group",
+    "title": "Polygon’s UK Units Enter Insolvency After Split From Core Group",
+    "titleZh": "Polygon 英國子公司從核心集團分拆後進入破產程序",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/polygon-s-uk-units-enter-insolvency-after-split-from-core-group",
+    "image": null,
+    "pushedAt": "2026-12-08T16:20:18.364Z"
   }
 ]
