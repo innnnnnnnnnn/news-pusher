@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e45b174a-d65c-48ef-9316-b0dee27bd7ef",
-    "title": "Burnham prepares to defend bill that aligns some British laws with the EU",
-    "titleZh": "脫歐派工黨議員的私人民調顯示支持伯納姆的歐盟推動",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e45b174a-d65c-48ef-9316-b0dee27bd7ef?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T04:22:15.458Z"
-  },
-  {
-    "id": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63",
-    "title": "Chipmakers seek to reduce dependence on Nvidia",
-    "titleZh": "晶片製造商尋求減少對英偉達的依賴",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T04:24:15.917Z"
-  },
-  {
     "id": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2",
     "title": "The concert that pitted a hardline cleric against Iran’s president",
     "titleZh": "強硬派神職人員與伊朗總統之間的音樂會",
@@ -5865,7 +5847,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
     "image": null,
-    "pushedAt": "2026-12-08T12:27:25.002Z"
+    "pushedAt": "2026-12-08T19:37:30.588Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/silicon-valleys-spying-problem-goes-beyond-nvidia",
@@ -7746,7 +7728,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-rohingya-food-dispatch-01-lmfk/05int-rohingya-food-dispatch-01-lmfk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T17:16:50.015Z"
+    "pushedAt": "2026-12-08T19:38:18.667Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
@@ -8187,7 +8169,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T17:16:25.825Z"
+    "pushedAt": "2026-12-08T19:37:54.588Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/was-musk-s-merger-miss-a-win-for-spacex-investors-video",
     "image": null,
     "pushedAt": "2026-12-08T19:37:03.544Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-open-interest-12-8-2026-video",
+    "title": "Nvidia Rebounds as Fed Decision Looms",
+    "titleZh": "隨著聯準會決策臨近，英偉達股價反彈",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-open-interest-12-8-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-08T19:38:44.366Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round",
+    "title": "ClickHouse in Talks for $25 Billion Value With Goldman-Led Round",
+    "titleZh": "ClickHouse 正在與高盛領投的 250 億美元融資進行談判",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round",
+    "image": null,
+    "pushedAt": "2026-12-08T19:38:49.498Z"
   }
 ]
