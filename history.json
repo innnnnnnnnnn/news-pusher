@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/f0c1f30715e65e2fb3247c0c4c004d71",
-    "title": "Own this website 2026-12-05 22:00",
-    "titleZh": "擁有本網站 2026-12-05 22:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/f0c1f30715e65e2fb3247c0c4c004d71",
-    "image": null,
-    "pushedAt": "2026-12-06T00:00:19.249Z"
-  },
-  {
     "id": "https://flipso.com/p/2b5c379742c75b6886ff56d021af394f",
     "title": "Own this website 2026-12-05 23:00",
     "titleZh": "擁有本網站 2026-12-05 23:00",
@@ -2661,7 +2652,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T14:46:13.153Z"
+    "pushedAt": "2026-12-08T17:18:08.897Z"
   },
   {
     "id": "https://www.ft.com/content/686d7255-7ffd-4e83-b1af-cce3c80dac2f",
@@ -8097,7 +8088,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-ai-global-0-qzbj/06int-ai-global-0-qzbj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T14:45:48.028Z"
+    "pushedAt": "2026-12-08T17:17:44.883Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-08T17:17:16.748Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images",
+    "title": "Google Debuts Updated AI Model for Generating, Editing Images",
+    "titleZh": "谷歌首次推出用於生成、編輯圖像的更新人工智慧模型",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images",
+    "image": null,
+    "pushedAt": "2026-12-08T17:19:49.396Z"
   }
 ]
