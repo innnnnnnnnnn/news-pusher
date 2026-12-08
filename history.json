@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4",
-    "title": "Vietnam races to secure US trade deal",
-    "titleZh": "越南競相爭取與美國達成貿易協議",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-06T18:52:01.964Z"
-  },
-  {
     "id": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15",
     "title": "Suffer more to savour more",
     "titleZh": "經歷更多的磨難，才能夠體會更多的滋味",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-rohingya-food-dispatch-01-lmfk/05int-rohingya-food-dispatch-01-lmfk-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T12:43:31.165Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+    "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+    "titleZh": "美中人工智慧種族創造讓世界其他地方感到緊張",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-ai-global-0-qzbj/06int-ai-global-0-qzbj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T12:43:58.530Z"
   }
 ]
