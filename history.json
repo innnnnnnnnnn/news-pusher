@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/2ada0f132a455f77b4f1d231042a266b",
-    "title": "Own this website 2026-12-06 13:00",
-    "titleZh": "擁有本網站 2026-12-06 13:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/2ada0f132a455f77b4f1d231042a266b",
-    "image": null,
-    "pushedAt": "2026-12-06T13:42:43.441Z"
-  },
-  {
-    "id": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116",
-    "title": "UK business secretary rejects calls to regulate frontier AI models",
-    "titleZh": "英國商務大臣拒絕監管前沿人工智慧模型的呼籲",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe2191972-df43-4604-9999-050903c61cd9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-07T03:18:16.098Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-06/investors-look-beyond-ai-stocks-for-2027-video",
     "title": "Investors Look Beyond AI Stocks for 2027",
     "titleZh": "投資者展望 2027 年的人工智慧股票",
@@ -7971,7 +7953,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
     "image": null,
-    "pushedAt": "2026-12-08T19:29:29.651Z"
+    "pushedAt": "2026-12-08T21:51:24.993Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/refiners-push-back-on-e15-as-legislation-hits-pivotal-moment",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-crypto-12-7-2026-video",
     "image": null,
     "pushedAt": "2026-12-08T21:50:56.837Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html",
+    "title": "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
+    "titleZh": "《罪惡之城》、《蝙蝠俠》等漫畫背後的力量法蘭克米勒去世",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08obit-miller-frank-thkf/08obit-miller-frank-thkf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T21:51:52.980Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/books/comics-1986-frank-miller-alan-moore-art-spiegelman.html",
+    "title": "In 1986, Frank Miller, Alan Moore and Art Spiegelman Changed Comics Forever",
+    "titleZh": "1986 年，弗蘭克米勒、艾倫摩爾和阿特斯皮格曼永遠改變了漫畫界",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/books/comics-1986-frank-miller-alan-moore-art-spiegelman.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/books/08comics-1986-promo/08comics-1986-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T21:51:58.264Z"
   }
 ]
