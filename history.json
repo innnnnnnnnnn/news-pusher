@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
-    "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
-    "titleZh": "Leo Reich 表示 Z 世代沒有真正的問題（這很有趣）",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
-    "image": "https://static01.nyt.com/images/2026/12/02/03cul-leo-reich-kfvz-cover/03cul-leo-reich-kfvz-cover-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-07T10:01:13.054Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
     "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
     "titleZh": "黃仁勳如何作為矽谷最強大的交易撮合者運作",
@@ -816,7 +807,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
     "image": null,
-    "pushedAt": "2026-12-08T17:24:07.961Z"
+    "pushedAt": "2026-12-08T19:45:28.246Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
@@ -825,7 +816,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
     "image": null,
-    "pushedAt": "2026-12-08T17:25:11.191Z"
+    "pushedAt": "2026-12-08T19:45:55.081Z"
   },
   {
     "id": "https://flipso.com/p/c8b2ce03273154e2a727965c6f864b70",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-08/amazon-s-robot-revolution-is-just-beginning-video",
     "image": null,
     "pushedAt": "2026-12-08T19:45:00.543Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-08/white-house-wants-america-gov-to-work-like-an-app-video",
+    "title": "White House Wants America.gov to Work Like an App",
+    "titleZh": "白宮希望 America.gov 像應用程式一樣運作",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-08/white-house-wants-america-gov-to-work-like-an-app-video",
+    "image": null,
+    "pushedAt": "2026-12-08T19:46:48.472Z"
   }
 ]
