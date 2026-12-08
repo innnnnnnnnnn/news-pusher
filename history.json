@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/05/opinion/malnutrition-starvation-usaid.html",
-    "title": "What Life Isn’t Worth 8 Cents?",
-    "titleZh": "什么生命不值8美分？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/opinion/malnutrition-starvation-usaid.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/opinion/05kristof/05kristof-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T04:59:35.098Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html",
     "title": "She Asked 27 Former Boko Haram Members How the Group Uses A.I. Their Answers Scared Her.",
     "titleZh": "她詢問了 27 名前博科聖地成員，該組織如何使用人工智慧。他們的回答嚇壞了她。",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-lowers-forecasts-for-2027-gasoline-prices-as-oil-crunch-eases",
     "image": null,
     "pushedAt": "2026-12-08T18:07:00.938Z"
+  },
+  {
+    "id": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
+    "title": "Reforms are making China’s courts more just. AI is helping, too",
+    "titleZh": "改革使中國法院更加公正。人工智慧也在提供幫助",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
+    "image": null,
+    "pushedAt": "2026-12-08T18:07:32.689Z"
   }
 ]
