@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
-    "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
-    "titleZh": "中國頂級基金經理在經歷痛苦逆轉後轉向人工智慧以外的領域",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
-    "image": null,
-    "pushedAt": "2026-12-06T14:17:08.351Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
     "title": "China Tested a Space-Based Weapon, U.S. Official Says",
     "titleZh": "美國官員稱中國測試了天基武器",
@@ -7692,7 +7683,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F65d7dd33-a4bf-47db-8d60-39deb52c713f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-08T15:35:45.396Z"
+    "pushedAt": "2026-12-08T18:02:20.645Z"
   },
   {
     "id": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17",
@@ -7701,7 +7692,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-08T15:36:10.195Z"
+    "pushedAt": "2026-12-08T18:02:44.726Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/top-warsh-adviser-takes-helm-of-fed-s-anti-redlining-overhaul",
@@ -8110,12 +8101,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout",
-    "title": "US Stocks Rise as Nvidia Gains After Four Days of Declines",
+    "title": "US Stocks Pare Gains as Nvidia, JPMorgan Shares Push Lower",
     "titleZh": "英偉達四天暴跌後上漲，美國股指期貨上漲",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout",
     "image": null,
-    "pushedAt": "2026-12-08T15:34:30.986Z"
+    "pushedAt": "2026-12-08T18:01:55.901Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html",
@@ -8124,7 +8115,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08db-teter-lhwf/08db-teter-lhwf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T15:36:34.183Z"
+    "pushedAt": "2026-12-08T18:03:08.830Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/autozone-delivers-strongest-beat-since-2024-as-gas-prices-fall",
@@ -8601,7 +8592,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/europe-faces-competition-to-retain-bis-top-job-after-de-cos",
     "image": null,
-    "pushedAt": "2026-12-08T15:34:02.749Z"
+    "pushedAt": "2026-12-08T18:01:31.742Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/private-markets-gain-more-access-to-401-k-plans-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/fidelity-s-riddell-turns-bullish-on-bonds-amid-risks-to-growth",
     "image": null,
     "pushedAt": "2026-12-08T18:01:04.592Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html",
+    "title": "NYPD Deploying 100 Officers to Patrol Subway After Deadly Attack",
+    "titleZh": "致命攻擊後紐約警察局部署 100 名警員在地鐵巡邏",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08met-nypd-subway-bphv/08met-nypd-subway-bphv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T18:03:34.831Z"
   }
 ]
