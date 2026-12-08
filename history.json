@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
-    "title": "China’s Moore Threads Delivers 20,000 GPUs for AI Cluster",
-    "titleZh": "中國摩爾線程為AI集群提供2萬塊GPU",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
-    "image": null,
-    "pushedAt": "2026-12-07T03:19:53.352Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
     "title": "The Woman at the Center of the Nvidia Spy Saga",
     "titleZh": "Nvidia 間諜傳奇中心的女人",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-sqft-retail-media-01-qzmc/06biz-sqft-retail-media-01-qzmc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-08T20:21:54.957Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+    "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+    "titleZh": "厄爾尼諾現象正在削弱抵禦氣候暖化的重要自然防禦機制",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-08T20:22:28.242Z"
   }
 ]
