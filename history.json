@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/goldman-s-oppenheimer-sees-hyperscalers-as-defensive-ai-plays",
-    "title": "Goldman’s Oppenheimer Sees Hyperscalers as ‘Defensive’ AI Plays",
-    "titleZh": "高盛的奧本海默將超大規模視為「防禦性」人工智慧遊戲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/goldman-s-oppenheimer-sees-hyperscalers-as-defensive-ai-plays",
-    "image": null,
-    "pushedAt": "2026-12-07T14:51:40.968Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
     "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
     "titleZh": "尋求貿易協議的越南公佈了耗資 9.19 億美元的川普大樓計劃",
@@ -1185,7 +1176,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/03/jensen-huangs-testimony-raises-tricky-new-questions-for-nvidia",
     "image": null,
-    "pushedAt": "2026-12-09T12:46:03.827Z"
+    "pushedAt": "2026-12-09T15:00:23.167Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/data-center-capex-growth-heads-for-big-slowdown-video",
@@ -6306,7 +6297,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
     "image": null,
-    "pushedAt": "2026-12-09T12:45:37.794Z"
+    "pushedAt": "2026-12-09T14:59:57.404Z"
   },
   {
     "id": "https://flipso.com/p/ebwqb8kd7",
@@ -8555,8 +8546,8 @@
     "titleZh": "民主黨為何仍能搞砸 2028 年",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/2cca93a2-5ddb-4e68-82ec-17e6cc77cc3f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-09T12:46:34.070Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdb79c270-5836-428a-bc01-f8d6899e6258.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-09T15:00:49.784Z"
   },
   {
     "id": "https://www.ft.com/content/3d7ac83d-c44b-4c65-9a9f-3575a456b95f",
@@ -8565,7 +8556,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3d7ac83d-c44b-4c65-9a9f-3575a456b95f?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-09T12:46:38.299Z"
+    "pushedAt": "2026-12-09T15:01:15.347Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html",
@@ -8574,7 +8565,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07thedaily-elnino-jkzl/07thedaily-elnino-jkzl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T12:47:08.750Z"
+    "pushedAt": "2026-12-09T15:01:40.629Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/credit-metrics-are-being-turned-upside-down-puri-says-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09pakistan-mine-retaliation-fzcl/09pakistan-mine-retaliation-fzcl-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-09T14:59:28.872Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+    "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+    "titleZh": "川普直接寫信給聯準會官員推動降息",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T15:02:06.113Z"
   }
 ]
