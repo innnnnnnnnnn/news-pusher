@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/india-s-stock-margin-loans-hit-record-as-retail-confidence-soars",
-    "title": "India’s Stock Margin Loans Hit Record as Retail Confidence Soars",
-    "titleZh": "隨著零售信心飆升，印度的股票保證金貸款創下歷史新高",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/india-s-stock-margin-loans-hit-record-as-retail-confidence-soars",
-    "image": null,
-    "pushedAt": "2026-12-07T06:55:02.746Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes",
     "title": "Data Center Fears Spur 40% Cut to Neocloud Spending Outlook",
     "titleZh": "AI 運算 Neoclouds 將在資料中心問題上減少 40% 的支出",
@@ -249,7 +240,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ff557d31-9771-42ee-84bf-537e103ec800?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-09T05:50:45.175Z"
+    "pushedAt": "2026-12-09T08:05:23.448Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/turkey-pledges-harsher-penalties-in-wake-of-fund-crisis",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/doj-case-heaps-scrutiny-on-nvidia-ahead-of-10-q-filing-video",
     "image": null,
     "pushedAt": "2026-12-09T08:04:55.550Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+    "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
+    "titleZh": "網路攻擊導致澳洲最大的超市下線",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Oz-Hack-01-kfgj/09int-Oz-Hack-01-kfgj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T08:05:50.551Z"
   }
 ]
