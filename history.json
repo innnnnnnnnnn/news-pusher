@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45",
-    "title": "French billionaire Vincent Bolloré slapped inside courthouse",
-    "titleZh": "法國億萬富翁文森博洛雷在法院內被打耳光",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8887b491-9b4f-4003-8b49-604c016c80f7.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-08T03:47:49.717Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
     "title": "Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care",
     "titleZh": "Hochul尋求提高企業和富人的稅收以資助免費兒童保育",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/cyber-security-spending-to-reach-equilibrium-allspring-video",
     "image": null,
     "pushedAt": "2026-12-09T16:31:18.736Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
+    "title": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
+    "titleZh": "研究發現，被驅逐到第三國的移民報告遭受虐待和創傷",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-deportation-report-lqwk/07int-deportation-report-lqwk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T16:31:49.717Z"
   }
 ]
