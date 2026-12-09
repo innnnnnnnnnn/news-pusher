@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f48cf738-347e-41a7-bd99-00c654edd4b2",
-    "title": "A party for Olympic Studios, with Rod Stewart and Simon Le Bon",
-    "titleZh": "羅德史都華 (Rod Stewart) 和西蒙勒邦 (Simon Le Bon) 為奧林匹克工作室舉辦的派對",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f48cf738-347e-41a7-bd99-00c654edd4b2",
-    "image": null,
-    "pushedAt": "2026-12-07T10:42:53.513Z"
-  },
-  {
     "id": "https://www.ft.com/content/6b7487a7-b96f-4b92-90b1-de44b4eb84be",
     "title": "World’s largest insurance law firm seeks private capital investment",
     "titleZh": "全球最大保險律師事務所尋求私人資本投資",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/horizons-middle-east-africa-12-9-2026-video",
     "image": null,
     "pushedAt": "2026-12-09T07:34:58.738Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms",
+    "title": "China ‘Gravely Concerned’ by Report That CIA Helps US AI Firms",
+    "titleZh": "中國對中央情報局幫助美國人工智慧公司的報導“嚴重關切”",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms",
+    "image": null,
+    "pushedAt": "2026-12-09T07:35:28.251Z"
   }
 ]
