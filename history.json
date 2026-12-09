@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-    "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-    "titleZh": "委內瑞拉 2024 年總統大選獲勝者埃德蒙多·岡薩雷斯回國",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/04vid-Gonzalez-32554-cover/04vid-Gonzalez-32554-cover-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T23:40:03.814Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/brighthouse-ends-talks-on-4-1-billion-sale-to-aquarian",
     "title": "Brighthouse Ends Talks on $4.1 Billion Sale to Aquarian",
     "titleZh": "Brighthouse 結束以 41 億美元出售給 Aquarian 的談判",
@@ -8259,7 +8250,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6225a679-f7fe-4663-94a7-590cf7f396cc?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-09T07:44:49.140Z"
+    "pushedAt": "2026-12-09T09:56:59.255Z"
   },
   {
     "id": "https://www.ft.com/content/fe6b5337-3465-45c1-ad9a-70e1f94af8df",
@@ -8268,7 +8259,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/fe6b5337-3465-45c1-ad9a-70e1f94af8df?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-09T07:45:13.252Z"
+    "pushedAt": "2026-12-09T09:57:24.208Z"
   },
   {
     "id": "https://www.ft.com/content/f88316d5-78a1-4c3d-89e0-45823000cfcc",
@@ -8277,7 +8268,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f88316d5-78a1-4c3d-89e0-45823000cfcc?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-09T07:45:37.573Z"
+    "pushedAt": "2026-12-09T09:57:48.583Z"
   },
   {
     "id": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0",
@@ -8286,7 +8277,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-09T07:46:02.269Z"
+    "pushedAt": "2026-12-09T09:58:13.300Z"
   },
   {
     "id": "https://www.ft.com/content/d6b2311a-aafb-4e6d-a596-407183ffa393",
@@ -8295,7 +8286,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d6b2311a-aafb-4e6d-a596-407183ffa393",
     "image": null,
-    "pushedAt": "2026-12-09T07:46:26.516Z"
+    "pushedAt": "2026-12-09T09:58:37.640Z"
   },
   {
     "id": "https://www.ft.com/content/1644e77b-3666-4bf7-b3dd-a07812995277",
@@ -8304,7 +8295,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/1644e77b-3666-4bf7-b3dd-a07812995277?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-09T07:46:59.533Z"
+    "pushedAt": "2026-12-09T09:59:02.620Z"
   },
   {
     "id": "https://www.ft.com/content/e1af69d2-c714-4077-8bf2-0e3d79b61f0b",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-09T09:50:48.272Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+    "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
+    "titleZh": "極右翼選擇黨在德國獲勝震驚歐洲",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09vid-AfD-reax-cover/09vid-AfD-reax-cover-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T09:59:31.339Z"
   }
 ]
