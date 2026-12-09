@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html",
-    "title": "Congress Isn’t Done With Jensen Huang",
-    "titleZh": "國會還沒有結束黃仁勳的決定",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04db-huang-vlhm/04db-huang-vlhm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T01:15:42.319Z"
-  },
-  {
     "id": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106",
     "title": "FirstFT: Chinese smugglers reroute AI chips through Europe",
     "titleZh": "FirstFT：人工智慧加密警告引發美國公司“恐慌和困惑”",
@@ -2490,7 +2481,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/l6j2nn5t2?ref=rss",
     "image": "https://cdn.flipso.com/p/l6j2nn5t2_square.jpg",
-    "pushedAt": "2026-12-09T18:34:24.849Z"
+    "pushedAt": "2026-12-09T21:50:47.449Z"
   },
   {
     "id": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae",
@@ -6396,7 +6387,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-scotus-deport-vcqj/09dc-scotus-deport-vcqj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T19:22:32.393Z"
+    "pushedAt": "2026-12-09T21:49:31.960Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html",
@@ -8394,7 +8385,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-investor-cuts-stake-as-ai-spending-growth-slows-video",
     "image": null,
-    "pushedAt": "2026-12-09T19:21:08.753Z"
+    "pushedAt": "2026-12-09T21:49:06.696Z"
   },
   {
     "id": "https://www.nytimes.com/video/us/politics/100000011324112/what-is-somebody-who-is-deported-to-a-third-country-entitled-to.html",
@@ -8416,12 +8407,12 @@
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html",
-    "title": "Trump Suspends Funding for California Coastal Commission",
+    "title": "Trump Halts Funding for California Coastal Commission, Escalating a Feud",
     "titleZh": "川普暫停對加州海岸委員會的資助",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09nat-ca-coast-qmct/09nat-ca-coast-qmct-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T19:23:30.299Z"
+    "pushedAt": "2026-12-09T21:49:57.243Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html",
@@ -8430,7 +8421,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09met-outreach-thqc/09met-outreach-thqc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T19:23:33.709Z"
+    "pushedAt": "2026-12-09T21:50:22.490Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/ai-spending-shifts-from-hype-to-results-nexusone-video",
@@ -8439,7 +8430,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/ai-spending-shifts-from-hype-to-results-nexusone-video",
     "image": null,
-    "pushedAt": "2026-12-09T19:23:38.704Z"
+    "pushedAt": "2026-12-09T21:51:14.365Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/samsung-to-buy-modexus-spacex-tesla-merger-nixed-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
     "image": null,
     "pushedAt": "2026-12-09T21:48:36.738Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/yen-reaches-weakest-level-since-july-as-fed-hikes-interest-rates",
+    "title": "Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates",
+    "titleZh": "聯準會升息 日圓觸及七月以來最低水平",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/yen-reaches-weakest-level-since-july-as-fed-hikes-interest-rates",
+    "image": null,
+    "pushedAt": "2026-12-09T21:51:43.500Z"
   }
 ]
