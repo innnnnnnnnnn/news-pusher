@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-    "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
-    "titleZh": "Nvidia 晶片與華爾街資金：東南亞如何成為人工智慧中心中國樞紐",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png",
-    "pushedAt": "2026-12-07T21:44:59.151Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
     "title": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
     "titleZh": "對美國猶太人來說，查克舒默留下了令人自豪且複雜的遺產",
@@ -474,7 +465,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-tesla-spacex-sub-kwcq/07biz-tesla-spacex-sub-kwcq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T10:09:38.032Z"
+    "pushedAt": "2026-12-09T12:20:13.904Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/ai-debt-binge-is-upending-a-40-year-norm-in-the-us-bond-market",
@@ -2265,7 +2256,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-09T10:10:27.153Z"
+    "pushedAt": "2026-12-09T12:20:39.255Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/cyber-security-risks-keep-me-up-at-night-aware-super-ceo-says",
     "image": null,
     "pushedAt": "2026-12-09T12:17:13.046Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-09/j-p-morgan-kkr-on-global-dealmaking-video",
+    "title": "J.P. Morgan, KKR on Global Dealmaking",
+    "titleZh": "摩根大通 (J.P. Morgan) 和 KKR 談全球交易",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/j-p-morgan-kkr-on-global-dealmaking-video",
+    "image": null,
+    "pushedAt": "2026-12-09T12:21:07.429Z"
   }
 ]
