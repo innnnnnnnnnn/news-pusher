@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/australian-business-confidence-deteriorates-as-economy-weakens",
-    "title": "Australian Business Confidence Deteriorates as Economy Weakens",
-    "titleZh": "隨著經濟疲軟，澳洲商業信心惡化",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/australian-business-confidence-deteriorates-as-economy-weakens",
-    "image": null,
-    "pushedAt": "2026-12-08T05:12:30.648Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-    "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-    "titleZh": "美國計劃將加拿大軍隊從美國主導的重要演習中驅逐出去",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-canada-us-military-jqzc/07int-canada-us-military-jqzc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T21:26:50.153Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/07/us/siloam-springs-tornado-arkansas.html",
     "title": "It Was a Quiet Night in an Arkansas Town. Then Came the Tornado.",
     "titleZh": "這是阿肯色州小鎮的一個安靜的夜晚。然後龍捲風來了。",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-rubio-hmlz/09dc-rubio-hmlz-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-09T23:40:35.454Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html",
+    "title": "Columns Begin to Go Up at President Trump’s White House Ballroom",
+    "titleZh": "川普總統的白宮宴會廳開始豎起柱子",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/BALLROOM-01-lbpq/BALLROOM-01-lbpq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T23:41:06.678Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
+    "title": "Spasms of Political Violence Test Venezuelan Claims of New Era",
+    "titleZh": "政治暴力的痙攣考驗著委內瑞拉新時代的主張",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-venezuela-security-kvlc/07int-venezuela-security-kvlc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T23:41:10.161Z"
   }
 ]
