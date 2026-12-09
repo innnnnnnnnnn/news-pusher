@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
-    "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
-    "titleZh": "尼泊爾官方公佈的夏季洪水死亡人數已超過 5,000 人",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-nepal-deaths-ktwv/04xp-nepal-deaths-ktwv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T06:28:27.269Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/eli-lilly-to-buy-back-30-billion-in-stock-after-glp-1-windfall",
     "title": "Lilly Sets $30 Billion Buyback as Obesity Drug Sales Soar",
     "titleZh": "隨著肥胖藥物銷售飆升，禮來計畫回購高達 300 億美元",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/russia-says-eight-dead-in-attack-on-southern-city-of-taganrog",
     "image": null,
     "pushedAt": "2026-12-09T18:39:10.894Z"
+  },
+  {
+    "id": "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557",
+    "title": "What happens if AI cracks encryption? You asked, we answered",
+    "titleZh": "如果人工智慧破解加密會發生什麼事？你問，我們回答",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-09T18:39:40.119Z"
   }
 ]
