@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba",
-    "title": "US economy unexpectedly loses 6,000 jobs in November",
-    "titleZh": "美國經濟11月意外減少6,000個工作機會",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T10:00:25.277Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/ecuador-finds-drugs-in-containers-owned-by-president-s-family-company",
     "title": "Ecuador Traces Drugs to Containers of President's Family's Company",
     "titleZh": "厄瓜多追查毒品至總統家族公司的貨櫃",
@@ -1329,7 +1320,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
     "image": null,
-    "pushedAt": "2026-12-09T19:46:35.281Z"
+    "pushedAt": "2026-12-09T22:12:37.776Z"
   },
   {
     "id": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e",
@@ -4047,7 +4038,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse",
     "image": null,
-    "pushedAt": "2026-12-09T19:44:50.612Z"
+    "pushedAt": "2026-12-09T22:11:22.359Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/lululemon-trims-outlook-turnaround-may-take-more-time-video",
@@ -5757,7 +5748,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
     "image": null,
-    "pushedAt": "2026-12-09T19:45:45.927Z"
+    "pushedAt": "2026-12-09T22:12:13.034Z"
   },
   {
     "id": "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66",
@@ -6693,7 +6684,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09db-lockheed-jet-phct/09db-lockheed-jet-phct-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T19:43:12.012Z"
+    "pushedAt": "2026-12-09T22:10:32.223Z"
   },
   {
     "id": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5",
@@ -7800,7 +7791,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-warren-01-lvbc/07dc-warren-01-lvbc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T19:44:01.169Z"
+    "pushedAt": "2026-12-09T22:10:57.221Z"
   },
   {
     "id": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461",
@@ -8448,7 +8439,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
     "image": null,
-    "pushedAt": "2026-12-09T19:45:17.886Z"
+    "pushedAt": "2026-12-09T22:11:47.813Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-dot-plot-explained-what-it-signals-for-interest-rates-in-2027",
     "image": null,
     "pushedAt": "2026-12-09T22:09:37.290Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-files-delayed-10-q-report-before-final-deadline-video",
+    "title": "Nvidia Files Delayed 10-Q Report Before Final SEC Deadline",
+    "titleZh": "Nvidia 在 SEC 最終截止日期之前提交了延遲的 10 季報告",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-files-delayed-10-q-report-before-final-deadline-video",
+    "image": null,
+    "pushedAt": "2026-12-09T22:13:05.171Z"
   }
 ]
