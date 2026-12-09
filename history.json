@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
-    "title": "Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel",
-    "titleZh": "即時更新：加迪·艾森科特表示他已準備好在以色列組成政府",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
-    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06israel-blog-promo-3PM/06israel-blog-header-01-pbfq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-06T22:55:42.097Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
-    "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
-    "titleZh": "川普將甘迺迪中心改造後的效果圖發佈到 Truth Social",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/06cul-kencen-images-gbfz/06cul-kencen-images-gbfz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T21:18:47.101Z"
-  },
-  {
     "id": "https://www.economist.com/asia/2026/12/03/the-evacuation-of-a-tiny-atoll-worries-china-hawks",
     "title": "The evacuation of a tiny atoll worries China hawks",
     "titleZh": "一個小環礁的撤離令中國鷹派擔憂",
@@ -1779,7 +1761,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-AIPermit-hqzf/01biz-AIPermit-hqzf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T23:05:57.647Z"
+    "pushedAt": "2026-12-09T01:22:16.626Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
@@ -1788,7 +1770,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
     "image": "https://static01.nyt.com/images/2026/12/01/business/wheels-retromod-3/wheels-retromod-3-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T23:06:22.742Z"
+    "pushedAt": "2026-12-09T01:22:40.814Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/uk-startup-reveals-new-satellite-images-as-iran-war-boosts-need",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-zealand-resumes-raising-rates-to-combat-inflation-pressures",
     "image": null,
     "pushedAt": "2026-12-09T01:05:09.904Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
+    "title": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
+    "titleZh": "冒充飛行員執行 245 趟免費航班的男子被判入獄 6 個月",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
+    "image": null,
+    "pushedAt": "2026-12-09T01:23:08.791Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
+    "title": "Philippines’ Vista Land Bonds Halted Pending Payment Disclosure",
+    "titleZh": "菲律賓 Vista Land 債券暫停發行，等待付款披露",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
+    "image": null,
+    "pushedAt": "2026-12-09T01:23:14.327Z"
   }
 ]
