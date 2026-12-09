@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
-    "title": "Severe Encryption Risks Spur Rare Show of Unity Among AI Titans",
-    "titleZh": "路透社稱，美國國家安全局正在考慮限制人工智慧加密工作",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
-    "image": null,
-    "pushedAt": "2026-12-07T10:09:50.727Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
     "title": "Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
     "titleZh": "舒默的退休讓奧卡西奧-科爾特斯陷入困境：競選參議員還是總統？",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-theworld-ukraine-01-tghp-promo/07int-theworld-ukraine-01-tghp-promo-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-09T00:57:39.840Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+    "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+    "titleZh": "也門胡塞武裝攻擊利雅德沙烏地阿拉伯摩天大樓",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T00:58:11.938Z"
   }
 ]
