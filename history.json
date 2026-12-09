@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/smartnews-ipo-raises-70-million-in-tokyo-with-80-valuation-cut",
-    "title": "SmartNews IPO Raises $70 Million in Tokyo With 80% Valuation Cut",
-    "titleZh": "SmartNews 在東京首次公開募股 (IPO) 融資 7,000 萬美元，估值下調 80%",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/smartnews-ipo-raises-70-million-in-tokyo-with-80-valuation-cut",
-    "image": null,
-    "pushedAt": "2026-12-07T07:11:50.141Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/ntt-eyes-partners-to-chase-3-gigawatt-data-center-growth-target",
     "title": "NTT Eyes Partners to Chase 3-Gigawatt Data Center Growth Target",
     "titleZh": "NTT 與合作夥伴共同追逐 3 吉瓦資料中心成長目標",
@@ -1365,7 +1356,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-huang-tax-01-qzmk/07biz-huang-tax-01-qzmk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T07:54:19.584Z"
+    "pushedAt": "2026-12-09T10:07:52.362Z"
   },
   {
     "id": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39",
@@ -3210,7 +3201,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
     "image": "https://static01.nyt.com/images/2026/11/10/multimedia/10BIZ-META-NDA-1-tpwm/10BIZ-META-NDA-1-tpwm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T07:53:30.520Z"
+    "pushedAt": "2026-12-09T10:07:03.773Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html",
@@ -5469,7 +5460,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
     "image": null,
-    "pushedAt": "2026-12-09T07:53:54.686Z"
+    "pushedAt": "2026-12-09T10:07:28.262Z"
   },
   {
     "id": "https://www.nytimes.com/2026/09/06/world/europe/afd-germany-election-ulrich-siegmund.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-India-RussianOil-PROMO-01/09Biz-India-RussianOil-01-pfzj-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-09T10:06:35.731Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
+    "title": "Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects",
+    "titleZh": "數千盞聖誕燈失踪，松鼠是嫌疑犯",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08xp-squirrels-gmpj/08xp-squirrels-gmpj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T10:08:20.227Z"
   }
 ]
