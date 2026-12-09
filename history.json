@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/nestle-investigates-possible-cyber-attack-in-new-swiss-incident",
-    "title": "Nestle Probes Possible Cyber Attack in New Swiss Incident",
-    "titleZh": "雀巢調查瑞士新事件中可能存在的網路攻擊",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nestle-investigates-possible-cyber-attack-in-new-swiss-incident",
-    "image": null,
-    "pushedAt": "2026-12-08T18:59:13.819Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-07/investing-beyond-the-ai-headlines-video",
-    "title": "Investing Beyond the AI Headlines",
-    "titleZh": "投資人工智慧頭條新聞以外的內容",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-07/investing-beyond-the-ai-headlines-video",
-    "image": null,
-    "pushedAt": "2026-12-07T21:56:38.105Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/ecb-must-deliver-worry-free-inflation-brunnermeier-says",
-    "title": "ECB Must Deliver ‘Worry-Free’ Inflation, Brunnermeier Says",
-    "titleZh": "布倫納邁爾表示，歐洲央行必須實現「無憂」的通膨",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/ecb-must-deliver-worry-free-inflation-brunnermeier-says",
-    "image": null,
-    "pushedAt": "2026-12-08T10:28:34.829Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/from-jpmorgan-to-lg-tracking-global-cyberattacks-and-outages",
     "title": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
     "titleZh": "從摩根大通到 LG：追蹤全球網路攻擊和中斷",
@@ -2805,7 +2778,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/02/leopold-aschenbrenners-letter-is-wacky-and-important",
     "image": null,
-    "pushedAt": "2026-12-09T15:40:06.452Z"
+    "pushedAt": "2026-12-09T18:08:23.529Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/cvc-modivo-plan-off-price-venture-to-build-european-champion",
@@ -5235,7 +5208,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08biz-401k-alternatives-sub-mqcg/08biz-401k-alternatives-sub-mqcg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T15:40:31.650Z"
+    "pushedAt": "2026-12-09T18:08:48.066Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9175272d-e252-4e03-8879-c394aacaae02.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-09T18:07:55.989Z"
+  },
+  {
+    "id": "https://flipso.com/p/9gmb947cg",
+    "title": "Satellite Imagery Shows Impact of Turbine-Based Pollution From xAI’s Memphis Data Centers",
+    "titleZh": "衛星影像顯示 xAI 孟菲斯資料中心渦輪機污染的影響",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/9gmb947cg?ref=rss",
+    "image": "https://cdn.flipso.com/p/9gmb947cg_square.jpg",
+    "pushedAt": "2026-12-09T18:09:17.446Z"
+  },
+  {
+    "id": "https://flipso.com/p/nh8w7ktmi",
+    "title": "Finally, my masked email habit justified itself",
+    "titleZh": "最後，我的封鎖電子郵件習慣證明了自己",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/nh8w7ktmi?ref=rss",
+    "image": "https://cdn.flipso.com/p/nh8w7ktmi_square.jpg",
+    "pushedAt": "2026-12-09T18:09:24.067Z"
+  },
+  {
+    "id": "https://flipso.com/p/hj56hhiza",
+    "title": "How the Telephone Changed the World",
+    "titleZh": "電話如何改變世界",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/hj56hhiza?ref=rss",
+    "image": "https://cdn.flipso.com/p/hj56hhiza_square.jpg",
+    "pushedAt": "2026-12-09T18:09:31.389Z"
   }
 ]
