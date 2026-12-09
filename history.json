@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
-    "title": "Haley Stevens, Democratic Outcast, Plans to Meet With Trump",
-    "titleZh": "民主黨棄兒海莉史蒂文斯計劃與川普會面",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/us/07pol-stevens-trump/07pol-stevens-trump-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T09:26:47.736Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/bkv-to-buy-eagle-ford-shale-assets-from-sm-energy-for-2-billion",
     "title": "BKV Tumbles 36% on Deal to Buy Texas Shale Assets for $2 Billion",
     "titleZh": "BKV 以 20 億美元收購德州頁岩資產交易，股價重挫 36%",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-keeps-selic-at-13-75-as-inflation-lula-fiscal-fears-linger",
     "image": null,
     "pushedAt": "2026-12-09T21:57:29.927Z"
+  },
+  {
+    "id": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106",
+    "title": "FirstFT: Chinese smugglers reroute AI chips through Europe",
+    "titleZh": "FirstFT：中國走私者透過歐洲改變人工智慧晶片路線",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-09T21:57:59.596Z"
   }
 ]
