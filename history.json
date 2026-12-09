@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/55f85c32-d171-453d-b2e5-9f99db8095c2",
-    "title": "Man City executives probed by football regulator after damning ruling",
-    "titleZh": "監管機構調查曼城裁決中指定的高階主管",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/55f85c32-d171-453d-b2e5-9f99db8095c2?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T03:34:25.995Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
     "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
     "titleZh": "以色列新政府何時就職？情況很複雜。",
@@ -4470,7 +4461,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
     "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T13:04:39.786Z"
+    "pushedAt": "2026-12-09T15:18:01.451Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
@@ -7584,16 +7575,16 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/spotify-to-cut-at-least-5-of-workforce-in-reorganization",
     "image": null,
-    "pushedAt": "2026-12-09T13:05:30.213Z"
+    "pushedAt": "2026-12-09T15:18:26.223Z"
   },
   {
     "id": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c",
-    "title": "US tech stocks under pressure ahead of Fed decision",
+    "title": "US tech stocks rise ahead of Fed decision",
     "titleZh": "聯準會決定前美國科技股面臨壓力",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb3d2e306-a6f4-4364-bff6-0122bcdf6115.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-09T13:06:20.696Z"
+    "image": null,
+    "pushedAt": "2026-12-09T15:18:51.958Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/aware-super-ceo-urges-selective-data-center-investment-video",
@@ -8034,7 +8025,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-09T13:06:46.109Z"
+    "pushedAt": "2026-12-09T15:19:16.614Z"
   },
   {
     "id": "https://www.ft.com/content/095f378f-3d84-4c3f-ab27-b50da4009bd7",
@@ -8043,7 +8034,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/095f378f-3d84-4c3f-ab27-b50da4009bd7?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-09T13:07:11.525Z"
+    "pushedAt": "2026-12-09T15:19:42.240Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-09/bond-investors-are-already-looking-ahead-to-a-fed-pivot",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/us-existing-home-sales-fall-to-lowest-since-2010-video",
     "image": null,
     "pushedAt": "2026-12-09T15:17:32.996Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/us/politics/democrats-moderates-2028-presidential-race.html",
+    "title": "As Democrats Look to 2028, the Center Left Seems to Dominate Their Field",
+    "titleZh": "民主黨展望 2028 年，中左翼似乎將主導他們的領域",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/democrats-moderates-2028-presidential-race.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09pol-dem-moderates-01-bqcg/09pol-dem-moderates-01-bqcg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T15:20:09.853Z"
   }
 ]
