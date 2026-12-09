@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-to-the-risks-of-ai-and-war",
-    "title": "The world must wake up to the risks of AI and war",
-    "titleZh": "世界必須認識到人工智慧和戰爭的風險",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/leaders/2026/12/03/the-world-must-wake-up-to-the-risks-of-ai-and-war",
-    "image": null,
-    "pushedAt": "2026-12-09T06:07:12.055Z"
-  },
-  {
     "id": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
     "title": "China’s communists have too much faith in the stock market",
     "titleZh": "中國共產黨對股市過於信任",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/volatility-is-the-new-normal-hsbc-s-ida-liu-says-video",
     "image": null,
     "pushedAt": "2026-12-09T07:42:58.999Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
+    "title": "India’s Quota for Women in Parliament to Test History of Inequality",
+    "titleZh": "印度議會女性配額檢驗不平等歷史",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-india-women-01-bctv/07int-india-women-01-bctv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T07:43:27.459Z"
   }
 ]
