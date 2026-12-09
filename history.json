@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0",
-    "title": "UK’s growth upgraded most of any G7 country",
-    "titleZh": "英國的經濟成長提升了大多數七國集團國家的評級",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T23:43:15.928Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/de-cos-backed-by-european-lawmakers-to-become-ecb-president",
-    "title": "De Cos Backed by European Lawmakers to Become ECB President",
-    "titleZh": "德科斯獲歐洲議員支持出任歐洲央行總裁",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/de-cos-backed-by-european-lawmakers-to-become-ecb-president",
-    "image": null,
-    "pushedAt": "2026-12-08T12:14:23.276Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-spacex-deal-off-investors-reassess-video",
-    "title": "Tesla-SpaceX Merger Collapse Leaves Investors at Crossroads",
-    "titleZh": "特斯拉與 SpaceX 合併失敗讓投資人處於十字路口",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-07/tesla-spacex-deal-off-investors-reassess-video",
-    "image": null,
-    "pushedAt": "2026-12-07T21:46:35.974Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/-can-t-afford-ai-gaps-in-national-security-says-vogel-video",
     "title": "'Can't Afford' AI Gaps in National Security, Says Miriam Vogel",
     "titleZh": "米里亞姆·沃格爾表示「無法承受」人工智慧在國家安全方面的差距",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-inflation-expectation-pretty-nasty-jpm-s-michele-video",
     "image": null,
     "pushedAt": "2026-12-09T19:23:00.024Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html",
+    "title": "Trump Suspends Funding for California Coastal Commission",
+    "titleZh": "川普暫停對加州海岸委員會的資助",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09nat-ca-coast-qmct/09nat-ca-coast-qmct-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T19:23:30.299Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html",
+    "title": "Mamdani to Meet With Asian Leaders Over Safety Concerns After Fatal Subway Attack",
+    "titleZh": "馬姆達尼將就致命地鐵襲擊後的安全問題會見亞洲領導人",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09met-outreach-thqc/09met-outreach-thqc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T19:23:33.709Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-09/ai-spending-shifts-from-hype-to-results-nexusone-video",
+    "title": "AI Spending Shifts From Hype to Results: NexusOne",
+    "titleZh": "人工智慧支出從炒作轉向結果：NexusOne",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/ai-spending-shifts-from-hype-to-results-nexusone-video",
+    "image": null,
+    "pushedAt": "2026-12-09T19:23:38.704Z"
   }
 ]
