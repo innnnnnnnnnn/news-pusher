@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
-    "title": "MPR Preview: Federal Reserve to raise rates to 4.0-4.25 per cent in December",
-    "titleZh": "MPR預覽：聯準會12月升息至4.0-4.25%",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
-    "image": null,
-    "pushedAt": "2026-12-09T13:31:17.526Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/us-backed-congo-copper-miner-chemaf-is-finalizing-gemcorp-loan",
     "title": "US-Backed Congo Copper Miner Chemaf Is Finalizing Gemcorp Loan",
     "titleZh": "美國支持的剛果銅礦商 Chemaf 即將敲定 Gemcorp 貸款",
@@ -7242,7 +7233,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9d8597c9-b894-48c4-85f9-5351868b364d.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-09T11:51:52.102Z"
+    "pushedAt": "2026-12-09T14:04:46.386Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
@@ -7251,7 +7242,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T11:52:17.065Z"
+    "pushedAt": "2026-12-09T14:05:12.752Z"
   },
   {
     "id": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/inflation-replaces-fed-rate-move-as-stock-traders-biggest-worry",
     "image": null,
     "pushedAt": "2026-12-09T14:03:26.819Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video",
+    "title": "What to Expect From the Fed’s Rate Decision",
+    "titleZh": "對聯準會利率決定有何期待",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/what-to-expect-from-the-fed-s-rate-decision-video",
+    "image": null,
+    "pushedAt": "2026-12-09T14:05:42.266Z"
   }
 ]
