@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
-    "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-    "titleZh": "Nvidia 審查晶片出貨量 台灣股市暴跌 5%",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
-    "image": null,
-    "pushedAt": "2026-12-07T05:39:34.439Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jonathan-bennett.html",
-    "title": "Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical",
-    "titleZh": "Hallmark 正在將其聖誕節演出帝國打造成舞台音樂劇",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/business/media/hallmark-christmas-musical-jonathan-bennett.html",
-    "image": null,
-    "pushedAt": "2026-12-07T11:33:27.240Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html",
-    "title": "Liang Jiecai’s Fatal Beating on Brooklyn Subway Platform Rekindles Passengers’ Fears",
-    "titleZh": "梁傑才布魯克林地鐵月台毆打致死事件重燃乘客恐懼",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06met-subway-attack-htbk/06met-subway-attack-htbk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T13:56:09.172Z"
-  },
-  {
-    "id": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928",
-    "title": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
-    "titleZh": "《敬禮並離開》：麥克沃爾茲以川普的高射砲接球手加入戰鬥",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T05:54:08.098Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
     "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
     "titleZh": "共和黨人對英偉達執行長黃仁勳進行攻擊，加深了與川普的分歧",
@@ -8998,5 +8962,41 @@
     "url": "https://www.ft.com/content/a9bc829b-a0a9-4e61-a138-38db5e70f4df?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-09T05:14:29.339Z"
+  },
+  {
+    "id": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58",
+    "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+    "titleZh": "隨著加密貨幣價格暴跌，川普媒體集團 25 億美元的比特幣押注落空",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3dc577ac-9984-4e33-9b70-530a1c960884.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-09T05:15:01.940Z"
+  },
+  {
+    "id": "https://ig.ft.com/south-china-sea/",
+    "title": "Beijing’s bid to control the South China Sea",
+    "titleZh": "北京試圖控制南中國海",
+    "source": "金融時報 Financial Times",
+    "url": "https://ig.ft.com/south-china-sea/?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffbedcd34-4687-4b51-bae7-04862c559fb9.png?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-09T05:15:10.626Z"
+  },
+  {
+    "id": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5",
+    "title": "China shock 2.0 is shaking global trade",
+    "titleZh": "中國衝擊2.0正在撼動全球貿易",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9d8597c9-b894-48c4-85f9-5351868b364d.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-09T05:15:19.104Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+    "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
+    "titleZh": "委內瑞拉領導人德爾西·羅德里格斯致力於避免與美國發生對抗",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T05:15:21.451Z"
   }
 ]
