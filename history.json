@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/b2670aa53bc855e19270e0eed97839a8",
-    "title": "Own this website 2026-12-07 11:00",
-    "titleZh": "擁有本網站 2026-12-07 11:00",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/b2670aa53bc855e19270e0eed97839a8",
-    "image": null,
-    "pushedAt": "2026-12-07T11:19:45.182Z"
-  },
-  {
-    "id": "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4",
-    "title": "China signals loose fiscal policy for 2027",
-    "titleZh": "中國暗示2027年將實施寬鬆財政政策",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d444a055-9470-40ce-9c34-270a86f2efe4?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T22:14:48.517Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/warsh-keeps-fed-watchers-guessing-as-his-colleagues-fill-void",
     "title": "Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void",
     "titleZh": "沃什的同事填補了空白，讓聯準會觀察家不斷猜測",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/credit-metrics-are-being-turned-upside-down-puri-says-video",
     "image": null,
     "pushedAt": "2026-12-09T12:50:59.899Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
+    "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
+    "titleZh": "英國無人機製造商飛向天空並陷入繁文縟節",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-uk-drones-2-ltvj/04int-uk-drones-2-ltvj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T12:51:30.591Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html",
+    "title": "China, Spies and A.I.",
+    "titleZh": "中國、間諜和人工智慧",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09db-cia-pqzw/09db-cia-pqzw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T12:51:35.995Z"
   }
 ]
