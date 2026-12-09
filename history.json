@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a",
-    "title": "Nvidia shares fall 6% after delay to quarterly report",
-    "titleZh": "在推遲發布季度報告後，英偉達股價在盤前交易中下跌 3.5%",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T03:40:43.109Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/abu-dhabi-s-xrg-eyes-us-natural-gas-deals-from-fields-to-trading",
     "title": "Abu Dhabi’s XRG Eyes US Natural Gas Deals from Fields to Trading",
     "titleZh": "阿布達比的 XRG 著眼於從油田到貿易的美國天然氣交易",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/goldman-s-olson-sees-private-credit-caps-as-education-by-fire",
     "image": null,
     "pushedAt": "2026-12-09T11:55:19.046Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+    "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+    "titleZh": "以色列艾森科特在投票中面臨罷免內塔尼亞胡的戰鬥",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/Israel-Eisenkot-ljkf/Israel-Eisenkot-ljkf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T11:55:47.017Z"
   }
 ]
