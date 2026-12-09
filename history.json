@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39",
-    "title": "The incredible inefficiency of global trade",
-    "titleZh": "全球貿易效率低得令人難以置信",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-07T16:45:46.578Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/israel-s-rafael-forms-india-defense-venture-with-centum",
     "title": "Israel’s Rafael Forms India Defense Venture With Centum",
     "titleZh": "以色列拉斐爾與 Centum 組成印度國防合資企業",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/chewy-up-on-guidance-lululemon-lower-video",
     "image": null,
     "pushedAt": "2026-12-09T16:19:11.516Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+    "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+    "titleZh": "黃仁勳如何為價值數十億的英偉達股票避稅",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-huang-tax-01-qzmk/07biz-huang-tax-01-qzmk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T16:19:41.518Z"
   }
 ]
