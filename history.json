@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/ackman-s-hedge-fund-invested-in-legora-after-legal-team-s-switch",
-    "title": "Ackman’s Hedge Fund Invested in Legora After Legal Team’s Switch",
-    "titleZh": "法律團隊更換後，阿克曼的對沖基金投資了 Legora",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/ackman-s-hedge-fund-invested-in-legora-after-legal-team-s-switch",
-    "image": null,
-    "pushedAt": "2026-12-07T14:19:25.338Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
     "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
     "titleZh": "Nvidia 執行長 Jensen Huang 出席有爭議的參議院聽證會的要點",
@@ -7674,7 +7665,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c1bf71b0-14a0-41da-87c8-cd789648538e?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb7a72380-f2ca-4f25-81b1-fdeda91ef0a4.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-09T09:32:23.451Z"
+    "pushedAt": "2026-12-09T11:42:47.553Z"
   },
   {
     "id": "https://www.ft.com/content/a594cd60-b92e-4bca-8981-5aa3ea1e60ec",
@@ -8502,16 +8493,16 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/fa9211e8-1bbe-46ae-a5b2-2a535ffc583e?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-09T09:31:52.723Z"
+    "pushedAt": "2026-12-09T11:41:56.640Z"
   },
   {
     "id": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a",
-    "title": "Melrose receives £8.8bn bid from private equity firms",
+    "title": "Melrose in talks over £8.8bn private equity takeover",
     "titleZh": "梅爾羅斯收到私募股權公司 88 億英鎊的出價",
     "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a",
-    "image": null,
-    "pushedAt": "2026-12-09T09:31:56.417Z"
+    "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Febbc8544-bbab-4875-b51a-0cecd2fb0ae1.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-09T11:42:22.569Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/carlyle-s-new-kuwait-office-deepens-ties-with-wealthy-opec-state",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/private-wealth-on-shifting-trends-video",
     "image": null,
     "pushedAt": "2026-12-09T11:41:27.783Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/mit-to-host-google-s-quantum-computer-in-first-for-universities",
+    "title": "MIT to Host Google’s Quantum Computer in First for Universities",
+    "titleZh": "麻省理工學院將首次在大學託管Google量子計算機",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/mit-to-host-google-s-quantum-computer-in-first-for-universities",
+    "image": null,
+    "pushedAt": "2026-12-09T11:43:16.350Z"
   }
 ]
