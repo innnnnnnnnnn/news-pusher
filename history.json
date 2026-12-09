@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/tpg-said-to-near-6-5-billion-deal-for-paretohealth",
-    "title": "TPG, CPPIB Agree to Buy ParetoHealth in $6.5 Billion Deal",
-    "titleZh": "據稱 TPG 將以近 65 億美元收購 ParetoHealth",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/tpg-said-to-near-6-5-billion-deal-for-paretohealth",
-    "image": null,
-    "pushedAt": "2026-12-08T15:18:00.269Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-07/data-center-fears-spur-cut-to-neocloud-spending-outlook-video",
-    "title": "Data Center Fears Spur Cut to Neocloud Spending Outlook",
-    "titleZh": "數據中心擔憂刺激 Neocloud 支出前景下調",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-07/data-center-fears-spur-cut-to-neocloud-spending-outlook-video",
-    "image": null,
-    "pushedAt": "2026-12-07T22:16:31.532Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-07/why-the-trump-trade-is-fading",
-    "title": "Why the ‘Trump Trade’ Is Fading",
-    "titleZh": "為什麼「川普貿易」正在消退",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/why-the-trump-trade-is-fading",
-    "image": null,
-    "pushedAt": "2026-12-07T22:18:06.023Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/bitcoin-bust-is-a-sideshow-to-wall-street-s-new-casino-economy",
     "title": "Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy",
     "titleZh": "比特幣泡沫破滅是華爾街新賭場經濟的餘興節目",
@@ -5041,12 +5014,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
-    "title": "Gold Gains Before Fed Rate Decision and Warsh Press Conference",
+    "title": "Gold Slips as Fed Signals More Rate Hikes Ahead in 2027",
     "titleZh": "聯準會利率決定前黃金交易窄幅波動",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
     "image": null,
-    "pushedAt": "2026-12-09T15:59:15.920Z"
+    "pushedAt": "2026-12-09T19:37:39.605Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/the-close-12-8-2026-video",
@@ -5982,7 +5955,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d9b07d47-efce-4201-9cc1-e8ab46b7abf8",
     "image": null,
-    "pushedAt": "2026-12-09T17:13:37.127Z"
+    "pushedAt": "2026-12-09T19:38:03.976Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/opinion/kyiv-attacks-putin-russia-ukraine.html",
@@ -7710,7 +7683,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate",
     "image": null,
-    "pushedAt": "2026-12-09T17:14:02.249Z"
+    "pushedAt": "2026-12-09T19:38:28.297Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-tech-12-09-2026-video",
     "image": null,
     "pushedAt": "2026-12-09T19:37:10.047Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
+    "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
+    "titleZh": "最近的股市下滑使聯準會的利率計畫變得更加複雜。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
+    "image": null,
+    "pushedAt": "2026-12-09T19:38:52.691Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
+    "title": "Reading the Fed’s Projections Like a Pro.",
+    "titleZh": "像專業人士一樣解讀聯準會的預測。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
+    "image": null,
+    "pushedAt": "2026-12-09T19:38:54.569Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/heres-the-latest",
+    "title": "Here’s the latest.",
+    "titleZh": "這是最新的。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/heres-the-latest",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-08-fed-rate-change-index/2026-12-08-fed-rate-change-index-mediumSquareAt3X-v4.png",
+    "pushedAt": "2026-12-09T19:38:56.437Z"
   }
 ]
