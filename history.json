@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
-    "title": "Is There Life Beyond Earth?",
-    "titleZh": "地球之外還有生命嗎？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/science/07SCI-UNKNOWNS-EXOLIFE-01/07SCI-UNKNOWNS-EXOLIFE-01-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-09T10:08:47.745Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-    "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
-    "titleZh": "隨著聯準會準備再次升息，關於 2027 年升息步伐的爭論加深",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-fed-flpb/07dc-fed-flpb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T10:09:12.028Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html",
     "title": "Food Banks Need Protein, Too. Will a Herd of Bison Help?",
     "titleZh": "食物銀行也需要蛋白質。一群野牛會幫忙嗎？",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-AIPermit-hqzf/01biz-AIPermit-hqzf-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-09T11:48:24.526Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
+    "title": "These Classic Cars Also Have a Secret Weapon",
+    "titleZh": "這些經典汽車也有一個秘密武器",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/business/wheels-retromod-3/wheels-retromod-3-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T11:48:55.555Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-09/trump-demands-fed-governors-cut-rates-in-reported-email-video",
+    "title": "Trump Demands Fed Governors Cut Rates in Reported Email",
+    "titleZh": "川普在報道的電子郵件中要求聯準會理事降息",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/trump-demands-fed-governors-cut-rates-in-reported-email-video",
+    "image": null,
+    "pushedAt": "2026-12-09T11:49:00.702Z"
   }
 ]
