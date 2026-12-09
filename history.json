@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
-    "title": "Israel’s Eisenkot says he can form government",
-    "titleZh": "艾森科特稱他已成功組成以色列政府推翻內塔尼亞胡",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc0b4299f-4383-4b4b-9e25-7ef5b26897a1.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-07T09:57:22.820Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
     "title": "Breaking Ukraine’s Will",
     "titleZh": "打破烏克蘭的意志",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
     "image": null,
     "pushedAt": "2026-12-09T00:52:37.893Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+    "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+    "titleZh": "岡比亞總統阿達馬·巴羅儘管做出承諾，但仍贏得第三個任期",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-gambia-election-pkmj/06int-gambia-election-pkmj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T00:53:08.846Z"
   }
 ]
