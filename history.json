@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
-    "title": "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations",
-    "titleZh": "資金削減迫使住房監管機構結束 150 項詐欺調查",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-pulte-budgetcuts-bkvf/07biz-pulte-budgetcuts-bkvf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T21:59:45.005Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
-    "title": "Gold Wavers as Focus Turns to Federal Reserve’s Path for Rates",
-    "titleZh": "隨著焦點轉向聯準會升息路徑，金價持穩",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
-    "image": null,
-    "pushedAt": "2026-12-08T21:49:38.261Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors",
     "title": "Australia Sues China-Linked Rare Earth Firm Investors",
     "titleZh": "澳洲起訴與中國有關的稀土公司投資者",
@@ -1383,7 +1365,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
     "image": "https://static01.nyt.com/images/2026/09/06/multimedia/08int-germany-afd-siegmund-VERSION/06int-germany-siegmund-1-vcpk-mediumSquareAt3X-v3.jpg",
-    "pushedAt": "2026-12-09T20:10:08.009Z"
+    "pushedAt": "2026-12-09T22:32:40.127Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/rbi-said-to-reduce-offshore-currency-defense-after-rupee-rally",
@@ -2166,7 +2148,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b94ea143-6b80-43e5-97ba-781d57683f9d?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-09T20:09:43.857Z"
+    "pushedAt": "2026-12-09T22:32:15.539Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/world/europe/the-far-right-could-soon-take-power-in-saxony-anhalt-this-is-its-plan.html",
@@ -2274,7 +2256,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-08/bank-of-canada-s-macklem-seen-hiking-rates-to-2-75-with-inflation-above-3",
     "image": null,
-    "pushedAt": "2026-12-09T20:09:19.619Z"
+    "pushedAt": "2026-12-09T22:31:50.260Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
@@ -7917,7 +7899,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/canada-bonds-surge-as-macklem-adopts-a-neutral-rate-stance",
     "image": null,
-    "pushedAt": "2026-12-09T18:03:13.560Z"
+    "pushedAt": "2026-12-09T22:31:25.292Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/the-state-of-women-money-power-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-nvidia-10q-qczm/09biz-nvidia-10q-qczm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-09T22:30:56.367Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-09/inside-china-s-battery-swapping-truck-boom-video",
+    "title": "Inside China's Battery-Swapping Truck Boom",
+    "titleZh": "揭秘中國電池更換卡車熱潮",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/inside-china-s-battery-swapping-truck-boom-video",
+    "image": null,
+    "pushedAt": "2026-12-09T22:33:10.948Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-files-quarterly-report-warns-of-material-fines-video",
+    "title": "Nvidia Files Delayed 10-Q Ahead of Final Deadline, Warns of 'Material' Fines",
+    "titleZh": "Nvidia 文件延遲 10 個季度，比最終期限提前了 10 個季度，警告「重大」罰款",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-files-quarterly-report-warns-of-material-fines-video",
+    "image": null,
+    "pushedAt": "2026-12-09T22:33:14.854Z"
   }
 ]
