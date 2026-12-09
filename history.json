@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
-    "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
-    "titleZh": "儘管就業成長乏力，聯準會仍關注通膨",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-fed-wvpc/04biz-jobs-report-fed-wvpc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T15:08:03.188Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/china-repeats-vow-to-support-stocks-real-estate-video",
     "title": "China Repeats Vow to Support Stocks, Real Estate",
     "titleZh": "中國重申支持股票和房地產的承諾",
@@ -3624,7 +3615,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-kenya-health-1-qcth/08int-kenya-health-1-qcth-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T20:54:23.331Z"
+    "pushedAt": "2026-12-09T23:18:21.530Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
@@ -3633,7 +3624,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
     "image": null,
-    "pushedAt": "2026-12-09T20:54:49.023Z"
+    "pushedAt": "2026-12-09T23:18:46.591Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
@@ -4461,7 +4452,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
     "image": null,
-    "pushedAt": "2026-12-09T20:53:09.402Z"
+    "pushedAt": "2026-12-09T23:17:31.991Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
@@ -6225,7 +6216,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9aa50609-5d3b-4b12-96f8-b7af82e484f0.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-09T20:53:34.097Z"
+    "pushedAt": "2026-12-09T23:17:56.655Z"
   },
   {
     "id": "https://www.ft.com/content/6c151e05-38f5-4273-9c49-e893ac92254e",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
     "image": null,
     "pushedAt": "2026-12-09T23:17:02.862Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
+    "title": "Latest Oil Market News and Analysis for Dec. 10",
+    "titleZh": "12 月 10 日最新石油市場新聞與分析",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
+    "image": null,
+    "pushedAt": "2026-12-09T23:19:13.877Z"
   }
 ]
