@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-07/success-of-extended-hours-depends-on-liquidity-newton-video-mxdr0l1o",
-    "title": "Success of Extended Hours Depends on Liquidity: Newton",
-    "titleZh": "延長營業時間的成功取決於流動性：牛頓",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-07/success-of-extended-hours-depends-on-liquidity-newton-video-mxdr0l1o",
-    "image": null,
-    "pushedAt": "2026-12-07T23:04:34.021Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
     "title": "The Public Interrogation of Jensen Huang",
     "titleZh": "黃仁勳的公開審訊",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/dollar-gains-as-fed-hikes-traders-bet-on-further-tightening",
     "image": null,
     "pushedAt": "2026-12-09T19:51:21.894Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+    "title": "A New Israeli Government?",
+    "titleZh": "以色列新政府？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-theworld-israel-eisenkot-ztmh-promo/08int-theworld-israel-eisenkot-ztmh-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T19:51:49.890Z"
   }
 ]
