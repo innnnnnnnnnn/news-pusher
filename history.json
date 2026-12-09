@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
-    "title": "Supreme Court Hears Case on Parental Rights and Care for Trans Minors",
-    "titleZh": "最高法院審理有關父母權利和跨性別未成年人照顧的案件",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-scotus-parents-vzql/07dc-scotus-parents-vzql-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T10:57:47.076Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html",
-    "title": "El Niño Is Here, and It’s Brutal",
-    "titleZh": "厄爾尼諾現象來了，而且很殘酷",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07thedaily-elnino-jkzl/07thedaily-elnino-jkzl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T10:41:21.681Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/hyperscalers-offer-defensive-play-goldman-sachs-says-video",
     "title": "Hyperscalers Offer Defensive Play, Goldman Sachs Says",
     "titleZh": "高盛表示，超大規模企業提供防禦性策略（影片）",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-brief-12-09-2026-video",
     "image": null,
     "pushedAt": "2026-12-09T12:45:08.301Z"
+  },
+  {
+    "id": "https://www.ft.com/content/2cca93a2-5ddb-4e68-82ec-17e6cc77cc3f",
+    "title": "How the Democrats could still mess up 2028",
+    "titleZh": "民主黨為何仍能搞砸 2028 年",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/2cca93a2-5ddb-4e68-82ec-17e6cc77cc3f?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-09T12:46:34.070Z"
+  },
+  {
+    "id": "https://www.ft.com/content/3d7ac83d-c44b-4c65-9a9f-3575a456b95f",
+    "title": "Water companies to face sliding scale of public control, minister says",
+    "titleZh": "部長表示，自來水公司將面臨公共控制的浮動規模",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/3d7ac83d-c44b-4c65-9a9f-3575a456b95f?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-09T12:46:38.299Z"
   }
 ]
