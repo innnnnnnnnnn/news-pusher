@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-    "title": "Breaking Ukraine’s Will",
-    "titleZh": "打破烏克蘭的意志",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-theworld-ukraine-01-tghp-promo/07int-theworld-ukraine-01-tghp-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T23:01:40.417Z"
-  },
-  {
-    "id": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
-    "title": "China’s local governments rely ever more on arbitrary fines",
-    "titleZh": "中國地方政府越來越依賴任意罰款",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
-    "image": null,
-    "pushedAt": "2026-12-08T23:04:16.135Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
     "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
     "titleZh": "也門胡塞武裝攻擊利雅德沙烏地阿拉伯摩天大樓",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-gambia-election-pkmj/06int-gambia-election-pkmj-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-09T00:53:08.846Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/hillhouse-backed-nota-shares-fall-after-160-million-tokyo-ipo",
+    "title": "Hillhouse-Backed NOTA Shares Fall After $160 Million Tokyo IPO",
+    "titleZh": "高瓴資本支持的 NOTA 股價在東京 IPO 1.6 億美元後下跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/hillhouse-backed-nota-shares-fall-after-160-million-tokyo-ipo",
+    "image": null,
+    "pushedAt": "2026-12-09T00:57:00.520Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/gorilla-seeks-1-7-billion-loan-for-nvidia-backed-india-ai-hub",
+    "title": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub",
+    "titleZh": "Gorilla 為 Nvidia 支援的印度人工智慧中心尋求 17 億美元貸款",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/gorilla-seeks-1-7-billion-loan-for-nvidia-backed-india-ai-hub",
+    "image": null,
+    "pushedAt": "2026-12-09T00:57:02.409Z"
   }
 ]
