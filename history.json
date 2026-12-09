@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html",
-    "title": "Scores of Arkansas Lawyers With Altered Bar Results Will Lose Licenses",
-    "titleZh": "阿肯色州數十名律師因律師資格被更改而被吊銷執照",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html",
-    "image": null,
-    "pushedAt": "2026-12-08T04:39:02.465Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/success-of-extended-hours-depends-on-liquidity-newton-video",
     "title": "Success of Extended Hours Depends on Liquidity: Newton",
     "titleZh": "延長營業時間的成功取決於流動性：牛頓",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
     "image": null,
     "pushedAt": "2026-12-09T19:45:17.886Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
+    "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
+    "titleZh": "川普希望降低利率。這就是推動他們走得更高的原因。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-trump-economy-kbgc/09dc-fed-trump-economy-kbgc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T19:47:01.974Z"
   }
 ]
