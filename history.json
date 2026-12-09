@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/revlon-seeks-deal-to-refinance-1-5-billion-loan-at-hefty-cost",
-    "title": "Revlon Seeks Deal to Refinance $1.5 Billion Loan at Hefty Cost",
-    "titleZh": "露華濃尋求以高昂成本為 15 億美元貸款再融資",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/revlon-seeks-deal-to-refinance-1-5-billion-loan-at-hefty-cost",
-    "image": null,
-    "pushedAt": "2026-12-07T15:49:59.317Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-07/spacex-tesla-call-off-talks-for-merger-video",
-    "title": "SpaceX and Tesla Call Off Talks for Would-Be Blockbuster Merger",
-    "titleZh": "SpaceX 和特斯拉取消了這次轟動一時的合併談判",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-07/spacex-tesla-call-off-talks-for-merger-video",
-    "image": null,
-    "pushedAt": "2026-12-07T15:51:42.727Z"
-  },
-  {
-    "id": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177",
-    "title": "SpaceX-Tesla mega-merger is still more ‘when’ than ‘if’",
-    "titleZh": "SpaceX-特斯拉更多的是“何時”而不是“如果”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T04:26:47.652Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/nyse-plan-to-kick-out-tiny-firms-faster-meets-legal-challenge",
-    "title": "NYSE Plan to Kick Out Tiny Firms Meets Legal Challenge",
-    "titleZh": "紐約證券交易所加快淘汰小公司的計畫面臨法律挑戰",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nyse-plan-to-kick-out-tiny-firms-faster-meets-legal-challenge",
-    "image": null,
-    "pushedAt": "2026-12-07T18:01:11.580Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/dangote-ships-more-fuel-across-africa-as-refinery-runs-flat-out",
     "title": "Dangote Ships More Fuel in Africa With Refinery at Full Tilt",
     "titleZh": "隨著煉油廠的耗盡，丹格特向非洲運送更多燃料",
@@ -8998,5 +8962,41 @@
     "url": "https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
     "image": null,
     "pushedAt": "2026-12-09T17:03:42.438Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
+    "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
+    "titleZh": "最近的股市下滑使聯準會的利率計畫變得更加複雜。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
+    "image": null,
+    "pushedAt": "2026-12-09T17:04:13.438Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/how-to-read-the-feds-projections-like-a-pro",
+    "title": "Reading the Fed’s Projections Like a Pro.",
+    "titleZh": "像專業人士一樣解讀聯準會的預測。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/how-to-read-the-feds-projections-like-a-pro",
+    "image": null,
+    "pushedAt": "2026-12-09T17:04:15.845Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
+    "title": "What a Fed rate increase means for credit cards, mortgages and more.",
+    "titleZh": "聯準會升息對信用卡、抵押貸款等意味著什麼。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
+    "image": null,
+    "pushedAt": "2026-12-09T17:04:19.425Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/heres-the-latest",
+    "title": "Here’s the latest.",
+    "titleZh": "這是最新的。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/heres-the-latest",
+    "image": null,
+    "pushedAt": "2026-12-09T17:04:22.574Z"
   }
 ]
