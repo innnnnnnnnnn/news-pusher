@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors",
-    "title": "Australia Sues China-Linked Rare Earth Firm Investors",
-    "titleZh": "澳洲起訴與中國有關的稀土公司投資者",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors",
-    "image": null,
-    "pushedAt": "2026-12-08T03:52:25.472Z"
-  },
-  {
     "id": "https://www.economist.com/asia/2026/12/02/the-worlds-least-likely-ai-champion",
     "title": "The world’s least likely AI champion",
     "titleZh": "世界上最不可能成為人工智慧冠軍的人",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-files-quarterly-report-warns-of-material-fines-video",
     "image": null,
     "pushedAt": "2026-12-09T22:33:14.854Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
+    "title": "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations",
+    "titleZh": "資金削減迫使住房監管機構結束 150 項詐欺調查",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-pulte-budgetcuts-bkvf/07biz-pulte-budgetcuts-bkvf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T22:33:42.544Z"
   }
 ]
