@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-    "title": "Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.",
-    "titleZh": "你應該買英偉達股票嗎？其他股票提供更穩定的回報。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/business/06strategies-illo/06strategies-illo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T16:34:06.024Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-    "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
-    "titleZh": "詐騙、訴訟和資料中心：與 Alice Huang 結婚的男人",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/business/00huang-family/00huang-family-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T11:58:53.841Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/bloomberg-open-interest-12-7-2026-video",
     "title": "Tesla, SpaceX Merger Fails as Nvidia Scrutiny Mounts",
     "titleZh": "英偉達審查加劇，特斯拉與 SpaceX 合併失敗",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/us-stock-futures-fall-ahead-of-fed-meeting-broadcom-earnings",
     "image": null,
     "pushedAt": "2026-12-09T19:17:03.201Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-09/us-chip-curbs-divide-beijing-and-china-s-ai-firms-video",
+    "title": "US Chip Curbs Divide Beijing and China's AI Firms",
+    "titleZh": "美國晶片限制使北京和中國的人工智慧公司分裂",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/us-chip-curbs-divide-beijing-and-china-s-ai-firms-video",
+    "image": null,
+    "pushedAt": "2026-12-09T19:17:35.085Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/the-fed-s-new-dot-plot-after-its-december-meeting-chart",
+    "title": "Charting the Fed's New Dot Plot After Interest Rate Hike",
+    "titleZh": "繪製聯準會升息後的新點陣圖",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/the-fed-s-new-dot-plot-after-its-december-meeting-chart",
+    "image": null,
+    "pushedAt": "2026-12-09T19:17:37.636Z"
   }
 ]
