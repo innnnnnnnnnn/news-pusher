@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-    "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-    "titleZh": "也門胡塞武裝攻擊利雅德沙烏地阿拉伯摩天大樓",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T23:16:33.871Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
-    "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
-    "titleZh": "由於對人工智慧的恐懼，比特幣暴跌對加密基礎的攻擊",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/2026-nov-biz-promos-bitcoin/2026-nov-biz-promos-bitcoin-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-07T12:29:47.979Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
     "title": "Severe Encryption Risks Spur Rare Show of Unity Among AI Titans",
     "titleZh": "路透社稱，美國國家安全局正在考慮限制人工智慧加密工作",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/gorilla-seeks-1-7-billion-loan-for-nvidia-backed-india-ai-hub",
     "image": null,
     "pushedAt": "2026-12-09T00:57:02.409Z"
+  },
+  {
+    "id": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
+    "title": "China’s local governments rely ever more on arbitrary fines",
+    "titleZh": "中國地方政府越來越依賴任意罰款",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/china/2026/12/03/chinas-local-governments-rely-ever-more-on-arbitrary-fines",
+    "image": null,
+    "pushedAt": "2026-12-09T00:57:34.543Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
+    "title": "Breaking Ukraine’s Will",
+    "titleZh": "打破烏克蘭的意志",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-theworld-ukraine-01-tghp-promo/07int-theworld-ukraine-01-tghp-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T00:57:39.840Z"
   }
 ]
