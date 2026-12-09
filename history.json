@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/united-states/2026/12/03/donald-trumps-china-policy-satisfies-neither-hawks-nor-doves",
-    "title": "Donald Trump’s China policy satisfies neither hawks nor doves",
-    "titleZh": "唐納德·川普的對華政策既不能令鷹派也不能令鴿派滿意",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/united-states/2026/12/03/donald-trumps-china-policy-satisfies-neither-hawks-nor-doves",
-    "image": null,
-    "pushedAt": "2026-12-09T00:20:55.478Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html",
-    "title": "U.S. to Buy Delaney Hall Detention Center in Newark, Records Show",
-    "titleZh": "記錄顯示，美國將購買紐瓦克的德萊尼霍爾拘留中心",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06met-delaney-kvlp/06met-delaney-kvlp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T04:02:06.893Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
-    "title": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says",
-    "titleZh": "BI表示，由於新的晶片限制，中國與美國的人工智慧差距可能會擴大",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
-    "image": null,
-    "pushedAt": "2026-12-07T05:52:08.823Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says",
     "title": "NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says",
     "titleZh": "路透社稱，美國國家安全局正在考慮限制人工智慧支援的加密工作",
@@ -8998,5 +8971,32 @@
     "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
     "image": null,
     "pushedAt": "2026-12-09T02:06:50.535Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/03/an-opportunity-for-democrats-to-deliver-on-affordability",
+    "title": "An opportunity for Democrats to deliver on affordability",
+    "titleZh": "民主黨實現負擔能力的機會",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/03/an-opportunity-for-democrats-to-deliver-on-affordability",
+    "image": null,
+    "pushedAt": "2026-12-09T02:07:18.863Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/singapore-exchange-aims-to-start-prediction-market-in-asia-first",
+    "title": "Singapore Exchange Aims to Start Prediction Market in Asia First",
+    "titleZh": "新加坡交易所計劃首先在亞洲啟動預測市場",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/singapore-exchange-aims-to-start-prediction-market-in-asia-first",
+    "image": null,
+    "pushedAt": "2026-12-09T02:07:23.370Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/container-shipping-windfall-year-set-to-give-way-to-vessel-glut",
+    "title": "Container Shipping Windfall Year Set to Give Way to Vessel Glut",
+    "titleZh": "貨櫃運輸的暴利將被船舶過剩取代",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/container-shipping-windfall-year-set-to-give-way-to-vessel-glut",
+    "image": null,
+    "pushedAt": "2026-12-09T02:07:27.326Z"
   }
 ]
