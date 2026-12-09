@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-07/the-china-show-12-7-2026-video",
-    "title": "Wall Street's 23-Hour Trading Day Gets Underway in Asia",
-    "titleZh": "華爾街23小時交易日在亞洲開始",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-07/the-china-show-12-7-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-07T07:01:49.560Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/russia-tests-landing-system-for-long-delayed-crewed-spacecraft",
-    "title": "Russia Tests Landing System for Long-Delayed Crewed Spacecraft",
-    "titleZh": "俄羅斯測試延遲已久的載人太空船著陸系統",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/russia-tests-landing-system-for-long-delayed-crewed-spacecraft",
-    "image": null,
-    "pushedAt": "2026-12-07T11:05:07.976Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
-    "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
-    "titleZh": "梵蒂岡報告警告天主教宗教團體成員容易受到虐待",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/world/03int-vatican-abuse-03/03int-vatican-abuse-03-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T00:07:27.989Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/transnet-restarting-durban-port-operations-after-cyberattack",
-    "title": "Transnet Restarting Durban Port Operations After Cyberattack",
-    "titleZh": "Transnet 在網路攻擊後重啟德班港口運營",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/transnet-restarting-durban-port-operations-after-cyberattack",
-    "image": null,
-    "pushedAt": "2026-12-07T07:07:53.303Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/smartnews-ipo-raises-70-million-in-tokyo-with-80-valuation-cut",
     "title": "SmartNews IPO Raises $70 Million in Tokyo With 80% Valuation Cut",
     "titleZh": "SmartNews 在東京首次公開募股 (IPO) 融資 7,000 萬美元，估值下調 80%",
@@ -7935,7 +7899,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu",
     "image": null,
-    "pushedAt": "2026-12-09T07:52:42.033Z"
+    "pushedAt": "2026-12-09T10:05:28.386Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
@@ -7944,7 +7908,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06INT-ukraine-commander-plgw/06INT-ukraine-commander-plgw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T07:53:06.454Z"
+    "pushedAt": "2026-12-09T10:05:53.228Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut",
@@ -8998,5 +8962,41 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-sees-more-colombia-business-under-anti-beijing-de-la-espriella",
     "image": null,
     "pushedAt": "2026-12-09T10:05:00.778Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
+    "title": "What to Watch at the Federal Reserve’s December Meeting",
+    "titleZh": "聯準會 12 月會議看點",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-preview-cpvm/09dc-fed-preview-cpvm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T10:06:20.156Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+    "title": "These Documents Are Missing From the Epstein Files",
+    "titleZh": "愛潑斯坦檔案中缺少這些文件",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09inv-epstein-illo/09inv-epstein-illo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T10:06:25.345Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/business/retirement-submission.html",
+    "title": "Are You Thinking About Retiring? We Want to Hear From You.",
+    "titleZh": "您正在考慮退休嗎？我們希望收到您的來信。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/business/retirement-submission.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07-exit-strategy-call-out-topart-01-mqvf/07-exit-strategy-call-out-topart-01-mqvf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T10:06:30.289Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
+    "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
+    "titleZh": "俄羅斯在印度的石油前哨如何將燃料運回國內",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-India-RussianOil-PROMO-01/09Biz-India-RussianOil-01-pfzj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T10:06:35.731Z"
   }
 ]
