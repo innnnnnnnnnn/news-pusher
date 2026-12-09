@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106",
-    "title": "FirstFT: Chinese smugglers reroute AI chips through Europe",
-    "titleZh": "FirstFT：人工智慧加密警告引發美國公司“恐慌和困惑”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-09T21:46:21.720Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
-    "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
-    "titleZh": "川普威脅稱，如果政府關門，將停止對烏克蘭的援助",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-trump-shutdown-qkvb/07dc-trump-shutdown-qkvb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T09:25:25.919Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
     "title": "Haley Stevens, Democratic Outcast, Plans to Meet With Trump",
     "titleZh": "民主黨棄兒海莉史蒂文斯計劃與川普會面",
@@ -6234,7 +6216,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F68fd5b72-c94c-4cc6-bdcb-36349cb47dbd.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-09T19:33:37.681Z"
+    "pushedAt": "2026-12-09T21:56:54.422Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/norway-wealth-fund-warns-of-global-erosion-of-shareholder-rights",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/yen-reaches-weakest-level-since-july-as-fed-hikes-interest-rates",
     "image": null,
     "pushedAt": "2026-12-09T21:51:43.500Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-deals-12-9-2026-video",
+    "title": "Women, Money & Power, SpaceX-Tesla Merger Nixed",
+    "titleZh": "女性、金錢與權力，SpaceX 與特斯拉的合併被否決",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-deals-12-9-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-09T21:57:22.443Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-keeps-selic-at-13-75-as-inflation-lula-fiscal-fears-linger",
+    "title": "Brazil Keeps Selic at 13.75% as Inflation, Lula Fiscal Fears Linger",
+    "titleZh": "由於通膨、盧拉財政擔憂揮之不去，巴西將Selic維持在13.75%",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-keeps-selic-at-13-75-as-inflation-lula-fiscal-fears-linger",
+    "image": null,
+    "pushedAt": "2026-12-09T21:57:29.927Z"
   }
 ]
