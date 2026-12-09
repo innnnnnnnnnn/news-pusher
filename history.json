@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
-    "title": "Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
-    "titleZh": "對川普關於人工智慧的聲明進行事實查核",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/dc-factcheck-pczk/dc-factcheck-pczk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T00:32:39.590Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/billions-of-ai-junk-bonds-on-deck-from-applied-digital-terawulf",
-    "title": "Billions of AI Junk Bonds on Deck From Applied Digital, TeraWulf",
-    "titleZh": "Applied Digital、TeraWulf 推出數十億人工智慧垃圾債券",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/billions-of-ai-junk-bonds-on-deck-from-applied-digital-terawulf",
-    "image": null,
-    "pushedAt": "2026-12-07T22:29:20.987Z"
-  },
-  {
     "id": "https://flipso.com/p/08842c1d02e35d7bab824fb76911e416",
     "title": "Own this website 2026-12-07 18:00",
     "titleZh": "擁有本網站 2026-12-07 18:00",
@@ -8998,5 +8980,23 @@
     "url": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
     "image": null,
     "pushedAt": "2026-12-09T18:45:12.435Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+    "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+    "titleZh": "Anthropic 的人工智慧發現如何引發一場保護網路的競賽",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T18:45:42.594Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html",
+    "title": "Not Fit to Print: What Steven Cheung’s Attack Dog Style Revealed About the White House",
+    "titleZh": "不適合印刷：張史蒂文的攻擊狗風格揭示了白宮的什麼",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-cheung-bljt/09dc-cheung-bljt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T18:45:45.774Z"
   }
 ]
