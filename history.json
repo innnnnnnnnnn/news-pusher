@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/features/2026-12-08/bloomberg-africa-startups-to-watch-list-2027-how-to-apply",
-    "title": "Bloomberg Africa Startups to Watch List 2027: How to Apply",
-    "titleZh": "彭博社非洲新創公司 2027 年觀察名單：如何申請",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/features/2026-12-08/bloomberg-africa-startups-to-watch-list-2027-how-to-apply",
-    "image": null,
-    "pushedAt": "2026-12-08T12:26:13.969Z"
-  },
-  {
-    "id": "https://www.ft.com/content/49e2d81c-a324-47c6-9d10-ab733a393986",
-    "title": "Embryo research limit should be extended to 30 days, says UK bioethics body",
-    "titleZh": "英國生物倫理機構表示胚胎研究期限應延長至 30 天",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/49e2d81c-a324-47c6-9d10-ab733a393986?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T04:06:23.480Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm",
     "title": "Nvidia Gave China Assurances to Win Approval to Buy Israeli Firm",
     "titleZh": "英偉達向中國做出保證，以贏得收購以色列公司的批准",
@@ -1599,7 +1581,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-israel-haredim-1-lhvt/08int-israel-haredim-1-lhvt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T20:23:54.154Z"
+    "pushedAt": "2026-12-09T22:50:48.358Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
@@ -5063,8 +5045,8 @@
     "titleZh": "高能源成本給英國水泥和化學品製造商帶來壓力",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3d9bfb16-fab1-465a-b06f-94378317f2c9?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-09T13:57:56.629Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F92189b8b-cea1-4bd3-a790-c5a5a2b94161.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-09T22:49:55.144Z"
   },
   {
     "id": "https://www.ft.com/content/abce19f9-11c2-4a01-8703-0ff163549fd2",
@@ -8520,7 +8502,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/-648b-care-economy-to-benefit-from-ai-harkless-moore-video",
     "image": null,
-    "pushedAt": "2026-12-09T20:23:25.683Z"
+    "pushedAt": "2026-12-09T22:50:23.113Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/europe-rewrites-merger-playbook-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/rbnz-wary-sustained-low-currency-may-fan-inflation-silk-says",
     "image": null,
     "pushedAt": "2026-12-09T22:49:25.632Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-09/libby-leffler-on-tech-earnings-ai-capex-outlook-video",
+    "title": "Libby Leffler on Tech Earnings, AI Capex Outlook",
+    "titleZh": "Libby Leffler 談科技獲利、人工智慧資本支出展望",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/libby-leffler-on-tech-earnings-ai-capex-outlook-video",
+    "image": null,
+    "pushedAt": "2026-12-09T22:51:17.818Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls",
+    "title": "OpenAI Is Testing Ability for AI Tool to Make Outbound Calls",
+    "titleZh": "OpenAI 正在測試 AI 工具撥打外線電話的能力",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls",
+    "image": null,
+    "pushedAt": "2026-12-09T22:51:22.128Z"
   }
 ]
