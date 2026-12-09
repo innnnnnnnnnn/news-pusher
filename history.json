@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-    "title": "The Public Interrogation of Jensen Huang",
-    "titleZh": "黃仁勳的公開審訊",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04daily-nvidia-hearing-gjvz/04daily-nvidia-hearing-gjvz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T21:04:49.836Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/investors-seeking-income-turn-to-active-etfs-framsted-video",
     "title": "Investors Looking For Income Turn to Active ETFs: Framsted",
     "titleZh": "Framsted 尋求收入的投資者轉向活躍 ETF",
@@ -3957,7 +3948,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
     "image": null,
-    "pushedAt": "2026-12-09T17:26:31.829Z"
+    "pushedAt": "2026-12-09T19:52:18.505Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids",
@@ -4578,7 +4569,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-are-well-advised",
     "image": null,
-    "pushedAt": "2026-12-09T17:27:26.348Z"
+    "pushedAt": "2026-12-09T19:52:43.248Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-theworld-israel-eisenkot-ztmh-promo/08int-theworld-israel-eisenkot-ztmh-promo-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-09T19:51:49.890Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-09/rate-hike-will-help-fed-hit-inflation-goal-warsh-says-video",
+    "title": "Rate Hike Will Help Fed Hit Inflation Goal, Warsh Says",
+    "titleZh": "沃什表示，升息將有助於聯準會實現通膨目標",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/rate-hike-will-help-fed-hit-inflation-goal-warsh-says-video",
+    "image": null,
+    "pushedAt": "2026-12-09T19:53:10.436Z"
   }
 ]
