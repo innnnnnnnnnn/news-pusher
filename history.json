@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-    "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
-    "titleZh": "特斯拉和 SpaceX 放棄合併談判",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-tesla-spacex-sub-kwcq/07biz-tesla-spacex-sub-kwcq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T14:33:43.355Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/ai-debt-binge-is-upending-a-40-year-norm-in-the-us-bond-market",
     "title": "AI Debt Binge Is Upending a 40-Year Norm in the US Bond Market",
     "titleZh": "AI 債務狂潮正在顛覆美國債券市場 40 年來的常態",
@@ -1932,7 +1923,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-pulte-budgetcuts-bkvf/07biz-pulte-budgetcuts-bkvf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T12:32:05.259Z"
+    "pushedAt": "2026-12-09T14:45:25.563Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
@@ -4947,7 +4938,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
     "image": null,
-    "pushedAt": "2026-12-09T12:32:29.859Z"
+    "pushedAt": "2026-12-09T14:45:50.422Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
@@ -6922,12 +6913,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/corn-falls-to-two-week-low-on-weak-demand-for-exports-ethanol",
-    "title": "Wheat Falls to Eight-Month Low as Dollar Strength Hurts Demand",
+    "title": "Wheat Falls to Nine-Month Low as Dollar Strength Hurts Demand",
     "titleZh": "由於出口和乙醇需求疲軟，玉米跌至兩週低點",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/corn-falls-to-two-week-low-on-weak-demand-for-exports-ethanol",
     "image": null,
-    "pushedAt": "2026-12-09T12:32:55.864Z"
+    "pushedAt": "2026-12-09T14:46:16.574Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/asian-stocks-slide-as-ai-trade-concerns-deepen-video",
@@ -7278,7 +7269,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d9b07d47-efce-4201-9cc1-e8ab46b7abf8",
     "image": null,
-    "pushedAt": "2026-12-09T12:33:23.888Z"
+    "pushedAt": "2026-12-09T14:46:41.607Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/opinion/kyiv-attacks-putin-russia-ukraine.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/google-teases-new-ai-minis-to-handle-recurring-business-tasks",
     "image": null,
     "pushedAt": "2026-12-09T14:44:57.114Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate",
+    "title": "Bank of Canada Hikes to 2.75%, Sees Neutral Stance Appropriate",
+    "titleZh": "加拿大央行升息至 2.75%，認為中性立場合適",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate",
+    "image": null,
+    "pushedAt": "2026-12-09T14:47:09.435Z"
   }
 ]
