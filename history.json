@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
-    "title": "These Classic Cars Also Have a Secret Weapon",
-    "titleZh": "這些經典汽車也有一個秘密武器",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/business/wheels-retromod-3/wheels-retromod-3-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T10:01:36.542Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/uk-startup-reveals-new-satellite-images-as-iran-war-boosts-need",
-    "title": "UK Startup Reveals Satellite Images as Iran War Boosts Need",
-    "titleZh": "伊朗戰爭增加了需求，英國新創公司展示了新的衛星圖像",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-startup-reveals-new-satellite-images-as-iran-war-boosts-need",
-    "image": null,
-    "pushedAt": "2026-12-07T18:54:46.404Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
     "title": "Is There Life Beyond Earth?",
     "titleZh": "地球之外還有生命嗎？",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
     "image": "https://static01.nyt.com/images/2026/12/07/world/middleeast/Thumb1/Thumb1-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-09T11:47:46.696Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+    "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+    "titleZh": "黎巴嫩抗議活動封鎖道路，真主黨支持者加劇與政府的對峙",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Lebanon-Strike-01-ljzk/09Lebanon-Strike-01-ljzk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T11:48:20.008Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
+    "title": "Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?",
+    "titleZh": "住房很貴。繁文縟節讓事情變得更糟。人工智慧可以嗎？幫助？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
+    "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-AIPermit-hqzf/01biz-AIPermit-hqzf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T11:48:24.526Z"
   }
 ]
