@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html",
-    "title": "So Your Flight Got Canceled. Be Grateful.",
-    "titleZh": "所以您的航班被取消了。心存感激。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/opinion/07patterson/07patterson-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T04:20:42.144Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/uk-tories-vow-to-scrap-oft-criticized-tax-on-share-purchases",
-    "title": "UK Tories Vow to Scrap Oft-Criticized Tax on Share Purchases",
-    "titleZh": "英國保守黨誓言取消飽受批評的股票購買稅",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-tories-vow-to-scrap-oft-criticized-tax-on-share-purchases",
-    "image": null,
-    "pushedAt": "2026-12-08T12:42:10.124Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
     "title": "Stocks Stage Cautious Comeback as Nvidia Whipsaws: Markets Wrap",
     "titleZh": "英偉達陷入困境擾亂人工智慧交易，亞洲股市下跌：市場結束",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/rubio-calls-for-review-of-ai-chip-diversion-to-china-video",
     "image": null,
     "pushedAt": "2026-12-09T20:59:05.209Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+    "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
+    "titleZh": "聯準會會議和升息決定的要點。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-takeaways-btjp/09dc-fed-takeaways-btjp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T21:04:53.367Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe",
+    "title": "JBS, National Beef Targeted by USDA in New Meatpacker Probe",
+    "titleZh": "美國農業部針對 JBS 和 National Beef 進行新的 Meatpacker 調查",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe",
+    "image": null,
+    "pushedAt": "2026-12-09T21:04:55.300Z"
   }
 ]
