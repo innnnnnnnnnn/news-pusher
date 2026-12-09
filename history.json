@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ae66c6ae-be07-4620-ad56-aa1618091e99",
-    "title": "US insurer Brighthouse walks away from $4.1bn sale",
-    "titleZh": "美國保險公司 Brighthouse 放棄 41 億美元的出售",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ae66c6ae-be07-4620-ad56-aa1618091e99?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T01:57:41.135Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins",
-    "title": "Anthropic CEO Says US Shouldn’t Pause AI Unless China Joins",
-    "titleZh": "Anthropic執行長表示，除非中國加入，否則美國不應暫停人工智慧",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins",
-    "image": null,
-    "pushedAt": "2026-12-07T13:11:00.248Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
     "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "titleZh": "川普表示聯準會主席打電話給他是為了讚揚強勁的經濟",
@@ -7296,7 +7278,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/korea-trade-chief-pushes-back-on-us-claims-of-chip-overcapacity",
     "image": null,
-    "pushedAt": "2026-12-09T08:41:31.290Z"
+    "pushedAt": "2026-12-09T10:53:30.750Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/chinese-stocks-seek-fresh-catalyst-from-key-economic-meeting",
@@ -8565,7 +8547,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb3d2e306-a6f4-4364-bff6-0122bcdf6115.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-09T08:42:01.663Z"
+    "pushedAt": "2026-12-09T10:53:54.928Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/aware-super-ceo-urges-selective-data-center-investment-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/franklin-s-johnson-says-private-equity-a-little-stuck-video",
     "image": null,
     "pushedAt": "2026-12-09T10:53:03.310Z"
+  },
+  {
+    "id": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21",
+    "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
+    "titleZh": "拉加德表示數位歐元將比穩定幣“好得多”",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-09T10:54:22.203Z"
+  },
+  {
+    "id": "https://www.ft.com/content/095f378f-3d84-4c3f-ab27-b50da4009bd7",
+    "title": "Funding the BBC requires honesty, not clever taxes",
+    "titleZh": "資助 BBC 需要誠實，而不是聰明的稅收",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/095f378f-3d84-4c3f-ab27-b50da4009bd7?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-09T10:54:27.126Z"
   }
 ]
