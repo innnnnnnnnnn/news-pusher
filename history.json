@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/d6584362-f8cd-4fa3-9ea5-833d2b5dac1a",
-    "title": "Eisenkot’s gambit to oust Netanyahu",
-    "titleZh": "以色列反對派企圖推翻內塔尼亞胡",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d6584362-f8cd-4fa3-9ea5-833d2b5dac1a?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T01:08:33.198Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html",
-    "title": "Chuck Schumer’s Real Victory",
-    "titleZh": "查克·舒默知道如何獲勝——以及何時停止",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dionne-bfqt/07dionne-bfqt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-07T16:41:11.528Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
     "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
     "titleZh": "特斯拉和 SpaceX 放棄合併談判",
@@ -3525,7 +3507,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-indonesia-freedom-tpzb/08int-indonesia-freedom-tpzb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T12:31:40.611Z"
+    "pushedAt": "2026-12-09T14:44:24.948Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/currie-says-gas-oil-markets-underestimate-hormuz-risks-video",
@@ -8592,7 +8574,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/limak-says-mideast-needs-more-infrastructure-investment-video",
     "image": null,
-    "pushedAt": "2026-12-09T12:31:12.833Z"
+    "pushedAt": "2026-12-09T14:43:59.854Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07uk-stonehenge-weddings-01-ltmk/07uk-stonehenge-weddings-01-ltmk-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-09T14:38:02.944Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-09/inspired-capital-warns-of-catastrophic-losses-in-ai-video",
+    "title": "Inspired Capital Warns of 'Catastrophic Losses' in AI (Video)",
+    "titleZh": "Inspired Capital 警告人工智慧將造成「災難性損失」（影片）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/inspired-capital-warns-of-catastrophic-losses-in-ai-video",
+    "image": null,
+    "pushedAt": "2026-12-09T14:44:52.563Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-09/google-teases-new-ai-minis-to-handle-recurring-business-tasks",
+    "title": "Google Teases New AI ‘Minis’ To Handle Recurring Business Tasks",
+    "titleZh": "谷歌推出新的人工智慧「迷你」來處理重複的業務任務",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/google-teases-new-ai-minis-to-handle-recurring-business-tasks",
+    "image": null,
+    "pushedAt": "2026-12-09T14:44:57.114Z"
   }
 ]
