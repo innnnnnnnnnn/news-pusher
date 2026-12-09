@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-07/active-fixed-income-to-revive-in-2027-allspring-ceo-video",
-    "title": "Active, Fixed Income To Revive in 2027: Allspring CEO",
-    "titleZh": "Allspring 執行長：主動型固定收益將於 2027 年復甦",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-07/active-fixed-income-to-revive-in-2027-allspring-ceo-video",
-    "image": null,
-    "pushedAt": "2026-12-08T09:21:03.243Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html",
     "title": "Congress Isn’t Done With Jensen Huang",
     "titleZh": "國會還沒有結束黃仁勳的決定",
@@ -7755,7 +7746,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07db-A24-funding-01-mfqz/07db-A24-funding-01-mfqz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T19:20:41.453Z"
+    "pushedAt": "2026-12-09T21:48:07.835Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/electronic-arts-co-founder-gamification-of-everything-video",
@@ -8394,7 +8385,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch-video",
     "image": null,
-    "pushedAt": "2026-12-09T19:19:22.977Z"
+    "pushedAt": "2026-12-09T21:47:42.277Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-investor-cuts-stake-as-ai-spending-growth-slows-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
     "image": null,
     "pushedAt": "2026-12-09T21:47:13.479Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
+    "title": "America needs more Buffett, less bitcoin",
+    "titleZh": "美國需要更多的巴菲特，而不是比特幣",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
+    "image": null,
+    "pushedAt": "2026-12-09T21:48:36.738Z"
   }
 ]
