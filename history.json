@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
-    "title": "New York Times Co. to Buy Letterboxd for $330 Million",
-    "titleZh": "紐約時報公司將以 3.3 億美元收購 Letterboxd",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/LETTERBOXD-nyt-kpgv/LETTERBOXD-nyt-kpgv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T14:17:31.896Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-07/iran-linked-gas-tankers-struck-as-us-steps-up-blockade-pressure",
     "title": "Iran-Linked Gas Tankers Hit as US Steps Up Blockade Pressure",
     "titleZh": "美國加大封鎖壓力，與伊朗有關的油輪遭遇攻擊",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00israel-blog-process-vwbm/00israel-blog-process-vwbm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-09T15:25:28.710Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
+    "title": "Gaming Out the Fates of SpaceX and Tesla",
+    "titleZh": "SpaceX 和 Tesla 的命運博弈",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
+    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07db-musk-spcx-klqf/07db-musk-spcx-klqf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T15:25:57.829Z"
   }
 ]
