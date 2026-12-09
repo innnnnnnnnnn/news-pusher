@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-    "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-    "titleZh": "敘利亞軍官在沙烏地阿拉伯事件中喪生",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-    "image": null,
-    "pushedAt": "2026-12-07T20:26:52.579Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/chinaamc-and-ifast-ceos-on-new-singapore-listed-etfs-video",
     "title": "ChinaAMC and iFAST CEOs on New Singapore-Listed ETFs",
     "titleZh": "華夏基金和奕豐執行長談新在新加坡上市的ETF",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/afghanistan-pakistan-trade-strikes-after-deadly-mine-attack",
     "image": null,
     "pushedAt": "2026-12-09T05:53:13.497Z"
+  },
+  {
+    "id": "https://www.ft.com/content/1a2eac77-860d-482d-aa5a-3a0622d9cd16",
+    "title": "Trump media group’s bitcoin bet unravels",
+    "titleZh": "川普媒體集團的比特幣賭注失敗",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/1a2eac77-860d-482d-aa5a-3a0622d9cd16?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-09T05:58:23.043Z"
   }
 ]
