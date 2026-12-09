@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
-    "title": "The Democrats’ plans to help Ukraine",
-    "titleZh": "民主黨幫助烏克蘭的計劃",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/united-states/2026/12/02/the-democrats-plans-to-help-ukraine",
-    "image": null,
-    "pushedAt": "2026-12-09T12:43:23.450Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-07/zday-etf-built-for-this-security-moment-hougan-video",
     "title": "'ZDAY' ETF Built For This Security Moment: Hougan",
     "titleZh": "「ZDAY」ETF 專為這個安全時刻打造：Hougan",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-09/2026-bloomberg-tech-london-highlights-video",
     "image": null,
     "pushedAt": "2026-12-09T20:45:24.146Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
+    "title": "Is World War III Closer Than We Think?",
+    "titleZh": "第三次世界大戰比我們想像的更近嗎？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-theworld-ideas-ww3-01-hkpq-promo/10int-theworld-ideas-ww3-01-hkpq-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-09T20:45:53.840Z"
   }
 ]
