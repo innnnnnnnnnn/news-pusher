@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/us-soldier-heads-to-trial-over-polymarket-bets-video",
-    "title": "US Soldier Heads to Trial Over Polymarket Bets",
-    "titleZh": "美國士兵因多市場投注而受審",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/us-soldier-heads-to-trial-over-polymarket-bets-video",
-    "image": null,
-    "pushedAt": "2026-12-09T01:15:17.288Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
     "title": "Wells Fargo Investment Institute Sees Earnings Driving 2027 Stock Market Gains",
     "titleZh": "富國銀行投資研究所認為獲利將推動 2027 年股市上漲",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/cb4ea4cc-6227-4101-9969-c6e006a090b0?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5a67e606-5a58-4acc-a486-d83e0525acce.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-10T17:05:07.852Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
+    "title": "A.I. Encryption Alarm Bells",
+    "titleZh": "人工智慧.加密警鐘",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-theworld-ai-rogue-plht-promo/09int-theworld-ai-rogue-plht-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T17:05:36.205Z"
   }
 ]
