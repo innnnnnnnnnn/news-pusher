@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-    "title": "Breaking Ukraine’s Will",
-    "titleZh": "打破烏克蘭的意志",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-theworld-ukraine-01-tghp-promo/07int-theworld-ukraine-01-tghp-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T16:06:07.459Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
     "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
     "titleZh": "也門胡塞武裝攻擊利雅德沙烏地阿拉伯摩天大樓",
@@ -7089,7 +7080,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-brief-12-10-2026-video",
     "image": null,
-    "pushedAt": "2026-12-10T18:20:19.410Z"
+    "pushedAt": "2026-12-10T20:45:57.905Z"
   },
   {
     "id": "https://www.ft.com/content/37d94ee8-557a-49db-968f-d67e42c1ec96",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-eisenkot-speech-lqjm/10israel-blog-eisenkot-speech-lqjm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-10T20:41:28.463Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
+    "title": "The Year’s Best Performances",
+    "titleZh": "年度最佳表演",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
+    "image": null,
+    "pushedAt": "2026-12-10T20:46:25.694Z"
   }
 ]
