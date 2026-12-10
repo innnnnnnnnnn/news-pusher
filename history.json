@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/accenture-s-dismissed-americas-ceo-to-cede-13-million-in-stock",
-    "title": "Accenture’s Dismissed Americas CEO to Cede $13 Million in Stock",
-    "titleZh": "埃森哲解僱美洲區執行長並割讓 1,300 萬美元股票",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/accenture-s-dismissed-americas-ceo-to-cede-13-million-in-stock",
-    "image": null,
-    "pushedAt": "2026-12-08T18:19:00.440Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-president.html",
-    "title": "Here’s the latest.",
-    "titleZh": "這是最新的。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-president.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-ocasio-cortez-top-01-vkqc/08pol-ocasio-cortez-top-01-vkqc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T13:31:05.672Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/retail-traders-ditch-yolo-mindset-with-fastest-exit-since-2017",
     "title": "Retail Crowd Sold Stocks at Fastest Pace Since 2017 in November",
     "titleZh": "零售交易商以 2017 年以來最快的速度擺脫「YOLO」思維",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/c111aa34-4f44-46bf-baac-3940490e927c?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-10T11:48:34.074Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
+    "title": "ECB Expands Bank AI Probe as Worry Over Unseen Risks Grows",
+    "titleZh": "隨著對看不見的風險的擔憂加劇，歐洲央行擴大了銀行人工智慧調查",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-expands-bank-ai-probe-as-worry-over-unseen-risks-grows",
+    "image": null,
+    "pushedAt": "2026-12-10T11:49:02.865Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/putin-moves-to-revive-grain-exports-curbed-by-black-sea-attacks",
+    "title": "Putin Moves to Revive Grain Exports Curbed by Black Sea Attacks",
+    "titleZh": "普丁採取行動重振因黑海襲擊而受阻的糧食出口",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/putin-moves-to-revive-grain-exports-curbed-by-black-sea-attacks",
+    "image": null,
+    "pushedAt": "2026-12-10T11:49:08.726Z"
   }
 ]
