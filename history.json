@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/leaders/2026/12/03/if-europe-does-not-treat-startups-better-it-will-lose-more-to-america",
-    "title": "If Europe does not treat startups better, it will lose more to America",
-    "titleZh": "如果歐洲不更好地對待新創企業，它將輸給美國更多",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/leaders/2026/12/03/if-europe-does-not-treat-startups-better-it-will-lose-more-to-america",
-    "image": null,
-    "pushedAt": "2026-12-10T10:13:28.346Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/08/science/nasa-astronaut-dreidel-zero-gravity-hannukah.html",
-    "title": "Watch This NASA Astronaut Spin a Dreidel in Zero Gravity",
-    "titleZh": "觀看這位 NASA 宇航員在零重力下旋轉陀螺",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/science/nasa-astronaut-dreidel-zero-gravity-hannukah.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/08SCI-HANUKKAH-SPACE-99299-cover/08SCI-HANUKKAH-SPACE-99299-cover-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-09T00:14:43.547Z"
-  },
-  {
     "id": "https://www.economist.com/international/2026/12/08/gulf-allies-are-angry-with-donald-trump-and-democrats-alike",
     "title": "Gulf allies are angry with Donald Trump and Democrats alike",
     "titleZh": "海灣盟友對唐納德·特朗普和民主黨人都感到憤怒",
@@ -4767,7 +4749,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-10T16:29:59.920Z"
+    "pushedAt": "2026-12-10T19:00:21.842Z"
   },
   {
     "id": "https://www.ft.com/content/a8daa3ef-3553-46d1-99c9-f6f2a4e0a32d",
@@ -7809,7 +7791,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-france-kolinka-obit-02-zfwh/10int-france-kolinka-obit-02-zfwh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T16:30:25.562Z"
+    "pushedAt": "2026-12-10T19:00:46.151Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/chanel-ceo-leena-nair-the-david-rubenstein-show-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
     "image": null,
     "pushedAt": "2026-12-10T18:59:54.302Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
+    "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
+    "titleZh": "哥倫比亞的雙無人機襲擊表明針對城市的攻擊越來越多",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-colombia-drones-01-flpq/10int-colombia-drones-01-flpq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T19:01:11.646Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo",
+    "title": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO",
+    "titleZh": "黃仁勳重新擔任執行長後，英偉達將抹去 9,520 億美元的漲幅",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo",
+    "image": null,
+    "pushedAt": "2026-12-10T19:01:15.993Z"
   }
 ]
