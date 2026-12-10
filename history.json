@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc",
-    "title": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13",
-    "titleZh": "胡塞武裝襲擊沙烏地阿拉伯首都王國塔",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fcfaf0530-9ee0-4fac-a981-0d3c1b85469f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-10T01:52:38.661Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-    "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-    "titleZh": "官員稱，胡塞武裝襲擊沙烏地阿拉伯標誌性摩天大樓，造成 13 人受傷",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-    "image": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T20:14:04.785Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-09/india-share-placements-top-10-billion-amid-corporate-fundraising-rush",
     "title": "India Share Placements Top $10 Billion Amid Corporate Fundraising Rush",
     "titleZh": "企業融資熱潮中印度股票配額突破 100 億美元",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/blackstone-backed-rowan-plans-1-25-billion-abs-for-data-center",
     "image": null,
     "pushedAt": "2026-12-10T21:41:15.237Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/jensen-huang-faces-house-intelligence-committee-nvidia-files-10-q",
+    "title": "Jensen Huang Faces House Intelligence Committee, Nvidia Files 10-Q",
+    "titleZh": "黃仁勳面對眾議院情報委員會，Nvidia 文件 10-Q",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/jensen-huang-faces-house-intelligence-committee-nvidia-files-10-q",
+    "image": null,
+    "pushedAt": "2026-12-10T21:41:44.073Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-10/google-s-new-smart-glasses-are-worthy-rival-to-meta-s-video",
+    "title": "Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans",
+    "titleZh": "谷歌的新款智慧眼鏡堪與 Meta 的雷朋眼鏡媲美",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-10/google-s-new-smart-glasses-are-worthy-rival-to-meta-s-video",
+    "image": null,
+    "pushedAt": "2026-12-10T21:41:48.113Z"
   }
 ]
