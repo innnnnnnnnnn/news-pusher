@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-    "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
-    "titleZh": "人工智慧.可能威脅數位安全的重要工具，美國國家安全局恐懼",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/us/DC-NSA/DC-NSA-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T19:57:18.785Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
     "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
     "titleZh": "OpenAI 爭先恐後地阻止人工智慧的內部《叛變特工》",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/meta-loses-top-court-spat-over-eu-s-antitrust-document-demands",
     "image": null,
     "pushedAt": "2026-12-10T08:59:16.623Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+    "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+    "titleZh": "為什麼艾森科特作為以色列領導人的未來可能取決於徵兵問題",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-israel-haredim-1-lhvt/08int-israel-haredim-1-lhvt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T08:59:43.168Z"
   }
 ]
