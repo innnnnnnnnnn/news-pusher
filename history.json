@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/a9bc829b-a0a9-4e61-a138-38db5e70f4df",
-    "title": "How Isabella of Castile made Spain a global financial power",
-    "titleZh": "卡斯提爾的伊莎貝拉如何讓西班牙成為全球金融強國",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a9bc829b-a0a9-4e61-a138-38db5e70f4df?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-09T09:36:34.653Z"
-  },
-  {
-    "id": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58",
-    "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
-    "titleZh": "隨著加密貨幣價格暴跌，川普媒體集團 25 億美元的比特幣押注落空",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3dc577ac-9984-4e33-9b70-530a1c960884.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-09T21:15:23.506Z"
-  },
-  {
     "id": "https://ig.ft.com/south-china-sea/",
     "title": "China’s maritime land grab",
     "titleZh": "北京試圖控制南中國海",
@@ -4505,8 +4487,8 @@
     "titleZh": "聯準會鷹派預測後美股將下跌",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0bb08539-d29d-45b3-81ff-52ad7a435a98.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-10T20:44:44.211Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F189ec8ca-d273-466b-ae67-eb64da35b6d5.png?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-10T23:10:36.592Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-cuts-jensen-huang-s-salary-to-1-video",
@@ -6549,7 +6531,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/biz-airbus-engines-fqtc/biz-airbus-engines-fqtc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T20:45:32.034Z"
+    "pushedAt": "2026-12-10T23:11:01.684Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-brief-12-10-2026-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/rbnz-urges-people-to-consider-second-bank-account-on-cyber-risks",
     "image": null,
     "pushedAt": "2026-12-10T23:10:06.450Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+    "title": "Latest Oil Market News and Analysis for Dec. 11",
+    "titleZh": "12 月 11 日最新石油市場新聞與分析",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+    "image": null,
+    "pushedAt": "2026-12-10T23:11:28.669Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/peru-central-bank-unexpectedly-halts-interest-rate-increases",
+    "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
+    "titleZh": "秘魯央行意外停止升息",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/peru-central-bank-unexpectedly-halts-interest-rate-increases",
+    "image": null,
+    "pushedAt": "2026-12-10T23:11:31.814Z"
   }
 ]
