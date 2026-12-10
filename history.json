@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e",
-    "title": "How Poland caught up with Japan and Britain",
-    "titleZh": "波蘭如何趕上日本和英國",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T21:46:56.609Z"
-  },
-  {
     "id": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8",
     "title": "The US Fed should hold its nerve on inflation",
     "titleZh": "聯準會應對通膨保持冷靜",
@@ -1959,7 +1950,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-India-RussianOil-PROMO-01/09Biz-India-RussianOil-01-pfzj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T16:18:11.376Z"
+    "pushedAt": "2026-12-10T18:49:06.162Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-10T18:48:38.873Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+    "title": "Nvidia Says It Will Control Where Chips Are Used, Keep Ownership",
+    "titleZh": "英偉達表示將控制晶片的使用地點並保留所有權",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+    "image": null,
+    "pushedAt": "2026-12-10T18:49:33.536Z"
   }
 ]
