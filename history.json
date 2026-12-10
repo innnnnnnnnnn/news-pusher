@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/4cdc9af6-df12-417f-abdc-12ebc7529382",
-    "title": "Spain’s next PM to inherit slowing economy and mountain of debt",
-    "titleZh": "西班牙新首相將接手經濟放緩和巨額債務",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/4cdc9af6-df12-417f-abdc-12ebc7529382?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T11:04:36.399Z"
-  },
-  {
-    "id": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0",
-    "title": "Chinese smugglers reroute AI chips through Europe",
-    "titleZh": "中國走私者透過歐洲改變人工智慧晶片路線",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T01:25:23.586Z"
-  },
-  {
-    "id": "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590",
-    "title": "South Korea holds opportunities beyond the chipmakers",
-    "titleZh": "韓國擁有晶片製造商以外的機遇",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/18bce808-d523-49ae-b7dc-40620d504590?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T15:29:37.121Z"
-  },
-  {
     "id": "https://www.ft.com/content/873be29d-359f-4240-be3b-e9d1faeae3b8",
     "title": "Democrats prepare to exert investigative powers",
     "titleZh": "民主黨準備行使調查權",
@@ -5856,7 +5829,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
     "image": "https://static01.nyt.com/images/2026/12/07/world/middleeast/Thumb1/Thumb1-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T23:28:53.072Z"
+    "pushedAt": "2026-12-10T01:50:19.778Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
@@ -5865,7 +5838,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Lebanon-Strike-01-ljzk/09Lebanon-Strike-01-ljzk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T23:29:17.820Z"
+    "pushedAt": "2026-12-10T01:50:44.951Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/6375f95a-718e-429b-a18d-7a5ad1667231?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-10T01:49:51.933Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
+    "title": "House Passes Bill Limiting Stock Trades Across the Government",
+    "titleZh": "眾議院通過限制政府股票交易的法案",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-cong-stocks-pfhm/09dc-cong-stocks-pfhm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T01:51:12.157Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/pharmacist-who-started-on-3-a-month-is-now-billionaire-in-india",
+    "title": "Pharmacist Who Started On $3 a Month Is Now Billionaire in India",
+    "titleZh": "每月收入 3 美元的藥劑師如今成為印度億萬富翁",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/pharmacist-who-started-on-3-a-month-is-now-billionaire-in-india",
+    "image": null,
+    "pushedAt": "2026-12-10T01:51:15.320Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-07/from-jpmorgan-to-lg-tracking-global-cyberattacks-and-outages",
+    "title": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
+    "titleZh": "從摩根大通到雀巢：追蹤網路攻擊與中斷",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/from-jpmorgan-to-lg-tracking-global-cyberattacks-and-outages",
+    "image": null,
+    "pushedAt": "2026-12-10T01:51:18.299Z"
   }
 ]
