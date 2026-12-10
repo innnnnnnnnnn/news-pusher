@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images",
-    "title": "Google Debuts Updated AI Model for Generating, Editing Images",
-    "titleZh": "谷歌首次推出用於生成、編輯圖像的更新人工智慧模型",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images",
-    "image": null,
-    "pushedAt": "2026-12-08T19:40:06.418Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-surveillance-12-8-2026-video",
-    "title": "Nvidia’s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill",
-    "titleZh": "英偉達頂尖律師反駁黃仁勳在國會山莊的證詞",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-surveillance-12-8-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-08T17:20:18.954Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
     "title": "Could A.I. Help Struggling American Farmers?",
     "titleZh": "人工智慧可以嗎？幫助陷入困境的美國農民？",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/08biz-iran-qatar-04-qlvb/08biz-iran-qatar-04-qlvb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-10T14:34:03.785Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space",
+    "title": "What to do about the increasing risk of war in space",
+    "titleZh": "如何應對日益增加的太空戰爭風險",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space",
+    "image": null,
+    "pushedAt": "2026-12-10T14:34:35.355Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
+    "title": "How to stave off a cryptographic crisis",
+    "titleZh": "如何避免密碼危機",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
+    "image": null,
+    "pushedAt": "2026-12-10T14:34:40.599Z"
   }
 ]
