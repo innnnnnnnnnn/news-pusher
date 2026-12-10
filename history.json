@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
-    "title": "Australian Arrested on Suspicion of Collecting Information for China",
-    "titleZh": "澳洲人因涉嫌為中國收集資訊被捕",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-Oz-spying-fkvj/08int-Oz-spying-fkvj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T22:52:15.292Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/china-trade-surplus-swells-closer-to-record-despite-import-surge",
     "title": "China’s Oil Buildup Keeps Trade Surplus From Topping 2025 Record",
     "titleZh": "儘管進口激增，中國貿易順差仍接近創紀錄水平",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-house-price-gauge-plunges-to-a-three-year-low",
     "image": null,
     "pushedAt": "2026-12-10T00:15:41.087Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html",
+    "title": "Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.",
+    "titleZh": "官員稱竊聽法現在必須恢復。它的文本允許更多時間。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-surveillance-mqkw/09dc-surveillance-mqkw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T00:16:11.394Z"
   }
 ]
