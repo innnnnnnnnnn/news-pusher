@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
-    "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
-    "titleZh": "AOC 在社交媒體上分享她的想法後做出了重大的參議院決定",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-aoc-ambivalence-whkg/08pol-aoc-ambivalence-whkg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T08:58:46.617Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html",
     "title": "Incoming Democrats Flex Their Muscle in Congress, Demanding Changes",
     "titleZh": "新上任的民主黨人在國會展現實力，要求變革",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/fleming-sees-ai-cycle-continuing-video",
     "image": null,
     "pushedAt": "2026-12-10T19:07:27.678Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
+    "title": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s",
+    "titleZh": "勞工部最終確定允許 401(k)s 中風險較高投資的規則",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08biz-401k-alternatives-sub-mqcg/08biz-401k-alternatives-sub-mqcg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T19:07:55.149Z"
   }
 ]
