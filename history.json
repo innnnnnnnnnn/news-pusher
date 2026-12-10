@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
-    "title": "Stocks Erase Post-Fed Losses as Bond Yields Fall: Markets Wrap",
-    "titleZh": "亞洲股市面臨人工智慧波動和聯準會利率測試：市場總結",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
-    "image": null,
-    "pushedAt": "2026-12-10T01:19:52.361Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html",
     "title": "Break Glass Now. The A.I. Emergency Is Here.",
     "titleZh": "人工智慧緊急情況來了：立即打破玻璃",
@@ -5703,7 +5694,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-Japan-journalist-pqtw/10int-Japan-journalist-pqtw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T16:46:23.302Z"
+    "pushedAt": "2026-12-10T19:17:41.858Z"
   },
   {
     "id": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/markets-test-the-fed-s-resolve-video",
     "image": null,
     "pushedAt": "2026-12-10T19:17:14.585Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/arts/nyt-critic-culture-archives.html",
+    "title": "My Life as an NYT Critic: A Tour Through the Culture Archives",
+    "titleZh": "我作為《紐約時報》評論家的生活：文化檔案館之旅",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/arts/nyt-critic-culture-archives.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/books/10critics-175-scott-illo/10critics-175-scott-illo-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-10T19:18:09.084Z"
   }
 ]
