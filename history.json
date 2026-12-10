@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/dollar-tree-evolves-at-40-video",
-    "title": "Dollar Tree Evolves at 40",
-    "titleZh": "美元樹在 40 歲時進化",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/dollar-tree-evolves-at-40-video",
-    "image": null,
-    "pushedAt": "2026-12-08T17:41:03.481Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/new-york-times-sues-spacex-s-ai-unit-for-copyright-infringement",
     "title": "New York Times Sues SpaceX AI Unit for Copyright Violations",
     "titleZh": "《紐約時報》告 SpaceX 人工智慧部門侵犯版權",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/eu-postpones-decision-on-bloc-s-seven-year-budget-until-january",
     "image": null,
     "pushedAt": "2026-12-10T13:13:54.383Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+    "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+    "titleZh": "德國選擇黨在德國部分地區掌權，這是二戰以來極右翼政黨首次掌權",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T13:14:23.296Z"
   }
 ]
