@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
-    "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
-    "titleZh": "人工智慧.儘管努力阻止兒童接觸玩具，但玩具仍然很容易購買",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-ai-toy-debacle-1/03xp-ai-toy-debacle-1-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T08:16:29.371Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/features/2026-12-08/takaichi-needs-inflation-to-beat-debt-even-if-voters-hate-it",
     "title": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It",
     "titleZh": "高市需要通貨膨脹來擊敗債務，即使選民討厭它",
@@ -2427,7 +2418,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09db-lockheed-jet-phct/09db-lockheed-jet-phct-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T16:40:54.066Z"
+    "pushedAt": "2026-12-10T19:14:05.846Z"
   },
   {
     "id": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5",
@@ -6189,7 +6180,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center",
     "image": null,
-    "pushedAt": "2026-12-10T16:42:30.880Z"
+    "pushedAt": "2026-12-10T19:14:29.675Z"
   },
   {
     "id": "https://www.ft.com/content/90b36218-393f-431f-a00f-2bfe312c9271",
@@ -7809,7 +7800,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T16:40:28.767Z"
+    "pushedAt": "2026-12-10T19:13:41.810Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/con-el-crudo-por-las-nubes-pemex-se-las-arregla-para-perder-mxhn8qn9",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video",
     "image": null,
     "pushedAt": "2026-12-10T19:13:14.411Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+    "title": "State Unemployment Benefits Systems Hit in Cyberattack",
+    "titleZh": "全國失業救濟金系統遭受網路攻擊",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-unemployment-outtage-pfhj/10dc-unemployment-outtage-pfhj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T19:14:57.805Z"
   }
 ]
