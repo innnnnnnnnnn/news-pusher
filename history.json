@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e",
-    "title": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
-    "titleZh": "隨著南方共同市場的分歧日益加深，魯拉表示巴西將單獨進行貿易談判。",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T10:13:30.247Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules",
     "title": "Microsoft, Amazon Cloud Units Hit by EU’s Big Tech Rules",
     "titleZh": "微軟、亞馬遜雲端部門受到歐盟大型科技規則的打擊",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/india-s-top-adviser-urges-more-r-d-to-capture-supply-chain-gains",
     "image": null,
     "pushedAt": "2026-12-10T06:47:10.651Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
+    "title": "Here’s the latest.",
+    "titleZh": "這是最新的。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
+    "image": null,
+    "pushedAt": "2026-12-10T06:47:38.297Z"
   }
 ]
