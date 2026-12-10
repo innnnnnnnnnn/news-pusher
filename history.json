@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/cvc-modivo-plan-off-price-venture-to-build-european-champion",
-    "title": "CVC and Poland’s Modivo to Team up in Off-Price Retail Push",
-    "titleZh": "CVC 和 Modivo 計劃低價合資打造歐洲冠軍",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/cvc-modivo-plan-off-price-venture-to-build-european-champion",
-    "image": null,
-    "pushedAt": "2026-12-08T18:55:20.565Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-    "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-    "titleZh": "巴基斯坦採礦計畫遭叛亂分子殺害 8 名人質",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T11:11:42.990Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/cybersecurity-stocks-are-ai-winners-as-hacks-expose-safety-risks",
     "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks",
     "titleZh": "駭客暴露安全風險，網路安全股票成為人工智慧贏家",
@@ -2229,7 +2211,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse",
     "image": null,
-    "pushedAt": "2026-12-10T07:23:39.328Z"
+    "pushedAt": "2026-12-10T09:35:54.765Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/lululemon-trims-outlook-turnaround-may-take-more-time-video",
@@ -5982,7 +5964,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-warren-01-lvbc/07dc-warren-01-lvbc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T07:23:16.280Z"
+    "pushedAt": "2026-12-10T09:35:31.645Z"
   },
   {
     "id": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461",
@@ -6630,7 +6612,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
     "image": null,
-    "pushedAt": "2026-12-10T07:24:02.988Z"
+    "pushedAt": "2026-12-10T09:36:17.803Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
@@ -7935,7 +7917,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-delayed-10-q-flags-possible-taiwan-fines-video",
     "image": null,
-    "pushedAt": "2026-12-10T07:24:26.578Z"
+    "pushedAt": "2026-12-10T09:36:41.619Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/warsh-calms-markets-after-hawkish-dots-3-minutes-mliv-video",
     "image": null,
     "pushedAt": "2026-12-10T09:35:05.520Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-10/-more-to-play-for-in-stocks-as-ai-adoption-spreads-7im-video",
+    "title": "'More to Play For' in Stocks as AI Adoption Spreads, 7IM Says",
+    "titleZh": "7IM 表示，隨著人工智慧的普及，股市“有更多的機會”",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-10/-more-to-play-for-in-stocks-as-ai-adoption-spreads-7im-video",
+    "image": null,
+    "pushedAt": "2026-12-10T09:37:06.517Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/blue-owl-said-to-shelve-25-billion-sale-of-stack-data-centers",
+    "title": "Blue Owl Said to Shelve $25 Billion Sale of Stack Data Centers",
+    "titleZh": "Blue Owl 據稱將擱置 250 億美元的 Stack 資料中心出售",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/blue-owl-said-to-shelve-25-billion-sale-of-stack-data-centers",
+    "image": null,
+    "pushedAt": "2026-12-10T09:37:10.264Z"
   }
 ]
