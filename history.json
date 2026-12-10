@@ -1,68 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/trafigura-profits-soared-213-as-iran-war-drove-trading-boom",
-    "title": "Trafigura Profits Soared 213% as Iran War Drove Trading Boom",
-    "titleZh": "伊朗戰爭推動貿易繁榮，托克利潤飆升 213%",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/trafigura-profits-soared-213-as-iran-war-drove-trading-boom",
-    "image": null,
-    "pushedAt": "2026-12-08T11:18:00.188Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/bofa-s-raedler-says-market-is-starting-to-sense-ai-boom-s-peak",
-    "title": "BofA’s Raedler Says Market Is Starting to Sense AI Boom’s Peak",
-    "titleZh": "美國銀行的雷德勒表示，市場開始感受到人工智慧繁榮的頂峰",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/bofa-s-raedler-says-market-is-starting-to-sense-ai-boom-s-peak",
-    "image": null,
-    "pushedAt": "2026-12-08T15:43:08.952Z"
-  },
-  {
-    "id": "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59",
-    "title": "Airline fuel bills to hit record $440bn in 2027",
-    "titleZh": "2027 年航空公司面臨創紀錄的 4,400 億美元燃油費用",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-09T03:20:18.405Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-08/china-targets-us-ai-lead-with-new-humanoid-robot-export-controls",
-    "title": "China Targets US AI Lead With New Humanoid Robot Export Controls",
-    "titleZh": "中國透過新的人形機器人出口管制瞄準美國人工智慧領先地位",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/china-targets-us-ai-lead-with-new-humanoid-robot-export-controls",
-    "image": null,
-    "pushedAt": "2026-12-08T16:02:12.098Z"
-  },
-  {
-    "id": "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
-    "title": "The War Room newsletter: Encode the laws of war into killer robots",
-    "titleZh": "作戰室時事通訊：將戰爭法則編碼到殺手機器人中",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
-    "image": null,
-    "pushedAt": "2026-12-10T09:02:13.481Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/india-s-upl-scraps-restructuring-deal-to-buy-investor-s-stakes",
-    "title": "India’s UPL Scraps Restructuring Deal, to Buy Investor’s Stakes",
-    "titleZh": "印度 UPL 放棄重組交易，購買投資者股份",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/india-s-upl-scraps-restructuring-deal-to-buy-investor-s-stakes",
-    "image": null,
-    "pushedAt": "2026-12-08T11:38:12.086Z"
-  },
-  {
-    "id": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f",
-    "title": "Germany elects first far-right state premier since second world war",
-    "titleZh": "德國選出二戰以來第一位極右翼國家總理",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-09T03:37:23.207Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/junk-bond-investors-are-calling-it-a-year-after-bruising-losses",
     "title": "Junk Bond Investors Call It a Year After Bruising Losses",
     "titleZh": "垃圾債券投資者在遭受慘重損失後稱其已過去一年",
@@ -8998,5 +8935,68 @@
     "url": "https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html",
     "image": "https://static01.nyt.com/images/2026/11/25/multimedia/00int-argentina-milei-01-mhzk/00int-argentina-milei-01-mhzk-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-10T10:07:03.830Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+    "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+    "titleZh": "兩起致命的火車攻擊事件，北京的兩種不同反應",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-china-attack-react-01-vhpt/08int-china-attack-react-01-vhpt-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-10T10:07:30.677Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html",
+    "title": "Tools to Measure the Economy Are Getting an Upgrade",
+    "titleZh": "衡量經濟的工具正在升級",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/business/10biz-econ-data/10biz-econ-data-mediumSquareAt3X-v3.jpg",
+    "pushedAt": "2026-12-10T10:07:33.907Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+    "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+    "titleZh": "Nvidia Saga 是歐洲與美國和中國關係的“遊戲規則改變者”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-Nvidia-Europe-04-fmtp/09Biz-Nvidia-Europe-04-fmtp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T10:07:37.031Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/style/nbc-archives-100th-anniversary.html",
+    "title": "Must-See Items From the NBC Archives: ‘Seinfeld’ Costumes, ‘Friends’ Props and More",
+    "titleZh": "NBC 檔案中的必看物品：《宋飛正傳》服裝、《老友記》道具等",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/style/nbc-archives-100th-anniversary.html",
+    "image": null,
+    "pushedAt": "2026-12-10T10:07:40.065Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html",
+    "title": "I Wrapped My Mom in a Real-Life Hallmark Christmas",
+    "titleZh": "我把我媽媽包裹在現實生活中的標誌性聖誕節裡",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/BIZ-HALLMARK-19-tvkq/BIZ-HALLMARK-19-tvkq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T10:07:44.761Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/doordash-instacart-delivery-workers-holidays.html",
+    "title": "The DoorDash and Instacart Delivery Hustle",
+    "titleZh": "DoorDash 和 Instacart 送貨服務",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/doordash-instacart-delivery-workers-holidays.html",
+    "image": null,
+    "pushedAt": "2026-12-10T10:07:48.720Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-10/-cultural-fluency-edge-in-private-banking-hsbc-s-liu-video",
+    "title": "\"Cultural Fluency\" New Edge in Private Banking: HSBC's Liu",
+    "titleZh": "匯豐銀行劉強東：私人銀行業的「文化融合」新優勢",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-10/-cultural-fluency-edge-in-private-banking-hsbc-s-liu-video",
+    "image": null,
+    "pushedAt": "2026-12-10T10:07:51.546Z"
   }
 ]
