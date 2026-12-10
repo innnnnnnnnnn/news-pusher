@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-    "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-    "titleZh": "為什麼艾森科特作為以色列領導人的未來可能取決於徵兵問題",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-israel-haredim-1-lhvt/08int-israel-haredim-1-lhvt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T08:03:43.165Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
     "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
     "titleZh": "人工智慧.可能威脅數位安全的重要工具，美國國家安全局恐懼",
@@ -2184,7 +2175,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-theworld-ai-rogue-plht-promo/09int-theworld-ai-rogue-plht-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T06:40:51.242Z"
+    "pushedAt": "2026-12-10T08:58:52.098Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/us-soldier-heads-to-trial-over-polymarket-bets-video",
@@ -2715,7 +2706,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
     "image": null,
-    "pushedAt": "2026-12-10T06:40:26.727Z"
+    "pushedAt": "2026-12-10T08:58:28.593Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
@@ -4884,7 +4875,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T06:40:01.684Z"
+    "pushedAt": "2026-12-10T08:58:04.794Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-09/us-export-controls-on-advanced-chips",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/south-african-consumer-confidence-ticks-up-before-holiday-season",
     "image": null,
     "pushedAt": "2026-12-10T08:51:34.448Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/meta-loses-top-court-spat-over-eu-s-antitrust-document-demands",
+    "title": "Meta Loses Top Court Spat Over EU’s Antitrust Document Demands",
+    "titleZh": "Meta 在最高法院關於歐盟反壟斷文件要求的爭論中敗訴",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/meta-loses-top-court-spat-over-eu-s-antitrust-document-demands",
+    "image": null,
+    "pushedAt": "2026-12-10T08:59:16.623Z"
   }
 ]
