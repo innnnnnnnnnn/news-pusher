@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122",
-    "title": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
-    "titleZh": "美國稱超微型高階主管與 Megaspeed 合謀走私 Nvidia 晶片",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-09T06:30:06.936Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images",
     "title": "Google Debuts Updated AI Model for Generating, Editing Images",
     "titleZh": "谷歌首次推出用於生成、編輯圖像的更新人工智慧模型",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-warns-of-material-fines-from-taiwan-chip-flows-video",
     "image": null,
     "pushedAt": "2026-12-10T14:33:35.345Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+    "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+    "titleZh": "卡達油輪遭襲事件再次敲響海灣地區風險警報",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/08biz-iran-qatar-04-qlvb/08biz-iran-qatar-04-qlvb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T14:34:03.785Z"
   }
 ]
