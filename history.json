@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
-    "title": "What Bill Gates expects from AI",
-    "titleZh": "比爾蓋茲對人工智慧的期望",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
-    "image": null,
-    "pushedAt": "2026-12-10T12:51:45.089Z"
-  },
-  {
     "id": "https://www.economist.com/business/2026/12/03/marketers-are-rethinking-advertising-for-the-ai-age",
     "title": "Marketers are rethinking advertising for the AI age",
     "titleZh": "行銷人員正在重新思考人工智慧時代的廣告",
@@ -4578,7 +4569,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09xp-waymo-ckqv/09xp-waymo-ckqv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T18:02:08.266Z"
+    "pushedAt": "2026-12-10T20:29:39.718Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy",
     "image": null,
     "pushedAt": "2026-12-10T20:29:12.352Z"
+  },
+  {
+    "id": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421",
+    "title": "Gadi Eisenkot wins confidence vote to form new government in Israel",
+    "titleZh": "加迪·艾森科特贏得信任投票，組成以色列新政府",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe2283f77-96e9-4b08-86c9-8e3713481f9d.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-10T20:30:07.735Z"
   }
 ]
