@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/egypt-s-investment-minister-on-trade-capital-markets-video",
-    "title": "Egypt’s Investment Minister on Trade, Capital Markets",
-    "titleZh": "埃及貿易、資本市場投資部長",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/egypt-s-investment-minister-on-trade-capital-markets-video",
-    "image": null,
-    "pushedAt": "2026-12-08T11:51:59.824Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/08/opinion/israel-next-prime-minister-eisenkot.html",
-    "title": "Advice for Israel’s Next Prime Minister",
-    "titleZh": "給以色列下一任總理的建議",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/opinion/israel-next-prime-minister-eisenkot.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08stephens-wjhl/08stephens-wjhl-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-08T14:06:44.750Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html",
     "title": "Blame Howard Lutnick",
     "titleZh": "我負責商務部。霍华德·勒特尼克正在为中国带来优势。",
@@ -753,7 +735,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T06:04:03.538Z"
+    "pushedAt": "2026-12-10T08:22:35.049Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-02/edf-sees-annual-investment-rising-to-30-billion-on-new-french-nuclear-projects",
@@ -1239,7 +1221,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/business/media/new-york-times-letterboxd-330-million.html",
     "image": "https://static01.nyt.com/images/2026/12/03/multimedia/LETTERBOXD-nyt-kpgv/LETTERBOXD-nyt-kpgv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T06:03:38.783Z"
+    "pushedAt": "2026-12-10T08:22:11.385Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/aging-population-set-to-deepen-global-debt-squeeze-iif-says",
@@ -6486,7 +6468,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/colombia-president-rejects-subsidy-cuts-as-fiscal-woes-mount",
     "image": null,
-    "pushedAt": "2026-12-10T06:03:13.865Z"
+    "pushedAt": "2026-12-10T08:21:47.991Z"
   },
   {
     "id": "https://www.ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa",
@@ -7980,7 +7962,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-shrugs-off-trump-and-delivers-strong-message-on-inflation",
     "image": null,
-    "pushedAt": "2026-12-10T06:04:28.016Z"
+    "pushedAt": "2026-12-10T08:22:57.928Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/horizons-middle-east-africa-12-10-2026-video",
     "image": null,
     "pushedAt": "2026-12-10T08:21:20.732Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
+    "title": "Nasdaq 100 Futures Fall as Nscale’s Cash Crunch Hits Sentiment",
+    "titleZh": "Nscale 現金緊縮影響市場情緒，納斯達克 100 指數期貨下跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
+    "image": null,
+    "pushedAt": "2026-12-10T08:23:22.639Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/analysts-raise-rupee-forecasts-after-rally-fueled-by-oil-drop",
+    "title": "Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop",
+    "titleZh": "油價下跌推動盧比上漲後，分析師上調盧比預測",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/analysts-raise-rupee-forecasts-after-rally-fueled-by-oil-drop",
+    "image": null,
+    "pushedAt": "2026-12-10T08:23:25.300Z"
   }
 ]
