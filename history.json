@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-    "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
-    "titleZh": "OpenAI 爭先恐後地阻止人工智慧的內部《叛變特工》",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08SCI-AI-MONITORING-pzhl/08SCI-AI-MONITORING-pzhl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T19:57:45.229Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html",
-    "title": "How Amanda Seyfried Decided to Play Elizabeth Holmes Again",
-    "titleZh": "阿曼達·塞弗里德仍在處理“你可以看到一切”",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html",
-    "image": null,
-    "pushedAt": "2026-12-08T22:12:33.993Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
     "title": "Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?",
     "titleZh": "如果奧卡西奧-科爾特斯競選紐約州參議院席位，2028 年進步人士將轉向誰？",
@@ -4281,7 +4263,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T06:41:41.152Z"
+    "pushedAt": "2026-12-10T09:00:32.410Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
@@ -6486,7 +6468,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/key-takeaways-from-fed-decision-to-raise-interest-rates",
     "image": null,
-    "pushedAt": "2026-12-10T06:42:31.237Z"
+    "pushedAt": "2026-12-10T09:00:55.606Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027",
@@ -7089,7 +7071,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-china-car-ban-whqt/09biz-china-car-ban-whqt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T06:41:16.685Z"
+    "pushedAt": "2026-12-10T09:00:09.199Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/rubio-says-us-can-t-let-china-win-in-ai-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-israel-haredim-1-lhvt/08int-israel-haredim-1-lhvt-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-10T08:59:43.168Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
+    "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+    "titleZh": "彭博經濟研究如何建立追蹤通膨的全新方法",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
+    "image": null,
+    "pushedAt": "2026-12-10T09:01:20.641Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/audio/2026-12-10/odd-lots-how-bloomberg-economics-tracks-inflation-podcast",
+    "title": "Odd Lots: How Bloomberg Economics Tracks Inflation (Podcast)",
+    "titleZh": "奇怪的事情：彭博經濟如何追蹤通膨（播客）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/audio/2026-12-10/odd-lots-how-bloomberg-economics-tracks-inflation-podcast",
+    "image": null,
+    "pushedAt": "2026-12-10T09:01:24.044Z"
   }
 ]
