@@ -1,59 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf",
-    "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
-    "titleZh": "美國證券交易委員會指控券商涉嫌與中國「拉高拋售」計畫有關的詐欺行為",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-09T10:04:10.107Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography",
-    "title": "Anthropic Bans Its Claude AI From Attempts to Break Cryptography",
-    "titleZh": "Anthropic 禁止其 Claude AI 嘗試破解密碼學",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography",
-    "image": null,
-    "pushedAt": "2026-12-08T18:38:45.930Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/bitcoin-enters-longest-bear-market-on-record-video",
-    "title": "Bitcoin Enters Longest Bear Market on Record, Down About 68%",
-    "titleZh": "比特幣進入有紀錄以來最長熊市，下跌約 68%",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/bitcoin-enters-longest-bear-market-on-record-video",
-    "image": null,
-    "pushedAt": "2026-12-08T18:44:57.265Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/banks-seek-to-offload-final-piece-of-stuck-pellera-software-debt",
-    "title": "Banks Seek to Offload Final Piece of Stuck Pellera Software Debt",
-    "titleZh": "銀行尋求擺脫 Pellera Software 的最後一塊債務",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/banks-seek-to-offload-final-piece-of-stuck-pellera-software-debt",
-    "image": null,
-    "pushedAt": "2026-12-08T18:45:01.452Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
-    "title": "Chinese Executive Diverted AI Chips for Megaspeed, US Says",
-    "titleZh": "美國稱中國CEO代表Megaspeed轉移人工智慧晶片",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips",
-    "image": null,
-    "pushedAt": "2026-12-09T19:00:49.691Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers",
-    "title": "SEC Foreign Stock Manipulation Crackdown Cites More Brokers",
-    "titleZh": "美國證券交易委員會 (SEC) 打擊外國股票操縱行為，引用更多券商",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers",
-    "image": null,
-    "pushedAt": "2026-12-08T21:21:00.080Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
     "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
     "titleZh": "我父親生鏽的步槍和印度對槍枝失去的熱愛",
@@ -8998,5 +8944,59 @@
     "url": "https://www.ft.com/content/07412a5b-cbe5-45ab-b399-f88ae6dd5d76",
     "image": null,
     "pushedAt": "2026-12-10T14:59:49.147Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/10/why-does-congress-need-to-protect-college-sports",
+    "title": "Why does Congress need to “protect” college sports?",
+    "titleZh": "為什麼國會需要「保護」大學運動？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/10/why-does-congress-need-to-protect-college-sports",
+    "image": null,
+    "pushedAt": "2026-12-10T15:01:12.729Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/10/the-effects-of-shifting-power-in-jerusalem-and-washington",
+    "title": "The effects of shifting power in Jerusalem and Washington",
+    "titleZh": "耶路撒冷和華盛頓權力轉移的影響",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/10/the-effects-of-shifting-power-in-jerusalem-and-washington",
+    "image": null,
+    "pushedAt": "2026-12-10T15:01:17.386Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/10/seeking-limits-on-deportations",
+    "title": "Seeking limits on deportations",
+    "titleZh": "尋求驅逐出境的限制",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/10/seeking-limits-on-deportations",
+    "image": null,
+    "pushedAt": "2026-12-10T15:01:22.095Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/10/hollywood-wants-a-handout-from-congress",
+    "title": "Hollywood wants a handout from Congress",
+    "titleZh": "好萊塢希望得到國會的施捨",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/10/hollywood-wants-a-handout-from-congress",
+    "image": null,
+    "pushedAt": "2026-12-10T15:01:28.980Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/10/the-millionaires-v-zohran-mamdani",
+    "title": "The millionaires v Zohran Mamdani",
+    "titleZh": "百萬富翁 v Zohran Mamdani",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/10/the-millionaires-v-zohran-mamdani",
+    "image": null,
+    "pushedAt": "2026-12-10T15:01:34.405Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/10/with-the-race-for-2028-wide-open-gavin-newsom-prepares-to-make-his-case",
+    "title": "With the race for 2028 wide open, Gavin Newsom prepares to make his case",
+    "titleZh": "隨著 2028 年競選的全面展開，加文·紐瑟姆 (Gavin Newsom) 準備闡述他的觀點",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/10/with-the-race-for-2028-wide-open-gavin-newsom-prepares-to-make-his-case",
+    "image": null,
+    "pushedAt": "2026-12-10T15:01:39.350Z"
   }
 ]
