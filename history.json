@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/b6ef9f1b-1162-4a7c-8a30-33bff71455c7",
-    "title": "In-house teams: case studies",
-    "titleZh": "內部團隊：案例研究",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/b6ef9f1b-1162-4a7c-8a30-33bff71455c7",
-    "image": null,
-    "pushedAt": "2026-12-08T13:09:37.951Z"
-  },
-  {
-    "id": "https://www.ft.com/content/e421e256-2c53-43e0-b75c-8aed9d5d3622",
-    "title": "Legal advisers navigate political dangers facing renewable power projects",
-    "titleZh": "法律顧問應對再生能源項目面臨的政治危險",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e421e256-2c53-43e0-b75c-8aed9d5d3622?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T09:02:44.397Z"
-  },
-  {
     "id": "https://www.ft.com/content/d427fb68-c265-4564-b36c-28ac68f18351",
     "title": "US law firms warm to private equity suitors",
     "titleZh": "美國律師事務所對私募股權投資人熱情高漲",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/ft-seasonal-appeal?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-10T01:57:16.917Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/boj-risks-fueling-yen-weakness-as-intervention-worries-grow",
+    "title": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
+    "titleZh": "隨著幹預擔憂加劇，日本央行面臨加劇日圓疲軟的風險",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-risks-fueling-yen-weakness-as-intervention-worries-grow",
+    "image": null,
+    "pushedAt": "2026-12-10T02:13:52.193Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/cyberattacks-disrupt-17-state-unemployment-portals-ap-says",
+    "title": "Cyberattacks Disrupt 17 State Unemployment Portals, AP Says",
+    "titleZh": "美聯社稱，網路攻擊擾亂了 17 個州失業門戶網站",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/cyberattacks-disrupt-17-state-unemployment-portals-ap-says",
+    "image": null,
+    "pushedAt": "2026-12-10T02:13:54.117Z"
   }
 ]
