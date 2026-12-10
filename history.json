@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
-    "title": "Banished in a Genocide, With Food as One of the Last Links to Home",
-    "titleZh": "在種族滅絕中被驅逐，食物是回家的最後聯繫之一",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
-    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-rohingya-food-dispatch-01-lmfk/05int-rohingya-food-dispatch-01-lmfk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T19:38:18.667Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-    "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-    "titleZh": "美中人工智慧種族創造讓世界其他地方感到緊張",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-ai-global-0-qzbj/06int-ai-global-0-qzbj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T17:17:44.883Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video",
-    "title": "Stocks Rise as Nvidia Rebounds; Trump Threatens Ukraine Aid",
-    "titleZh": "Nvidia 反彈，股價上漲；川普威脅向烏克蘭提供援助",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-08T12:50:02.622Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/a-free-market-libertarian-crashes-into-french-presidential-race",
     "title": "A Free-Market Libertarian Crashes Into French Presidential Race",
     "titleZh": "自由市場自由主義者闖入法國總統競選",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/74dee426-cfcc-4953-8bed-0ad87d00bc6b?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-10T11:03:24.992Z"
+  },
+  {
+    "id": "https://www.ft.com/content/b94ea143-6b80-43e5-97ba-781d57683f9d",
+    "title": "How is AI reshaping the economy?",
+    "titleZh": "人工智慧如何重塑經濟？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/b94ea143-6b80-43e5-97ba-781d57683f9d?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-10T11:03:51.669Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/china-s-teapot-refiners-swap-iraqi-crude-to-beat-quota-cutoff",
+    "title": "China’s Teapot Refiners Swap Iraqi Crude to Beat Quota Cutoff",
+    "titleZh": "中國茶壺煉油廠交換伊拉克原油以打破配額限制",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-s-teapot-refiners-swap-iraqi-crude-to-beat-quota-cutoff",
+    "image": null,
+    "pushedAt": "2026-12-10T11:03:54.969Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/turkey-central-bank-leaves-rates-unchanged-after-reserves-drop",
+    "title": "Turkey Central Bank Leaves Rates Unchanged After Reserves Drop",
+    "titleZh": "土耳其央行在準備金下降後維持利率不變",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/turkey-central-bank-leaves-rates-unchanged-after-reserves-drop",
+    "image": null,
+    "pushedAt": "2026-12-10T11:03:59.548Z"
   }
 ]
