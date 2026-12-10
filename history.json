@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa",
-    "title": "The book industry is riven with Pangram angst",
-    "titleZh": "圖書業因 Pangram 焦慮而四分五裂",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T17:58:58.649Z"
-  },
-  {
-    "id": "https://www.ft.com/content/115887a4-a1e3-4c51-85ec-00bd0d1b150a",
-    "title": "Cinven explores stake sale to bolster planned fundraising",
-    "titleZh": "Cinven 探索出售股份以支持籌款計劃",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/115887a4-a1e3-4c51-85ec-00bd0d1b150a?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T15:33:30.315Z"
-  },
-  {
-    "id": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b",
-    "title": "US in talks with Glencore and First Quantum to build copper smelter",
-    "titleZh": "美國正與嘉能可和第一量子商談建設銅冶煉廠",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T15:34:54.974Z"
-  },
-  {
     "id": "https://www.ft.com/content/40eaf444-b401-4868-bc3f-8422bed90bfc",
     "title": "Business of law: case studies",
     "titleZh": "法律業務：個案研究",
@@ -3309,7 +3282,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/06/indias-lawmakers-have-just-made-things-worse",
     "image": null,
-    "pushedAt": "2026-12-10T00:32:13.982Z"
+    "pushedAt": "2026-12-10T02:58:25.580Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/lululemon-trims-outlook-turnaround-may-take-more-time-video",
@@ -7062,7 +7035,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-warren-01-lvbc/07dc-warren-01-lvbc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T00:31:48.892Z"
+    "pushedAt": "2026-12-10T02:58:00.399Z"
   },
   {
     "id": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461",
@@ -7710,7 +7683,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
     "image": null,
-    "pushedAt": "2026-12-10T00:32:38.871Z"
+    "pushedAt": "2026-12-10T02:58:50.530Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
@@ -8709,7 +8682,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/mark-walter-s-delaware-life-downgraded-by-fitch-amid-doj-probe",
     "image": null,
-    "pushedAt": "2026-12-10T00:31:20.286Z"
+    "pushedAt": "2026-12-10T02:57:35.579Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/chief-future-officer-nasdaq-sarah-youngwood-video",
     "image": null,
     "pushedAt": "2026-12-10T02:49:27.360Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/copper-declines-as-fed-tightening-pressures-demand-outlook",
+    "title": "Copper Declines as Fed Tightening Pressures Demand Outlook",
+    "titleZh": "聯準會緊縮政策對需求前景帶來壓力，銅價下跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/copper-declines-as-fed-tightening-pressures-demand-outlook",
+    "image": null,
+    "pushedAt": "2026-12-10T02:59:17.889Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-delayed-10-q-flags-possible-taiwan-fines-video",
+    "title": "Nvidia’s Delayed 10-Q Flags Possible Taiwan Fines",
+    "titleZh": "Nvidia 延遲 10-Q 標誌著台灣可能面臨罰款",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-delayed-10-q-flags-possible-taiwan-fines-video",
+    "image": null,
+    "pushedAt": "2026-12-10T02:59:22.394Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails",
+    "title": "Democrats Plan New Committee to Focus on AI Industry Guardrails",
+    "titleZh": "民主黨計畫成立新委員會專注於人工智慧產業護欄",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails",
+    "image": null,
+    "pushedAt": "2026-12-10T02:59:26.476Z"
   }
 ]
