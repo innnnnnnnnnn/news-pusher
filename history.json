@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html",
-    "title": "Break Glass Now. The A.I. Emergency Is Here.",
-    "titleZh": "人工智慧緊急情況來了：立即打破玻璃",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08friedman-jkvq/08friedman-jkvq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T09:07:18.077Z"
-  },
-  {
-    "id": "https://www.economist.com/united-states/2026/12/06/americans-anxious-about-costs-are-spending-as-if-they-arent",
-    "title": "Americans, anxious about costs, are spending as if they aren’t",
-    "titleZh": "美國人因擔心成本而花錢，就好像他們不擔心一樣",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/united-states/2026/12/06/americans-anxious-about-costs-are-spending-as-if-they-arent",
-    "image": null,
-    "pushedAt": "2026-12-10T17:53:19.511Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
     "title": "BMO US President on 4Q, Fed Preview & Bank Outlook",
     "titleZh": "BMO 美國總裁談第四季、聯準會預覽和銀行前景",
@@ -5703,7 +5685,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1263b767-a5f4-4dc7-bfdd-33f2b4ef04df.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-10T16:46:47.859Z"
+    "pushedAt": "2026-12-10T19:18:36.770Z"
   },
   {
     "id": "https://www.ft.com/content/856f4837-3646-4282-9566-f448f526d4b1",
@@ -8475,7 +8457,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/investors-are-buying-voo-spym-vti-qqm-selling-oef-iwm-mtum-qual",
     "image": null,
-    "pushedAt": "2026-12-10T16:47:14.946Z"
+    "pushedAt": "2026-12-10T19:19:00.584Z"
   },
   {
     "id": "https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/10/arts/nyt-critic-culture-archives.html",
     "image": "https://static01.nyt.com/images/2026/12/10/books/10critics-175-scott-illo/10critics-175-scott-illo-mediumSquareAt3X.png",
     "pushedAt": "2026-12-10T19:18:09.084Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-10/ai-data-center-boom-faces-growing-roadblocks-video",
+    "title": "AI Data Center Boom Faces Growing Roadblocks",
+    "titleZh": "人工智慧資料中心的繁榮面臨越來越多的障礙",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-10/ai-data-center-boom-faces-growing-roadblocks-video",
+    "image": null,
+    "pushedAt": "2026-12-10T19:19:28.248Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/us-unemployment-insurance-sites-hit-by-cybersecurity-incidents",
+    "title": "US Unemployment Insurance Sites Hit By ‘Cybersecurity Incidents’",
+    "titleZh": "美國失業保險網站遭受「網路安全事件」打擊",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/us-unemployment-insurance-sites-hit-by-cybersecurity-incidents",
+    "image": null,
+    "pushedAt": "2026-12-10T19:19:32.339Z"
   }
 ]
