@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/chevron-ceo-on-blue-texas-permitting-oil-market-video",
-    "title": "Chevron CEO Wirth on Blue Texas, Permitting Reform, Oil Market",
-    "titleZh": "雪佛龍執行長沃斯談藍德州、允許改革、石油市場",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/chevron-ceo-on-blue-texas-permitting-oil-market-video",
-    "image": null,
-    "pushedAt": "2026-12-08T18:30:37.141Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/canada-trade-surplus-narrows-as-us-aircraft-exports-fall",
     "title": "Canada Trade Surplus Narrows as US Aircraft Exports Fall",
     "titleZh": "隨著美國飛機出口下降，加拿大貿易順差縮小",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/a-student-s-close-ties-to-an-ai-chatbot-shake-her-family",
     "image": null,
     "pushedAt": "2026-12-10T12:03:32.755Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+    "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+    "titleZh": "美國十月貿易赤字飆升，違背了川普的目標",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+    "image": null,
+    "pushedAt": "2026-12-10T12:03:59.654Z"
   }
 ]
