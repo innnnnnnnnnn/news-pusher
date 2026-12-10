@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-    "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
-    "titleZh": "烏克蘭將軍德拉帕蒂認為「沒有理由」與俄羅斯進行談判",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06INT-ukraine-commander-plgw/06INT-ukraine-commander-plgw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T19:12:08.565Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut",
     "title": "Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut",
     "titleZh": "印尼自 MSCI 威脅以來首次 IPO 罕見首次亮相 股價飆漲 25%",
@@ -5964,7 +5955,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
     "image": null,
-    "pushedAt": "2026-12-10T19:52:56.861Z"
+    "pushedAt": "2026-12-10T22:15:33.931Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html",
@@ -7323,7 +7314,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e741bb75-9901-4daf-b28e-e2377d6b87ec?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-10T19:52:08.902Z"
+    "pushedAt": "2026-12-10T22:15:08.790Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/blackrock-s-rieder-on-fed-rate-hike-inflation-ai-capex-video",
@@ -8493,7 +8484,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/ai-divide-between-stocks-bonds-aronov-video",
     "image": null,
-    "pushedAt": "2026-12-10T19:51:41.952Z"
+    "pushedAt": "2026-12-10T22:14:43.489Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/s1jh1ue2z?ref=rss",
     "image": "https://cdn.flipso.com/p/s1jh1ue2z_square.jpg",
     "pushedAt": "2026-12-10T22:14:15.240Z"
+  },
+  {
+    "id": "https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb",
+    "title": "Eisenkot’s next test: ‘repair’ Israel",
+    "titleZh": "艾森科特的下一個測試：「修復」以色列",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff1963b62-020e-494e-a0af-934e7aed1037.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-10T22:15:59.452Z"
   }
 ]
