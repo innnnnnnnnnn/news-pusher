@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/c1bf71b0-14a0-41da-87c8-cd789648538e",
-    "title": "Young people’s financial desperation is being exploited",
-    "titleZh": "年輕人的經濟困境被利用",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/c1bf71b0-14a0-41da-87c8-cd789648538e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-09T16:17:28.769Z"
-  },
-  {
     "id": "https://www.ft.com/content/a594cd60-b92e-4bca-8981-5aa3ea1e60ec",
     "title": "Flutter fights $1.2bn in tax demands as disputes pile up",
     "titleZh": "隨著爭議不斷堆積，Flutter 對抗 12 億美元的稅收要求",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-vonderleyen-1-zcqb/10int-vonderleyen-1-zcqb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-10T22:43:14.041Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+    "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+    "titleZh": "自黃仁勳回歸以來，英偉達股價回吐漲幅",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-nvidia-stock-fall-mhfk/00biz-nvidia-stock-fall-mhfk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T22:43:46.201Z"
   }
 ]
