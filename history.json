@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/europe-faces-competition-to-retain-bis-top-job-after-de-cos",
-    "title": "Europe Faces Competition to Retain BIS Top Job After De Cos",
-    "titleZh": "繼德科斯之後，歐洲面臨保住國際清算銀行最高職位的競爭",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/europe-faces-competition-to-retain-bis-top-job-after-de-cos",
-    "image": null,
-    "pushedAt": "2026-12-09T04:55:42.818Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/private-markets-gain-more-access-to-401-k-plans-video",
-    "title": "Private Markets Gain More Access to 401(k) Retirement Plans",
-    "titleZh": "私人市場獲得更多參與 401(k) 退休計畫的機會",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/private-markets-gain-more-access-to-401-k-plans-video",
-    "image": null,
-    "pushedAt": "2026-12-08T15:44:00.736Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/insider-trader-pleads-guilty-after-20-million-haul-on-ge-deal",
-    "title": "Insider Trader Pleads Guilty After €20 Million Haul on GE Deal",
-    "titleZh": "內線交易員在 GE 交易中損失 2000 萬歐元後認罪",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/insider-trader-pleads-guilty-after-20-million-haul-on-ge-deal",
-    "image": null,
-    "pushedAt": "2026-12-08T15:46:11.716Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/megaspeed-executives-contacted-china-s-spy-agency-nyt-video",
     "title": "Megaspeed Executives Contacted China's Spy Agency: NYT",
     "titleZh": "Megaspeed 高層聯繫了中國間諜機構：紐約時報",
@@ -8484,7 +8457,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-platform-VERSION-01-gcbv/08int-germany-afd-platform-VERSION-01-gcbv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T11:09:47.157Z"
+    "pushedAt": "2026-12-10T13:34:20.206Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-08-fed-rate-change-index/2026-12-08-fed-rate-change-index-mediumSquareAt3X-v4.png",
     "pushedAt": "2026-12-10T13:33:51.436Z"
+  },
+  {
+    "id": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d",
+    "title": "US inflation held steady at 3.7% in November",
+    "titleZh": "美國11月通膨穩定在3.7%",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-10T13:34:48.447Z"
+  },
+  {
+    "id": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516",
+    "title": "Turkey holds interest rates after foreign reserves drop",
+    "titleZh": "土耳其在外匯存底下降後維持利率不變",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-10T13:34:53.421Z"
+  },
+  {
+    "id": "https://www.ft.com/content/301006b9-57b1-47df-8e24-5cd5d7aff9d2",
+    "title": "EU postpones budget summit after Spain opposes deal",
+    "titleZh": "西班牙反對協議​​後歐盟延後預算高峰會",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/301006b9-57b1-47df-8e24-5cd5d7aff9d2?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-10T13:34:57.533Z"
   }
 ]
