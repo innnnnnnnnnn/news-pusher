@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
-    "title": "Here’s the latest.",
-    "titleZh": "這是最新的。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
-    "image": null,
-    "pushedAt": "2026-12-09T13:05:04.621Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/korea-trade-chief-pushes-back-on-us-claims-of-chip-overcapacity",
     "title": "Korea Trade Chief Pushes Back on US Claims of Chip Overcapacity",
     "titleZh": "韓國貿易主管反駁美國關於晶片產能過剩的說法",
@@ -5298,7 +5289,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/qrpxwsupp?ref=rss",
     "image": "https://cdn.flipso.com/p/qrpxwsupp_square.jpg",
-    "pushedAt": "2026-12-10T17:35:59.043Z"
+    "pushedAt": "2026-12-10T20:03:59.578Z"
   },
   {
     "id": "https://flipso.com/p/lo0r0zv6r",
@@ -5307,7 +5298,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/lo0r0zv6r?ref=rss",
     "image": "https://cdn.flipso.com/p/lo0r0zv6r_square.jpg",
-    "pushedAt": "2026-12-10T17:36:23.631Z"
+    "pushedAt": "2026-12-10T20:04:23.350Z"
   },
   {
     "id": "https://flipso.com/p/q2p71zu2l",
@@ -5316,7 +5307,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/q2p71zu2l?ref=rss",
     "image": "https://cdn.flipso.com/p/q2p71zu2l_square.jpg",
-    "pushedAt": "2026-12-10T17:36:48.092Z"
+    "pushedAt": "2026-12-10T20:04:47.674Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/asia-s-rate-hike-cycle-nears-peak-on-receding-risk-of-inflation-from-oil-ai",
@@ -7863,7 +7854,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/10/hollywood-wants-a-handout-from-congress",
     "image": null,
-    "pushedAt": "2026-12-10T17:35:09.062Z"
+    "pushedAt": "2026-12-10T20:03:11.328Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/10/the-millionaires-v-zohran-mamdani",
@@ -7872,7 +7863,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/10/the-millionaires-v-zohran-mamdani",
     "image": null,
-    "pushedAt": "2026-12-10T17:35:32.964Z"
+    "pushedAt": "2026-12-10T20:03:35.773Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/10/with-the-race-for-2028-wide-open-gavin-newsom-prepares-to-make-his-case",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/e5fde6c6-60d0-4690-a7b9-54d264c64fc3?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-10T20:02:43.348Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-10/rahm-emanuel-slams-trump-admin-on-nvidia-corruption-video",
+    "title": "Rahm Emanuel Slams Trump White House on Nvidia Scandal, Corruption",
+    "titleZh": "拉姆·伊曼紐爾 (Rahm Emanuel) 就 Nvidia 醜聞和腐敗問題猛烈抨擊川普白宮",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-10/rahm-emanuel-slams-trump-admin-on-nvidia-corruption-video",
+    "image": null,
+    "pushedAt": "2026-12-10T20:05:43.025Z"
   }
 ]
