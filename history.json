@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/opinion/syria-assads-west-normalize.html",
-    "title": "The West Is Rushing to Normalize the New Syria. At What Cost?",
-    "titleZh": "西方正急於實現新敘利亞的正常化。代價是什麼？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/opinion/syria-assads-west-normalize.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08Mrie-wjlp/08Mrie-wjlp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T08:14:37.519Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/australia-bond-yields-signal-growing-bets-2027-rba-rate-cuts",
-    "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts",
-    "titleZh": "澳洲債券殖利率顯示人們對澳洲央行 2027 年降息的押注不斷增加",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/australia-bond-yields-signal-growing-bets-2027-rba-rate-cuts",
-    "image": null,
-    "pushedAt": "2026-12-08T06:14:04.971Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-longer-trading-hours-show-early-promise-in-asia",
     "title": "Wall Street’s Longer Trading Day Shows Early Promise in Asia",
     "titleZh": "華爾街更長的交易時間顯示出亞洲的早期前景",
@@ -285,7 +267,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
     "image": null,
-    "pushedAt": "2026-12-10T03:00:21.091Z"
+    "pushedAt": "2026-12-10T05:13:02.158Z"
   },
   {
     "id": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e",
@@ -7413,7 +7395,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-trump-economy-kbgc/09dc-fed-trump-economy-kbgc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T03:00:46.645Z"
+    "pushedAt": "2026-12-10T05:13:27.198Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/7e86720c-558c-41ae-bc14-468d0f91d095?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa49a62ae-4b77-479a-9ff1-e272119232f2.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-10T05:12:34.547Z"
+  },
+  {
+    "id": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55",
+    "title": "Ukraine’s postwar defence to cost up to $900bn",
+    "titleZh": "烏克蘭戰後國防耗資高達9000億美元",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F540f2b97-6725-4ea6-b110-0004313285f2.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-10T05:13:56.887Z"
+  },
+  {
+    "id": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
+    "title": "EU to ensure nobody gets fired by an AI agent",
+    "titleZh": "歐盟將確保沒有人被人工智慧代理解僱",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6ea1f677-d47b-4f14-94fd-841a83b6e648.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-10T05:14:03.280Z"
   }
 ]
