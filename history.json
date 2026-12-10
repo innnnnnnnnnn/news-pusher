@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html",
-    "title": "Babylist Expands to Stores and Media to Compete in the Momfluencer Era",
-    "titleZh": "Babylist 擴展到商店和媒體，在媽媽影響力時代展開競爭",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/06/business/babylist-stores-media-momfluencers.html",
-    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-sqft-retail-media-01-qzmc/06biz-sqft-retail-media-01-qzmc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T20:48:28.071Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
     "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
     "titleZh": "厄爾尼諾現象正在削弱抵禦氣候暖化的重要自然防禦機制",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html",
     "image": null,
     "pushedAt": "2026-12-10T16:49:01.043Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears",
+    "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
+    "titleZh": "由於 Nscale 暫停引發人工智慧貿易擔憂，卡特彼勒股價下跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears",
+    "image": null,
+    "pushedAt": "2026-12-10T16:49:33.736Z"
   }
 ]
