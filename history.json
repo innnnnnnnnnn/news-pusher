@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
-    "title": "Here’s the latest.",
-    "titleZh": "這是最新的。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
-    "image": null,
-    "pushedAt": "2026-12-08T13:40:56.143Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
     "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
     "titleZh": "美國十月貿易赤字飆升，違背了川普的目標",
@@ -6054,7 +6045,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07xp-mom-escape2-pfhw/07xp-mom-escape2-pfhw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T09:55:03.392Z"
+    "pushedAt": "2026-12-10T12:02:38.022Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/fed-chair-warsh-says-inflation-is-too-high-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
     "image": null,
     "pushedAt": "2026-12-10T12:02:11.977Z"
+  },
+  {
+    "id": "https://www.ft.com/content/293169d2-7f91-4d49-b0d6-e1d0df39c964",
+    "title": "Where Trump and Democrats could compromise on US energy policy",
+    "titleZh": "川普和民主黨可以在美國能源政策上妥協的地方",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/293169d2-7f91-4d49-b0d6-e1d0df39c964?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-10T12:03:04.310Z"
   }
 ]
