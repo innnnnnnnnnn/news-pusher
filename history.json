@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
-    "title": "Billionaire Villar’s Vista Land Risks Bond Payment Miss",
-    "titleZh": "菲律賓 Vista Land 債券暫停發行，等待付款披露",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
-    "image": null,
-    "pushedAt": "2026-12-09T08:42:54.474Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike",
     "title": "Trump Demands Rate Cut in Emailed Appeal to Fed Governors",
     "titleZh": "川普在預期升息前夕斥責聯準會",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/boj-watchers-expect-rate-hikes-in-both-december-and-march",
     "image": null,
     "pushedAt": "2026-12-10T21:07:56.715Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
+    "title": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
+    "titleZh": "冒充飛行員執行 245 趟免費航班的男子被判入獄 6 個月",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
+    "image": null,
+    "pushedAt": "2026-12-10T21:08:24.014Z"
   }
 ]
