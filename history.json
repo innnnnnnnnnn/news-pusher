@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/democratic-senators-back-aoc-s-run-for-schumer-s-seat-video",
-    "title": "Democratic Senators Back AOC's Run for Schumer’s Seat",
-    "titleZh": "民主黨參議員支持 AOC 競選舒默席位",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/democratic-senators-back-aoc-s-run-for-schumer-s-seat-video",
-    "image": null,
-    "pushedAt": "2026-12-09T00:13:03.411Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/ai-shakes-the-technology-protecting-the-world-s-secrets-video",
     "title": "AI Shakes the Technology Protecting the World’s Secrets",
     "titleZh": "人工智慧動搖了保護世界秘密的技術",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/energy-infrastructure-s-100-trillion-opportunity-video",
     "image": null,
     "pushedAt": "2026-12-10T18:57:19.472Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+    "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
+    "titleZh": "英偉達執行長黃仁勳將在眾議院情報小組閉門聽證會上作證",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-lmtf/10biz-huang-hearing-lmtf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T18:57:47.462Z"
   }
 ]
