@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/us-trade-deficit-widens-as-capital-goods-import-surge-continues",
-    "title": "US Trade Deficit Widens as Technology Import Surge Continues",
-    "titleZh": "資本貨物進口持續激增，美國貿易逆差擴大",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-trade-deficit-widens-as-capital-goods-import-surge-continues",
-    "image": null,
-    "pushedAt": "2026-12-09T07:38:31.381Z"
-  },
-  {
     "id": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
     "title": "Here’s the latest.",
     "titleZh": "這是最新的。",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/warsh-pitches-fed-s-interest-rate-move-as-a-hike-for-main-street",
     "image": null,
     "pushedAt": "2026-12-10T12:01:45.677Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
+    "title": "Here’s the latest.",
+    "titleZh": "這是最新的。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
+    "image": null,
+    "pushedAt": "2026-12-10T12:02:11.977Z"
   }
 ]
