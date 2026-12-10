@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/sk-hynix-to-keep-china-plant-as-it-reviews-packaging-operations",
-    "title": "SK Hynix to Keep China Plant as It Reviews Packaging Operations",
-    "titleZh": "SK海力士將保留中國工廠並審查封裝業務",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/sk-hynix-to-keep-china-plant-as-it-reviews-packaging-operations",
-    "image": null,
-    "pushedAt": "2026-12-09T10:18:03.372Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html",
-    "title": "Prosecutors Rescind Subpoenas to Key Witnesses in Trump Grand Conspiracy Case",
-    "titleZh": "檢察官撤銷對川普大陰謀案關鍵證人的傳票",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-conspiracy-plhm/08dc-conspiracy-plhm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T10:21:32.341Z"
-  },
-  {
     "id": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a",
     "title": "Samsung takes over US data centre cooling group in record $14.5bn swoop",
     "titleZh": "三星達成創紀錄的 145 億美元資料中心冷卻交易",
@@ -960,7 +942,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Oz-Hack-01-kfgj/09int-Oz-Hack-01-kfgj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T18:56:28.233Z"
+    "pushedAt": "2026-12-10T21:22:45.587Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/328f5aa4-21a5-4001-85f3-035e7789b348?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8d8e8d6a-5e5c-4a92-a33c-9d0b2b391062.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-10T21:22:17.985Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html",
+    "title": "Netanyahu’s Ouster as Israel’s Prime Minister Gives Democrats Hope, and Some Caution",
+    "titleZh": "內塔尼亞胡被趕下以色列總理一職為民主黨帶來希望，但也帶來一些警告",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10pol-israel-us-politics-01-zftb/10pol-israel-us-politics-01-zftb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T21:23:11.786Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/health/organ-donation-nonprofits-closing.html",
+    "title": "U.S. Will Close 14 Organ Donation Groups for Poor Performance",
+    "titleZh": "美國將關閉14個表現不佳的器官捐贈團體",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/health/organ-donation-nonprofits-closing.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10inv-transplant-close-mhzb/10inv-transplant-close-mhzb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T21:23:16.962Z"
   }
 ]
