@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0",
-    "title": "Japan protests to Lutnick as row over $550bn funding escalates",
-    "titleZh": "日本向盧特尼克抗議，因 5,500 億美元資金爭端升級",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T20:56:07.285Z"
-  },
-  {
-    "id": "https://www.ft.com/content/d6b2311a-aafb-4e6d-a596-407183ffa393",
-    "title": "The shrinking UK stock market is doing its job",
-    "titleZh": "英國股市萎縮正在發揮作用",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d6b2311a-aafb-4e6d-a596-407183ffa393",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F7a1ab627-d600-4179-a65a-22605143f5aa.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-09T16:46:18.726Z"
-  },
-  {
     "id": "https://www.ft.com/content/1644e77b-3666-4bf7-b3dd-a07812995277",
     "title": "Can my ex change our children’s holiday plans without permission?",
     "titleZh": "我的前任可以未經許可改變我們孩子的假期計畫嗎？",
@@ -7845,7 +7827,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5f2f3620-577b-4a55-9c45-a4a759792201.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-10T21:19:10.466Z"
+    "pushedAt": "2026-12-10T23:40:33.770Z"
   },
   {
     "id": "https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-warpowers-glzj/10dc-warpowers-glzj-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-10T23:40:04.122Z"
+  },
+  {
+    "id": "https://www.nytimes.com/video/podcasts/the-daily/100000011338571/netanyahu-is-out-what-now.html",
+    "title": "Netanyahu Is Out. What Now?",
+    "titleZh": "內塔尼亞胡下台了。現在怎麼辦？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/video/podcasts/the-daily/100000011338571/netanyahu-is-out-what-now.html",
+    "image": null,
+    "pushedAt": "2026-12-10T23:41:01.362Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html",
+    "title": "Many American Jews See New Israeli Government as ‘Important Turning Point’",
+    "titleZh": "許多美國猶太人將以色列新政府視為“重要轉折點”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00nat-israel-reax-hqwj/00nat-israel-reax-hqwj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T23:41:08.391Z"
   }
 ]
