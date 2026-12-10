@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
-    "title": "If This Planet Has Life, It May Be Close Enough to Visit",
-    "titleZh": "如果這顆行星有生命，它可能離我們夠近，可以造訪",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
-    "image": null,
-    "pushedAt": "2026-12-08T20:35:23.572Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/ireland-dismisses-proposed-eu-wide-digital-tax-as-nonstarter",
     "title": "Ireland Dismisses Proposed EU-Wide Digital Tax as Nonstarter",
     "titleZh": "愛爾蘭認為歐盟範圍內數字稅的提案不可能實現",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-staff-ask-if-lagarde-disclosed-talks-over-her-switch-to-wef",
     "image": null,
     "pushedAt": "2026-12-10T13:43:40.890Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
+    "title": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
+    "titleZh": "韓國流行組合 NewJeans 在與廠牌不和後以二人組形式回歸",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-skorea-newjeans-01-gztp/08int-skorea-newjeans-01-gztp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T13:44:08.979Z"
   }
 ]
