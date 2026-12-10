@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
-    "title": "Could A.I. Help Struggling American Farmers?",
-    "titleZh": "人工智慧可以嗎？幫助陷入困境的美國農民？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
-    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/FARM-AGENTS-1-04-tqmj/FARM-AGENTS-1-04-tqmj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T19:44:03.652Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
     "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
     "titleZh": "波蘭領導人告訴北京，俄羅斯對整個歐洲構成威脅",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
     "image": null,
     "pushedAt": "2026-12-10T14:34:40.599Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-sachs-banker-stays-cautious-on-outlook-for-swiss-deals",
+    "title": "Goldman Sachs Banker Stays Cautious on Outlook for Swiss Deals",
+    "titleZh": "高盛銀行家對瑞士交易前景保持謹慎",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-sachs-banker-stays-cautious-on-outlook-for-swiss-deals",
+    "image": null,
+    "pushedAt": "2026-12-10T14:35:12.208Z"
   }
 ]
