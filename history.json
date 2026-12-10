@@ -1,68 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b",
-    "title": "US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says",
-    "titleZh": "微軟總裁稱美國議員夢遊人工智慧“災難”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4e793552-3c5a-4db1-af3c-647765ce4613.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-09T03:58:41.147Z"
-  },
-  {
-    "id": "https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b",
-    "title": "Singapore still ‘lukewarm’ on financing commodity trading after scandals",
-    "titleZh": "醜聞發生後，新加坡對大宗商品交易融資仍“冷淡”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-09T03:59:35.354Z"
-  },
-  {
-    "id": "https://www.ft.com/content/957b24d6-8271-445c-be50-5189c65182af",
-    "title": "AI poses a greater jobs threat to women",
-    "titleZh": "人工智慧對女性的就業威脅更大",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/957b24d6-8271-445c-be50-5189c65182af?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-09T04:02:03.139Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/the-opening-trade-12-08-2026-video",
-    "title": "Nvidia's Lawyer Praises Huang, AI Trade Sentiment Lifts",
-    "titleZh": "英偉達律師稱讚黃仁勳，人工智慧貿易情緒提振",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/the-opening-trade-12-08-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-08T12:20:01.444Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities",
-    "title": "Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
-    "titleZh": "微軟尋求對「最危險」人工智慧功能的法律限制",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities",
-    "image": null,
-    "pushedAt": "2026-12-08T19:19:07.964Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-s-fear-of-2018-style-meltdown-misses-one-key-point",
-    "title": "Wall Street’s Fear of 2018-Style Meltdown Misses One Key Point",
-    "titleZh": "華爾街對 2018 年式崩盤的恐懼錯過了一個關鍵點",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-s-fear-of-2018-style-meltdown-misses-one-key-point",
-    "image": null,
-    "pushedAt": "2026-12-08T12:24:07.337Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/tesla-spacex-deal-could-still-happen-dan-ives-says-video",
-    "title": "Tesla, SpaceX Deal Could Still Happen, Dan Ives Says",
-    "titleZh": "丹艾夫斯表示，特斯拉與 SpaceX 的交易仍有可能發生",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/tesla-spacex-deal-could-still-happen-dan-ives-says-video",
-    "image": null,
-    "pushedAt": "2026-12-08T16:59:50.787Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/mamdani-tax-plan-a-game-changer-for-new-york-video",
     "title": "Mamdani Tax Plan a 'Game Changer' for New York",
     "titleZh": "馬姆達尼稅收計畫成為紐約的“遊戲規則改變者”",
@@ -8998,5 +8935,68 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/amundi-citi-see-value-in-south-african-bonds-after-rough-year",
     "image": null,
     "pushedAt": "2026-12-10T11:01:12.252Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html",
+    "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
+    "titleZh": "英偉達執行長黃仁勳將在眾議院情報小組閉門聽證會上作證",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-lmtf/10biz-huang-hearing-lmtf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T11:01:41.349Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
+    "title": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout",
+    "titleZh": "民主黨提議將國會反對人工智慧的法案記錄在案救助",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cong-ai-jthf/10dc-cong-ai-jthf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T11:01:44.930Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/arts/television/best-comedy-2026.html",
+    "title": "Best Comedy 2026: ‘S.N.L.’ Sister Skit, Ziwe and More",
+    "titleZh": "2026 年最佳喜劇：《S.N.L.》《姊妹短劇》、《Ziwe》等",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/arts/television/best-comedy-2026.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/arts/10cul-best-comedy-promo/10cul-best-comedy-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T11:01:51.283Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clincial-trial.html",
+    "title": "Can Parkinson’s Be Stopped When It First Starts?",
+    "titleZh": "帕金森氏症剛開始時可以停止嗎？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clincial-trial.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00SCI-EARLY-PARKINSONS-04-qgbz/00SCI-EARLY-PARKINSONS-04-qgbz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T11:01:54.334Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/nyregion/subway-attack-liang-jiecai-family-court.html",
+    "title": "Liang Jiecai’s Killing Puts a Spotlight on New York’s Juvenile Justice Laws",
+    "titleZh": "梁傑才被殺事件成為紐約少年司法法的焦點",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/nyregion/subway-attack-liang-jiecai-family-court.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10met-subway-minors-tzjh/10met-subway-minors-tzjh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T11:01:58.403Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/magazine/horror-movies-youtube-reddit-directors.html",
+    "title": "Can Extremely Online 20-Something Horror Influencers Save Hollywood?",
+    "titleZh": "20 多歲的網路恐怖影響者能否拯救好萊塢？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/magazine/horror-movies-youtube-reddit-directors.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-hollywood-03/20mag-hollywood-03-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T11:02:02.848Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
+    "title": "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027",
+    "titleZh": "亞馬遜計劃從 2027 年開始為 Alexa Agent“大量”行動設備",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
+    "image": null,
+    "pushedAt": "2026-12-10T11:02:08.374Z"
   }
 ]
