@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/reports/north-america-innovative-lawyers",
-    "title": "North America Innovative Lawyers",
-    "titleZh": "北美創新律師",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/reports/north-america-innovative-lawyers?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T20:06:17.733Z"
-  },
-  {
     "id": "https://www.ft.com/content/9076931b-263b-48d6-9778-e56b5c2f59a9",
     "title": "M&S to boost non-executive pay to help directors buy more shares",
     "titleZh": "馬莎百貨提高非執行董事薪酬以幫助董事購買更多股票",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/09/us/promise-keepers-leader-fired-adultery.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09nat-promise-keepers-kmgt/09nat-promise-keepers-kmgt-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-10T01:31:13.234Z"
+  },
+  {
+    "id": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+    "title": "How A.I. Is Transforming Schools in China",
+    "titleZh": "人工智慧如何改變中國的學校",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+    "image": null,
+    "pushedAt": "2026-12-10T01:31:41.106Z"
   }
 ]
