@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/40eaf444-b401-4868-bc3f-8422bed90bfc",
-    "title": "Business of law: case studies",
-    "titleZh": "法律業務：個案研究",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/40eaf444-b401-4868-bc3f-8422bed90bfc",
-    "image": null,
-    "pushedAt": "2026-12-08T15:35:19.708Z"
-  },
-  {
     "id": "https://www.ft.com/content/0a9fa810-0730-4018-927c-c833ceea26b5",
     "title": "North America Innovative Lawyers Awards 2026: the winners",
     "titleZh": "2026 年北美創新律師獎：得獎者",
@@ -564,7 +555,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
     "image": null,
-    "pushedAt": "2026-12-10T00:33:30.040Z"
+    "pushedAt": "2026-12-10T03:00:21.091Z"
   },
   {
     "id": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e",
@@ -4992,7 +4983,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
     "image": null,
-    "pushedAt": "2026-12-10T00:33:05.251Z"
+    "pushedAt": "2026-12-10T02:59:54.964Z"
   },
   {
     "id": "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66",
@@ -7692,7 +7683,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-trump-economy-kbgc/09dc-fed-trump-economy-kbgc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T00:34:24.669Z"
+    "pushedAt": "2026-12-10T03:00:46.645Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails",
     "image": null,
     "pushedAt": "2026-12-10T02:59:26.476Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+    "title": "AI Debt Boom Raises Risk of Financial Contagion, Fitch Warns",
+    "titleZh": "惠譽警告稱，人工智慧債務熱潮會增加金融蔓延的風險",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+    "image": null,
+    "pushedAt": "2026-12-10T03:01:16.080Z"
   }
 ]
