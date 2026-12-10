@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-    "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
-    "titleZh": "小飛機在哈瓦那投放傳單呼籲推翻古巴政府",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T13:23:43.661Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
     "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
     "titleZh": "以色列稱在敘利亞南部殺害了 6 名武裝分子",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/samurai-bond-sales-hit-seven-year-high-in-global-funding-race",
     "image": null,
     "pushedAt": "2026-12-10T03:41:13.403Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
+    "title": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
+    "titleZh": "川普的司法部長敦促紐約接受聯邦特工打擊地鐵犯罪",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-blanche-mamdani-jtzv/dc-blanche-mamdani-jtzv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T03:41:43.489Z"
   }
 ]
