@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-    "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-    "titleZh": "美國指責Megaspeed非法向中國轉移技術",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T14:11:42.503Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-threatens-devastating-response-if-iran-attacks-video-mxexgaz4",
     "title": "Bessent Warns Iran of 'Devastating Response' If Tehran Attacks",
     "titleZh": "貝森特警告伊朗，如果德黑蘭發動襲擊，伊朗將做出“毀滅性反應”",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/aluminum-squeeze-escalates-again-even-after-lme-intervention",
     "image": null,
     "pushedAt": "2026-12-10T14:15:27.387Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
+    "title": "A modest proposal for an immodest president",
+    "titleZh": "為不謙虛的總統提出的謙虛的建議",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
+    "image": null,
+    "pushedAt": "2026-12-10T14:15:55.600Z"
   }
 ]
