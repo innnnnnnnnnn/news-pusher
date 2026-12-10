@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
-    "title": "Diversifying supply chains is hard—just ask Europe",
-    "titleZh": "供應鏈多元化很難——問問歐洲就知道了",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
-    "image": null,
-    "pushedAt": "2026-12-10T08:33:21.853Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/permitting-deal-de-risking-energy-investments-slater-video",
     "title": "Permitting Reform 'De-Risking' Energy Investments, Says David Slater",
     "titleZh": "大衛·斯萊特表示，允許改革「降低」能源投資風險",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/stocks-fall-on-ai-financing-jitters-video",
     "image": null,
     "pushedAt": "2026-12-10T16:55:21.686Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+    "title": "Kenyan High Court Voids Health Deal With U.S.",
+    "titleZh": "肯亞高等法院宣布與美國的健康協議無效",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-kenya-health-1-qcth/08int-kenya-health-1-qcth-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T16:55:49.491Z"
   }
 ]
