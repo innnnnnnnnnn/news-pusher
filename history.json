@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241",
-    "title": "America’s demographic turning point",
-    "titleZh": "美國的人口轉折點",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/92b75645-63b1-42e2-8896-c9a772fdc241?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-09T03:28:08.310Z"
-  },
-  {
     "id": "https://www.ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee",
     "title": "Scotland sets out plans to ‘significantly limit’ new data centres",
     "titleZh": "蘇格蘭制定了「大幅限制」新資料中心的計劃",
@@ -5451,7 +5442,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads",
     "image": null,
-    "pushedAt": "2026-12-10T12:23:23.238Z"
+    "pushedAt": "2026-12-10T14:56:25.309Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-slok-sees-risk-to-us-growth-in-ai-data-center-slowdown",
@@ -7674,7 +7665,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/business/doordash-instacart-delivery-workers-holidays.html",
     "image": null,
-    "pushedAt": "2026-12-10T12:22:57.806Z"
+    "pushedAt": "2026-12-10T14:56:00.639Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/-cultural-fluency-edge-in-private-banking-hsbc-s-liu-video",
@@ -7692,7 +7683,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
     "image": null,
-    "pushedAt": "2026-12-10T12:24:12.255Z"
+    "pushedAt": "2026-12-10T14:57:14.221Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/-lucky-eight-trader-leaves-a-calling-card-in-rates-market",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/india-offers-to-scrap-tariffs-on-some-canadian-auto-parts",
     "image": null,
     "pushedAt": "2026-12-10T14:55:32.866Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html",
+    "title": "Luigi Mangione to Face State Murder Trial for Healthcare Executive’s Death",
+    "titleZh": "路易吉·曼吉奧內 (Luigi Mangione) 因醫療保健主管死亡而面臨州謀殺案審判",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10met-mangione-bgzq/10met-mangione-bgzq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T14:57:40.973Z"
   }
 ]
