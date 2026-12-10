@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/the-far-right-could-soon-take-power-in-saxony-anhalt-this-is-its-plan",
-    "title": "The far right could soon take power in Saxony-Anhalt. This is its plan.",
-    "titleZh": "極右翼勢力可能很快就會在薩克森-安哈特州掌權。这是它的计划。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/the-far-right-could-soon-take-power-in-saxony-anhalt-this-is-its-plan",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-platform-VERSION-01-gcbv/08int-germany-afd-platform-VERSION-01-gcbv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-08T11:07:01.274Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-08/bny-s-gude-sees-bonds-more-favorable-than-stocks-in-2027-video",
     "title": "Bonds More Favorable Than Stocks in 2027, Says BNY’s Gude",
     "titleZh": "紐約銀行的古德表示，2027 年債券比股票更有利",
@@ -7723,12 +7714,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/australia-s-corporate-giants-make-juicy-targets-for-hackers",
-    "title": "Australia’s Corporate Giants Make Juicy Targets for Hackers",
+    "title": "Australia Under Siege by Hackers Roiling Its Biggest Businesses",
     "titleZh": "澳洲企業巨頭為駭客制定了誘人的目標",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/australia-s-corporate-giants-make-juicy-targets-for-hackers",
     "image": null,
-    "pushedAt": "2026-12-10T06:10:48.260Z"
+    "pushedAt": "2026-12-10T09:40:13.113Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/extended-tokyo-stock-trading-may-thin-liquidity-strategists-say",
@@ -8565,7 +8556,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
     "image": "https://static01.nyt.com/images/2026/09/06/multimedia/08int-germany-afd-siegmund-VERSION/06int-germany-siegmund-1-vcpk-mediumSquareAt3X-v3.jpg",
-    "pushedAt": "2026-12-10T07:26:54.588Z"
+    "pushedAt": "2026-12-10T09:40:37.308Z"
   },
   {
     "id": "https://www.ft.com/content/6200b9e7-2577-4867-9018-696b197abaab",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08daily-dc-tiktok-funds-c-photo-kfhw/08daily-dc-tiktok-funds-c-photo-kfhw-mediumSquareAt3X-v2.jpg",
     "pushedAt": "2026-12-10T09:39:46.381Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs",
+    "title": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+    "titleZh": "美國限制措施後，中國黑市 Nvidia 晶片價格暴漲 30%",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs",
+    "image": null,
+    "pushedAt": "2026-12-10T09:41:02.653Z"
   }
 ]
