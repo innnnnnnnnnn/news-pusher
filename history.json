@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/microsoft-seeks-limits-on-ai-model-development-video",
-    "title": "Microsoft Seeks Government Limits on AI Model Development",
-    "titleZh": "微軟尋求政府限制人工智慧模型開發",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/microsoft-seeks-limits-on-ai-model-development-video",
-    "image": null,
-    "pushedAt": "2026-12-08T19:26:39.314Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/russia-s-oil-exports-rebound-with-pacific-espo-flows-fully-restored",
     "title": "Russia's Oil Exports Rebound With Pacific ESPO Flows Fully Restored",
     "titleZh": "俄羅斯石油出口反彈，太平洋 ESPO 流量完全恢復",
@@ -5478,7 +5469,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/iywto11ri?ref=rss",
     "image": "https://cdn.flipso.com/p/iywto11ri_square.jpg",
-    "pushedAt": "2026-12-10T10:49:37.557Z"
+    "pushedAt": "2026-12-10T13:04:26.905Z"
   },
   {
     "id": "https://flipso.com/p/yax0a24te",
@@ -5487,7 +5478,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/yax0a24te?ref=rss",
     "image": "https://cdn.flipso.com/p/yax0a24te_square.jpg",
-    "pushedAt": "2026-12-10T10:50:00.690Z"
+    "pushedAt": "2026-12-10T13:04:51.650Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10db-warsh-mgvc/10db-warsh-mgvc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-10T13:03:58.990Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
+    "title": "UK Proposes Framework for Global Guardrails on AI Development",
+    "titleZh": "英國提出全球人工智慧發展護欄框架",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
+    "image": null,
+    "pushedAt": "2026-12-10T13:05:20.090Z"
   }
 ]
