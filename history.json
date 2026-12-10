@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
-    "title": "A modest proposal for an immodest president",
-    "titleZh": "為不謙虛的總統提出的謙虛的建議",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
-    "image": null,
-    "pushedAt": "2026-12-10T14:02:52.766Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
     "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
     "titleZh": "美國指責Megaspeed非法向中國轉移技術",
@@ -384,7 +375,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
     "image": null,
-    "pushedAt": "2026-12-10T11:39:11.696Z"
+    "pushedAt": "2026-12-10T14:13:43.359Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
@@ -6922,12 +6913,12 @@
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-    "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
+    "title": "How the War Broke Iran’s Once-Praised Health System",
     "titleZh": "美國的經濟戰爭正引發伊朗的醫療危機",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-iran-medical-01-gqjv/10int-iran-medical-01-gqjv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T11:39:58.718Z"
+    "pushedAt": "2026-12-10T14:14:33.761Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
@@ -6936,7 +6927,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
     "image": "https://static01.nyt.com/images/2026/12/10/world/10int-uk-enigma/10int-uk-enigma-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T11:40:22.238Z"
+    "pushedAt": "2026-12-10T14:14:58.024Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
@@ -7746,7 +7737,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/341f6106-5d9f-4e90-9f4a-7a647c46019a?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-10T11:39:35.459Z"
+    "pushedAt": "2026-12-10T14:14:09.151Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/italy-s-meloni-resists-eu-funding-cuts-won-t-rush-budget-deal",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/humana-sees-profits-ahead-of-wall-street-views-in-next-two-years",
     "image": null,
     "pushedAt": "2026-12-10T14:13:15.569Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/aluminum-squeeze-escalates-again-even-after-lme-intervention",
+    "title": "Aluminum Squeeze Escalates Again Even After LME Intervention",
+    "titleZh": "即使在倫敦金屬交易所 (LME) 幹預之後，鋁擠型仍再次升級",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/aluminum-squeeze-escalates-again-even-after-lme-intervention",
+    "image": null,
+    "pushedAt": "2026-12-10T14:15:27.387Z"
   }
 ]
