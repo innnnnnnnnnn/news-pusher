@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/jpm-s-herr-watching-for-dissents-in-fomc-rate-decision-video",
-    "title": "JPM’s Herr Watching for Dissents in FOMC Rate Decision",
-    "titleZh": "摩根大通先生關注 FOMC 利率決策中的異議",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/jpm-s-herr-watching-for-dissents-in-fomc-rate-decision-video",
-    "image": null,
-    "pushedAt": "2026-12-08T15:10:34.107Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
     "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
     "titleZh": "極右派在薩克森-安哈特掌權。這就是它的計劃。",
@@ -7035,7 +7026,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
     "image": null,
-    "pushedAt": "2026-12-10T08:57:40.201Z"
+    "pushedAt": "2026-12-10T11:06:27.313Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/asia-stocks-sentiment-upbeat-after-fed-hikes-rates-analysts-say",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/don-t-count-on-kevin-warsh-to-stop-this-selloff-in-stocks",
     "image": null,
     "pushedAt": "2026-12-10T11:05:37.917Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
+    "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
+    "titleZh": "妻子稱，中國在特習會前秘密審判美國地震學家",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-us-seismologist-mhtl/10int-china-us-seismologist-mhtl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T11:06:52.946Z"
   }
 ]
