@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://ig.ft.com/south-china-sea/",
-    "title": "China’s maritime land grab",
-    "titleZh": "北京試圖控制南中國海",
-    "source": "金融時報 Financial Times",
-    "url": "https://ig.ft.com/south-china-sea/?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffbedcd34-4687-4b51-bae7-04862c559fb9.png?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-09T21:23:42.662Z"
-  },
-  {
     "id": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5",
     "title": "China shock 2.0 is shaking global trade",
     "titleZh": "中國衝擊2.0正在撼動全球貿易",
@@ -789,7 +780,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T20:54:55.174Z"
+    "pushedAt": "2026-12-10T23:20:04.604Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
@@ -6099,7 +6090,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10skorea-chief-justice-01-zjfh/10skorea-chief-justice-01-zjfh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T20:55:19.221Z"
+    "pushedAt": "2026-12-10T23:20:29.528Z"
   },
   {
     "id": "https://www.ft.com/content/81de9c2d-f018-421b-bef2-82b256e54c60",
@@ -6175,12 +6166,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-s-huang-to-be-pressed-by-congress-on-chinese-spying-risks",
-    "title": "Nvidia’s Huang Voices Regret for ‘Poor Judgment’ on Security",
+    "title": "Huang Apology Fails to Sway Lawmakers Who Say He Acted Too Late",
     "titleZh": "英偉達黃仁勳將因中國間諜風險而受到國會施壓",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-s-huang-to-be-pressed-by-congress-on-chinese-spying-risks",
     "image": null,
-    "pushedAt": "2026-12-10T20:56:32.853Z"
+    "pushedAt": "2026-12-10T23:21:21.144Z"
   },
   {
     "id": "https://www.economist.com/leaders/2026/12/10/a-surprising-welcome-shift-in-chinas-justice-system",
@@ -7368,7 +7359,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/8ba3f0b8-4680-46b2-a990-1b72e40ee6d0?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-10T20:55:43.118Z"
+    "pushedAt": "2026-12-10T23:20:54.671Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/ai-and-cybersecurity-why-cyberattacks-are-getting-harder-to-stop",
@@ -7386,7 +7377,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
     "image": "https://static01.nyt.com/images/2026/01/07/multimedia/07cli-newsletter-shopping-01-kbzg/07cli-newsletter-shopping-01-kbzg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T20:56:57.777Z"
+    "pushedAt": "2026-12-10T23:21:46.368Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/skyroot-ceo-recalls-modi-s-call-for-weekly-launches",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/peru-central-bank-unexpectedly-halts-interest-rate-increases",
     "image": null,
     "pushedAt": "2026-12-10T23:11:31.814Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/man-s-atherton-steps-up-japan-ai-bets-as-fear-drives-others-out",
+    "title": "Man’s Atherton Steps Up Japan AI Bets as Fear Drives Others Out",
+    "titleZh": "由於恐懼驅使他人退出，Man’s Atherton 加大了日本人工智慧的賭注",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/man-s-atherton-steps-up-japan-ai-bets-as-fear-drives-others-out",
+    "image": null,
+    "pushedAt": "2026-12-10T23:22:13.755Z"
   }
 ]
