@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/china-trade-surplus-swells-closer-to-record-despite-import-surge",
-    "title": "China’s Oil Buildup Keeps Trade Surplus From Topping 2025 Record",
-    "titleZh": "儘管進口激增，中國貿易順差仍接近創紀錄水平",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-trade-surplus-swells-closer-to-record-despite-import-surge",
-    "image": null,
-    "pushedAt": "2026-12-08T15:06:43.765Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/albemarle-takes-2-6-billion-hit-after-australia-plant-shutdown",
     "title": "Albemarle Takes $2.6 Billion Hit After Australia Plant Shutdown",
     "titleZh": "澳洲工廠關閉後雅保公司 (Albemarle) 損失 26 億美元",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-surveillance-mqkw/09dc-surveillance-mqkw-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-10T00:16:11.394Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+    "title": "Australian Arrested on Suspicion of Collecting Information for China",
+    "titleZh": "澳洲人因涉嫌為中國收集資訊被捕",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-Oz-spying-fkvj/08int-Oz-spying-fkvj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T00:16:39.556Z"
   }
 ]
