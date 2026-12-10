@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
-    "title": "Here’s the latest.",
-    "titleZh": "這是最新的。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
-    "image": null,
-    "pushedAt": "2026-12-10T05:13:02.158Z"
-  },
-  {
     "id": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e",
     "title": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
     "titleZh": "隨著南方共同市場的分歧日益加深，魯拉表示巴西將單獨進行貿易談判。",
@@ -3966,7 +3957,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-10T04:35:51.524Z"
+    "pushedAt": "2026-12-10T06:45:29.238Z"
   },
   {
     "id": "https://www.ft.com/content/d6b2311a-aafb-4e6d-a596-407183ffa393",
@@ -4686,7 +4677,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09vid-AfD-reax-cover/09vid-AfD-reax-cover-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T04:36:42.605Z"
+    "pushedAt": "2026-12-10T06:46:18.609Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/business/surgeon-new-york-retirement.html",
@@ -8016,7 +8007,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/cixi0dcxr?ref=rss",
     "image": null,
-    "pushedAt": "2026-12-10T04:36:16.699Z"
+    "pushedAt": "2026-12-10T06:45:53.866Z"
   },
   {
     "id": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065",
@@ -8385,7 +8376,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-cuts-jensen-huang-s-salary-to-1-video",
     "image": null,
-    "pushedAt": "2026-12-10T04:37:07.288Z"
+    "pushedAt": "2026-12-10T06:46:43.465Z"
   },
   {
     "id": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/-unloved-europe-poised-for-stock-rally-in-2027-ubs-wealth-unit-says",
     "image": null,
     "pushedAt": "2026-12-10T06:45:01.615Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/india-s-top-adviser-urges-more-r-d-to-capture-supply-chain-gains",
+    "title": "India’s Top Adviser Urges More R&D to Capture Supply Chain Gains",
+    "titleZh": "印度最高顧問敦促進行更多研發以獲取供應鏈收益",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/india-s-top-adviser-urges-more-r-d-to-capture-supply-chain-gains",
+    "image": null,
+    "pushedAt": "2026-12-10T06:47:10.651Z"
   }
 ]
