@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-08/canada-s-apartment-rental-vacancies-hit-highest-level-since-1997",
-    "title": "Canada’s Apartment Rental Vacancies Hit Highest Level Since 1997",
-    "titleZh": "加拿大公寓出租空置率創 1997 年以來最高水平",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-08/canada-s-apartment-rental-vacancies-hit-highest-level-since-1997",
-    "image": null,
-    "pushedAt": "2026-12-09T08:37:41.448Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
-    "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
-    "titleZh": "卡達油輪遭襲事件再次敲響海灣地區風險警報",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/08biz-iran-qatar-04-qlvb/08biz-iran-qatar-04-qlvb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T12:26:43.918Z"
-  },
-  {
     "id": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122",
     "title": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
     "titleZh": "美國稱超微型高階主管與 Megaspeed 合謀走私 Nvidia 晶片",
@@ -1887,7 +1869,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-10T12:00:31.427Z"
+    "pushedAt": "2026-12-10T14:33:00.960Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
@@ -4056,7 +4038,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T12:00:06.122Z"
+    "pushedAt": "2026-12-10T14:32:36.613Z"
   },
   {
     "id": "https://www.ft.com/content/c218a7e0-2489-48ff-a047-84c5a8b85f06",
@@ -8998,5 +8980,23 @@
     "url": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
     "image": null,
     "pushedAt": "2026-12-10T14:32:08.760Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/repsol-reliance-ongc-close-to-signing-joint-venezuela-oil-deal",
+    "title": "Repsol, Reliance, ONGC Close to Signing Joint Venezuela Oil Deal",
+    "titleZh": "雷普索爾、Reliance 和 ONGC 即將簽署委內瑞拉石油聯合協議",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/repsol-reliance-ongc-close-to-signing-joint-venezuela-oil-deal",
+    "image": null,
+    "pushedAt": "2026-12-10T14:33:29.221Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-warns-of-material-fines-from-taiwan-chip-flows-video",
+    "title": "Nvidia Warns of ‘Material’ Fines From Taiwan Chip Flows",
+    "titleZh": "英偉達警告台灣晶片流將面臨「重大」罰款",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-warns-of-material-fines-from-taiwan-chip-flows-video",
+    "image": null,
+    "pushedAt": "2026-12-10T14:33:35.345Z"
   }
 ]
