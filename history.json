@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man-mxel9eex",
-    "title": "A Venezuelan Outcast Is Chasing Redemption as Trump’s Oil Man",
-    "titleZh": "一名委內瑞拉棄兒正在尋求救贖，成為川普的石油人",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man-mxel9eex",
-    "image": null,
-    "pushedAt": "2026-12-08T11:02:10.784Z"
-  },
-  {
     "id": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/the-far-right-could-soon-take-power-in-saxony-anhalt-this-is-its-plan",
     "title": "The far right could soon take power in Saxony-Anhalt. This is its plan.",
     "titleZh": "極右翼勢力可能很快就會在薩克森-安哈特州掌權。这是它的计划。",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
     "image": null,
     "pushedAt": "2026-12-10T09:39:19.006Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
+    "title": "The Secret Money Behind Trump’s D.C. Makeover",
+    "titleZh": "川普華盛頓改造背後的秘密資金",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08daily-dc-tiktok-funds-c-photo-kfhw/08daily-dc-tiktok-funds-c-photo-kfhw-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-10T09:39:46.381Z"
   }
 ]
