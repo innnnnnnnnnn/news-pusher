@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html",
-    "title": "One Family’s Story, Reported 2,000 Miles Apart",
-    "titleZh": "相距 2,000 英里的一個家庭的故事",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00times-insider-building-funeral--01-qhjz/00times-insider-building-funeral--01-qhjz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T14:12:47.824Z"
-  },
-  {
     "id": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
     "title": "Can a rudderless Substack thrive in the AI era?",
     "titleZh": "群龍無首的子堆疊能否在人工智慧時代蓬勃發展？",
@@ -168,7 +159,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
     "image": "https://static01.nyt.com/images/2026/01/07/multimedia/07cli-newsletter-shopping-01-kbzg/07cli-newsletter-shopping-01-kbzg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T12:39:12.800Z"
+    "pushedAt": "2026-12-10T15:11:24.485Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/milei-floats-sovereign-bond-buyback-after-argentina-debt-rout",
@@ -825,7 +816,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08biz-401k-alternatives-sub-mqcg/08biz-401k-alternatives-sub-mqcg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T12:40:02.448Z"
+    "pushedAt": "2026-12-10T15:12:13.721Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
@@ -4578,7 +4569,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-housing-twpj/09dc-fed-housing-twpj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T12:39:37.504Z"
+    "pushedAt": "2026-12-10T15:11:48.987Z"
   },
   {
     "id": "https://www.ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce",
@@ -4596,7 +4587,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/9gmb947cg?ref=rss",
     "image": "https://cdn.flipso.com/p/9gmb947cg_square.jpg",
-    "pushedAt": "2026-12-10T12:40:26.904Z"
+    "pushedAt": "2026-12-10T15:12:38.490Z"
   },
   {
     "id": "https://flipso.com/p/nh8w7ktmi",
@@ -4605,7 +4596,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/nh8w7ktmi?ref=rss",
     "image": "https://cdn.flipso.com/p/nh8w7ktmi_square.jpg",
-    "pushedAt": "2026-12-10T12:40:51.088Z"
+    "pushedAt": "2026-12-10T15:13:03.476Z"
   },
   {
     "id": "https://flipso.com/p/hj56hhiza",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/israel-new-government-coalition-who",
     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-whos-in-1-cvlt/00israel-blog-whos-in-1-cvlt-mediumSquareAt3X-v2.jpg",
     "pushedAt": "2026-12-10T15:10:56.313Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/eu-imf-aligned-on-need-for-fiscal-discipline-dombrovskis-says",
+    "title": "EU, IMF Aligned on Need for Fiscal Discipline, Dombrovskis Says",
+    "titleZh": "東布羅夫斯基斯表示，歐盟和國際貨幣基金組織就財政紀律的必要性達成協議",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/eu-imf-aligned-on-need-for-fiscal-discipline-dombrovskis-says",
+    "image": null,
+    "pushedAt": "2026-12-10T15:13:29.268Z"
   }
 ]
