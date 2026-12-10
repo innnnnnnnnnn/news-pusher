@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
-    "title": "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
-    "titleZh": "英偉達間諜醜聞中的女性 Alice Huang 是誰？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-alice-VERSION-SWAP-bvlf/03jensen-huang-live-alice-VERSION-SWAP-bvlf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T09:40:15.126Z"
-  },
-  {
     "id": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-pinned",
     "title": "Here’s the latest.",
     "titleZh": "這是最新的。",
@@ -4668,7 +4659,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/018c21f7-3e9e-473c-8da3-2aea1488c505?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-10T02:15:37.255Z"
+    "pushedAt": "2026-12-10T04:27:25.140Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/horizons-middle-east-africa-12-9-2026-video",
@@ -8367,7 +8358,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F68c394cb-9360-4ba6-af4f-b8f6b9104c68.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-10T02:16:03.096Z"
+    "pushedAt": "2026-12-10T04:27:49.901Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
@@ -8376,7 +8367,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
     "image": "https://static01.nyt.com/images/2026/11/10/multimedia/10BIZ-META-NDA-1-tpwm/10BIZ-META-NDA-1-tpwm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T02:16:58.564Z"
+    "pushedAt": "2026-12-10T04:28:40.976Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
@@ -8776,12 +8767,12 @@
   },
   {
     "id": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3",
-    "title": "US stocks set to fall after hawkish Fed projections",
+    "title": "US stocks set to fall as forecasts show more rate rises to come",
     "titleZh": "聯準會鷹派預測後美股將下跌",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T02:16:30.865Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0bb08539-d29d-45b3-81ff-52ad7a435a98.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-10T04:28:16.055Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-cuts-jensen-huang-s-salary-to-1-video",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/dt39ei9b0?ref=rss",
     "image": "https://cdn.flipso.com/p/dt39ei9b0_square.jpg",
     "pushedAt": "2026-12-10T03:49:42.851Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-10/sinopec-sees-record-drop-in-chinese-oil-demand-after-iran-war",
+    "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
+    "titleZh": "伊朗戰爭後中國石化石油需求下降創紀錄",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/sinopec-sees-record-drop-in-chinese-oil-demand-after-iran-war",
+    "image": null,
+    "pushedAt": "2026-12-10T04:29:09.345Z"
   }
 ]
