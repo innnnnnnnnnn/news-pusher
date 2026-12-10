@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-    "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-    "titleZh": "黃在國會受拷打後，中國的同情與憤慨",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-china-nvidia-reax-bvjm/05int-china-nvidia-reax-bvjm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T15:38:43.627Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-08/bank-of-canada-s-macklem-seen-hiking-rates-to-2-75-with-inflation-above-3",
     "title": "Bank of Canada’s Macklem Seen Hiking Rates to 2.75% With Inflation Above 3%",
     "titleZh": "加拿大央行麥克勒姆預計通膨率將升至 3% 以上，升息至 2.75%",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/nestle-tells-staff-that-hackers-have-stolen-some-of-their-data",
     "image": null,
     "pushedAt": "2026-12-10T11:09:20.910Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+    "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+    "titleZh": "極右派在薩克森-安哈特掌權。這就是它的計劃。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-platform-VERSION-01-gcbv/08int-germany-afd-platform-VERSION-01-gcbv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T11:09:47.157Z"
   }
 ]
