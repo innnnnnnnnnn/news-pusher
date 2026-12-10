@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-08/australia-s-economy-weakens-as-rba-battles-inflation-video",
-    "title": "Australia's Economy Weakens as RBA Battles Inflation",
-    "titleZh": "澳洲央行對抗通膨導致澳洲經濟疲軟",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-08/australia-s-economy-weakens-as-rba-battles-inflation-video",
-    "image": null,
-    "pushedAt": "2026-12-08T07:15:15.199Z"
-  },
-  {
-    "id": "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e",
-    "title": "Australia arrests man over alleged spying for China",
-    "titleZh": "澳洲逮捕涉嫌為中國從事間諜活動的公民",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-08T20:42:31.006Z"
-  },
-  {
     "id": "https://www.ft.com/content/ee3919a8-f814-4628-9fb5-b79d3eef8852",
     "title": "Chinese chip smugglers look to Europe",
     "titleZh": "中國晶片走私者將目光投向歐洲",
@@ -2454,7 +2436,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00times-insider-building-funeral--01-qhjz/00times-insider-building-funeral--01-qhjz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T02:54:07.434Z"
+    "pushedAt": "2026-12-10T05:05:34.307Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
@@ -2463,7 +2445,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
     "image": null,
-    "pushedAt": "2026-12-10T02:54:31.960Z"
+    "pushedAt": "2026-12-10T05:05:59.328Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/will-an-ai-crash-resemble-the-dot-com-bust-or-the-financial-crisis",
     "image": null,
     "pushedAt": "2026-12-10T05:01:44.483Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+    "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
+    "titleZh": "美國的經濟戰爭正引發伊朗的醫療危機",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-iran-medical-01-gqjv/10int-iran-medical-01-gqjv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T05:06:24.846Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
+    "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
+    "titleZh": "二戰破解大秘密背後隱藏的波蘭之手",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/world/10int-uk-enigma/10int-uk-enigma-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-10T05:06:29.125Z"
   }
 ]
