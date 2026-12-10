@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/ld7v0r9qi",
-    "title": "Veganism and imperfection",
-    "titleZh": "素食主義與不完美",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/ld7v0r9qi?ref=rss",
-    "image": "https://cdn.flipso.com/p/ld7v0r9qi_square.jpg",
-    "pushedAt": "2026-12-10T04:37:32.349Z"
-  },
-  {
-    "id": "https://flipso.com/p/n97lil9ya",
-    "title": "Plasma physics progress towards fusion energy",
-    "titleZh": "聚變能的等離子體物理進展",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/n97lil9ya?ref=rss",
-    "image": "https://cdn.flipso.com/p/n97lil9ya_square.jpg",
-    "pushedAt": "2026-12-10T02:26:19.373Z"
-  },
-  {
     "id": "https://flipso.com/p/tr5de897t",
     "title": "Ladies of the Kasbah: Ireland’s Most Infamous Brothel and the Women Who Worked There",
     "titleZh": "古堡的女士們：愛爾蘭最惡名昭彰的妓院和在那裡工作的婦女",
@@ -6881,8 +6863,8 @@
     "titleZh": "曼城高層十年來如何欺騙審計師",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/42a81f0a-0201-4bad-99dc-b193827809f1?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T12:15:24.438Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fed580e39-1b03-40fe-945a-61613c94fe1c.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-10T14:48:14.512Z"
   },
   {
     "id": "https://www.ft.com/content/8ab8e4f4-40b8-42ec-8c78-c75613fda69b",
@@ -6900,7 +6882,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-honda-ceo-ckgj/10biz-honda-ceo-ckgj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T12:16:13.517Z"
+    "pushedAt": "2026-12-10T14:48:39.128Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
@@ -6909,7 +6891,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-spacex-lawsuit-hktw/07biz-spacex-lawsuit-hktw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T12:16:38.941Z"
+    "pushedAt": "2026-12-10T14:49:03.901Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clinical-trial.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00SCI-EARLY-PARKINSONS-04-qgbz/00SCI-EARLY-PARKINSONS-04-qgbz-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-10T14:46:30.423Z"
+  },
+  {
+    "id": "https://www.ft.com/content/e741bb75-9901-4daf-b28e-e2377d6b87ec",
+    "title": "Lebanon postpones cabinet meeting after Hizbollah blocks roads",
+    "titleZh": "真主黨封鎖道路後黎巴嫩延後內閣會議",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/e741bb75-9901-4daf-b28e-e2377d6b87ec?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-10T14:49:31.736Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-10/blackrock-s-rieder-on-fed-rate-hike-inflation-ai-capex-video",
+    "title": "BlackRock’s Rieder on Fed Rate Hike, Inflation, AI Capex",
+    "titleZh": "貝萊德 (BlackRock) 的 Rieder 談聯準會升息、通膨、人工智慧資本支出",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-10/blackrock-s-rieder-on-fed-rate-hike-inflation-ai-capex-video",
+    "image": null,
+    "pushedAt": "2026-12-10T14:49:37.546Z"
   }
 ]
