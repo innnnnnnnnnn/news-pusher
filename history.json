@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-09/us-federal-reserve-raises-benchmark-rate-25-basis-points-video",
-    "title": "US Federal Reserve Raises Benchmark Rate 25 Basis Points",
-    "titleZh": "聯準會將基準利率上調 25 個基點",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-09/us-federal-reserve-raises-benchmark-rate-25-basis-points-video",
-    "image": null,
-    "pushedAt": "2026-12-09T20:15:16.167Z"
-  },
-  {
     "id": "https://www.ft.com/content/e3e021bf-7020-427b-8918-4780b28b7f5a",
     "title": "UK demands India ‘immediately’ resolve whisky trade dispute",
     "titleZh": "英國要求印度「立即」解決威士忌貿易爭端",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/thoma-bravo-s-connectwise-ups-rate-on-1-2-billion-software-loan",
     "image": null,
     "pushedAt": "2026-12-11T19:34:00.994Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+    "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+    "titleZh": "最高法院規定 VHS-Era 法律可以保護網路隱私",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-scotus-video-hbvt/09dc-scotus-video-hbvt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T19:34:28.479Z"
   }
 ]
