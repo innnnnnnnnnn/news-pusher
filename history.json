@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/mit-to-host-google-s-quantum-computer-in-first-for-universities",
-    "title": "MIT to Host Google’s Quantum Computer in First for Universities",
-    "titleZh": "麻省理工學院將首次在大學託管Google量子計算機",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/mit-to-host-google-s-quantum-computer-in-first-for-universities",
-    "image": null,
-    "pushedAt": "2026-12-09T13:55:02.600Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/world/europe/solange-alexandre-dead.html",
     "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
     "titleZh": "領導法國抵抗組織的罕見女性索蘭熱·亞歷山大 (Solange Alexandre) 去世，享年 104 歲",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/fincantieri-ceo-on-europe-s-maritime-infrastructure-video",
     "image": null,
     "pushedAt": "2026-12-11T08:13:44.327Z"
+  },
+  {
+    "id": "https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209",
+    "title": "China’s MiniMax restricts AI model after unexpected strength in cryptography",
+    "titleZh": "中國的MiniMax在密碼學領域取得意想不到的優勢後限制了人工智慧模型",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-11T08:17:17.281Z"
   }
 ]
