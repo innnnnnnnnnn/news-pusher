@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/iywto11ri",
-    "title": "The (Smart) Business of Benihana",
-    "titleZh": "Benihana 的（智慧）業務",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/iywto11ri?ref=rss",
-    "image": "https://cdn.flipso.com/p/iywto11ri_square.jpg",
-    "pushedAt": "2026-12-11T10:22:12.054Z"
-  },
-  {
-    "id": "https://flipso.com/p/yax0a24te",
-    "title": "How did Christmas get so old-school?",
-    "titleZh": "聖誕節怎麼變得這麼老派了？",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/yax0a24te?ref=rss",
-    "image": "https://cdn.flipso.com/p/yax0a24te_square.jpg",
-    "pushedAt": "2026-12-11T10:23:24.311Z"
-  },
-  {
     "id": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
     "title": "America’s packaging giant is back in its box",
     "titleZh": "美國包裝大廠重回巔峰",
@@ -8998,5 +8980,23 @@
     "url": "https://www.economist.com/asia/2026/12/09/why-karachi-one-of-the-worlds-least-liveable-cities-keeps-growing",
     "image": null,
     "pushedAt": "2026-12-11T17:19:55.129Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html",
+    "title": "House Passes Farm Bill, but Its Fate Remains Uncertain",
+    "titleZh": "眾議院通過農業法案，但其命運仍不確定",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-farmbill-gvpb/11dc-farmbill-gvpb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T17:20:26.013Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-11/nyc-lawmakers-say-mamdani-underestimates-revenue-by-7-5-billion",
+    "title": "NYC Lawmakers Say Mamdani Underestimates Revenue by $7.5 Billion",
+    "titleZh": "紐約市立法者稱 Mamdani 低估收入 75 億美元",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/nyc-lawmakers-say-mamdani-underestimates-revenue-by-7-5-billion",
+    "image": null,
+    "pushedAt": "2026-12-11T17:20:31.871Z"
   }
 ]
