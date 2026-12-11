@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html",
-    "title": "Not Fit to Print: What Steven Cheung’s Attack-Dog Style Revealed About the White House",
-    "titleZh": "不適合印刷：張史蒂文的攻擊狗風格揭示了白宮的什麼",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-cheung-bljt/09dc-cheung-bljt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T01:56:25.558Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
     "title": "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive",
     "titleZh": "眾議院通過一項避免停業的法案，但達成協議仍遙遙無期",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/amazon-s-panos-panay-on-why-the-kindle-is-a-sanctuary-for-readers",
     "image": null,
     "pushedAt": "2026-12-11T17:24:27.630Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
+    "title": "America’s packaging giant is back in its box",
+    "titleZh": "美國包裝大廠重回巔峰",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
+    "image": null,
+    "pushedAt": "2026-12-11T17:24:57.163Z"
   }
 ]
