@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
-    "title": "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations",
-    "titleZh": "資金削減迫使住房監管機構結束 150 項詐欺調查",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-pulte-budgetcuts-bkvf/07biz-pulte-budgetcuts-bkvf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T17:31:22.822Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-09/fed-raises-interest-rates-signals-more-hikes-on-the-way-video",
-    "title": "Fed Raises Interest Rates, Signals More Hikes on the Way",
-    "titleZh": "聯準會升息，暗示即將升息",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-raises-interest-rates-signals-more-hikes-on-the-way-video",
-    "image": null,
-    "pushedAt": "2026-12-10T00:55:43.833Z"
-  },
-  {
     "id": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb",
     "title": "Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal",
     "titleZh": "盧比奧稱澤倫斯基“忘恩負義”，因為他淡化了和平協議",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-money-12-11-2026-video",
     "image": null,
     "pushedAt": "2026-12-11T22:41:48.584Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html",
+    "title": "Milwaukee Shooting Follows Over 70 Attacks on U.S. Mosques This Year",
+    "titleZh": "今年美國清真寺發生 70 多起攻擊事件後，密爾瓦基又發生槍擊事件",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11milwaukee-mosque-violence-sub-vkzt/11milwaukee-mosque-violence-sub-vkzt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T23:27:58.354Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video",
+    "title": "AI Stocks Rebound as Oil Prices Retreat",
+    "titleZh": "隨著油價回落，人工智慧股票反彈",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-11T23:28:03.670Z"
   }
 ]
