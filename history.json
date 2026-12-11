@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-09/wall-st-surges-toward-m-a-record-video",
-    "title": "Wall St Surges Toward M&A Record",
-    "titleZh": "華爾街併購創紀錄",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-09/wall-st-surges-toward-m-a-record-video",
-    "image": null,
-    "pushedAt": "2026-12-09T19:27:08.520Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video",
     "title": "Fed Rejects Trump and Raises Interest Rates by 25 Bps",
     "titleZh": "聯準會拒絕川普升息25個基點",
@@ -465,7 +456,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-china-car-ban-whqt/09biz-china-car-ban-whqt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T15:49:07.688Z"
+    "pushedAt": "2026-12-11T18:43:15.941Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/rubio-says-us-can-t-let-china-win-in-ai-video",
@@ -3489,7 +3480,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-11T15:48:16.200Z"
+    "pushedAt": "2026-12-11T18:42:27.158Z"
   },
   {
     "id": "https://www.ft.com/content/301006b9-57b1-47df-8e24-5cd5d7aff9d2",
@@ -6846,7 +6837,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e16d7358-8aa1-45a9-a3c3-561437950bbd?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-11T15:48:42.006Z"
+    "pushedAt": "2026-12-11T18:42:51.568Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
@@ -7593,7 +7584,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-germany-1-tfbw/11int-germany-1-tfbw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T15:47:51.316Z"
+    "pushedAt": "2026-12-11T18:42:02.082Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/xi-is-bracing-for-a-bigger-fight-with-trump-beyond-trade-truce",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/yen-hovers-near-levels-strategists-flag-for-intervention-risks",
     "image": null,
     "pushedAt": "2026-12-11T18:41:34.590Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+    "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+    "titleZh": "加拿大向汽車製造商支付費用以封存工廠並保留工人，直到川普離開",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-canada-autos-tgfb/11int-canada-autos-tgfb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T18:43:43.876Z"
   }
 ]
