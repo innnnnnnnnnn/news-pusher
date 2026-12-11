@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html",
-    "title": "‘The Odyssey’ Leads Golden Globe Nominations",
-    "titleZh": "《奧德賽》領跑金球獎提名",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html",
-    "image": null,
-    "pushedAt": "2026-12-10T12:45:41.828Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/startup-investor-warns-of-truly-catastrophic-losses-in-ai",
     "title": "Venture Investor Warns of ‘Some Truly Catastrophic Losses’ in AI",
     "titleZh": "新創公司投資者警告人工智慧將帶來“真正的災難性損失”",
@@ -1896,7 +1887,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-rubio-hmlz/09dc-rubio-hmlz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T10:27:02.492Z"
+    "pushedAt": "2026-12-11T12:40:00.148Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html",
@@ -2355,7 +2346,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-11T10:29:05.192Z"
+    "pushedAt": "2026-12-11T12:41:35.357Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-cuts-jensen-huang-s-salary-to-1-video",
@@ -2949,7 +2940,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/0aoiew356?ref=rss",
     "image": "https://cdn.flipso.com/p/0aoiew356_square.jpg",
-    "pushedAt": "2026-12-11T10:28:16.016Z"
+    "pushedAt": "2026-12-11T12:40:47.721Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/european-lawmakers-reach-key-breakthrough-on-the-digital-euro",
@@ -4398,7 +4389,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/biz-airbus-engines-fqtc/biz-airbus-engines-fqtc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T10:29:28.988Z"
+    "pushedAt": "2026-12-11T12:41:59.431Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-brief-12-10-2026-video",
@@ -6324,7 +6315,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
     "image": null,
-    "pushedAt": "2026-12-11T10:29:52.689Z"
+    "pushedAt": "2026-12-11T12:42:23.080Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-10/ai-encryption-fears-drive-new-era-of-government-oversight",
@@ -7836,7 +7827,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/margaret-macmillan-on-the-post-1945-global-order",
     "image": null,
-    "pushedAt": "2026-12-11T10:27:52.056Z"
+    "pushedAt": "2026-12-11T12:40:23.867Z"
   },
   {
     "id": "https://www.ft.com/content/e16d7358-8aa1-45a9-a3c3-561437950bbd",
@@ -8106,7 +8097,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-11T10:28:41.435Z"
+    "pushedAt": "2026-12-11T12:41:11.322Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/ai-trade-now-favors-frontier-models-polar-capital-s-evans-says",
     "image": null,
     "pushedAt": "2026-12-11T12:39:33.522Z"
+  },
+  {
+    "id": "https://www.ft.com/content/e7d7f2bb-5f40-4ad4-8de3-0a97b16d0c90",
+    "title": "Chinese author Mo Yan: ‘My responsibility was to write’",
+    "titleZh": "中國作家莫言：“我的責任是寫作”",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/e7d7f2bb-5f40-4ad4-8de3-0a97b16d0c90?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F80457afd-d2ab-4438-b32b-0f222caf4f8c.png?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-11T12:42:50.817Z"
   }
 ]
