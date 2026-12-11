@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce",
-    "title": "Reducing UK energy costs to EU levels may take 10 years, Healey says",
-    "titleZh": "希利淡化了早期改革以緩解英國能源費用的希望",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T03:44:16.284Z"
-  },
-  {
     "id": "https://flipso.com/p/9gmb947cg",
     "title": "Satellite Imagery Shows Impact of Turbine-Based Pollution From xAI’s Memphis Data Centers",
     "titleZh": "衛星影像顯示 xAI 孟菲斯資料中心渦輪機污染的影響",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-nypr-tanner-jhtc/11biz-nypr-tanner-jhtc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-11T16:26:39.497Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+    "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+    "titleZh": "由於通貨膨脹和高抵押貸款利率，11 月房屋銷售跌至 2010 年以來的最低點",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-housing-twpj/09dc-fed-housing-twpj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T16:27:08.329Z"
   }
 ]
