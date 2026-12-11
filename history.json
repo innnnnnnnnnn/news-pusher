@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
-    "title": "Gaming Out the Fates of SpaceX and Tesla",
-    "titleZh": "SpaceX 和 Tesla 的命運博弈",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07db-musk-spcx-klqf/07db-musk-spcx-klqf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T12:30:37.043Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/read-the-text-of-boc-governor-tiff-macklem-s-opening-remarks",
-    "title": "Read Bank of Canada Governor Macklem's Remarks on Rate Decision",
-    "titleZh": "閱讀中國銀行行長蒂夫麥克勒姆 (Tiff Macklem) 的開幕致辭",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/read-the-text-of-boc-governor-tiff-macklem-s-opening-remarks",
-    "image": null,
-    "pushedAt": "2026-12-10T03:31:08.942Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/so-many-ways-to-play-ai-through-real-assets-hochfelder-video",
     "title": "Morgan Stanley Sees Many Ways to Play AI Through Real Assets",
     "titleZh": "摩根士丹利看到了透過實體資產發揮人工智慧作用的多種方式",
@@ -7089,7 +7071,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
     "image": null,
-    "pushedAt": "2026-12-11T09:45:39.283Z"
+    "pushedAt": "2026-12-11T12:00:34.816Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
@@ -7827,7 +7809,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09inv-epstein-illo/09inv-epstein-illo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T09:45:14.783Z"
+    "pushedAt": "2026-12-11T12:00:10.802Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/business/retirement-submission.html",
@@ -7836,7 +7818,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/retirement-submission.html",
     "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07-exit-strategy-call-out-topart-01-mqvf/07-exit-strategy-call-out-topart-01-mqvf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T09:46:02.676Z"
+    "pushedAt": "2026-12-11T12:01:00.183Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
@@ -7845,7 +7827,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-India-RussianOil-PROMO-01/09Biz-India-RussianOil-01-pfzj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T09:46:26.511Z"
+    "pushedAt": "2026-12-11T12:01:25.773Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/earnings-estimates-far-too-high-for-2027-2028-dawson-video",
     "image": null,
     "pushedAt": "2026-12-11T11:59:42.119Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-11/jane-street-backs-data-center-cooling-firm-karman-industries-in-new-round",
+    "title": "Jane Street Backs Data Center Cooling Firm Karman Industries in New Round",
+    "titleZh": "Jane Street 在新一輪投資中支援資料中心冷卻公司 Karman Industries",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/jane-street-backs-data-center-cooling-firm-karman-industries-in-new-round",
+    "image": null,
+    "pushedAt": "2026-12-11T12:01:51.745Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-11/trump-s-tariffs-undermine-us-standing-in-the-global-south",
+    "title": "Trump’s Tariffs Undermine US Standing in the Global South",
+    "titleZh": "川普的關稅削弱了美國在全球南方的地位",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/trump-s-tariffs-undermine-us-standing-in-the-global-south",
+    "image": null,
+    "pushedAt": "2026-12-11T12:01:56.485Z"
   }
 ]
