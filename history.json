@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
-    "title": "Should America steal technology from foreign firms?",
-    "titleZh": "美國應該從外國公司竊取技術嗎？",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
-    "image": null,
-    "pushedAt": "2026-12-11T16:33:15.441Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
-    "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
-    "titleZh": "川普希望降低利率。這就是推動他們走得更高的原因。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-trump-economy-kbgc/09dc-fed-trump-economy-kbgc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T16:37:41.782Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html",
     "title": "A Chef’s Killing in New York Spurs a Debate Among Asians Nationwide",
     "titleZh": "紐約一名廚師被殺引發全國亞裔爭論",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
     "image": null,
     "pushedAt": "2026-12-11T19:07:28.936Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-10-cut-in-jr-hiring-as-ai-takes-over-tasks-video",
+    "title": "Goldman Eyes 10% Cut in Junior Hiring as AI Takes Over Tasks",
+    "titleZh": "隨著人工智慧接管工作，高盛計劃削減 10% 的初級員工招聘",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-10-cut-in-jr-hiring-as-ai-takes-over-tasks-video",
+    "image": null,
+    "pushedAt": "2026-12-11T19:08:01.139Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
+    "title": "OpenAI Unveils New Astra AI Model After Backlash to Prior Update",
+    "titleZh": "OpenAI 在對先前更新的強烈反對後推出新的 Astra AI 模型",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
+    "image": null,
+    "pushedAt": "2026-12-11T19:08:05.238Z"
   }
 ]
