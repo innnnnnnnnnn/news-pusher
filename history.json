@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk",
-    "title": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
-    "titleZh": "聯準會決策迫在眉睫，日圓走弱，幹預風險上升",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk",
-    "image": null,
-    "pushedAt": "2026-12-09T17:51:10.023Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-fears-overshadow-the-fomc-3-minutes-mliv-video",
     "title": "Nvidia Fears Overshadow the FOMC: Market Analysis",
     "titleZh": "英偉達的擔憂籠罩著聯邦公開市場委員會：市場分析",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
     "image": null,
     "pushedAt": "2026-12-11T03:39:13.939Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+    "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
+    "titleZh": "網路攻擊導致澳洲最大的超市下線",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Oz-Hack-01-kfgj/09int-Oz-Hack-01-kfgj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T03:39:41.965Z"
   }
 ]
