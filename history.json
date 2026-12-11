@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/barrick-s-b-mining-empire-faces-reckoning-after-hostage-crisis",
-    "title": "Barrick’s (B) Mining Empire Faces Reckoning After Hostage Crisis",
-    "titleZh": "巴里克 (B) 礦業帝國在人質危機後面臨清算",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/barrick-s-b-mining-empire-faces-reckoning-after-hostage-crisis",
-    "image": null,
-    "pushedAt": "2026-12-10T15:25:24.406Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/this-fed-is-serious-about-inflation-jpm-s-michele-says-video",
     "title": "This Fed Is Serious About Inflation, JPMorgan's Michele Says",
     "titleZh": "摩根大通的米歇爾表示，聯準會對通膨是認真的",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/diameter-redwood-among-quick-winners-of-legoland-operator-trade",
     "image": null,
     "pushedAt": "2026-12-11T21:07:51.630Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+    "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+    "titleZh": "眾議院投票禁止中國汽車在美國銷售",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-china-car-ban-whqt/09biz-china-car-ban-whqt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T21:08:19.501Z"
   }
 ]
