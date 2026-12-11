@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html",
-    "title": "Best Theater of 2026",
-    "titleZh": "2026 年最佳劇院",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html",
-    "image": "https://static01.nyt.com/images/2026/12/13/arts/13cul-best-theater-promo/13cul-best-theater-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T17:56:20.068Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/09/us/politics/ocasio-cortez-senate-congressional-career.html",
     "title": "Ocasio-Cortez’s Senate Bid Caps Her Arc From Insurgent to Insider",
     "titleZh": "奧卡西奧-科爾特斯的參議院競選結束了她從叛亂分子到內部人士的弧線",
@@ -465,7 +456,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09db-cia-pqzw/09db-cia-pqzw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T05:03:33.610Z"
+    "pushedAt": "2026-12-11T07:05:47.307Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/fed-must-keep-financial-conditions-tight-jpm-s-berro-video",
@@ -3768,7 +3759,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/30c3f324-199e-4ef3-883d-ccf24e972baa?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-11T05:03:57.137Z"
+    "pushedAt": "2026-12-11T07:06:10.506Z"
   },
   {
     "id": "https://www.ft.com/content/88b6732c-942b-4ba9-8015-70a6141ed398",
@@ -5937,7 +5928,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/fahwoc1fp?ref=rss",
     "image": "https://cdn.flipso.com/p/fahwoc1fp_square.jpg",
-    "pushedAt": "2026-12-11T05:04:21.299Z"
+    "pushedAt": "2026-12-11T07:06:34.104Z"
   },
   {
     "id": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6",
@@ -7638,7 +7629,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/venezuela-earmarks-41-more-spending-in-2027-on-higher-oil-flow",
     "image": null,
-    "pushedAt": "2026-12-11T05:05:13.771Z"
+    "pushedAt": "2026-12-11T07:07:21.116Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister",
@@ -8322,7 +8313,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10xp-fauci-zfkg/10xp-fauci-zfkg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T05:04:46.997Z"
+    "pushedAt": "2026-12-11T07:06:57.636Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/us-firms-face-higher-costs-as-new-rules-hike-h-1b-workers-wages",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/u4mqo9h5p?ref=rss",
     "image": "https://cdn.flipso.com/p/u4mqo9h5p_square.jpg",
     "pushedAt": "2026-12-11T07:05:19.745Z"
+  },
+  {
+    "id": "https://www.ft.com/content/fb3dc863-614f-4df7-866b-42cd95cc736e",
+    "title": "UK economy unexpectedly failed to grow in October",
+    "titleZh": "英國10月經濟意外未能成長",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/fb3dc863-614f-4df7-866b-42cd95cc736e?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff98015b1-31b5-4209-8a37-60dfbe10427a.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-11T07:08:11.534Z"
   }
 ]
