@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
-    "title": "The Far Right AfD’s Win in Germany Rattles Europe",
-    "titleZh": "極右翼選擇黨在德國獲勝震驚歐洲",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09vid-AfD-reax-cover/09vid-AfD-reax-cover-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T04:03:09.386Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/09/business/surgeon-new-york-retirement.html",
-    "title": "After 5,000 Operations, a Surgeon Faces a New Challenge: Retirement",
-    "titleZh": "進行 5,000 次手術後，外科醫生面臨新挑戰：退休",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/business/surgeon-new-york-retirement.html",
-    "image": "https://static01.nyt.com/images/2026/11/03/obituaries/00sp-Scrolly-Exit-Surgeon-4-promo/00sp-Scrolly-Exit-Surgeon-4-promo-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-11T04:07:45.263Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/franklin-s-johnson-says-ceos-must-follow-hr-policies-video",
     "title": "Franklin’s Johnson Says CEOs Must Follow HR Policies (Video)",
     "titleZh": "富蘭克林的約翰遜表示執行長必須遵守人力資源政策（影片）",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/29be39fd-ae4c-4854-a479-e29425bc1991?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-11T05:11:47.258Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+    "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+    "titleZh": "川普堅稱普丁希望和平。歐洲不買單。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T05:12:14.933Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-11/china-resumes-us-sorghum-purchases-before-expected-trump-xi-meet",
+    "title": "China Resumes US Sorghum Purchases Before Expected Trump-Xi Meet",
+    "titleZh": "中國在川普與習近平會面前恢復購買美國高粱",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/china-resumes-us-sorghum-purchases-before-expected-trump-xi-meet",
+    "image": null,
+    "pushedAt": "2026-12-11T05:12:18.772Z"
   }
 ]
