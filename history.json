@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6",
-    "title": "Supreme Court questions Trump’s 24-hour deportations to third countries",
-    "titleZh": "最高法院質疑川普24小時驅逐至第三國的做法",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe1bc583c-6250-4592-96df-8e07158e9ec2.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-10T09:12:12.330Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-scandal-fuels-push-for-tougher-chip-curbs-video",
     "title": "Nvidia Scandal Fuels Push for Tougher US Chip Export Controls",
     "titleZh": "英偉達醜聞推動美國加強晶片出口管制",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/quantum-space-ceo-on-the-next-space-race-video",
     "image": null,
     "pushedAt": "2026-12-11T17:52:56.710Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-surveillance-12-11-2026-video",
+    "title": "Stocks Halt AI-Led Rout",
+    "titleZh": "股市停止人工智慧主導的潰敗",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-surveillance-12-11-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-11T17:53:26.372Z"
   }
 ]
