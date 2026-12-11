@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
-    "title": "These Classic Cars Also Have a Secret Weapon",
-    "titleZh": "這些經典汽車也有一個秘密武器",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
-    "image": "https://static01.nyt.com/images/2026/12/01/business/wheels-retromod-3/wheels-retromod-3-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T08:41:58.939Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/trump-demands-fed-governors-cut-rates-in-reported-email-video",
     "title": "Trump Demands Fed Governors Cut Rates in Reported Email",
     "titleZh": "川普在報道的電子郵件中要求聯準會理事降息",
@@ -2832,7 +2823,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/cixi0dcxr?ref=rss",
     "image": null,
-    "pushedAt": "2026-12-11T06:14:09.947Z"
+    "pushedAt": "2026-12-11T08:30:16.800Z"
   },
   {
     "id": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065",
@@ -5343,7 +5334,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/us-consumer-prices-fall-0-1-on-cheaper-gas-core-gauge-eases",
     "image": null,
-    "pushedAt": "2026-12-11T06:14:33.512Z"
+    "pushedAt": "2026-12-11T08:30:40.807Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
@@ -7714,12 +7705,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
-    "title": "Texas Grid’s Delay of 18 Projects Risks Adding to AI Fears",
+    "title": "Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit",
     "titleZh": "德州電網推遲雅培授權審計中的 18 個人工智慧項目",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
     "image": null,
-    "pushedAt": "2026-12-11T06:14:56.862Z"
+    "pushedAt": "2026-12-11T08:31:04.681Z"
   },
   {
     "id": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Lebanon-Strike-01-ljzk/09Lebanon-Strike-01-ljzk-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-11T08:29:49.876Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-11/blackrock-s-li-says-bonds-are-super-exciting-video",
+    "title": "BlackRock's Li Says Bonds Are 'Super Exciting'",
+    "titleZh": "貝萊德的李說債券“超級令人興奮”",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/blackrock-s-li-says-bonds-are-super-exciting-video",
+    "image": null,
+    "pushedAt": "2026-12-11T08:31:31.809Z"
   }
 ]
