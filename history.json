@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-09/-648b-care-economy-to-benefit-from-ai-harkless-moore-video",
-    "title": "$648B ‘Care Economy’ To Benefit From AI: Harkless Moore",
-    "titleZh": "$648B「護理經濟」將從人工智慧中受益：Harkless Moore",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-09/-648b-care-economy-to-benefit-from-ai-harkless-moore-video",
-    "image": null,
-    "pushedAt": "2026-12-09T22:50:23.113Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/europe-rewrites-merger-playbook-video",
     "title": "Europe Rewrites Merger Playbook",
     "titleZh": "歐洲重寫合併策略",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-to-host-financial-stability-conference-on-may-21-cook-says",
     "image": null,
     "pushedAt": "2026-12-11T19:35:52.890Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-tech-12-11-2026-video",
+    "title": "Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
+    "titleZh": "Nvidia 加強晶片控制，AI 安全警告增多",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-tech-12-11-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-11T19:37:41.351Z"
   }
 ]
