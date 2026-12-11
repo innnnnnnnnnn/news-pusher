@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557",
-    "title": "What happens if AI cracks encryption? You asked, we answered",
-    "titleZh": "如果人工智慧破解加密會發生什麼事？你問，我們回答",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T04:09:28.296Z"
-  },
-  {
-    "id": "https://www.economist.com/asia/2026/12/09/why-karachi-one-of-the-worlds-least-liveable-cities-keeps-growing",
-    "title": "Why Karachi, one of the world’s least liveable cities, keeps growing",
-    "titleZh": "為什麼卡拉奇這個世界上最不適合居住的城市之一卻不斷成長",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/asia/2026/12/09/why-karachi-one-of-the-worlds-least-liveable-cities-keeps-growing",
-    "image": null,
-    "pushedAt": "2026-12-11T15:28:09.552Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china",
     "title": "Rubio Calls for Review of AI Chip Diversion to China",
     "titleZh": "盧比歐呼籲徹底審查人工智慧晶片轉移到中國的情況",
@@ -6810,7 +6792,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/8d503533-b538-4b8b-80dd-292a5f6b0872?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-11T14:24:47.881Z"
+    "pushedAt": "2026-12-11T17:18:27.844Z"
   },
   {
     "id": "https://www.ft.com/content/ca9240ef-d205-48e5-8bbe-20f8b644e54b",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-video",
     "image": null,
     "pushedAt": "2026-12-11T17:17:59.236Z"
+  },
+  {
+    "id": "https://www.ft.com/content/8a3c4e3a-550d-4aa7-88e9-265d34bfdb58",
+    "title": "In the rough: small vendors burned by collapse of LIV golf league",
+    "titleZh": "困境：小商販因 LIV 高爾夫聯盟崩潰而遭受損失",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/8a3c4e3a-550d-4aa7-88e9-265d34bfdb58?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-11T17:18:56.541Z"
+  },
+  {
+    "id": "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65",
+    "title": "Takaichi to lift Japan’s defence spending to $411bn over five years",
+    "titleZh": "高市將在五年內將日本國防開支提高至4,110億美元",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-11T17:19:00.749Z"
   }
 ]
