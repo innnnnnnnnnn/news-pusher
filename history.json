@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
-    "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
-    "titleZh": "最近的股市下滑使聯準會的利率計畫變得更加複雜。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
-    "image": null,
-    "pushedAt": "2026-12-11T16:16:10.736Z"
-  },
-  {
-    "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
-    "title": "Reading the Fed’s Projections Like a Pro.",
-    "titleZh": "像專業人士一樣解讀聯準會的預測。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
-    "image": null,
-    "pushedAt": "2026-12-11T16:18:22.340Z"
-  },
-  {
     "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/heres-the-latest",
     "title": "Here’s the latest.",
     "titleZh": "這是最新的。",
@@ -8537,17 +8519,17 @@
     "titleZh": "老兄，我的聖誕老公公集會在哪裡？",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-11T16:15:04.300Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fafb83aa8-7086-47f5-b7c1-f8274da6a714.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-11T19:05:54.302Z"
   },
   {
     "id": "https://flipso.com/p/sgddk7ze2",
-    "title": "isochrone.dk · Danish public transport isochrone maps",
+    "title": "Danish public transport isochrone maps",
     "titleZh": "isochrone.dk · 丹麥大眾運輸等時線圖",
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/sgddk7ze2?ref=rss",
     "image": "https://cdn.flipso.com/p/sgddk7ze2_square.jpg",
-    "pushedAt": "2026-12-11T16:15:10.204Z"
+    "pushedAt": "2026-12-11T19:06:20.782Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/gamestop-shares-plummet-on-plans-to-offer-600-million-shares",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-11T19:05:24.815Z"
+  },
+  {
+    "id": "https://www.ft.com/content/ca332314-b4ac-43e4-a7c3-9396f721afa4",
+    "title": "Andy Burnham reveals a total of 54 Man City-linked meetings",
+    "titleZh": "安迪伯納姆透露了總共 54 場與曼城相關的會議",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/ca332314-b4ac-43e4-a7c3-9396f721afa4?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F68007d0b-f3a3-4759-bb6a-b95f294f53ac.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-11T19:06:48.699Z"
+  },
+  {
+    "id": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565",
+    "title": "Ryanair reveals data breach affecting 500,000 customers",
+    "titleZh": "瑞安航空透露資料外洩影響了 50 萬名客戶",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb21acb50-69d4-409e-a86c-50d63e25437d.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-11T19:06:55.648Z"
   }
 ]
