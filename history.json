@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/asml-warns-chip-industry-to-face-knock-on-effect-from-us-curbs",
-    "title": "ASML Warns US Export Curbs Risk Triggering Chinese Retaliation",
-    "titleZh": "ASML警告晶片產業面臨美國限制措施的連鎖反應",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/asml-warns-chip-industry-to-face-knock-on-effect-from-us-curbs",
-    "image": null,
-    "pushedAt": "2026-12-09T18:22:16.377Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/cyber-threats-keep-me-up-at-night-aware-super-ceo-says-video",
     "title": "Cyber Threats Keep Me Up at Night, Aware Super CEO Says",
     "titleZh": "Aware 超級執行長表示，網路威脅讓我徹夜難眠",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/ukraine-loan-revives-debate-to-unlock-eu-s-sovereign-bond-status",
     "image": null,
     "pushedAt": "2026-12-11T07:53:39.922Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
+    "title": "Inside the Freakout Over Encryption",
+    "titleZh": "加密技術的瘋狂之處",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09daily-AI-encryption-tfqb/09daily-AI-encryption-tfqb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T07:54:07.521Z"
   }
 ]
