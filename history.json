@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
-    "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
-    "titleZh": "這是最新的。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-08-fed-rate-change-index/2026-12-08-fed-rate-change-index-mediumSquareAt3X-v4.png",
-    "pushedAt": "2026-12-10T13:08:09.481Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/apollo-s-slok-calls-fed-rate-hike-a-mistake-video",
     "title": "Apollo's Slok Calls Fed Rate Hike a Mistake",
     "titleZh": "Apollo 的 Slok 稱聯準會升息是個錯誤",
@@ -2877,7 +2868,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/8lttpc94d?ref=rss",
     "image": "https://cdn.flipso.com/p/8lttpc94d_square.jpg",
-    "pushedAt": "2026-12-11T18:05:25.847Z"
+    "pushedAt": "2026-12-11T20:26:39.008Z"
   },
   {
     "id": "https://www.ft.com/content/6427f904-ced8-42a2-89c0-ef2f2eb5fb17",
@@ -3750,7 +3741,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/i1qu4m3m9?ref=rss",
     "image": "https://cdn.flipso.com/p/i1qu4m3m9_square.jpg",
-    "pushedAt": "2026-12-11T18:08:48.390Z"
+    "pushedAt": "2026-12-11T20:28:17.124Z"
   },
   {
     "id": "https://flipso.com/p/jt5lkff3z",
@@ -6504,7 +6495,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
     "image": null,
-    "pushedAt": "2026-12-11T16:11:14.925Z"
+    "pushedAt": "2026-12-11T20:26:14.663Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/reliance-to-pay-india-govt-1-77b-to-settle-kg-basin-case",
@@ -6630,7 +6621,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-china-us-diplo-htzj/12int-china-us-diplo-htzj-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-11T18:07:58.111Z"
+    "pushedAt": "2026-12-11T20:27:52.470Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/ukraine-loan-revives-debate-to-unlock-eu-s-sovereign-bond-status",
@@ -7071,7 +7062,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/business/buffett-stock-market-dividends-index-funds.html",
     "image": "https://static01.nyt.com/images/2026/12/13/business/13strategies-illo/13strategies-illo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T18:05:50.747Z"
+    "pushedAt": "2026-12-11T20:27:03.704Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html",
@@ -7080,7 +7071,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-europe-space-01-jbfz/00biz-europe-space-01-jbfz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T18:06:15.822Z"
+    "pushedAt": "2026-12-11T20:27:27.998Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-starts-reserve-management-buying-for-first-time-since-august",
     "image": null,
     "pushedAt": "2026-12-11T20:25:46.438Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html",
+    "title": "Trump Inaugural Fund Moved Nearly $170 Million to His Library",
+    "titleZh": "川普就職基金將近 1.7 億美元轉移到他的圖書館",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-trump-library-qjgw/11dc-trump-library-qjgw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T20:28:43.233Z"
   }
 ]
