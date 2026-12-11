@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/yen-reaches-weakest-level-since-july-as-fed-hikes-interest-rates",
-    "title": "Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates",
-    "titleZh": "聯準會升息 日圓觸及七月以來最低水平",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/yen-reaches-weakest-level-since-july-as-fed-hikes-interest-rates",
-    "image": null,
-    "pushedAt": "2026-12-10T11:25:19.771Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-deals-12-9-2026-video",
     "title": "Women, Money & Power, SpaceX-Tesla Merger Nixed",
     "titleZh": "女性、金錢與權力，SpaceX 與特斯拉的合併被否決",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws",
     "image": null,
     "pushedAt": "2026-12-11T21:21:38.415Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
+    "title": "America needs more Buffett, less bitcoin",
+    "titleZh": "美國需要更多的巴菲特，而不是比特幣",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
+    "image": null,
+    "pushedAt": "2026-12-11T21:22:05.790Z"
   }
 ]
