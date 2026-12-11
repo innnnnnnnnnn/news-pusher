@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-    "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
-    "titleZh": "哥倫比亞總統稱他是無人機攻擊的目標",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-colombia-tmcw/09int-colombia-tmcw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T18:51:51.317Z"
-  },
-  {
     "id": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
     "title": "Stock markets are tuning out Trump on tariffs",
     "titleZh": "股市對川普的關稅不感興趣",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-11T21:11:01.043Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-11/tesla-merger-deal-made-no-sense-for-spacex-chanos-video",
+    "title": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
+    "titleZh": "查諾斯：特斯拉合併交易對 SpaceX 毫無意義",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/tesla-merger-deal-made-no-sense-for-spacex-chanos-video",
+    "image": null,
+    "pushedAt": "2026-12-11T21:11:32.139Z"
   }
 ]
