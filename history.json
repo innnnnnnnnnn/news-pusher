@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-09/fed-must-keep-financial-conditions-tight-jpm-s-berro-video",
-    "title": "Fed Must Keep Financial Conditions Tight, JPM’s Berro Says",
-    "titleZh": "摩根大通的貝羅表示，聯準會必須保持金融狀況緊縮",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-must-keep-financial-conditions-tight-jpm-s-berro-video",
-    "image": null,
-    "pushedAt": "2026-12-09T15:07:37.094Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/emirates-sees-more-demand-recovery-shorter-booking-windows",
     "title": "Emirates Sees More Demand Recovery, Shorter Booking Windows",
     "titleZh": "阿聯酋航空看到更多的需求恢復，更短的預訂窗口",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
     "image": null,
     "pushedAt": "2026-12-11T10:02:55.454Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html",
+    "title": "China, Spies and A.I.",
+    "titleZh": "中國、間諜和人工智慧",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09db-cia-pqzw/09db-cia-pqzw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T10:03:22.025Z"
   }
 ]
