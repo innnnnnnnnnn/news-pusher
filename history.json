@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe",
-    "title": "JBS, National Beef Probed as US Aims at Foreign Meatpackers",
-    "titleZh": "美國農業部針對 JBS 和 National Beef 進行新的 Meatpacker 調查",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe",
-    "image": null,
-    "pushedAt": "2026-12-10T04:11:57.531Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-benchmark-rate-25-basis-points-predicts-another-50-in-2027",
-    "title": "Fed Raises Benchmark Rate 25 Basis Points, Predicts Another 50 in 2027",
-    "titleZh": "聯準會將基準利率上調 25 個基點，預計 2027 年再調高 50 個基點",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-benchmark-rate-25-basis-points-predicts-another-50-in-2027",
-    "image": null,
-    "pushedAt": "2026-12-10T10:49:14.348Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
     "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
     "titleZh": "這是最新的。",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-11T20:25:15.016Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+    "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
+    "titleZh": "聯準會會議和升息決定的要點。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+    "image": null,
+    "pushedAt": "2026-12-11T20:25:42.933Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-11/fed-starts-reserve-management-buying-for-first-time-since-august",
+    "title": "Fed Starts Reserve Management Buying for First Time Since August",
+    "titleZh": "聯準會自八月以來首次開始儲備管理購買",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-starts-reserve-management-buying-for-first-time-since-august",
+    "image": null,
+    "pushedAt": "2026-12-11T20:25:46.438Z"
   }
 ]
