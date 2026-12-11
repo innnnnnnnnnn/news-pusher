@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/well/wellness-spa-clinic-death-risks.html",
-    "title": "Death at the Wellness Clinic",
-    "titleZh": "在健康診所死亡",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/well/wellness-spa-clinic-death-risks.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/well/09WELL-MEDSPA-DEATH-image/09WELL-MEDSPA-DEATH-image-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-09T21:35:27.681Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/09/us/nyt-first-black-photographer-don-hogan-charles.html",
     "title": "The Wide Lens of The Times’s First Black Photographer",
     "titleZh": "時代第一位黑人攝影師的廣角鏡頭",
@@ -7062,7 +7053,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
     "image": "https://static01.nyt.com/images/2026/08/04/multimedia/10dc-prexy/00dc-us-israel-wkvp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T11:35:14.927Z"
+    "pushedAt": "2026-12-11T14:06:23.457Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html",
@@ -7273,12 +7264,12 @@
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-    "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
+    "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
     "titleZh": "以色列艾森科特計劃大幅改變路線。他需要快速工作。",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-israel-eisenkot-issues-01-kwft/11int-israel-eisenkot-issues-01-kwft-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T11:34:25.721Z"
+    "pushedAt": "2026-12-11T14:05:31.494Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
@@ -7287,7 +7278,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11italy-meloni-01-pzql/11italy-meloni-01-pzql-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T11:34:49.658Z"
+    "pushedAt": "2026-12-11T14:05:57.025Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/uk-bosses-bring-forward-lay-off-plans-before-new-rules-start",
@@ -7746,7 +7737,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/u4mqo9h5p?ref=rss",
     "image": "https://cdn.flipso.com/p/u4mqo9h5p_square.jpg",
-    "pushedAt": "2026-12-11T11:36:02.202Z"
+    "pushedAt": "2026-12-11T14:07:16.890Z"
   },
   {
     "id": "https://www.ft.com/content/fb3dc863-614f-4df7-866b-42cd95cc736e",
@@ -8088,7 +8079,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11japan-punch-monkey-flqb/11japan-punch-monkey-flqb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T11:35:38.588Z"
+    "pushedAt": "2026-12-11T14:06:49.291Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/thailand-faces-weaker-tourism-in-2027-as-chinese-arrivals-shrink",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude",
     "image": null,
     "pushedAt": "2026-12-11T14:05:02.885Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-11/wells-fargo-sees-more-stock-selling-until-s-p-500-crosses-7-400",
+    "title": "Wells Fargo Sees More Stock Selling Until S&P 500 Crosses 7,400",
+    "titleZh": "富國銀行預計標普 500 指數將繼續拋售至 7,400 點",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/wells-fargo-sees-more-stock-selling-until-s-p-500-crosses-7-400",
+    "image": null,
+    "pushedAt": "2026-12-11T14:08:31.650Z"
   }
 ]
