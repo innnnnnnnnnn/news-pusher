@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-scandal-fuels-push-for-tougher-chip-curbs-video",
-    "title": "Nvidia Scandal Fuels Push for Tougher US Chip Export Controls",
-    "titleZh": "英偉達醜聞推動美國加強晶片出口管制",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-scandal-fuels-push-for-tougher-chip-curbs-video",
-    "image": null,
-    "pushedAt": "2026-12-09T21:42:31.750Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/short-end-treasuries-fall-as-fed-hikes-rates-signals-more",
-    "title": "Treasuries Hold Gains as Fed’s Inflation Focus Buoys Confidence",
-    "titleZh": "隨著聯準會升息，短期國債下跌，釋放更多訊號",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/short-end-treasuries-fall-as-fed-hikes-rates-signals-more",
-    "image": null,
-    "pushedAt": "2026-12-10T04:48:11.273Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/us-stock-futures-fall-ahead-of-fed-meeting-broadcom-earnings",
     "title": "Tech Stocks Wipe Out Post-Fed Slump Ahead of Key Inflation Data",
     "titleZh": "隨著交易員消化聯準會的舉措，美國股市下跌，為沃什做好準備",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-surveillance-12-11-2026-video",
     "image": null,
     "pushedAt": "2026-12-11T17:53:26.372Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+    "title": "India’s Prime Minister to Visit Canada and the U.S.",
+    "titleZh": "印度總理將訪問加拿大和美國",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-modi-canada-U.S.-hfvt/11int-modi-canada-U.S.-hfvt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T17:54:26.121Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-11/odd-lots-us-government-got-10-of-intel-is-nvidia-next-video",
+    "title": "Odd Lots: The US Government Got 10% of Intel. Is Nvidia Next?",
+    "titleZh": "奇怪的事情：美國政府獲得了英特爾 10% 的股份。下一個是英偉達嗎？",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/odd-lots-us-government-got-10-of-intel-is-nvidia-next-video",
+    "image": null,
+    "pushedAt": "2026-12-11T17:54:28.765Z"
   }
 ]
