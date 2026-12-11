@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-    "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
-    "titleZh": "黎巴嫩抗議活動封鎖道路，真主黨支持者加劇與政府的對峙",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Lebanon-Strike-01-ljzk/09Lebanon-Strike-01-ljzk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T08:05:16.272Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
     "title": "Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?",
     "titleZh": "住房很貴。繁文縟節讓事情變得更糟。人工智慧可以嗎？幫助？",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
     "image": null,
     "pushedAt": "2026-12-11T08:27:40.163Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-11/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record",
+    "title": "European Gas Set for Fourth Weekly Drop as LNG Flows Near Record",
+    "titleZh": "由於液化天然氣流量接近紀錄，歐洲天然氣將連續第四週下跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record",
+    "image": null,
+    "pushedAt": "2026-12-11T08:29:23.474Z"
   }
 ]
