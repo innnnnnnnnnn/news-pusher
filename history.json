@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-09/franklin-s-johnson-says-private-equity-a-little-stuck-video",
-    "title": "Franklin's Johnson Says Private Equity 'A Little Stuck'",
-    "titleZh": "富蘭克林的約翰遜表示私募股權“有點陷入困境”",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-09/franklin-s-johnson-says-private-equity-a-little-stuck-video",
-    "image": null,
-    "pushedAt": "2026-12-09T10:53:03.310Z"
-  },
-  {
     "id": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21",
     "title": "Lagarde says digital euro will be ‘much better’ than stablecoins",
     "titleZh": "拉加德表示數位歐元將比穩定幣“好得多”",
@@ -2193,7 +2184,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
     "image": null,
-    "pushedAt": "2026-12-11T04:28:52.454Z"
+    "pushedAt": "2026-12-11T06:32:42.931Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/heres-the-latest",
@@ -5901,7 +5892,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-10/repsol-reliance-ongc-close-to-signing-joint-venezuela-oil-deal",
     "image": null,
-    "pushedAt": "2026-12-11T04:29:17.722Z"
+    "pushedAt": "2026-12-11T06:33:06.225Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-warns-of-material-fines-from-taiwan-chip-flows-video",
@@ -6999,7 +6990,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-banks-deregulation-hgwq/10biz-banks-deregulation-hgwq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T04:28:28.850Z"
+    "pushedAt": "2026-12-11T06:32:19.669Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-whatsapp-retention-rules-to-get-sec-overhaul",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-asia-trade-12-11-2026-video",
     "image": null,
     "pushedAt": "2026-12-11T06:13:20.337Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+    "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
+    "titleZh": "網路攻擊蔓延至銀行、零售和政府，澳洲陷入圍困",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-oz-hack-pwmq/11int-oz-hack-pwmq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T06:33:31.760Z"
   }
 ]
