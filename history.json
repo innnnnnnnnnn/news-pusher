@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-09/the-pulse-12-9-2026-video",
-    "title": "Trump Reportedly Demands Rate Cut Ahead of Fed Decision",
-    "titleZh": "據報道川普要求在聯準會決定前降息",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-09/the-pulse-12-9-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-09T13:01:19.616Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/modular-data-center-startup-giga-energy-raises-465-million",
-    "title": "Modular Data Center Startup Giga Energy Raises $465 Million",
-    "titleZh": "模組化資料中心新創公司 Giga Energy 融資 4.65 億美元",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/modular-data-center-startup-giga-energy-raises-465-million",
-    "image": null,
-    "pushedAt": "2026-12-09T15:14:59.436Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/singapore-s-temasek-plans-to-add-ai-exposure-after-stock-selloff",
     "title": "Temasek Plans to Add AI Exposure After Stock Selloff",
     "titleZh": "新加坡淡馬錫計劃在股票拋售後增加人工智慧業務",
@@ -4812,7 +4794,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/8lttpc94d?ref=rss",
     "image": "https://cdn.flipso.com/p/8lttpc94d_square.jpg",
-    "pushedAt": "2026-12-11T07:51:59.670Z"
+    "pushedAt": "2026-12-11T10:07:08.719Z"
   },
   {
     "id": "https://www.ft.com/content/6427f904-ced8-42a2-89c0-ef2f2eb5fb17",
@@ -7314,7 +7296,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-nvidia-stock-fall-mhfk/00biz-nvidia-stock-fall-mhfk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T07:51:36.238Z"
+    "pushedAt": "2026-12-11T10:06:45.314Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/the-agency-s-umanski-2026-was-difficult-for-real-estate-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/11/opinion/ai-china-us-rivalry.html",
     "image": null,
     "pushedAt": "2026-12-11T10:06:18.941Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/business/buffett-stock-market-dividends-index-funds.html",
+    "title": "Since 2009, Even Buffett Didn’t Beat the Stock Market",
+    "titleZh": "2009年以來，連巴菲特也沒能跑贏股市",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/business/buffett-stock-market-dividends-index-funds.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/business/13strategies-illo/13strategies-illo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T10:07:33.781Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html",
+    "title": "Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race",
+    "titleZh": "伊隆馬斯克激勵歐洲努力縮小全球太空競賽的差距",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-europe-space-01-jbfz/00biz-europe-space-01-jbfz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T10:07:37.019Z"
   }
 ]
