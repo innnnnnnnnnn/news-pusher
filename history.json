@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
-    "title": "Hawkish Fed unanimously raises rates and projects further rises in 2027",
-    "titleZh": "鷹派聯準會一致升息並預計2027年進一步升息",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
-    "image": null,
-    "pushedAt": "2026-12-11T16:03:43.187Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-09/jeff-bezos-takes-stake-in-liverpool-fc-video",
-    "title": "Jeff Bezos Takes Stake in Liverpool FC",
-    "titleZh": "傑夫貝佐斯入股利物浦足球俱樂部",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-09/jeff-bezos-takes-stake-in-liverpool-fc-video",
-    "image": null,
-    "pushedAt": "2026-12-09T19:37:06.197Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-tech-12-09-2026-video",
     "title": "Nvidia's China Chip Scandal Deepens",
     "titleZh": "英偉達中國晶片醜聞加深",
@@ -3606,7 +3588,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-france-kolinka-obit-02-zfwh/10int-france-kolinka-obit-02-zfwh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T16:07:44.944Z"
+    "pushedAt": "2026-12-11T18:58:29.161Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/chanel-ceo-leena-nair-the-david-rubenstein-show-video",
@@ -4794,7 +4776,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
     "image": null,
-    "pushedAt": "2026-12-11T16:06:26.133Z"
+    "pushedAt": "2026-12-11T18:58:04.357Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
@@ -7620,7 +7602,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cuba-intel-qmbw/10dc-cuba-intel-qmbw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T16:08:10.210Z"
+    "pushedAt": "2026-12-11T18:58:53.860Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.html",
@@ -8457,7 +8439,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/magnum-ice-cream-takeover-interest-rh-revenue-miss-video",
     "image": null,
-    "pushedAt": "2026-12-11T16:05:57.285Z"
+    "pushedAt": "2026-12-11T18:57:39.858Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
@@ -8466,7 +8448,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-trump-tariffs-01-bpcf/11dc-trump-tariffs-01-bpcf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T16:09:02.643Z"
+    "pushedAt": "2026-12-11T18:59:19.920Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/ai-credit-bust-is-coming-next-year-td-s-mikkelsen-says",
     "image": null,
     "pushedAt": "2026-12-11T18:49:45.991Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-11/revlon-wraps-up-1-5-billion-loan-at-one-of-year-s-highest-rates",
+    "title": "Revlon Wraps Up $1.5 Billion Loan at One of Year’s Highest Rates",
+    "titleZh": "露華濃 (Revlon) 以年內最高利率之一完成 15 億美元貸款",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/revlon-wraps-up-1-5-billion-loan-at-one-of-year-s-highest-rates",
+    "image": null,
+    "pushedAt": "2026-12-11T18:59:46.772Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-11/algo-traders-amplify-bearish-mood-in-oil-market-as-trading-thins",
+    "title": "Algo Traders Amplify Bearish Mood in Oil Market as Trading Thins",
+    "titleZh": "隨著交易清淡，演算法交易員放大了石油市場的看跌情緒",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/algo-traders-amplify-bearish-mood-in-oil-market-as-trading-thins",
+    "image": null,
+    "pushedAt": "2026-12-11T18:59:51.283Z"
   }
 ]
