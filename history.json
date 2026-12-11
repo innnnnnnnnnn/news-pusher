@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5",
-    "title": "Apollo puts John Zito in pole position to succeed Marc Rowan as CEO",
-    "titleZh": "阿波羅讓約翰·齊托 (John Zito) 處於接替馬克·羅文 (Marc Rowan) 擔任執行長的有利位置",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T05:17:50.627Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/vitol-in-talks-with-sk-innovation-over-buying-oil-refinery-stake",
     "title": "Vitol in Talks With SK Innovation Over Buying Oil Refinery Stake",
     "titleZh": "維托爾與 SK Innovation 就購買煉油廠股權進行談判",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/top-uk-bond-fund-manager-says-it-s-time-to-buy-longer-gilts",
     "image": null,
     "pushedAt": "2026-12-11T09:33:47.982Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html",
+    "title": "Defense Tech Start-Up Strikes Deal With Army to Re-Engineer Military Parts",
+    "titleZh": "國防科技新創公司與陸軍達成協議，重新設計軍事零件",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09db-lockheed-jet-phct/09db-lockheed-jet-phct-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T09:34:15.783Z"
   }
 ]
