@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
-    "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
-    "titleZh": "川普直接寫信給聯準會官員推動降息",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T11:26:58.762Z"
-  },
-  {
     "id": "https://www.ft.com/content/c218a7e0-2489-48ff-a047-84c5a8b85f06",
     "title": "UK tech entrepreneur Lawrence Jones loses appeal over rape convictions",
     "titleZh": "英國科技創業家勞倫斯瓊斯因強姦定罪上訴失敗",
@@ -7782,7 +7773,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/bfac82ff-51af-4fd8-85d9-4b39cae99bfa?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F48aad45c-7162-4189-b476-60212b19f8d9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-11T09:37:30.700Z"
+    "pushedAt": "2026-12-11T11:50:25.175Z"
   },
   {
     "id": "https://www.ft.com/content/5064032b-074c-4b97-8fa5-1043ad67ddb2",
@@ -7791,7 +7782,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5064032b-074c-4b97-8fa5-1043ad67ddb2",
     "image": null,
-    "pushedAt": "2026-12-11T09:37:54.313Z"
+    "pushedAt": "2026-12-11T11:50:49.004Z"
   },
   {
     "id": "https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/uk-wage-settlements-are-forecast-to-soften-boe-survey-shows",
     "image": null,
     "pushedAt": "2026-12-11T11:49:58.210Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
+    "title": "What to Know About the U.S. Blockade of Cuba",
+    "titleZh": "關於美國對古巴的封鎖需要了解什麼",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Cuba-WTK-bptw/11int-Cuba-WTK-bptw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T11:51:13.746Z"
   }
 ]
