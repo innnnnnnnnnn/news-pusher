@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/the-fed-s-new-dot-plot-after-its-december-meeting-chart",
-    "title": "Charting the Fed's New Dot Plot After Interest Rate Hike",
-    "titleZh": "繪製聯準會升息後的新點陣圖",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/the-fed-s-new-dot-plot-after-its-december-meeting-chart",
-    "image": null,
-    "pushedAt": "2026-12-10T09:14:35.233Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch-video",
     "title": "Nscale Scraps $1.65 Billion Anyscale Deal Amid Cash Crunch",
     "titleZh": "由於現金緊縮，Nscale 取消了 16.5 億美元的 Anyscale 交易",
@@ -4191,7 +4182,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
     "image": null,
-    "pushedAt": "2026-12-11T15:06:19.183Z"
+    "pushedAt": "2026-12-11T18:02:21.525Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/dutch-treasury-warns-hedge-funds-holding-more-government-bonds-risk-stability",
@@ -5847,7 +5838,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-vonderleyen-1-zcqb/10int-vonderleyen-1-zcqb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T15:09:52.807Z"
+    "pushedAt": "2026-12-11T18:03:37.894Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
@@ -7529,8 +7520,8 @@
     "titleZh": "如何理解 Z 世代",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/opinion/gen-z-mental-health-speechwriter-pandemic.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/opinion/11ChanThumbnail/11ChanThumbnail-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-11T15:10:20.391Z"
+    "image": "https://static01.nyt.com/images/2026/12/11/opinion/11ChanThumbnail/11ChanThumbnail-mediumSquareAt3X-v3.jpg",
+    "pushedAt": "2026-12-11T18:04:04.287Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/opinion/ai-china-us-rivalry.html",
@@ -8034,7 +8025,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-inflation-picks-up-again-as-central-bank-holds-rates-high",
     "image": null,
-    "pushedAt": "2026-12-11T15:06:45.075Z"
+    "pushedAt": "2026-12-11T18:02:47.158Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/imf-board-to-meet-on-senegal-2-2-billion-loan-before-holidays",
@@ -8439,7 +8430,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
     "image": null,
-    "pushedAt": "2026-12-11T15:08:57.699Z"
+    "pushedAt": "2026-12-11T18:03:12.275Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/peru-prepara-una-nueva-revolucion-en-su-sistema-de-pagos",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-treasury-helps-venezuela-pay-nearly-3-billion-in-idb-debt",
     "image": null,
     "pushedAt": "2026-12-11T18:01:53.196Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/opinion/mindy-kaling-glp1-ro-weight-women.html",
+    "title": "What Mindy Kaling Left Out of Her GLP-1 Confession",
+    "titleZh": "Mindy Kaling 在她的 GLP-1 懺悔中遺漏了什麼",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/opinion/mindy-kaling-glp1-ro-weight-women.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/112gay-kaling-zlhw/112gay-kaling-zlhw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T18:04:30.461Z"
   }
 ]
