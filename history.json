@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
-    "title": "What a Fed rate increase means for credit cards, mortgages and more.",
-    "titleZh": "聯準會升息對信用卡、抵押貸款等意味著什麼。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
-    "image": null,
-    "pushedAt": "2026-12-11T13:08:11.648Z"
-  },
-  {
     "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/heres-the-latest",
     "title": "Here’s the latest.",
     "titleZh": "這是最新的。",
@@ -312,7 +303,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-housing-twpj/09dc-fed-housing-twpj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T12:18:44.597Z"
+    "pushedAt": "2026-12-11T15:05:29.095Z"
   },
   {
     "id": "https://www.ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce",
@@ -4758,7 +4749,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
     "image": null,
-    "pushedAt": "2026-12-11T12:19:08.214Z"
+    "pushedAt": "2026-12-11T15:05:54.109Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
@@ -4767,7 +4758,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
     "image": null,
-    "pushedAt": "2026-12-11T12:19:31.877Z"
+    "pushedAt": "2026-12-11T15:06:19.183Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/dutch-treasury-warns-hedge-funds-holding-more-government-bonds-risk-stability",
@@ -8097,7 +8088,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09db-cia-pqzw/09db-cia-pqzw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T12:18:20.961Z"
+    "pushedAt": "2026-12-11T15:05:02.784Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/opinion/gen-z-mental-health-speechwriter-pandemic.html",
@@ -8605,12 +8596,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-inflation-picks-up-again-as-central-bank-holds-rates-high",
-    "title": "Brazil Inflation Picks Up Again as Central Bank Holds Rates High",
+    "title": "Brazil Inflation Picks Up as Central Bank Holds Rates High",
     "titleZh": "巴西央行維持高利率，通膨再度回升",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-inflation-picks-up-again-as-central-bank-holds-rates-high",
     "image": null,
-    "pushedAt": "2026-12-11T12:19:56.695Z"
+    "pushedAt": "2026-12-11T15:06:45.075Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/imf-board-to-meet-on-senegal-2-2-billion-loan-before-holidays",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-may-hire-fewer-junior-bankers-due-to-ai-video",
     "image": null,
     "pushedAt": "2026-12-11T15:04:33.839Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-11/florida-braces-for-severe-thunderstorms-and-possible-tornadoes",
+    "title": "Florida Braces for Severe Thunderstorms and Possible Tornadoes",
+    "titleZh": "佛羅裡達州為嚴重雷暴和可能的龍捲風做好準備",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/florida-braces-for-severe-thunderstorms-and-possible-tornadoes",
+    "image": null,
+    "pushedAt": "2026-12-11T15:08:29.429Z"
   }
 ]
