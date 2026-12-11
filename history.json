@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
-    "title": "Nvidia Warns of ‘Material’ Fines Tied to Taiwan Chip Flows",
-    "titleZh": "Nvidia 在 SEC 最終截止日期前提交最新季度報告",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
-    "image": null,
-    "pushedAt": "2026-12-10T17:21:34.620Z"
-  },
-  {
     "id": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
     "title": "America needs more Buffett, less bitcoin",
     "titleZh": "美國需要更多的巴菲特，而不是比特幣",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video",
     "image": null,
     "pushedAt": "2026-12-11T21:19:49.172Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+    "title": "Stock markets are tuning out Trump on tariffs",
+    "titleZh": "股市對川普的關稅不感興趣",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+    "image": null,
+    "pushedAt": "2026-12-11T21:20:18.222Z"
   }
 ]
