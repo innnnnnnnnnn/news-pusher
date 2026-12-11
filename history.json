@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-    "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
-    "titleZh": "眾議院投票禁止中國汽車在美國銷售",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-china-car-ban-whqt/09biz-china-car-ban-whqt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T20:55:55.285Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-09/rubio-says-us-can-t-let-china-win-in-ai-video",
-    "title": "Rubio Says It Would Be Dumb to Let China Get Our AI Tech",
-    "titleZh": "盧比歐表示讓中國獲得我們的人工智慧技術是愚蠢的",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-09/rubio-says-us-can-t-let-china-win-in-ai-video",
-    "image": null,
-    "pushedAt": "2026-12-09T23:48:43.420Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-09/barrick-s-b-mining-empire-faces-reckoning-after-hostage-crisis",
     "title": "Barrick’s (B) Mining Empire Faces Reckoning After Hostage Crisis",
     "titleZh": "巴里克 (B) 礦業帝國在人質危機後面臨清算",
@@ -573,7 +555,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-11T18:53:55.777Z"
+    "pushedAt": "2026-12-11T21:07:20.096Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/malaysia-bonds-become-fund-favorite-on-low-volatility-growth",
@@ -8025,7 +8007,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11Trav-Carnival-Pollution-wkgz/11Trav-Carnival-Pollution-wkgz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T18:53:30.768Z"
+    "pushedAt": "2026-12-11T21:06:55.503Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/magnum-ice-cream-takeover-interest-rh-revenue-miss-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-11T21:04:49.197Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+    "title": "India's Modi Arrives in Toronto to Seek Canada Trade Deal",
+    "titleZh": "印度莫迪抵達多倫多尋求加拿大貿易協議",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+    "image": null,
+    "pushedAt": "2026-12-11T21:07:47.483Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-11/diameter-redwood-among-quick-winners-of-legoland-operator-trade",
+    "title": "Diameter, Redwood Among Quick Winners of Legoland-Operator Trade",
+    "titleZh": "Diameter、Redwood 是樂高樂園與營運商交易的快速贏家",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/diameter-redwood-among-quick-winners-of-legoland-operator-trade",
+    "image": null,
+    "pushedAt": "2026-12-11T21:07:51.630Z"
   }
 ]
