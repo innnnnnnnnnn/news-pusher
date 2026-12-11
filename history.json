@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/french-government-cuts-gdp-forecasts-says-more-savings-needed",
-    "title": "French Government Cuts GDP Forecasts, Says More Savings Needed",
-    "titleZh": "法國政府下調國內生產毛額預測，表示需要更多儲蓄",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/french-government-cuts-gdp-forecasts-says-more-savings-needed",
-    "image": null,
-    "pushedAt": "2026-12-09T19:24:31.354Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/doj-case-heaps-scrutiny-on-nvidia-ahead-of-10-q-filing-video",
     "title": "DOJ Case Heaps Scrutiny on Nvidia Ahead of 10-Q Filing",
     "titleZh": "DOJ 在 10-Q 提交案件之前對 Nvidia 進行大量審查",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal",
     "image": null,
     "pushedAt": "2026-12-11T03:35:18.866Z"
+  },
+  {
+    "id": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf",
+    "title": "Asian markets tumble on fears of further US rate rises",
+    "titleZh": "由於擔心美國進一步升息，亞洲市場暴跌",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa4019196-388d-4435-ae50-80c213f15895.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-11T03:35:50.153Z"
   }
 ]
