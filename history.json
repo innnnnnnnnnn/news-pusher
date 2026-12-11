@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2",
-    "title": "FirstFT: Trump’s fury at the Fed",
-    "titleZh": "FirstFT：聯準會升息並暗示 2027 年將進一步升息",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-11T21:00:53.447Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-09/bank-of-canada-raises-rates-to-fight-inflation-video",
     "title": "Bank of Canada Raises Rates For Second Straight Meeting",
     "titleZh": "加拿大央行連續第二次會議升息",
@@ -3849,7 +3840,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november/latest",
     "image": null,
-    "pushedAt": "2026-12-11T18:55:09.525Z"
+    "pushedAt": "2026-12-11T21:10:06.631Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks",
     "image": null,
     "pushedAt": "2026-12-11T21:09:39.275Z"
+  },
+  {
+    "id": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7",
+    "title": "Cyber security stocks soar as AI fears mount",
+    "titleZh": "隨著人工智慧擔憂加劇，網路安全股票飆升",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-11T21:10:33.521Z"
   }
 ]
