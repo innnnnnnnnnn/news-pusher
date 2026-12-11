@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/stellantis-in-talks-to-take-on-marelli-assets-to-secure-supply",
-    "title": "Stellantis in Talks to Take On Marelli Assets to Secure Supply",
-    "titleZh": "Stellantis 正在洽談收購馬瑞利資產以確保供應",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/stellantis-in-talks-to-take-on-marelli-assets-to-secure-supply",
-    "image": null,
-    "pushedAt": "2026-12-09T18:03:20.542Z"
-  },
-  {
     "id": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a",
     "title": "Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections",
     "titleZh": "聯準會預計升息",
@@ -447,7 +438,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
     "image": null,
-    "pushedAt": "2026-12-11T13:15:34.682Z"
+    "pushedAt": "2026-12-11T16:16:10.736Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/gamestop-shares-plummet-on-plans-to-offer-600-million-shares",
     "image": null,
     "pushedAt": "2026-12-11T16:15:41.666Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html",
+    "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
+    "titleZh": "布盧門撒爾敦促谷歌調查潛在的學校技術“壟斷”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-google-schools-antitrust-twpv/11biz-google-schools-antitrust-twpv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-11T16:16:37.674Z"
   }
 ]
