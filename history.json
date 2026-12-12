@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/472b6b54-4dfc-496f-b9fa-2fbc42d9f7e1",
-    "title": "How you can help fill a fridge this Christmas",
-    "titleZh": "今年聖誕節如何幫助裝滿冰箱",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/472b6b54-4dfc-496f-b9fa-2fbc42d9f7e1",
-    "image": null,
-    "pushedAt": "2026-12-10T10:00:30.217Z"
-  },
-  {
     "id": "https://www.ft.com/content/d05dbea5-4583-4b3a-bc20-eba953e4e20d",
     "title": "China’s luxury boom is over",
     "titleZh": "奢侈品牌的中國清算：低迷迫使人們重新思考繁榮時期的擴張",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html",
     "image": null,
     "pushedAt": "2026-12-12T15:28:43.992Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/world/europe/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast.html",
+    "title": "The authorities are not ruling out sabotage in explosives factory blast.",
+    "titleZh": "當局不排除炸藥廠爆炸有破壞行為。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/world/europe/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast.html",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-europe-jcpl/12serbia-explosion-europe-jcpl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-12T15:29:11.614Z"
   }
 ]
