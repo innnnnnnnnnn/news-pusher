@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails",
-    "title": "Democrats Plan New Committee to Focus on AI Industry Guardrails",
-    "titleZh": "民主黨計畫成立新委員會專注於人工智慧產業護欄",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails",
-    "image": null,
-    "pushedAt": "2026-12-10T07:24:50.964Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
-    "title": "AI Debt Boom Raises Risk of Financial Contagion, Fitch Warns",
-    "titleZh": "惠譽警告稱，人工智慧債務熱潮會增加金融蔓延的風險",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
-    "image": null,
-    "pushedAt": "2026-12-10T07:30:08.215Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/australian-coal-magnate-latimore-wins-bid-for-whyalla-steelworks",
-    "title": "Australian Coal Magnate Latimore Wins Race for Whyalla Plant",
-    "titleZh": "澳洲煤炭巨頭拉鐵摩爾贏得懷阿拉工廠競逐",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/australian-coal-magnate-latimore-wins-bid-for-whyalla-steelworks",
-    "image": null,
-    "pushedAt": "2026-12-10T05:26:42.439Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
     "title": "Global Warming Surpassed a Grim Marker in November",
     "titleZh": "十一月全球暖化超過了嚴峻的標記",
@@ -2409,7 +2382,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
     "image": null,
-    "pushedAt": "2026-12-12T08:32:46.708Z"
+    "pushedAt": "2026-12-12T10:51:23.354Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-sachs-banker-stays-cautious-on-outlook-for-swiss-deals",
@@ -8340,7 +8313,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Venezuela-WTK-ljbg/11int-Venezuela-WTK-ljbg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T08:33:34.135Z"
+    "pushedAt": "2026-12-12T10:52:11.059Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
@@ -8349,7 +8322,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-betancourt-lpfq/00int-betancourt-lpfq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T08:33:57.675Z"
+    "pushedAt": "2026-12-12T10:52:34.558Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
@@ -8358,7 +8331,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
     "image": null,
-    "pushedAt": "2026-12-12T08:34:21.480Z"
+    "pushedAt": "2026-12-12T10:52:57.947Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
@@ -8754,7 +8727,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/healey-open-to-diverse-views-on-new-bank-of-england-rate-setters",
     "image": null,
-    "pushedAt": "2026-12-12T08:33:09.978Z"
+    "pushedAt": "2026-12-12T10:51:47.289Z"
   },
   {
     "id": "https://www.ft.com/content/ee194e50-da04-489d-a6ac-4e0e9c90829a",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
     "image": "https://static01.nyt.com/images/2026/12/13/multimedia/12serbia-explosion-live-promo-start/13serbia-explosion-live-header-start-pjhv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-12T10:50:56.863Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+    "title": "Trump Expands Use of Political Appointees Across Federal Government",
+    "titleZh": "川普擴大在聯邦政府中使用政治任命人員",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/us/dc-appointees-top/dc-appointees-top-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-12T10:53:23.883Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
+    "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
+    "titleZh": "墮胎權支持者在中期選舉後看到新的機會",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12pol-abortion-01-cmfg/12pol-abortion-01-cmfg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-12T10:53:27.087Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+    "title": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.",
+    "titleZh": "川普之後，MAGA 還能生存嗎？莎拉·赫卡比·桑德斯 (Sarah Huckabee Sanders) 闡述了這一觀點。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-interview-sanders-04/20mag-interview-sanders-04-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-12T10:53:30.708Z"
   }
 ]
