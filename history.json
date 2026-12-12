@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
-    "title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
-    "titleZh": "盧比歐表示美國機構在晶片出口和間諜醜聞問題上存在分歧",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-rubio-hmlz/09dc-rubio-hmlz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T20:41:14.527Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html",
     "title": "Columns Begin to Go Up at President Trump’s White House Ballroom",
     "titleZh": "川普總統的白宮宴會廳開始豎起柱子",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
     "image": null,
     "pushedAt": "2026-12-12T02:09:30.922Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html",
+    "title": "Agriculture Department Opens Investigation Into Two Meatpackers",
+    "titleZh": "農業部對兩名肉類加工商展開調查",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-usda-beef-ktfb/09biz-usda-beef-ktfb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-12T02:09:57.792Z"
   }
 ]
