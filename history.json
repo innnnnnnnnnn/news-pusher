@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/856f4837-3646-4282-9566-f448f526d4b1",
-    "title": "The last leftwing leader standing?",
-    "titleZh": "安迪伯納姆：小修復和大賭博",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/856f4837-3646-4282-9566-f448f526d4b1?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4295833f-c3f4-4cdf-981b-6c5ff4529be2.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-10T16:50:27.050Z"
-  },
-  {
-    "id": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31",
-    "title": "Jensen Huang was not too big to fail. Neither is the AI trade",
-    "titleZh": "黃仁勳還沒大到不能倒的地步。人工智慧貿易也不是",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff3d0ade7-f23b-4918-a949-3617522c3009.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-10T11:49:58.337Z"
-  },
-  {
-    "id": "https://www.ft.com/content/9acc13a3-7b87-4f60-9ecf-a821ef58a6bc",
-    "title": "RSM partners earn more than Big Four accounting rivals with £1mn payout",
-    "titleZh": "RSM 合夥人的收入超過四大會計師事務所競爭對手，支付額達 100 萬英鎊",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/9acc13a3-7b87-4f60-9ecf-a821ef58a6bc?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T16:50:51.936Z"
-  },
-  {
     "id": "https://www.ft.com/content/7e86720c-558c-41ae-bc14-468d0f91d095",
     "title": "Iceland Foods buys $50mn private jet",
     "titleZh": "冰島食品公司斥資5000萬美元購買私人飛機",
@@ -4542,7 +4515,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division",
     "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00israel-blog-mood-kwfz/00israel-blog-mood-kwfz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T12:05:27.949Z"
+    "pushedAt": "2026-12-12T14:11:09.576Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-american-pie-pop-culture.html",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-12T14:10:43.014Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-12/congress-faces-year-end-fight-over-defense-and-nvidia-video",
+    "title": "Congress Faces Year-End Fight Over Defense and Nvidia",
+    "titleZh": "國會面臨國防和英偉達的年終之爭",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-12/congress-faces-year-end-fight-over-defense-and-nvidia-video",
+    "image": null,
+    "pushedAt": "2026-12-12T14:11:35.307Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
+    "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
+    "titleZh": "比特幣忠實信徒正在失去他們的宗教信仰並套現",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
+    "image": null,
+    "pushedAt": "2026-12-12T14:11:40.543Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-12/luigi-mangione-deserves-life-term-for-ceo-assassination-us-says",
+    "title": "Luigi Mangione Deserves Life Term for CEO Assassination, US Says",
+    "titleZh": "美國稱路易吉·曼吉奧尼因刺殺首席執行官應被判處終身監禁",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/luigi-mangione-deserves-life-term-for-ceo-assassination-us-says",
+    "image": null,
+    "pushedAt": "2026-12-12T14:11:45.710Z"
   }
 ]
