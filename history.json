@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
-    "title": "Latest Oil Market News and Analysis for Dec. 10",
-    "titleZh": "12 月 10 日最新石油市場新聞與分析",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
-    "image": null,
-    "pushedAt": "2026-12-10T20:45:08.326Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
     "title": "FBI Director Kash Patel Stops in Russia for a Mystery Visit",
     "titleZh": "聯邦調查局局長卡什·帕特爾在俄羅斯進行神秘訪問",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html",
     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12met-subway-wwk-03-mgfj/12met-subway-wwk-03-mgfj-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-12T01:22:52.318Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html",
+    "title": "Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors",
+    "titleZh": "Waymos 堵塞了邁阿密街道，堵塞了車道並惹惱了鄰居",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09xp-waymo-ckqv/09xp-waymo-ckqv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-12T01:23:19.807Z"
   }
 ]
