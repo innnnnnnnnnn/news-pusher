@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/d05dbea5-4583-4b3a-bc20-eba953e4e20d",
-    "title": "China’s luxury boom is over",
-    "titleZh": "奢侈品牌的中國清算：低迷迫使人們重新思考繁榮時期的擴張",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d05dbea5-4583-4b3a-bc20-eba953e4e20d?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T10:00:53.734Z"
-  },
-  {
-    "id": "https://www.ft.com/content/bfa327db-5ddc-4d46-ae5f-9dd253261538",
-    "title": "Russia, Iran and AI: how the world’s biggest threats overlap",
-    "titleZh": "俄羅斯、伊朗和人工智慧：世界上最大的威脅如何重疊",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/bfa327db-5ddc-4d46-ae5f-9dd253261538?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T10:01:16.930Z"
-  },
-  {
     "id": "https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5",
     "title": "UK banks must ‘urgently’ boost defences against AI, says City minister",
     "titleZh": "市政府部長表示，英國銀行必須「緊急」加強對人工智慧的防禦",
@@ -4758,7 +4740,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d0d85644-b592-4146-a8b6-80965496d2fa?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-12T13:14:37.076Z"
+    "pushedAt": "2026-12-12T15:29:41.263Z"
   },
   {
     "id": "https://www.ft.com/content/8d503533-b538-4b8b-80dd-292a5f6b0872",
@@ -6981,7 +6963,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/09/why-karachi-one-of-the-worlds-least-liveable-cities-keeps-growing",
     "image": null,
-    "pushedAt": "2026-12-12T13:16:35.637Z"
+    "pushedAt": "2026-12-12T15:30:29.954Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html",
@@ -6999,7 +6981,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-11/nyc-lawmakers-say-mamdani-underestimates-revenue-by-7-5-billion",
     "image": null,
-    "pushedAt": "2026-12-12T13:16:59.155Z"
+    "pushedAt": "2026-12-12T15:30:53.891Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
@@ -7521,7 +7503,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-unemployment-cvpj/11dc-unemployment-cvpj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T13:17:22.877Z"
+    "pushedAt": "2026-12-12T15:31:17.749Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/power-on-amazon-s-panay-on-plans-for-a-mobile-alexa-video",
@@ -7845,7 +7827,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-sudan-church-1-tlkm/11int-sudan-church-1-tlkm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T13:16:12.341Z"
+    "pushedAt": "2026-12-12T15:30:05.442Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/christie-s-ceo-brennan-on-8-5b-haul-in-2026-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/12/world/europe/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast.html",
     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-europe-jcpl/12serbia-explosion-europe-jcpl-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-12T15:29:11.614Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+    "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+    "titleZh": "塞爾維亞當局不排除破壞可能是爆炸的原因",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-europe-jcpl/12serbia-explosion-europe-jcpl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-12T15:31:43.293Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie",
+    "title": "Residents described scenes ‘straight out of an American movie’",
+    "titleZh": "居民描述的場景“直接來自美國電影”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-scene-ctpg/12serbia-explosion-scene-ctpg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-12T15:31:45.653Z"
   }
 ]
