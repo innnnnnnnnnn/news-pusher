@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13",
-    "title": "Is India’s bet on data centres too much?",
-    "titleZh": "印度對資料中心的賭注是否過多？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-12T03:24:22.137Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/malaysia-bonds-become-fund-favorite-on-low-volatility-growth",
-    "title": "Malaysia Bonds Become Fund Favorite on Low Volatility, Growth",
-    "titleZh": "馬來西亞債券因其低波動性和增長性而成為基金的最愛",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/malaysia-bonds-become-fund-favorite-on-low-volatility-growth",
-    "image": null,
-    "pushedAt": "2026-12-10T02:41:42.928Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/uk-house-price-gauge-plunges-to-a-three-year-low",
     "title": "UK House Price Gauge Plunges to a Three-Year Low",
     "titleZh": "英國房價指數跌至三年低點",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F17568fc3-e387-410c-9206-6a0379cbc617.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-12T05:03:40.281Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+    "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+    "titleZh": "內塔尼亞胡誓言對抗以色列新政府。這可能是他的最後一站。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-netanyahu-01-lvmw/12int-israel-netanyahu-01-lvmw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-12T05:04:09.070Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+    "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+    "titleZh": "來自法國裡維埃拉的坎城市長影響了法國的選舉",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13france-Lisnard-01-cbjz/13france-Lisnard-01-cbjz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-12T05:04:13.915Z"
   }
 ]
