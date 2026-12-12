@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations",
-    "title": "Why AI Investment Case Still Looks Fragile Despite OpenAI, Anthropic Valuations",
-    "titleZh": "儘管有 OpenAI 和人為估值，為何人工智慧投資案例看起來仍然脆弱",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations",
-    "image": null,
-    "pushedAt": "2026-12-10T07:50:26.895Z"
-  },
-  {
     "id": "https://www.ft.com/content/32b1fcc7-2ce7-43bb-9f98-ff58b06d7d3f",
     "title": "285 days of war: How the plan to topple Iran’s regime fell apart",
     "titleZh": "285天的戰爭：推翻伊朗政權的計畫如何失敗",
@@ -5523,7 +5514,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-12T13:33:16.502Z"
+    "pushedAt": "2026-12-12T15:48:37.323Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
@@ -8412,7 +8403,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
     "image": null,
-    "pushedAt": "2026-12-12T13:34:10.087Z"
+    "pushedAt": "2026-12-12T15:49:26.959Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
@@ -8754,7 +8745,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-12/the-companies-poised-to-stand-out-in-2027-video",
     "image": null,
-    "pushedAt": "2026-12-12T13:33:43.461Z"
+    "pushedAt": "2026-12-12T15:49:01.813Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-12/by-the-way-headlines-you-may-have-missed-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-honda-ceo-ckgj/10biz-honda-ceo-ckgj-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-12T15:48:10.184Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
+    "title": "ICE Claims Authority to Investigate Its Own Shootings",
+    "titleZh": "ICE 聲稱有權調查自己的槍擊事件",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-ice-memo-bkwm/10dc-ice-memo-bkwm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-12T15:49:52.587Z"
   }
 ]
