@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/uk-house-price-gauge-plunges-to-a-three-year-low",
-    "title": "UK House Price Gauge Plunges to a Three-Year Low",
-    "titleZh": "英國房價指數跌至三年低點",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-house-price-gauge-plunges-to-a-three-year-low",
-    "image": null,
-    "pushedAt": "2026-12-10T14:00:07.475Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html",
     "title": "Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.",
     "titleZh": "官員稱竊聽法現在必須恢復。它的文本允許更多時間。",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
     "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13france-Lisnard-01-cbjz/13france-Lisnard-01-cbjz-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-12T05:04:13.915Z"
+  },
+  {
+    "id": "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13",
+    "title": "Is India’s bet on data centres too much?",
+    "titleZh": "印度對資料中心的賭注是否過多？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-12T05:04:41.914Z"
   }
 ]
