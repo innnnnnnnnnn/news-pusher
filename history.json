@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822",
-    "title": "US government shutdown looms as Senate holds out for sweeping funding deal",
-    "titleZh": "由於參議院堅持全面撥款協議，美國政府關閉迫在眉睫",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F68c394cb-9360-4ba6-af4f-b8f6b9104c68.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-10T08:56:02.931Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
     "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
     "titleZh": "Meta 終止資料中心專案的保密協議",
@@ -1743,7 +1734,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
     "image": null,
-    "pushedAt": "2026-12-12T00:33:56.444Z"
+    "pushedAt": "2026-12-12T02:37:07.564Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/-lucky-eight-trader-leaves-a-calling-card-in-rates-market",
@@ -4209,7 +4200,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
     "image": null,
-    "pushedAt": "2026-12-12T00:32:45.309Z"
+    "pushedAt": "2026-12-12T02:35:56.187Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/have-to-do-your-credit-work-on-ai-doubleline-s-cohen-video",
@@ -5181,7 +5172,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-12T00:33:09.462Z"
+    "pushedAt": "2026-12-12T02:36:20.290Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/rba-note-warns-of-ai-spillover-as-us-rout-hits-australian-stocks",
@@ -7377,7 +7368,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa0740066-d453-4fb9-a14d-fc2e126b4d3e.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-12T00:34:20.107Z"
+    "pushedAt": "2026-12-12T02:37:31.492Z"
   },
   {
     "id": "https://flipso.com/p/z9bgql2wq",
@@ -7917,7 +7908,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-google-schools-antitrust-twpv/11biz-google-schools-antitrust-twpv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T00:33:32.922Z"
+    "pushedAt": "2026-12-12T02:36:43.958Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/opinion-ai-s-unusual-disconnect-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5d4dd319-7c32-4380-a67f-b6980cabc8e2.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-12T02:32:14.983Z"
+  },
+  {
+    "id": "https://flipso.com/p/5krlsjnf4",
+    "title": "Detecting unreported random number generator usage in scientific papers and datasets",
+    "titleZh": "檢測科學論文和資料集中未報告的隨機數產生器的使用情況",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/5krlsjnf4?ref=rss",
+    "image": "https://cdn.flipso.com/p/5krlsjnf4_square.jpg",
+    "pushedAt": "2026-12-12T02:37:58.909Z"
   }
 ]
