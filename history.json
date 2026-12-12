@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/indonesia-adds-white-paper-data-site-to-avert-msci-downgrade",
-    "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
-    "titleZh": "印尼添加白皮書和數據網站以避免 MSCI 降級",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/indonesia-adds-white-paper-data-site-to-avert-msci-downgrade",
-    "image": null,
-    "pushedAt": "2026-12-10T07:55:14.922Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-10/uk-homebuilders-woes-deepen-as-housing-market-struggles",
     "title": "UK Homebuilders’ Woes Deepen as Housing Market Struggles",
     "titleZh": "隨著房地產市場的困境，英國住宅建築商的困境加深",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-12T23:25:07.496Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+    "title": "Canada and India Reach Sweeping Trade Deal",
+    "titleZh": "加拿大和印度達成全面貿易協議",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-12T23:25:38.566Z"
   }
 ]
