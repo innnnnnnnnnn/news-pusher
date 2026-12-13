@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-10/the-pulse-12-10-2026-video",
-    "title": "Trump Accuses Fed of Trying to Kill US Economy",
-    "titleZh": "川普指責聯準會試圖扼殺美國經濟",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-10/the-pulse-12-10-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-10T13:49:12.524Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes",
     "title": "Treasuries Erase Post-CPI Losses as Fed Outlook Hits Stocks",
     "titleZh": "由於消費者物價指數 (CPI) 數據支持聯準會進一步升息，國債下跌",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-13/cicc-bests-morgan-stanley-goldman-as-top-hong-kong-dealmaker",
     "image": null,
     "pushedAt": "2026-12-13T23:22:02.768Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/style/amancio-ortega-bernard-arnault-richest-person-europe.html",
+    "title": "Europe’s Richest Person Hails From Fast Fashion",
+    "titleZh": "歐洲首富出身於快時尚",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/style/amancio-ortega-bernard-arnault-richest-person-europe.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10st-ortegaa/10st-ortegaa-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-13T23:22:32.762Z"
   }
 ]
