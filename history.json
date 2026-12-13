@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/dba6977e-40e3-47b6-b125-95deaa146b40",
-    "title": "Cactus and chips is TSMC’s Arizona special dish",
-    "titleZh": "仙人掌和晶片是台積電亞利桑那州的特色菜",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/dba6977e-40e3-47b6-b125-95deaa146b40?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T18:05:23.316Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html",
     "title": "A Grown-Up Gift for Yourself This Season: Kids Meals With a Side of Merch",
     "titleZh": "這個季節送給自己的大人禮物：帶商品的兒童餐",
@@ -1239,7 +1230,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-13T01:15:19.033Z"
+    "pushedAt": "2026-12-13T03:11:48.800Z"
   },
   {
     "id": "https://www.ft.com/content/301006b9-57b1-47df-8e24-5cd5d7aff9d2",
@@ -5343,7 +5334,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-germany-1-tfbw/11int-germany-1-tfbw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-13T01:14:30.182Z"
+    "pushedAt": "2026-12-13T03:11:00.459Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/xi-is-bracing-for-a-bigger-fight-with-trump-beyond-trade-truce",
@@ -7998,7 +7989,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-12/axa-identifies-unauthorized-access-to-some-hk-macau-client-data",
     "image": null,
-    "pushedAt": "2026-12-13T01:14:54.523Z"
+    "pushedAt": "2026-12-13T03:11:24.639Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-12/china-arrests-26-people-in-chemical-trade-crackdown-xinhua-says",
@@ -8817,7 +8808,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
     "image": null,
-    "pushedAt": "2026-12-13T01:15:44.535Z"
+    "pushedAt": "2026-12-13T03:12:13.234Z"
   },
   {
     "id": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
     "image": null,
     "pushedAt": "2026-12-13T03:10:06.402Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html",
+    "title": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting",
+    "titleZh": "清真寺的志願保安是最新阻止槍擊事件的旁觀者",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12nat-armed-bystanders-topart-01-tbzg/12nat-armed-bystanders-topart-01-tbzg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-13T03:12:38.797Z"
   }
 ]
