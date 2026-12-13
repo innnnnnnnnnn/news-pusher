@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
-    "title": "UK Proposes Nuclear-Style Auditors for Global AI Accord",
-    "titleZh": "英國提出全球人工智慧發展護欄框架",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/uk-proposes-framework-for-global-guardrails-on-ai-development",
-    "image": null,
-    "pushedAt": "2026-12-10T15:35:38.544Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/china-vows-retaliation-over-potential-us-chip-ai-curbs-video",
     "title": "China Vows Retaliation Over Potential US Chip, AI Curbs",
     "titleZh": "中國誓言對美國潛在的晶片和人工智慧限制進行報復",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
     "image": null,
     "pushedAt": "2026-12-13T18:45:54.358Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html",
+    "title": "Kevin Warsh’s New Challenge at the Fed",
+    "titleZh": "凱文沃什在聯準會面臨的新挑戰",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10db-warsh-mgvc/10db-warsh-mgvc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-13T18:46:24.036Z"
   }
 ]
