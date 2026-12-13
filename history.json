@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-brief-12-10-2026-video",
-    "title": "Stocks Fall as NScale Pauses Anthropic Data Center; Fed Put Questioned Ahead of CPI",
-    "titleZh": "NScale 暫停 Anthropic 資料中心，股價下跌；聯準會在消費者物價指數之前提出質疑",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-brief-12-10-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-11T06:04:42.724Z"
-  },
-  {
     "id": "https://www.ft.com/content/37d94ee8-557a-49db-968f-d67e42c1ec96",
     "title": "Gatwick to build second runway in £7bn expansion drive",
     "titleZh": "蓋特威克機場斥資 70 億英鎊擴建第二條跑道",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
     "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13SERBIA-SCENE-01-ljwf/13SERBIA-SCENE-01-ljwf-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-13T20:35:15.796Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html",
+    "title": "Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say",
+    "titleZh": "研究人員表示，空中巴士噴射機開關可能會引發引擎關閉",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/biz-airbus-engines-fqtc/biz-airbus-engines-fqtc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-13T20:35:44.640Z"
   }
 ]
