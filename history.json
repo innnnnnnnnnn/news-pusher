@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff",
-    "title": "Nestlé hit by cyber attack",
-    "titleZh": "雀巢遭遇網路攻擊",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-13T07:56:51.142Z"
-  },
-  {
     "id": "https://www.ft.com/content/33020216-f10f-4b04-a079-b7099cd2f5be",
     "title": "South Korea impeaches top judge as judiciary fight deepens",
     "titleZh": "隨著司法鬥爭的加深，韓國彈劾最高法官",
@@ -3957,7 +3948,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-israel-eisenkot-issues-01-kwft/11int-israel-eisenkot-issues-01-kwft-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-13T06:08:37.586Z"
+    "pushedAt": "2026-12-13T08:08:31.035Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
@@ -3966,7 +3957,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11italy-meloni-01-pzql/11italy-meloni-01-pzql-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-13T06:09:27.670Z"
+    "pushedAt": "2026-12-13T08:09:23.551Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/uk-bosses-bring-forward-lay-off-plans-before-new-rules-start",
@@ -7908,7 +7899,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-canada-letter-pblf/12int-canada-letter-pblf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-13T06:09:02.009Z"
+    "pushedAt": "2026-12-13T08:08:57.145Z"
   },
   {
     "id": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996",
@@ -8052,7 +8043,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
     "image": null,
-    "pushedAt": "2026-12-13T06:08:12.755Z"
+    "pushedAt": "2026-12-13T08:08:04.536Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-details-fiscal-priorities-sets-out-to-clear-overdue-bills",
     "image": null,
     "pushedAt": "2026-12-13T07:32:30.100Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+    "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+    "titleZh": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+    "image": null,
+    "pushedAt": "2026-12-13T08:09:51.255Z"
   }
 ]
