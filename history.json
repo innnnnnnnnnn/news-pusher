@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
-    "title": "War or no war, Abu Dhabi wants to be the capital of capital",
-    "titleZh": "無論有沒有戰爭，阿布達比都想成為首都",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
-    "image": null,
-    "pushedAt": "2026-12-13T08:59:03.871Z"
-  },
-  {
     "id": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
     "title": "A research-fraud scandal rattles economics",
     "titleZh": "研究詐欺醜聞擾亂經濟",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html",
     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12nat-mosque-security-01-lpkw/12nat-mosque-security-01-lpkw-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-13T11:01:23.251Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html",
+    "title": "Do High Interest Rates Actually Bring Down Prices?",
+    "titleZh": "高利率真的會降低價格嗎？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-inflation-sub-wcmg/10biz-inflation-sub-wcmg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-13T11:01:51.439Z"
   }
 ]
