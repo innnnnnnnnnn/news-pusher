@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
-    "title": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout",
-    "titleZh": "民主黨提議將國會反對人工智慧的法案記錄在案救助",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
-    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cong-ai-jthf/10dc-cong-ai-jthf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T18:20:43.428Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/10/arts/television/best-comedy-2026.html",
     "title": "Best Comedy 2026: ‘S.N.L.’ Sister Skit, Ziwe and More",
     "titleZh": "2026 年最佳喜劇：《S.N.L.》《姊妹短劇》、《Ziwe》等",
@@ -978,7 +969,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/1c184e65-c6b5-41b0-a15f-faab9e49046f?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-13T09:56:25.633Z"
+    "pushedAt": "2026-12-13T12:04:57.323Z"
   },
   {
     "id": "https://www.ft.com/content/614910cd-e115-4d0c-946a-e00e9491d6bd",
@@ -7800,7 +7791,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-13T09:56:51.966Z"
+    "pushedAt": "2026-12-13T12:05:21.690Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
@@ -8160,7 +8151,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-13T09:57:18.156Z"
+    "pushedAt": "2026-12-13T12:05:45.557Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-12/bloomberg-this-weekend-12-12-2026-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
     "image": null,
     "pushedAt": "2026-12-13T12:04:30.632Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/opinion/america-criticism-global-influence.html",
+    "title": "The World Resents America. There’s Still No Escaping Its Pull.",
+    "titleZh": "世界怨恨美國。仍然無法逃脫它的吸引力。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/opinion/america-criticism-global-influence.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/opinion/13perry-image/13perry-image-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-13T12:06:14.438Z"
   }
 ]
