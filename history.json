@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/10/style/nbc-archives-100th-anniversary.html",
-    "title": "Must-See Items From the NBC Archives: ‘Seinfeld’ Costumes, ‘Friends’ Props and More",
-    "titleZh": "NBC 檔案中的必看物品：《宋飛正傳》服裝、《老友記》道具等",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/style/nbc-archives-100th-anniversary.html",
-    "image": null,
-    "pushedAt": "2026-12-13T08:26:41.925Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html",
-    "title": "I Wrapped My Mom in a Real-Life Hallmark Christmas",
-    "titleZh": "我把我媽媽包裹在現實生活中的標誌性聖誕節裡",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/BIZ-HALLMARK-19-tvkq/BIZ-HALLMARK-19-tvkq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-13T08:27:08.434Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/10/business/doordash-instacart-delivery-workers-holidays.html",
     "title": "The DoorDash and Instacart Delivery Hustle",
     "titleZh": "DoorDash 和 Instacart 送貨服務",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html",
     "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13biz-holiday-fraud-cgtk/13biz-holiday-fraud-cgtk-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-13T10:07:07.181Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html",
+    "title": "Tools to Measure the Economy Are Getting an Upgrade",
+    "titleZh": "Tools to Measure the Economy Are Getting an Upgrade",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/business/10biz-econ-data/10biz-econ-data-mediumSquareAt3X-v3.jpg",
+    "pushedAt": "2026-12-13T10:07:37.639Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+    "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+    "titleZh": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-Nvidia-Europe-04-fmtp/09Biz-Nvidia-Europe-04-fmtp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-13T10:07:41.846Z"
   }
 ]
