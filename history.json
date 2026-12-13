@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/544d7932-44bf-440b-a212-13f16cb1fec0",
-    "title": "JPMorgan set to build giant glass pyramid for London HQ",
-    "titleZh": "摩根大通將為倫敦總部建造巨型玻璃金字塔",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/544d7932-44bf-440b-a212-13f16cb1fec0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T23:15:50.798Z"
-  },
-  {
     "id": "https://www.ft.com/content/5b88d603-b0e9-4c1a-883c-184a337ef622",
     "title": "US prosecutors lay out case against soldier who bet on Maduro raid",
     "titleZh": "美國檢察官對押注馬杜羅突襲的士兵提起訴訟",
@@ -7791,7 +7782,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-13T11:19:20.576Z"
+    "pushedAt": "2026-12-13T13:10:51.709Z"
   },
   {
     "id": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369",
@@ -8376,7 +8367,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
     "image": null,
-    "pushedAt": "2026-12-13T11:18:33.281Z"
+    "pushedAt": "2026-12-13T13:10:04.613Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
@@ -8385,7 +8376,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
     "image": null,
-    "pushedAt": "2026-12-13T11:18:56.914Z"
+    "pushedAt": "2026-12-13T13:10:28.068Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/asia/2026/12/13/india-is-embarrassing-itself-with-its-approach-to-pakistan",
     "image": null,
     "pushedAt": "2026-12-13T13:09:37.980Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/briefing/rosalia.html",
+    "title": "Art in Unexpected Places",
+    "titleZh": "意想不到的地方的藝術",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/briefing/rosalia.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/13themorning-nl-Rosalia/13themorning-nl-Rosalia-mediumSquareAt3X.gif",
+    "pushedAt": "2026-12-13T13:11:19.465Z"
   }
 ]
