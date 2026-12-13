@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns",
-    "title": "Nvidia’s Jensen Huang to Face Closed-Door Hearing on China Espionage Concerns",
-    "titleZh": "英偉達 (Nvidia) 黃仁勳將就中國間諜活動面臨閉門聽證會",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns",
-    "image": null,
-    "pushedAt": "2026-12-10T14:16:51.774Z"
-  },
-  {
-    "id": "https://www.ft.com/content/f68cda41-ba27-4072-a134-dfa069a85bff",
-    "title": "Israel’s Eisenkot readies for vote to oust Netanyahu",
-    "titleZh": "以色列艾森科特準備投票推翻內塔尼亞胡",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f68cda41-ba27-4072-a134-dfa069a85bff?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-10T16:45:33.491Z"
-  },
-  {
-    "id": "https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c",
-    "title": "Putin vows to expand Crimea corridor and fortify Kaliningrad",
-    "titleZh": "普丁誓言擴大克里米亞走廊並加強加里寧格勒",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F37738ca9-cea7-4792-96e6-9a6207e1fc8e.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-11T04:41:01.281Z"
-  },
-  {
     "id": "https://www.ft.com/content/c111aa34-4f44-46bf-baac-3940490e927c",
     "title": "Labour minister’s wife holds £2mn stake in NHS tech contractor",
     "titleZh": "勞工部長的妻子持有 NHS 技術承包商 200 萬英鎊的股份",
@@ -7278,7 +7251,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-13T13:31:20.957Z"
+    "pushedAt": "2026-12-13T15:25:55.004Z"
   },
   {
     "id": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-13/global-trade-chases-ai-demand-with-suez-transits-nearing-normal",
     "image": null,
     "pushedAt": "2026-12-13T15:16:16.792Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html",
+    "title": "Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87",
+    "titleZh": "《六百萬美元的男人》主演李梅傑斯去世，享年 87 歲",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/obituaries/13majors-lee/13majors-lee-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-13T15:26:21.065Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html",
+    "title": "N.Y. Senators Face Scrutiny Over Family Ties to Tech and A.I. Industries",
+    "titleZh": "紐約州參議員因家族與科技和人工智慧的關係而面臨審查行業",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/nyregion/schumer-gillibrand-children-jobs-nepotism.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00met-senators-kids-top-wqmg/00met-senators-kids-top-wqmg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-13T15:26:29.124Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/us/politics/tmz-dc-congress.html",
+    "title": "TMZ Is Humanizing Congress, One iPhone Interview at a Time",
+    "titleZh": "TMZ 讓國會變得人性化，一次用一部 iPhone 進行採訪",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/us/politics/tmz-dc-congress.html",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12dc-tmz-lmqg/12dc-tmz-lmqg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-13T15:26:32.228Z"
   }
 ]
