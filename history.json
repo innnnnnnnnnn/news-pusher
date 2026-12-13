@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/37d94ee8-557a-49db-968f-d67e42c1ec96",
-    "title": "Gatwick to build second runway in £7bn expansion drive",
-    "titleZh": "蓋特威克機場斥資 70 億英鎊擴建第二條跑道",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/37d94ee8-557a-49db-968f-d67e42c1ec96?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-11T03:52:45.692Z"
-  },
-  {
     "id": "https://www.ft.com/content/5948b23a-111e-4693-a1a1-ba340827b9c2",
     "title": "Universities must embrace AI, not reject it",
     "titleZh": "大學必須擁抱人工智慧，而不是拒絕它",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/biz-airbus-engines-fqtc/biz-airbus-engines-fqtc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-13T20:35:44.640Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
+    "title": "A Chance for a U.S.-Israel Reset",
+    "titleZh": "美國與以色列重啟的機會",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-theworld-israel-netanyahu-01-bvfh-promo/14int-theworld-israel-netanyahu-01-bvfh-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-13T20:38:22.872Z"
   }
 ]
