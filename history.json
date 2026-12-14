@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-11/uk-economy-stagnated-in-october-ending-strong-run-of-growth",
-    "title": "UK Economy Stagnated in October as Consumers Pulled Back",
-    "titleZh": "英國經濟十月停滯，結束強勁成長",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/uk-economy-stagnated-in-october-ending-strong-run-of-growth",
-    "image": null,
-    "pushedAt": "2026-12-12T04:19:24.698Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/elbilassy-market-correction-extends-beyond-tech-video",
     "title": "Elbilassy: Market Correction Extends Beyond Tech",
     "titleZh": "Elbilassy：市場調整不僅限於科技領域",
@@ -2562,7 +2553,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
     "image": null,
-    "pushedAt": "2026-12-14T18:53:18.663Z"
+    "pushedAt": "2026-12-14T21:19:37.559Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws",
@@ -7755,7 +7746,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices",
     "image": null,
-    "pushedAt": "2026-12-14T18:51:50.847Z"
+    "pushedAt": "2026-12-14T21:18:21.043Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/lme-makes-third-market-intervention-to-rein-in-aluminum-squeeze",
@@ -8673,7 +8664,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-14/capital-group-regulation-to-reshape-ai-video",
     "image": null,
-    "pushedAt": "2026-12-14T18:52:18.668Z"
+    "pushedAt": "2026-12-14T21:18:46.352Z"
   },
   {
     "id": "https://www.ft.com/content/e1a03c74-d607-4fb8-83cc-7dacca3b1eba",
@@ -8682,7 +8673,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e1a03c74-d607-4fb8-83cc-7dacca3b1eba?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-14T18:52:50.120Z"
+    "pushedAt": "2026-12-14T21:19:11.418Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
     "image": null,
     "pushedAt": "2026-12-14T21:17:53.026Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
+    "title": "Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt",
+    "titleZh": "Anthropic 為資料中心債務提供罕見的利息成本補貼",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
+    "image": null,
+    "pushedAt": "2026-12-14T21:20:05.267Z"
   }
 ]
