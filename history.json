@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/video/podcasts/the-daily/100000011338571/netanyahu-is-out-what-now.html",
-    "title": "Netanyahu Is Out. What Now?",
-    "titleZh": "內塔尼亞胡下台了。現在怎麼辦？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/video/podcasts/the-daily/100000011338571/netanyahu-is-out-what-now.html",
-    "image": null,
-    "pushedAt": "2026-12-11T04:19:31.348Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html",
-    "title": "For American Jews, New Israeli Government Brings Both Relief and Dismay",
-    "titleZh": "許多美國猶太人將以色列新政府視為“重要轉折點”",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00nat-israel-reax-hqwj/00nat-israel-reax-hqwj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T10:54:32.587Z"
-  },
-  {
     "id": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa",
     "title": "US regulators to scale back systemic risk designations for non-banks",
     "titleZh": "美國監理機構將縮減對非銀行機構的系統性風險認定",
@@ -1185,7 +1167,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-whisky-vtbj/11xp-whisky-vtbj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T13:10:40.032Z"
+    "pushedAt": "2026-12-14T15:30:53.000Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/-walls-not-windows-for-ukraine-peace-video",
@@ -5919,7 +5901,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/13/india-is-embarrassing-itself-with-its-approach-to-pakistan",
     "image": null,
-    "pushedAt": "2026-12-14T13:11:04.892Z"
+    "pushedAt": "2026-12-14T15:31:18.588Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/13/briefing/rosalia.html",
@@ -6108,7 +6090,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
     "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosions-cqpt/13int-serbia-explosions-cqpt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T13:11:29.978Z"
+    "pushedAt": "2026-12-14T15:31:43.760Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-13/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027",
@@ -7143,7 +7125,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Faaa9fa21-9470-4e05-b7eb-2baa052d28e1.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-14T13:11:55.150Z"
+    "pushedAt": "2026-12-14T15:32:08.918Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/carlsberg-india-sets-ipo-price-range-to-raise-up-to-397-million",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/kazakh-central-bank-to-slow-gold-sales-pace-as-rebound-forecast",
     "image": null,
     "pushedAt": "2026-12-14T15:30:24.546Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
+    "title": "Bartleby newsletter: Codename Amnesia",
+    "titleZh": "巴特比通訊：代號失憶症",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
+    "image": null,
+    "pushedAt": "2026-12-14T15:32:36.579Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/indian-inflation-record-trade-deficit-keep-rbi-under-pressure",
+    "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
+    "titleZh": "印度通膨和創紀錄的貿易赤字令印度央行面臨壓力",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/indian-inflation-record-trade-deficit-keep-rbi-under-pressure",
+    "image": null,
+    "pushedAt": "2026-12-14T15:32:40.817Z"
   }
 ]
