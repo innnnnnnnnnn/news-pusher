@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
-    "title": "The stock market has become impossible to value",
-    "titleZh": "股市已經變得無法估價",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
-    "image": null,
-    "pushedAt": "2026-12-13T16:34:56.941Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/have-to-do-your-credit-work-on-ai-doubleline-s-cohen-video",
     "title": "Have To Do ‘Your Credit Work’ on AI: DoubleLine’s Cohen",
     "titleZh": "在人工智慧上必須做「你的信用工作」：DoubleLine 的科恩",
@@ -5847,7 +5838,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-ukraine-topart-kfmc/12serbia-explosion-ukraine-topart-kfmc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T08:28:58.688Z"
+    "pushedAt": "2026-12-14T10:43:38.217Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/12/opinion/santacon-christmas-capitalism.html",
@@ -7440,7 +7431,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/style/amancio-ortega-bernard-arnault-richest-person-europe.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10st-ortegaa/10st-ortegaa-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T08:28:33.094Z"
+    "pushedAt": "2026-12-14T10:43:13.371Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14",
@@ -8299,12 +8290,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
-    "title": "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains",
+    "title": "Emerging-Market Stocks Rebound on Tech Rally, Currencies Weaken",
     "titleZh": "新興市場股市因科技股反彈而反彈，韓元引領外匯上漲",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
     "image": null,
-    "pushedAt": "2026-12-14T08:20:59.996Z"
+    "pushedAt": "2026-12-14T10:44:05.195Z"
   },
   {
     "id": "https://www.ft.com/content/82fca8ee-ecdf-4170-a78f-896cda73e5d0",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-inflation-quickens-to-6-17-after-jumbo-rbi-hike",
     "image": null,
     "pushedAt": "2026-12-14T10:42:21.004Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/pakistan-holds-interest-rate-as-inflation-risks-persists",
+    "title": "Pakistan Holds Interest Rate as Inflation Risks Persist",
+    "titleZh": "由於通膨風險持續存在，巴基斯坦維持利率不變",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/pakistan-holds-interest-rate-as-inflation-risks-persists",
+    "image": null,
+    "pushedAt": "2026-12-14T10:44:33.788Z"
   }
 ]
