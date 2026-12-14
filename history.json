@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
-    "title": "The Far Right AfD’s Win in Germany Rattles Europe",
-    "titleZh": "極右翼選擇黨在德國獲勝震驚歐洲",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09vid-AfD-reax-cover/09vid-AfD-reax-cover-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T07:22:33.646Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/09/business/surgeon-new-york-retirement.html",
     "title": "After 5,000 Operations, a Surgeon Faces a New Challenge: Retirement",
     "titleZh": "進行 5,000 次手術後，外科醫生面臨新挑戰：退休",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-14/lux-capital-ai-s-next-frontier-is-the-physical-world-video",
     "image": null,
     "pushedAt": "2026-12-14T18:56:31.887Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-14/apple-major-product-push-for-iphone-s-20th-anniversary-video",
+    "title": "Apple Readies Major Product Push for iPhone’s 20th Anniversary",
+    "titleZh": "Apple 準備推出 iPhone 20 週年紀念版重大產品",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/apple-major-product-push-for-iphone-s-20th-anniversary-video",
+    "image": null,
+    "pushedAt": "2026-12-14T18:57:02.421Z"
   }
 ]
