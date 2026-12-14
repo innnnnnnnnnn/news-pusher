@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
-    "title": "Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch",
-    "titleZh": "市場普遍預計聯準會將在 12 月會議上升息：關注點",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-preview-cpvm/09dc-fed-preview-cpvm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T14:36:38.242Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
     "title": "These Documents Are Missing From the Epstein Files",
     "titleZh": "愛潑斯坦檔案中缺少這些文件",
@@ -6000,7 +5991,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
     "image": null,
-    "pushedAt": "2026-12-14T16:27:14.798Z"
+    "pushedAt": "2026-12-14T19:03:17.173Z"
   },
   {
     "id": "https://flipso.com/p/obwxwaynz",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
     "image": "https://static01.nyt.com/images/2026/09/24/multimedia/00obit-Metuktire-ADV-02-qlvh/00obit-Metuktire-ADV-02-qlvh-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-14T19:02:47.861Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
+    "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+    "titleZh": "蘋果無限期延後備受爭議的 Watch AI 聆聽功能",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
+    "image": null,
+    "pushedAt": "2026-12-14T19:04:36.105Z"
   }
 ]
