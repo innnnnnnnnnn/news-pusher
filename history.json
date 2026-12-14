@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/jt5lkff3z",
-    "title": "A Popularity Contest",
-    "titleZh": "人氣大賽",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/jt5lkff3z?ref=rss",
-    "image": "https://cdn.flipso.com/p/jt5lkff3z_square.jpg",
-    "pushedAt": "2026-12-12T20:41:23.410Z"
-  },
-  {
     "id": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c",
     "title": "Wall Street banks given $60bn capital boost by final Basel rules",
     "titleZh": "巴塞爾最終規則向華爾街銀行注入 600 億美元資本",
@@ -2778,7 +2769,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4ffb332a-f9d1-4ef2-8b46-84a0a8b070be?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-14T02:43:08.792Z"
+    "pushedAt": "2026-12-14T04:55:02.392Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/arts/television/late-night-jimmy-kimmel-trump-fbi.html",
@@ -6621,7 +6612,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
     "image": "https://static01.nyt.com/images/2026/12/11/science/11sci-pigeon-drones/11sci-pigeon-drones-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T02:43:33.705Z"
+    "pushedAt": "2026-12-14T04:55:27.594Z"
   },
   {
     "id": "https://www.ft.com/content/52363f4f-e124-4c4b-ae1a-701f0e7fcc38",
@@ -8610,7 +8601,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/92d091a1-c303-4506-a122-774a6aeb3b4c?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F15449e05-e68f-4dea-b861-079db2c0d3fb.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-14T02:41:48.246Z"
+    "pushedAt": "2026-12-14T04:54:11.516Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance",
@@ -8817,7 +8808,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/india-stocks-in-focus-as-canada-trade-pact-us-talks-fuel-optimism",
     "image": null,
-    "pushedAt": "2026-12-14T02:42:14.688Z"
+    "pushedAt": "2026-12-14T04:54:36.691Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal",
     "image": null,
     "pushedAt": "2026-12-14T04:24:15.858Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-14/the-asia-trade-12-14-2026-video",
+    "title": "Asian Stocks Rise on Tech Rebound",
+    "titleZh": "亞洲股市因科技反彈而上漲",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-asia-trade-12-14-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-14T04:55:55.393Z"
   }
 ]
