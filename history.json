@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-    "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
-    "titleZh": "勒索與威脅：復興的哈馬斯試圖表明誰是老大",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-hamas-resurgence-top-tlgq/03int-hamas-resurgence-top-tlgq-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-11T10:01:56.168Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
-    "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
-    "titleZh": "習近平的王牌：與總統打好關係，遠離華盛頓",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
-    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-china-us-diplo-htzj/12int-china-us-diplo-htzj-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-14T05:59:46.924Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/ukraine-loan-revives-debate-to-unlock-eu-s-sovereign-bond-status",
     "title": "EU Eyes Sovereign Bond Status as Ukraine Loan Revives Pitch",
     "titleZh": "烏克蘭貸款再次呼籲解鎖歐盟主權債券地位",
@@ -2751,7 +2733,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-betancourt-lpfq/00int-betancourt-lpfq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T19:17:39.188Z"
+    "pushedAt": "2026-12-14T21:37:00.168Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
@@ -2760,7 +2742,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
     "image": null,
-    "pushedAt": "2026-12-14T19:20:25.560Z"
+    "pushedAt": "2026-12-14T21:38:16.509Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
@@ -4587,7 +4569,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
     "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosion-WTK-01-ljhm/13int-serbia-explosion-WTK-01-ljhm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T19:17:14.047Z"
+    "pushedAt": "2026-12-14T21:36:34.767Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
@@ -8727,7 +8709,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/rbc-sees-below-consensus-12-advance-in-canadian-stocks-in-2027",
     "image": null,
-    "pushedAt": "2026-12-14T19:18:10.708Z"
+    "pushedAt": "2026-12-14T21:37:24.938Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins",
@@ -8736,7 +8718,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins",
     "image": null,
-    "pushedAt": "2026-12-14T19:18:39.483Z"
+    "pushedAt": "2026-12-14T21:37:50.162Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/canadian-mexican-trade-officials-meet-at-g20-as-us-talks-stall",
     "image": null,
     "pushedAt": "2026-12-14T21:34:23.566Z"
+  },
+  {
+    "id": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d",
+    "title": "Oracle announces early completion of OpenAI data centre",
+    "titleZh": "甲骨文宣布OpenAI資料中心提前完工",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9fc403b3-8c3d-4086-a355-85f85222fee9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-14T21:38:47.467Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-14/us-signs-500-billion-trade-deal-with-india-at-g20-video",
+    "title": "US Signs $500 Billion Trade Deal With India at G20",
+    "titleZh": "美國在G20峰會上與印度簽署5,000億美元貿易協議",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/us-signs-500-billion-trade-deal-with-india-at-g20-video",
+    "image": null,
+    "pushedAt": "2026-12-14T21:38:51.197Z"
   }
 ]
