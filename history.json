@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb",
-    "title": "Eisenkot’s next test: ‘repair’ Israel",
-    "titleZh": "艾森科特的下一個測試：「修復」以色列",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff1963b62-020e-494e-a0af-934e7aed1037.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-11T14:32:09.208Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/big-take-nvidia-10-q-filing-flags-new-risks-video",
     "title": "Big Take: Nvidia 10-Q Filing Flags New Risks",
     "titleZh": "大觀點：Nvidia 10-Q 文件標誌著新風險",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-stocks-set-to-rebound-as-investors-brace-for-oracle-earnings",
     "image": null,
     "pushedAt": "2026-12-14T13:14:27.631Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/why-it-s-hard-to-make-quantum-computers-powerful-enough-to-crack-encryption",
+    "title": "Why It’s Hard to Make Quantum Computers Powerful Enough to Crack Encryption",
+    "titleZh": "為什麼很難讓量子電腦強大到足以破解加密",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/why-it-s-hard-to-make-quantum-computers-powerful-enough-to-crack-encryption",
+    "image": null,
+    "pushedAt": "2026-12-14T13:16:15.893Z"
   }
 ]
