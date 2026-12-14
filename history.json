@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/43521079-4caa-437e-847c-035d1f059f5e",
-    "title": "The Kremlin is running out of options",
-    "titleZh": "克里姆林宮已經沒有選擇了",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/43521079-4caa-437e-847c-035d1f059f5e",
-    "image": null,
-    "pushedAt": "2026-12-11T03:02:59.725Z"
-  },
-  {
-    "id": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6",
-    "title": "Jensen Huang’s affair was a ‘counter-intelligence catastrophe’, lawmaker says",
-    "titleZh": "黃仁勳將面臨情報委員會質詢",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F87ccca2c-783a-4fe6-8073-6cd7e5291069.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-11T14:48:15.755Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html",
-    "title": "Sarah Chihaya Has Died at 44. She Wrote ‘Bibliophobia,’ a Memoir of Depression.",
-    "titleZh": "莎拉·奇哈亞 (Sarah Chihaya) 去世，享年 44 歲。她寫了一本關於憂鬱症的回憶錄《讀書恐懼症》。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html",
-    "image": null,
-    "pushedAt": "2026-12-11T09:55:09.999Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-10/rivian-to-launch-driverless-rideshare-vehicle-with-uber-video",
-    "title": "Rivian to Launch Driverless Rideshare Vehicle with Uber",
-    "titleZh": "Rivian 將與 Uber 合作推出無人駕駛乘車服務",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-10/rivian-to-launch-driverless-rideshare-vehicle-with-uber-video",
-    "image": null,
-    "pushedAt": "2026-12-10T20:15:17.209Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-resesrve.html",
     "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
     "titleZh": "意見分歧的聯準會敲定更寬鬆的銀行資本規則",
@@ -8998,5 +8962,41 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps",
     "image": null,
     "pushedAt": "2026-12-14T07:11:35.822Z"
+  },
+  {
+    "id": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31",
+    "title": "Russian spies attacked UK energy sector this summer, says Burnham",
+    "titleZh": "伯納姆表示，俄羅斯間諜今年夏天襲擊了英國能源部門",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-14T07:12:07.387Z"
+  },
+  {
+    "id": "https://www.ft.com/content/09dad2bf-b8bb-4bd9-b1bb-cd2f5d6a3079",
+    "title": "Watchdog warns private equity not to interfere in auditors’ work",
+    "titleZh": "監管機構警告私募股權公司不要幹預審計師的工作",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/09dad2bf-b8bb-4bd9-b1bb-cd2f5d6a3079?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-14T07:12:11.933Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/live-blog/2026-12-14/ftse-100-live-updates-pound-gbp-g20-ai-stocks-oil-prices-eu-bp-astrazeneca-what-s-moving-uk-markets-right-now-markets-today",
+    "title": "FTSE 100 Live: UK Stocks Set For Muted Start After Rollercoaster Week",
+    "titleZh": "富時 100 指數直播：英國股市在過山車週後將開局低迷",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/live-blog/2026-12-14/ftse-100-live-updates-pound-gbp-g20-ai-stocks-oil-prices-eu-bp-astrazeneca-what-s-moving-uk-markets-right-now-markets-today",
+    "image": null,
+    "pushedAt": "2026-12-14T07:12:15.095Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/uk-accuses-russia-s-fsb-of-cyberattack-on-energy-sector",
+    "title": "UK Accuses Russia’s FSB of Cyberattack on Energy Sector",
+    "titleZh": "英國指責俄羅斯金融穩定委員會對能源產業進行網路攻擊",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/uk-accuses-russia-s-fsb-of-cyberattack-on-energy-sector",
+    "image": null,
+    "pushedAt": "2026-12-14T07:12:18.977Z"
   }
 ]
