@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/cb4ea4cc-6227-4101-9969-c6e006a090b0",
-    "title": "KPMG headcount falls for first time since 2010",
-    "titleZh": "畢馬威員工人數自2010年以來首次下降",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/cb4ea4cc-6227-4101-9969-c6e006a090b0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-11T04:56:58.736Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
     "title": "A.I. Encryption Alarm Bells",
     "titleZh": "人工智慧.加密警鐘",
@@ -6836,8 +6827,8 @@
     "titleZh": "克里姆林宮支持的金融科技公司使用 Tether 洗錢 100 億美元",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F65a2814e-d78a-49c8-b1d8-d34261fcd232.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-14T04:17:21.626Z"
+    "image": null,
+    "pushedAt": "2026-12-14T06:27:40.264Z"
   },
   {
     "id": "https://www.ft.com/content/54e7396b-b02a-4b04-b720-6a73dd9ccbb5",
@@ -6864,7 +6855,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-14T04:18:42.241Z"
+    "pushedAt": "2026-12-14T06:28:31.714Z"
   },
   {
     "id": "https://www.ft.com/content/599a816b-f04a-4588-a8a7-e83915487796",
@@ -8600,8 +8591,8 @@
     "titleZh": "交易者對「聖誕老人集會」抱持希望，股市上漲",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T04:18:12.999Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdda3757f-3174-4fde-9c80-3fc570b463fd.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-14T06:28:06.190Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage",
     "image": null,
     "pushedAt": "2026-12-14T06:19:55.038Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+    "title": "Earthquake Kills Dozens in Northwest China",
+    "titleZh": "中國西北地區地震造成數十人死亡",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-quake-zkgm/14int-china-quake-zkgm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-14T06:28:59.717Z"
   }
 ]
