@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/the-asia-trade-12-11-2026-video",
-    "title": "AI Selloff Sends Asian Stocks Tumbling",
-    "titleZh": "人工智慧拋售導致亞洲股市暴跌",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-asia-trade-12-11-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-11T06:13:20.337Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
     "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
     "titleZh": "網路攻擊蔓延至銀行、零售和政府，澳洲陷入圍困",
@@ -7682,8 +7673,8 @@
     "titleZh": "讚揚毫無意義的外交",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/89664f1a-4c2b-4f86-afa9-efd787585ddb",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3db8be7d-a398-4215-99dc-c5add4c003f9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-14T18:01:09.017Z"
+    "image": null,
+    "pushedAt": "2026-12-14T20:30:59.761Z"
   },
   {
     "id": "https://www.ft.com/content/b05eadc0-83ec-4924-8587-a9a260306a46",
@@ -7692,7 +7683,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b05eadc0-83ec-4924-8587-a9a260306a46?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-14T18:01:35.003Z"
+    "pushedAt": "2026-12-14T20:31:24.915Z"
   },
   {
     "id": "https://www.ft.com/content/b873a70e-4aeb-4c00-a316-ee9db7a20319",
@@ -7701,7 +7692,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b873a70e-4aeb-4c00-a316-ee9db7a20319?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-14T18:02:00.519Z"
+    "pushedAt": "2026-12-14T20:31:50.595Z"
   },
   {
     "id": "https://www.ft.com/content/ad6944ab-31c7-444e-8236-b2ae1d65eddc",
@@ -7710,7 +7701,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ad6944ab-31c7-444e-8236-b2ae1d65eddc?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-14T18:04:06.650Z"
+    "pushedAt": "2026-12-14T20:32:15.397Z"
   },
   {
     "id": "https://www.ft.com/content/beeae325-9d2d-4f42-af26-9d19e11c4e1f",
@@ -7719,7 +7710,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/beeae325-9d2d-4f42-af26-9d19e11c4e1f",
     "image": null,
-    "pushedAt": "2026-12-14T18:04:31.808Z"
+    "pushedAt": "2026-12-14T20:32:40.238Z"
   },
   {
     "id": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/imf-unlocks-35-7-million-for-rwanda-urges-further-tightening",
     "image": null,
     "pushedAt": "2026-12-14T20:30:31.345Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/style/gen-z-fobo-career-anxiety-ai.html",
+    "title": "With A.I. Career Anxiety, Gen Z Has ‘FOBO’",
+    "titleZh": "與人工智慧職業焦慮，Z 世代有“FOBO”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/style/gen-z-fobo-career-anxiety-ai.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/fashion/ST-FOBO/ST-FOBO-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-14T20:33:08.800Z"
   }
 ]
