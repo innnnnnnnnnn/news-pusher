@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-    "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
-    "titleZh": "網路攻擊蔓延至銀行、零售和政府，澳洲陷入圍困",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-oz-hack-pwmq/11int-oz-hack-pwmq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T02:29:00.691Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
     "title": "Global Bond Rally Rolls on With Help From Oil Price Slump",
     "titleZh": "科技股下跌推動避險買盤，美國公債擴大漲幅",
@@ -6594,7 +6585,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/443471d8-9e37-4698-b730-93f6fd577ddc",
     "image": null,
-    "pushedAt": "2026-12-14T18:06:20.697Z"
+    "pushedAt": "2026-12-14T20:34:02.218Z"
   },
   {
     "id": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409",
@@ -8655,7 +8646,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-to-report-with-focus-on-data-center-delivery-video",
     "image": null,
-    "pushedAt": "2026-12-14T18:05:51.585Z"
+    "pushedAt": "2026-12-14T20:33:37.283Z"
   },
   {
     "id": "https://www.ft.com/content/d5618e36-dd36-4e34-aab3-051ed25357f7",
@@ -8663,8 +8654,8 @@
     "titleZh": "傑富瑞 (Jefferies) 老闆里奇漢德勒 (Rich Handler) 以零債券賭注押注紐約夜生活",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d5618e36-dd36-4e34-aab3-051ed25357f7?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T18:06:47.467Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8ebbe6c1-8af4-495b-a1af-7a60e7d2e583.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-14T20:34:29.070Z"
   },
   {
     "id": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/14/style/gen-z-fobo-career-anxiety-ai.html",
     "image": "https://static01.nyt.com/images/2026/12/14/fashion/ST-FOBO/ST-FOBO-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-14T20:33:08.800Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-14/tax-loophole-at-center-of-us-etf-industry-to-cost-240b-video",
+    "title": "Tax Loophole at Center of US ETF Industry to Cost $240B",
+    "titleZh": "美國 ETF 產業中心的稅收漏洞將造成 $240B 損失",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/tax-loophole-at-center-of-us-etf-industry-to-cost-240b-video",
+    "image": null,
+    "pushedAt": "2026-12-14T20:34:57.615Z"
   }
 ]
