@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-    "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-    "titleZh": "哥倫比亞的雙無人機襲擊表明針對城市的攻擊越來越多",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-colombia-drones-01-flpq/10int-colombia-drones-01-flpq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-13T05:30:31.070Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo",
     "title": "Nvidia Shares Close Pennies From Wiping Out Their Huang Bounce",
     "titleZh": "黃仁勳重新擔任執行長後，英偉達將抹去 9,520 億美元的漲幅",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-14/bp-sells-north-sea-business-to-serica-for-3-6-billion-video",
     "image": null,
     "pushedAt": "2026-12-14T08:44:12.931Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+    "title": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+    "titleZh": "股市因通膨擔憂和人工智慧跡象而下跌減速",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+    "image": null,
+    "pushedAt": "2026-12-14T08:44:41.211Z"
   }
 ]
