@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/fb3dc863-614f-4df7-866b-42cd95cc736e",
-    "title": "UK economy unexpectedly failed to grow in October",
-    "titleZh": "英國10月經濟意外未能成長",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/fb3dc863-614f-4df7-866b-42cd95cc736e?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff98015b1-31b5-4209-8a37-60dfbe10427a.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-11T14:11:24.502Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/uk-economy-stagnated-in-october-ending-strong-run-of-growth",
     "title": "UK Economy Stagnated in October as Consumers Pulled Back",
     "titleZh": "英國經濟十月停滯，結束強勁成長",
@@ -8178,7 +8169,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-tax-law-salt-cap-boost-s-biggest-winners-made-250-000-to-500-000",
     "image": null,
-    "pushedAt": "2026-12-14T18:51:25.442Z"
+    "pushedAt": "2026-12-14T21:17:21.853Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/g20-leaders-gather-for-family-photo-in-florida-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-14/luxury-car-market-trends-for-2027",
     "image": null,
     "pushedAt": "2026-12-14T21:16:53.227Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+    "title": "Cloudflare Signs $8.6 Billion Computing Deal With Major AI Lab",
+    "titleZh": "Cloudflare 與主要 AI 實驗室簽署 86 億美元的運算協議",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+    "image": null,
+    "pushedAt": "2026-12-14T21:17:53.026Z"
   }
 ]
