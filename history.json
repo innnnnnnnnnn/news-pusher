@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
-    "title": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s",
-    "titleZh": "勞工部最終確定允許 401(k)s 中風險較高投資的規則",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08biz-401k-alternatives-sub-mqcg/08biz-401k-alternatives-sub-mqcg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T13:35:37.015Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video",
-    "title": "Nvidia's Huang Returns to Capitol Hill for Closed Hearing",
-    "titleZh": "英偉達黃仁勳返回國會山莊參加閉門聽證會",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video",
-    "image": null,
-    "pushedAt": "2026-12-10T19:13:14.411Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
-    "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
-    "titleZh": "全國失業救濟金系統遭受網路攻擊",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
-    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-unemployment-outtage-pfhj/10dc-unemployment-outtage-pfhj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T06:58:50.889Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/nscale-pauses-anthropic-data-center-amid-cash-crunch-video",
     "title": "Nscale Pauses Anthropic Data Center Amid Cash Crunch",
     "titleZh": "Nscale 因現金短缺暫停 Anthropic 資料中心",
@@ -3642,7 +3615,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/07/china-is-opening-up-to-the-world-30-days-at-a-time",
     "image": null,
-    "pushedAt": "2026-12-14T06:47:04.054Z"
+    "pushedAt": "2026-12-14T09:01:39.961Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-counts-on-le-pen-not-ousting-him-over-budget-move",
@@ -6243,7 +6216,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T06:46:38.587Z"
+    "pushedAt": "2026-12-14T09:01:14.900Z"
   },
   {
     "id": "https://flipso.com/p/yfrirwidv",
@@ -7548,7 +7521,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers",
     "image": null,
-    "pushedAt": "2026-12-14T06:46:13.159Z"
+    "pushedAt": "2026-12-14T09:00:49.670Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-14/openai-s-latest-astra-model-gets-off-to-strong-start-video",
     "image": null,
     "pushedAt": "2026-12-14T09:00:21.632Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/lina-khan-on-the-right-way-to-regulate-ai",
+    "title": "Lina Khan on the Right Way to Regulate AI",
+    "titleZh": "莉娜汗 (Lina Khan) 談監管人工智慧的正確方法",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/lina-khan-on-the-right-way-to-regulate-ai",
+    "image": null,
+    "pushedAt": "2026-12-14T09:02:07.969Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/audio/2026-12-14/odd-lots-lina-khan-on-the-right-way-to-regulate-ai-podcast",
+    "title": "Odd Lots: Lina Khan on the Right Way to Regulate AI (Podcast)",
+    "titleZh": "奇怪的事情：莉娜汗談監管人工智慧的正確方法（播客）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/audio/2026-12-14/odd-lots-lina-khan-on-the-right-way-to-regulate-ai-podcast",
+    "image": null,
+    "pushedAt": "2026-12-14T09:02:11.619Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/hungarian-parliament-set-to-pass-2027-budget-in-vote-on-monday",
+    "title": "Hungarian Parliament Set to Pass 2027 Budget in Vote on Monday",
+    "titleZh": "匈牙利議會將於週一投票通過 2027 年預算",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/hungarian-parliament-set-to-pass-2027-budget-in-vote-on-monday",
+    "image": null,
+    "pushedAt": "2026-12-14T09:02:16.426Z"
   }
 ]
