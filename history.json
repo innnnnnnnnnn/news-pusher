@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-11/us-firms-face-higher-costs-as-new-rules-hike-h-1b-workers-wages",
-    "title": "US Firms Face Higher Costs as New Rules Hike H-1B Workers’ Wages",
-    "titleZh": "新規定提高了 H-1B 工人的薪資，美國公司面臨更高的成本",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-firms-face-higher-costs-as-new-rules-hike-h-1b-workers-wages",
-    "image": null,
-    "pushedAt": "2026-12-11T07:43:03.363Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen",
-    "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
-    "titleZh": "隨著人工智慧緊張情緒加深，台灣和韓國股市引領亞洲科技股暴跌",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen",
-    "image": null,
-    "pushedAt": "2026-12-11T10:56:31.693Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say",
-    "title": "China’s Bond Rally to Extend After Key Meeting, Analysts Say",
-    "titleZh": "分析師稱，重要會議後國債漲勢將延續",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say",
-    "image": null,
-    "pushedAt": "2026-12-11T07:45:07.218Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/spyware-found-on-thai-opposition-leader-s-phone-researchers-say",
     "title": "Spyware Found on Thai Opposition Leader’s Phone, Researchers Say",
     "titleZh": "研究人員稱，泰國反對黨領袖的手機上發現了間諜軟體",
@@ -6900,7 +6873,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/10/essential-india-newsletter-what-ails-indian-aviation",
     "image": null,
-    "pushedAt": "2026-12-14T14:23:49.340Z"
+    "pushedAt": "2026-12-14T17:07:28.517Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/bank-of-england-boe-fuels-expectation-interest-rate-hikes",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html",
     "image": "https://static01.nyt.com/images/2026/12/11/magazine/11mag-MaryBethfollowup-images-05/11mag-MaryBethfollowup-images-05-mediumSquareAt3X-v6.jpg",
     "pushedAt": "2026-12-14T17:06:59.377Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-14/kkr-warns-of-tougher-markets-in-2027-video",
+    "title": "KKR Warns of Tougher Markets in 2027",
+    "titleZh": "KKR 警告 2027 年市場將更加嚴峻",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/kkr-warns-of-tougher-markets-in-2027-video",
+    "image": null,
+    "pushedAt": "2026-12-14T17:07:57.029Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
+    "title": "Perplexity Valued at $35 Billion in New Funding Round, CEO Says",
+    "titleZh": "Perplexity執行長表示新一輪融資估值達350億美元",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
+    "image": null,
+    "pushedAt": "2026-12-14T17:08:01.369Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
+    "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
+    "titleZh": "Google推出 Gemini AI Agent 與 Meta、OpenAI 競爭",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
+    "image": null,
+    "pushedAt": "2026-12-14T17:08:05.396Z"
   }
 ]
