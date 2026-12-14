@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e",
-    "title": "FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet",
-    "titleZh": "FirstFT：加密貨幣潰敗導致川普媒體集團 25 億美元的比特幣押注失敗",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-11T04:15:05.183Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
-    "title": "Huang’s Chip Controls Turn Nvidia Into World’s AI Gatekeeper",
-    "titleZh": "英偉達表示將控制晶片的使用地點並保留所有權",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
-    "image": null,
-    "pushedAt": "2026-12-13T04:38:24.525Z"
-  },
-  {
     "id": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252",
     "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
     "titleZh": "英偉達提議將其晶片出租給外國客戶以限制走私",
@@ -2706,7 +2688,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/business/buffett-stock-market-dividends-index-funds.html",
     "image": "https://static01.nyt.com/images/2026/12/13/business/13strategies-illo/13strategies-illo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T05:58:55.510Z"
+    "pushedAt": "2026-12-14T08:14:19.972Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html",
@@ -2715,7 +2697,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html",
     "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-europe-space-01-jbfz/00biz-europe-space-01-jbfz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T05:59:21.328Z"
+    "pushedAt": "2026-12-14T08:14:44.987Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing",
@@ -4182,7 +4164,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/fba8c5b7-1444-4304-bedf-9041e8dc33be?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-14T06:00:42.826Z"
+    "pushedAt": "2026-12-14T08:15:35.260Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
@@ -7800,7 +7782,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html",
     "image": "https://static01.nyt.com/images/2026/12/13/arts/13cul-majorsp-bigfoot-01/13cul-majorsp-bigfoot-01-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T06:00:15.845Z"
+    "pushedAt": "2026-12-14T08:15:10.023Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-13/cicc-bests-morgan-stanley-goldman-as-top-hong-kong-dealmaker",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-14/five-questions-with-skyroot-ceo-pawan-chandana-video",
     "image": null,
     "pushedAt": "2026-12-14T08:13:52.368Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-14/energy-aspects-says-oil-market-precariously-balanbced-video",
+    "title": "Energy Aspects Says Oil Market ‘Precariously Balanced’ (Video)",
+    "titleZh": "能源方面稱石油市場為「不穩定平衡」（影片）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/energy-aspects-says-oil-market-precariously-balanbced-video",
+    "image": null,
+    "pushedAt": "2026-12-14T08:16:00.078Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/nissan-debuts-revamped-skyline-as-automaker-seeks-turnaround",
+    "title": "Nissan Debuts Revamped Skyline as Automaker Seeks Turnaround",
+    "titleZh": "日產首次推出改良後的 Skyline，汽車製造商尋求轉虧為盈",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/nissan-debuts-revamped-skyline-as-automaker-seeks-turnaround",
+    "image": null,
+    "pushedAt": "2026-12-14T08:16:05.369Z"
   }
 ]
