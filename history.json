@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
-    "title": "Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects",
-    "titleZh": "數千盞聖誕燈失踪，松鼠是嫌疑犯",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08xp-squirrels-gmpj/08xp-squirrels-gmpj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T07:28:50.725Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/surge-in-cyberattacks-raises-alarm-for-south-africa-companies",
     "title": "Cyberattack Surge Raises Alarm for South Africa Companies",
     "titleZh": "網路攻擊激增給南非公司敲響了警鐘",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/rbc-sees-below-consensus-12-advance-in-canadian-stocks-in-2027",
     "image": null,
     "pushedAt": "2026-12-14T19:18:10.708Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins",
+    "title": "Trump, Xi at Odds Over Tariffs as G20 Begins",
+    "titleZh": "G20開幕之際，川普與習近平在關稅議題上有分歧",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins",
+    "image": null,
+    "pushedAt": "2026-12-14T19:18:39.483Z"
   }
 ]
