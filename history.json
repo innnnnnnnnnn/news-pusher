@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
-    "title": "Inside the Freakout Over Encryption",
-    "titleZh": "加密技術的瘋狂之處",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09daily-AI-encryption-tfqb/09daily-AI-encryption-tfqb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T15:14:15.657Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/spain-s-ibex-35-gets-first-membership-shake-up-in-two-years",
     "title": "Spain’s Ibex 35 Gets First Membership Shake-Up in Two Years",
     "titleZh": "西班牙 Ibex 35 兩年來首次進行會員改組",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-14/test-your-etf-knowledge-in-our-iq-test-video",
     "image": null,
     "pushedAt": "2026-12-14T21:44:12.830Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-arrival-comes-with-new-leveraged-etfs-video",
+    "title": "Anthropic’s Arrival Comes With New Leveraged ETFs",
+    "titleZh": "Anthropic 推出新槓桿 ETF",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-arrival-comes-with-new-leveraged-etfs-video",
+    "image": null,
+    "pushedAt": "2026-12-14T21:44:44.273Z"
   }
 ]
