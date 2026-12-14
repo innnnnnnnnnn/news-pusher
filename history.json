@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/tiktok-face-likely-texas-ban-on-promoting-app-for-13-year-olds",
-    "title": "TikTok Appeals Judge’s Ruling Barring Safe-for-13 App Rating",
-    "titleZh": "TikTok 可能面臨德州禁止向 13 歲兒童推廣應用程式的禁令",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/tiktok-face-likely-texas-ban-on-promoting-app-for-13-year-olds",
-    "image": null,
-    "pushedAt": "2026-12-11T07:37:57.187Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
     "title": "Tech Stocks Drive Wall Street Gains as Oil Tumbles: Markets Wrap",
     "titleZh": "亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
@@ -7242,7 +7233,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/08/reforms-are-making-chinas-courts-more-just-ai-is-helping-too",
     "image": null,
-    "pushedAt": "2026-12-14T11:05:31.180Z"
+    "pushedAt": "2026-12-14T13:32:29.606Z"
   },
   {
     "id": "https://flipso.com/p/sc73snczd",
@@ -7854,7 +7845,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-quake-zkgm/14int-china-quake-zkgm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T11:05:06.118Z"
+    "pushedAt": "2026-12-14T13:32:04.001Z"
   },
   {
     "id": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0",
@@ -8151,7 +8142,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
     "image": null,
-    "pushedAt": "2026-12-14T11:04:40.308Z"
+    "pushedAt": "2026-12-14T13:31:38.113Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/insight-with-haslinda-amin-12-14-2026-video",
@@ -8533,12 +8524,12 @@
   },
   {
     "id": "https://www.ft.com/content/685f636a-68dd-4207-8f8d-432f89b419d0",
-    "title": "Israel’s Eisenkot sets up inquiry into October 7 security failures",
+    "title": "Israel’s Eisenkot sets up inquiry into October 7 attack",
     "titleZh": "以色列艾森科特對 10 月 7 日的安全故障展開調查",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/685f636a-68dd-4207-8f8d-432f89b419d0?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-14T11:02:49.026Z"
+    "pushedAt": "2026-12-14T13:30:48.039Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
@@ -8547,7 +8538,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14daily-china-chips-012-hpcg/14daily-china-chips-012-hpcg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T11:03:46.020Z"
+    "pushedAt": "2026-12-14T13:31:13.239Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/data-center-insurers-weigh-catastrophe-bonds-to-offload-risks",
     "image": null,
     "pushedAt": "2026-12-14T13:30:17.707Z"
+  },
+  {
+    "id": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13",
+    "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+    "titleZh": "英國10年期借貸成本跌至5%以下，油價下跌助長英國公債上漲",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F18be29c3-49c6-400d-92fb-e21b14c19c7f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-14T13:33:00.960Z"
   }
 ]
