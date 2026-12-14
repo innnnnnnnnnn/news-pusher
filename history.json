@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-s-trivedi-sees-growing-risk-of-repeat-yen-intervention",
-    "title": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention",
-    "titleZh": "高盛的特里維迪認為重複日圓幹預的風險越來越大",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-s-trivedi-sees-growing-risk-of-repeat-yen-intervention",
-    "image": null,
-    "pushedAt": "2026-12-11T01:09:02.009Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/nfl-legend-joe-thomas-on-hall-of-fame-farms-business-video",
     "title": "NFL Legend Joe Thomas on Hall of Fame Farms Business",
     "titleZh": "NFL 傳奇人物喬托馬斯談名人堂農場業務",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo",
     "image": null,
     "pushedAt": "2026-12-14T14:02:18.668Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+    "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+    "titleZh": "自黃仁勳回歸以來，英偉達股價回吐漲幅",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-nvidia-stock-fall-mhfk/00biz-nvidia-stock-fall-mhfk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-14T14:02:48.516Z"
   }
 ]
