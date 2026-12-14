@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clinical-trial.html",
-    "title": "Can Parkinson’s Be Stopped When It First Starts?",
-    "titleZh": "帕金森氏症剛開始時可以停止嗎？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clinical-trial.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00SCI-EARLY-PARKINSONS-04-qgbz/00SCI-EARLY-PARKINSONS-04-qgbz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-10T19:47:22.869Z"
-  },
-  {
     "id": "https://www.ft.com/content/e741bb75-9901-4daf-b28e-e2377d6b87ec",
     "title": "Lebanon postpones cabinet meeting after Hizbollah blocks roads",
     "titleZh": "真主黨封鎖道路後黎巴嫩延後內閣會議",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/sc73snczd?ref=rss",
     "image": "https://cdn.flipso.com/p/sc73snczd_square.jpg",
     "pushedAt": "2026-12-14T02:13:36.773Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+    "title": "Anthropic CEO Says None of Its Models Too Dangerous to Release",
+    "titleZh": "Anthropic 執行長表示其模型都沒有太危險而無法發布",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+    "image": null,
+    "pushedAt": "2026-12-14T02:14:08.352Z"
   }
 ]
