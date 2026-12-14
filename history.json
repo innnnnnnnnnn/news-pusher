@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
-    "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
-    "titleZh": "卡達油輪遭襲事件再次敲響海灣地區風險警報",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/08biz-iran-qatar-04-qlvb/08biz-iran-qatar-04-qlvb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T13:54:47.541Z"
-  },
-  {
-    "id": "https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space",
-    "title": "What to do about the increasing risk of war in space",
-    "titleZh": "如何應對日益增加的太空戰爭風險",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space",
-    "image": null,
-    "pushedAt": "2026-12-14T00:24:12.388Z"
-  },
-  {
     "id": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
     "title": "How to stave off a cryptographic crisis",
     "titleZh": "如何避免密碼危機",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/tycoon-premji-s-family-office-bets-on-infrastructure-assets",
     "image": null,
     "pushedAt": "2026-12-14T00:44:17.038Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+    "title": "A Mapmaker Vanished in 1928. His Granddaughter’s Hobby Solved the Mystery.",
+    "titleZh": "1928 年，一名地圖製作者失蹤。他的孫女的愛好解開了這個謎團。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13nat-mapmaker-mystery-cbjh/13nat-mapmaker-mystery-cbjh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-14T00:55:25.296Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html",
+    "title": "Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang",
+    "titleZh": "阿澤莉亞·班克斯 (Azealia Banks) 的節目因發表有關樑的種族主義帖子而被取消",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13met-azealia-banks-wbpk/13met-azealia-banks-wbpk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-14T00:55:30.089Z"
   }
 ]
