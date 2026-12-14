@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
-    "title": "Tech Stocks Drive Wall Street Gains as Oil Tumbles: Markets Wrap",
-    "titleZh": "亞洲股市因人工智慧恐慌和美元上漲而下滑：市場結束",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
-    "image": null,
-    "pushedAt": "2026-12-12T13:38:06.796Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/toronto-lawmakers-vote-to-ban-certain-data-centers-for-a-year",
     "title": "Toronto Lawmakers Vote to Ban Certain Data Centers for a Year",
     "titleZh": "多倫多立法者投票禁止某些資料中心一年",
@@ -4659,7 +4650,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/DC-AI-BALLISTICS-01-jwpv/DC-AI-BALLISTICS-01-jwpv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T11:06:47.629Z"
+    "pushedAt": "2026-12-14T13:33:54.277Z"
   },
   {
     "id": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3",
@@ -5739,7 +5730,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia",
     "image": null,
-    "pushedAt": "2026-12-14T11:06:22.102Z"
+    "pushedAt": "2026-12-14T13:33:29.597Z"
   },
   {
     "id": "https://www.ft.com/content/86dca238-6e84-4786-9bda-f6226d77ebf7",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F18be29c3-49c6-400d-92fb-e21b14c19c7f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-14T13:33:00.960Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+    "title": "What to Expect From Trump and Xi’s Next Meeting",
+    "titleZh": "川普和習近平的下次會晤有何期待",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14db-trump-xi-ftqp/14db-trump-xi-ftqp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-14T13:34:21.826Z"
   }
 ]
