@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
-    "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
-    "titleZh": "歐盟主要領導人烏蘇拉·馮德萊恩不會尋求第三個任期",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
-    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-vonderleyen-1-zcqb/10int-vonderleyen-1-zcqb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-13T11:08:05.750Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
     "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
     "titleZh": "自黃仁勳回歸以來，英偉達股價回吐漲幅",
@@ -1959,7 +1950,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/09/the-economist-pro-newsletter-will-china-take-all-manufacturing",
     "image": null,
-    "pushedAt": "2026-12-14T11:39:14.317Z"
+    "pushedAt": "2026-12-14T13:58:46.424Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/brasilia-em-off",
@@ -2895,7 +2886,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-nypr-tanner-jhtc/11biz-nypr-tanner-jhtc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T11:40:07.185Z"
+    "pushedAt": "2026-12-14T13:59:11.472Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
@@ -6927,7 +6918,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
     "image": null,
-    "pushedAt": "2026-12-14T11:37:57.049Z"
+    "pushedAt": "2026-12-14T13:57:29.472Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
@@ -6936,7 +6927,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
     "image": null,
-    "pushedAt": "2026-12-14T11:38:22.635Z"
+    "pushedAt": "2026-12-14T13:57:54.934Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
@@ -6945,7 +6936,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
     "image": null,
-    "pushedAt": "2026-12-14T11:38:47.903Z"
+    "pushedAt": "2026-12-14T13:58:20.702Z"
   },
   {
     "id": "https://flipso.com/p/obwxwaynz",
@@ -6954,7 +6945,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/obwxwaynz?ref=rss",
     "image": "https://cdn.flipso.com/p/obwxwaynz_square.jpg",
-    "pushedAt": "2026-12-14T11:40:32.508Z"
+    "pushedAt": "2026-12-14T13:59:36.281Z"
   },
   {
     "id": "https://www.ft.com/content/c9fdf2ae-1772-4ca2-b166-fc18db5d8981",
@@ -8196,7 +8187,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f7bce820-9e60-411b-8f6e-0ca9701b7d8d?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-14T11:37:06.508Z"
+    "pushedAt": "2026-12-14T13:57:03.248Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/lina-khan-on-the-right-way-to-regulate-ai-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
     "image": null,
     "pushedAt": "2026-12-14T13:56:34.746Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+    "title": "Dozens of Miners Missing After Deadly Blast in India",
+    "titleZh": "印度致命爆炸後數十名礦工失踪",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-india-mine-hcmz/14int-india-mine-hcmz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-14T14:00:02.229Z"
   }
 ]
