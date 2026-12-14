@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-sachs-banker-stays-cautious-on-outlook-for-swiss-deals",
-    "title": "Goldman Sachs Banker Stays Cautious on Outlook for Swiss Deals",
-    "titleZh": "高盛銀行家對瑞士交易前景保持謹慎",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-sachs-banker-stays-cautious-on-outlook-for-swiss-deals",
-    "image": null,
-    "pushedAt": "2026-12-10T14:35:12.208Z"
-  },
-  {
     "id": "https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia",
     "title": "The Nvidia scandal might be good for South-East Asia",
     "titleZh": "英偉達醜聞可能對東南亞有利",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space",
     "image": null,
     "pushedAt": "2026-12-14T00:55:59.397Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
+    "title": "How to stave off a cryptographic crisis",
+    "titleZh": "如何避免密碼危機",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
+    "image": null,
+    "pushedAt": "2026-12-14T00:56:52.029Z"
   }
 ]
