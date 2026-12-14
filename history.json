@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/4c932a00-0728-4e28-9d3d-ea9b2997341f",
-    "title": "China takes aim at Europe’s last shipbuilding stronghold",
-    "titleZh": "中國瞄準歐洲最後的造船據點",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/4c932a00-0728-4e28-9d3d-ea9b2997341f?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Faeaa8210-52b8-4a62-b116-e4902ea4f09c.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-11T17:25:25.549Z"
-  },
-  {
     "id": "https://www.ft.com/content/29be39fd-ae4c-4854-a479-e29425bc1991",
     "title": "Israel ousts Netanyahu as prime minister",
     "titleZh": "以色列罷免內塔尼亞胡總理職務",
@@ -1932,7 +1923,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-14T16:15:39.869Z"
+    "pushedAt": "2026-12-14T18:51:00.418Z"
   },
   {
     "id": "https://www.ft.com/content/d31626ad-c20b-4559-a969-14f50c90600f",
@@ -8088,7 +8079,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices",
     "image": null,
-    "pushedAt": "2026-12-14T16:17:03.676Z"
+    "pushedAt": "2026-12-14T18:51:50.847Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/lme-makes-third-market-intervention-to-rein-in-aluminum-squeeze",
@@ -8502,7 +8493,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-tax-law-salt-cap-boost-s-biggest-winners-made-250-000-to-500-000",
     "image": null,
-    "pushedAt": "2026-12-14T16:16:33.937Z"
+    "pushedAt": "2026-12-14T18:51:25.442Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/g20-leaders-gather-for-family-photo-in-florida-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/657eaceb-9323-43a6-9e97-bd1751f9f22f?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-14T18:50:32.248Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-14/capital-group-regulation-to-reshape-ai-video",
+    "title": "Capital Group: Regulation Will Reshape, Not Halt AI Buildout",
+    "titleZh": "Capital Group：監管將重塑人工智慧，而非阻止人工智慧發展",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/capital-group-regulation-to-reshape-ai-video",
+    "image": null,
+    "pushedAt": "2026-12-14T18:52:18.668Z"
   }
 ]
