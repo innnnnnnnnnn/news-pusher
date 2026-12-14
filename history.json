@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf",
-    "title": "US stocks recover after sell-off",
-    "titleZh": "由於擔心美國進一步升息，亞洲市場暴跌",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-13T04:52:11.138Z"
-  },
-  {
     "id": "https://www.ft.com/content/bff76e92-00c7-475f-b9a0-81e00d390d21",
     "title": "Tata Power warns Chinese controls could disrupt India’s solar ambitions",
     "titleZh": "塔塔電力警告中國的控制可能會破壞印度的太陽能野心",
@@ -6873,7 +6864,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbb62db7e-007d-4014-a12e-c8e6bf3c9672.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-14T14:29:00.371Z"
+    "pushedAt": "2026-12-14T17:13:44.534Z"
   },
   {
     "id": "https://www.ft.com/content/13aea75a-e02a-41df-8ecd-f671c65c34e2",
@@ -6882,7 +6873,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/13aea75a-e02a-41df-8ecd-f671c65c34e2?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-14T14:29:25.852Z"
+    "pushedAt": "2026-12-14T17:14:10.040Z"
   },
   {
     "id": "https://www.ft.com/content/4edce59e-7db6-45f3-80a6-0fde6a2d6e68",
@@ -8079,7 +8070,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-14/nvidia-ai-chip-controls-hang-over-trump-xi-g20-meeting-video",
     "image": null,
-    "pushedAt": "2026-12-14T14:28:34.474Z"
+    "pushedAt": "2026-12-14T17:13:18.577Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/the-pulse-12-14-2026-video",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/76t0fevdg?ref=rss",
     "image": "https://cdn.flipso.com/p/76t0fevdg_square.jpg",
     "pushedAt": "2026-12-14T17:12:49.749Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-14/bloomberg-surveillance-12-14-2026-video",
+    "title": "Lawmakers to Turn Up Pressure on Commerce Department Over AI Chip Exports",
+    "titleZh": "立法者將就人工智慧晶片出口問題向商務部施壓",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/bloomberg-surveillance-12-14-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-14T17:14:37.316Z"
   }
 ]
