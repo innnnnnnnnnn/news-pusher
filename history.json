@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/fake-mamdani-time-cover-stirs-manipulation-fears-on-prediction-markets",
-    "title": "Fake Mamdani Time Cover Stirs Manipulation Fears on Prediction Markets",
-    "titleZh": "假的 Mamdani 時間封面引發了對預測市場操縱的擔憂",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/fake-mamdani-time-cover-stirs-manipulation-fears-on-prediction-markets",
-    "image": null,
-    "pushedAt": "2026-12-11T01:02:41.984Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
     "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
     "titleZh": "歐盟主要領導人烏蘇拉·馮德萊恩不會尋求第三個任期",
@@ -8583,7 +8574,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/briefing/alejandro-betancourt-venezuela-oil.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14themorning-venezuela2-htpq/14themorning-venezuela2-htpq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T11:36:37.225Z"
+    "pushedAt": "2026-12-14T13:56:08.575Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/abu-dhabi-borouge-taps-barclays-citi-morgan-stanley-for-uae-share-sale",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/v2gw5dhkb?ref=rss",
     "image": "https://cdn.flipso.com/p/v2gw5dhkb_square.jpg",
     "pushedAt": "2026-12-14T13:55:40.204Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
+    "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
+    "titleZh": "DeepSeek 發布基於 Nvidia、華為晶片訓練的 AI 升級",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
+    "image": null,
+    "pushedAt": "2026-12-14T13:56:34.746Z"
   }
 ]
