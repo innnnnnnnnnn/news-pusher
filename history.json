@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-10/demand-rises-for-assets-not-vulnerable-to-cyber-attacks-video",
-    "title": "Demand Rises For Assets Not Vulnerable To Cyber Attacks",
-    "titleZh": "對不易受到網路攻擊的資產的需求上升",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-10/demand-rises-for-assets-not-vulnerable-to-cyber-attacks-video",
-    "image": null,
-    "pushedAt": "2026-12-10T22:10:49.897Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/ai-divide-between-stocks-bonds-aronov-video",
     "title": "AI Divide Between Stocks, Bonds: Aronov",
     "titleZh": "股票和債券之間的人工智慧鴻溝：Aronov",
@@ -8290,12 +8281,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/japan-sales-tax-cut-plan-approved-by-parliament-aiding-takaichi",
-    "title": "Takaichi Says Bond Issuance ‘Reasonable’ as Sales Tax Approved",
+    "title": "Takaichi Vows to Ensure Bond Market ‘Trust’ as Sales Tax Passed",
     "titleZh": "日本國會批准銷售稅減免計劃，助力高市",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/japan-sales-tax-cut-plan-approved-by-parliament-aiding-takaichi",
     "image": null,
-    "pushedAt": "2026-12-14T08:18:44.821Z"
+    "pushedAt": "2026-12-14T10:34:09.981Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce",
@@ -8308,12 +8299,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
-    "title": "OpenAI Astra 6.3 Off to Strong Start After Prior Model’s Stumble",
+    "title": "OpenAI Astra 6.3 Off to Strong Start After Earlier Stumble",
     "titleZh": "OpenAI Astra 6.3 在先前模型遭遇挫折後取得了強勁的開局",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
     "image": null,
-    "pushedAt": "2026-12-14T08:19:09.867Z"
+    "pushedAt": "2026-12-14T10:34:34.967Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
@@ -8322,7 +8313,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
     "image": "https://static01.nyt.com/images/2026/12/10/business/10Biz-Lawfirm-Merger-1/10Biz-Lawfirm-Merger-1-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T08:20:35.271Z"
+    "pushedAt": "2026-12-14T10:35:25.810Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
@@ -8340,7 +8331,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/82fca8ee-ecdf-4170-a78f-896cda73e5d0?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-14T08:21:24.918Z"
+    "pushedAt": "2026-12-14T10:35:51.023Z"
   },
   {
     "id": "https://www.ft.com/content/8b8464dc-6411-4d90-8bc0-f54f1ef87fb1",
@@ -8686,12 +8677,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/saffron-new-uae-index-to-help-capital-inflows-video",
-    "title": "Saffron: New UAE Index to Help Capital Inflows (Video)",
+    "title": "Saffron: New UAE Index to Help Capital Inflows",
     "titleZh": "Saffron：新的阿聯酋指數有助於資本流入（影片）",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-14/saffron-new-uae-index-to-help-capital-inflows-video",
     "image": null,
-    "pushedAt": "2026-12-14T08:20:07.172Z"
+    "pushedAt": "2026-12-14T10:35:00.780Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/investing-in-india-s-space-infrastructure-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/1129bac1-bfcb-4162-b94a-2f5c8175fda6?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-14T10:33:15.375Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget",
+    "title": "French Premier Survives No-Confidence Vote in Boost for Budget",
+    "titleZh": "法國總理倖免於提振預算的不信任投票",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget",
+    "image": null,
+    "pushedAt": "2026-12-14T10:36:18.934Z"
   }
 ]
