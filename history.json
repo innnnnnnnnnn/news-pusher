@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-10/investors-are-buying-voo-spym-vti-qqm-selling-oef-iwm-mtum-qual",
-    "title": "Investors Are Buying VOO, SPYM, VTI, QQM, Selling OEF, IWM, MTUM, QUAL",
-    "titleZh": "投資人正在買入 VOO、SPYM、VTI、QQM，賣出 OEF、IWM、MTUM、QUAL",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/investors-are-buying-voo-spym-vti-qqm-selling-oef-iwm-mtum-qual",
-    "image": null,
-    "pushedAt": "2026-12-10T19:19:00.584Z"
-  },
-  {
-    "id": "https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html",
-    "title": "Two Emerging Timelines in the Nvidia Scandal",
-    "titleZh": "Nvidia 醜聞中的兩個新時間表",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html",
-    "image": null,
-    "pushedAt": "2026-12-10T19:20:52.253Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears",
     "title": "Caterpillar Sinks as Nscale Pause Threatens AI Growth Story",
     "titleZh": "由於 Nscale 暫停引發人工智慧貿易擔憂，卡特彼勒股價下跌",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
     "image": null,
     "pushedAt": "2026-12-14T06:02:36.618Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
+    "title": "Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further",
+    "titleZh": "隨著大律師事務所進一步整合，霍金路偉律師事務所 (Hogan Lovells) 和卡希爾戈登 (Cahill Gordon) 合併",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/business/10Biz-Lawfirm-Merger-1/10Biz-Lawfirm-Merger-1-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-14T06:03:05.627Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
+    "title": "Emerging-Market Stocks Rebound on Tech Rally, Won Leads FX Gains",
+    "titleZh": "新興市場股市因科技股反彈而反彈，韓元引領外匯上漲",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
+    "image": null,
+    "pushedAt": "2026-12-14T06:03:09.803Z"
   }
 ]
