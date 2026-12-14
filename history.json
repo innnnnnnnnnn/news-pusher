@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/9700dc68-31a9-4322-a28a-e6820caf1e76",
-    "title": "The true cost of the latest cyber-panic",
-    "titleZh": "最新網路恐慌的真正代價",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/9700dc68-31a9-4322-a28a-e6820caf1e76?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-11T05:39:30.784Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/huang-vows-to-tight-control-of-chips-to-fight-smuggling-video",
     "title": "Huang Vows to Tighten Control of Chips to Fight Smuggling",
     "titleZh": "黃誓言加強晶片管制打擊走私",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/14/magazine/horror-possession-young-women.html",
     "image": null,
     "pushedAt": "2026-12-14T11:01:47.208Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-14/the-big-problem-with-the-us-housing-market-video",
+    "title": "The Big Problem With the US Housing Market",
+    "titleZh": "美國房地產市場的大問題",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-big-problem-with-the-us-housing-market-video",
+    "image": null,
+    "pushedAt": "2026-12-14T11:02:18.044Z"
   }
 ]
