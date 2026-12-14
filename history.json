@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-10/humana-sees-profits-ahead-of-wall-street-views-in-next-two-years",
-    "title": "Humana Sees Profits Ahead of Wall Street Views in Next Two Years",
-    "titleZh": "Humana 預計未來兩年的利潤將超過華爾街的預期",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-10/humana-sees-profits-ahead-of-wall-street-views-in-next-two-years",
-    "image": null,
-    "pushedAt": "2026-12-10T14:13:15.569Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-10/aluminum-squeeze-escalates-again-even-after-lme-intervention",
     "title": "Aluminum Squeeze Escalates Again Even After LME Intervention",
     "titleZh": "即使在倫敦金屬交易所 (LME) 幹預之後，鋁擠型仍再次升級",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
     "image": null,
     "pushedAt": "2026-12-14T00:11:50.134Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
+    "title": "China may have found a new way to steal American AI",
+    "titleZh": "中國可能找到了竊取美國人工智慧的新方法",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
+    "image": null,
+    "pushedAt": "2026-12-14T00:12:17.582Z"
   }
 ]
