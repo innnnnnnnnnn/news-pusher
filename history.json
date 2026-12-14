@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/65aca122-38ad-4499-8fa8-fe165cb1b8c3",
-    "title": "India’s whisky war with the UK",
-    "titleZh": "印度與英國的威士忌戰爭",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/65aca122-38ad-4499-8fa8-fe165cb1b8c3?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T13:19:19.452Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says",
     "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
     "titleZh": "高盛表示，儘管油輪遭到攻擊，海灣石油出口仍將增加",
@@ -3570,7 +3561,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Venezuela-WTK-ljbg/11int-Venezuela-WTK-ljbg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T14:09:25.342Z"
+    "pushedAt": "2026-12-14T16:34:56.298Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
@@ -4587,7 +4578,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
     "image": "https://static01.nyt.com/images/2026/12/11/science/11sci-pigeon-drones/11sci-pigeon-drones-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T14:09:00.390Z"
+    "pushedAt": "2026-12-14T16:34:30.697Z"
   },
   {
     "id": "https://www.ft.com/content/52363f4f-e124-4c4b-ae1a-701f0e7fcc38",
@@ -8637,7 +8628,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says",
     "image": null,
-    "pushedAt": "2026-12-14T14:08:32.239Z"
+    "pushedAt": "2026-12-14T16:34:05.468Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/norwegian-supermarket-on-it-s-cyber-backup-plan-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/a-sense-of-unease-in-the-financial-system",
     "image": null,
     "pushedAt": "2026-12-14T16:24:13.203Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/opinion/progressives-boycott-students.html",
+    "title": "When Progressives Cover Their Ears",
+    "titleZh": "當進步人士摀住耳朵時",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/opinion/progressives-boycott-students.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/opinion/14petrzela-sonnevend/14petrzela-sonnevend-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-14T16:35:22.683Z"
   }
 ]
