@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
-    "title": "A modest proposal for an immodest president",
-    "titleZh": "為不謙虛的總統提出的謙虛的建議",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
-    "image": null,
-    "pushedAt": "2026-12-13T22:07:45.938Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-    "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-    "titleZh": "美國指控高層幫助 Megaspeed 將 Nvidia 晶片轉移到中國",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T11:15:48.985Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-10/con-el-crudo-por-las-nubes-pemex-se-las-arregla-para-perder-mxhn8qn9",
     "title": "Con el crudo por las nubes, Pemex se las arregla para perder",
     "titleZh": "Con el crudo por las nubes, Pemex se las arregla para perder",
@@ -5496,7 +5478,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/hfr5a9e8e?ref=rss",
     "image": "https://cdn.flipso.com/p/hfr5a9e8e_square.jpg",
-    "pushedAt": "2026-12-13T22:06:54.798Z"
+    "pushedAt": "2026-12-14T00:14:55.881Z"
   },
   {
     "id": "https://flipso.com/p/p9rnp6ksc",
@@ -8998,5 +8980,23 @@
     "url": "https://flipso.com/p/obwxwaynz?ref=rss",
     "image": "https://cdn.flipso.com/p/obwxwaynz_square.jpg",
     "pushedAt": "2026-12-14T00:14:28.377Z"
+  },
+  {
+    "id": "https://www.ft.com/content/c9fdf2ae-1772-4ca2-b166-fc18db5d8981",
+    "title": "Property asking prices fall as sellers offer Christmas bargains",
+    "titleZh": "由於賣家提供聖誕特價商品，房產要價下降",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/c9fdf2ae-1772-4ca2-b166-fc18db5d8981?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F7c97c14f-51f5-4c6b-bbaa-1fea8c076195.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-14T00:15:50.010Z"
+  },
+  {
+    "id": "https://www.ft.com/content/030c23f5-0a5e-46db-85ee-fc7304444635",
+    "title": "Putin ‘highly likely’ to intensify Ukraine attacks, says UK military chief",
+    "titleZh": "英國軍事首長表示，普丁「極有可能」加強對烏克蘭的襲擊",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/030c23f5-0a5e-46db-85ee-fc7304444635?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F33ec4d42-b24e-4376-a05e-cb77226c6c5f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-14T00:15:58.895Z"
   }
 ]
