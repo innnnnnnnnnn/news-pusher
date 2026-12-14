@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
-    "title": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
-    "titleZh": "閱讀加迪·艾森科特在以色列議會的演講",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
-    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-eisenkot-speech-lqjm/10israel-blog-eisenkot-speech-lqjm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T22:53:39.218Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
-    "title": "The Year’s Best Performances",
-    "titleZh": "年度最佳表演",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
-    "image": null,
-    "pushedAt": "2026-12-13T09:00:24.544Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-10/ai-encryption-fears-drive-new-era-of-government-oversight",
     "title": "AI Encryption Fears Drive New Era of Government Oversight",
     "titleZh": "對人工智慧加密的擔憂推動政府監管進入新時代",
@@ -4227,7 +4209,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
     "image": null,
-    "pushedAt": "2026-12-14T09:03:44.807Z"
+    "pushedAt": "2026-12-14T11:30:51.055Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws",
@@ -4245,7 +4227,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
     "image": null,
-    "pushedAt": "2026-12-14T09:04:11.849Z"
+    "pushedAt": "2026-12-14T11:31:16.379Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/must-read-coffee-table-books-video",
@@ -7323,7 +7305,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
     "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-uk-russia-01-vglt/13int-uk-russia-01-vglt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T09:04:36.564Z"
+    "pushedAt": "2026-12-14T11:31:42.172Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/carney-modi-seal-trade-and-defense-pacts-video",
@@ -7791,7 +7773,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/amundi-william-blair-bet-on-more-gains-in-africa-s-local-debt-markets",
     "image": null,
-    "pushedAt": "2026-12-14T06:19:25.214Z"
+    "pushedAt": "2026-12-14T11:30:25.243Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/goldman-sachs-ai-push-threatens-entry-level-jobs-on-wall-street",
     "image": null,
     "pushedAt": "2026-12-14T11:29:56.431Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-14/saltier-panama-canal-threatens-trade-drinking-water-and-ecosystems",
+    "title": "Saltier Panama Canal Threatens Trade, Drinking Water and Ecosystems",
+    "titleZh": "巴拿馬運河鹽分威脅貿易、飲用水和生態系統",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-14/saltier-panama-canal-threatens-trade-drinking-water-and-ecosystems",
+    "image": null,
+    "pushedAt": "2026-12-14T11:32:09.930Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
+    "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
+    "titleZh": "甲骨文的成長不太可能挽救庫存，擺脫 2001 年以來最糟糕的一年",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
+    "image": null,
+    "pushedAt": "2026-12-14T11:32:13.768Z"
   }
 ]
