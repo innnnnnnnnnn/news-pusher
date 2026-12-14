@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-10/fed-sent-message-to-markets-dc-skiba-aronov-video",
-    "title": "Fed Sent Message To Markets, DC: Skiba, Aronov",
-    "titleZh": "聯準會向華盛頓市場傳達訊息：斯基巴、阿羅諾夫",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-10/fed-sent-message-to-markets-dc-skiba-aronov-video",
-    "image": null,
-    "pushedAt": "2026-12-10T19:31:28.108Z"
-  },
-  {
-    "id": "https://flipso.com/p/fe3w8n8i9",
-    "title": "Red sky weather lore",
-    "titleZh": "紅色天空天氣傳說",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/fe3w8n8i9?ref=rss",
-    "image": "https://cdn.flipso.com/p/fe3w8n8i9_square.jpg",
-    "pushedAt": "2026-12-12T21:47:06.305Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-takes-new-steps-to-keep-chips-out-of-china-video",
-    "title": "Nvidia Takes New Steps to Keep Chips Out of China",
-    "titleZh": "英偉達採取新措施阻止晶片進入中國",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-takes-new-steps-to-keep-chips-out-of-china-video",
-    "image": null,
-    "pushedAt": "2026-12-10T21:57:19.518Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-tech-12-10-2026-video",
-    "title": "Nvidia Warns of Potentially 'Material' Fines",
-    "titleZh": "英偉達警告可能面臨「重大」罰款",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-tech-12-10-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-10T21:57:43.372Z"
-  },
-  {
     "id": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3",
     "title": "Nscale board considers selling off flagship West Virginia site",
     "titleZh": "Nscale 董事會考慮出售西維吉尼亞州旗艦基地",
@@ -8998,5 +8962,41 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-14/hong-kong-bourse-to-launch-local-dollar-yuan-futures-in-march",
     "image": null,
     "pushedAt": "2026-12-14T10:08:22.868Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+    "title": "Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House",
+    "titleZh": "川普瞄準的聯準會理事將面臨白宮新的審查",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14DC-FED-COOK-zfpw/14DC-FED-COOK-zfpw-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-14T10:08:56.397Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+    "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+    "titleZh": "美國與其盟友和對手之間的經濟緊張局勢籠罩著二十國集團",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-g20-econ-topart-01-wzcq/14dc-g20-econ-topart-01-wzcq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-14T10:08:59.998Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/business/media/casablanca-warner-bros-copyright.html",
+    "title": "Play It Again? Three Unlikely Heirs Have New Ideas for ‘Casablanca’",
+    "titleZh": "再玩一次嗎？三位不太可能的繼承人對《卡薩布蘭卡》有新想法",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/business/media/casablanca-warner-bros-copyright.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/business/11BIZ-CASABLANCA-1/11BIZ-CASABLANCA-1-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-14T10:09:04.251Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+    "title": "The Vast Shadow Stock Market That Most People Can’t Partake In",
+    "titleZh": "大多數人無法參與的龐大影子股票市場",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/business/00private-markets/00private-markets-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-14T10:09:07.051Z"
   }
 ]
