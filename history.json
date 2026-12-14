@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
-    "title": "Kenyan High Court Voids Health Deal With U.S.",
-    "titleZh": "肯亞高等法院宣布與美國的健康協議無效",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-kenya-health-1-qcth/08int-kenya-health-1-qcth-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T00:14:20.974Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-10/india-is-sleeper-market-heading-into-2027-says-chopra-video",
-    "title": "India is 'Sleeper Market' Heading into 2027, Says Rohit Chopra",
-    "titleZh": "羅希特·喬普拉 (Rohit Chopra) 表示，印度將在 2027 年進入“沉睡市場”",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-10/india-is-sleeper-market-heading-into-2027-says-chopra-video",
-    "image": null,
-    "pushedAt": "2026-12-10T16:59:13.497Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
-    "title": "Hunt for an Escaped Tiger Transfixes India",
-    "titleZh": "追捕逃跑的老虎 驚呆了印度",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
-    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10xp-tiger-bhcp/10xp-tiger-bhcp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T15:06:54.887Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/10/us/politics/democrats-state-governments-agenda.html",
     "title": "Can State Democrats Really Make American Life More Affordable?",
     "titleZh": "州民主黨真的能讓美國人的生活變得更便宜嗎？",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-14T06:03:59.244Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/hedge-funds-basis-trades-risk-more-scrutiny-under-fsb-proposals",
+    "title": "Hedge Funds’ Basis Trades Risk More Scrutiny Under FSB Proposals",
+    "titleZh": "根據金融穩定委員會的提議，對沖基金的基差交易面臨更多審查的風險",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/hedge-funds-basis-trades-risk-more-scrutiny-under-fsb-proposals",
+    "image": null,
+    "pushedAt": "2026-12-14T06:04:30.131Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/sagar-defence-is-said-to-plan-369-million-india-ipo-next-week",
+    "title": "Sagar Defence Is Said to Plan $369 Million India IPO Next Week",
+    "titleZh": "據稱 Sagar Defense 計劃下週在印度進行 3.69 億美元的首次公開募股",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/sagar-defence-is-said-to-plan-369-million-india-ipo-next-week",
+    "image": null,
+    "pushedAt": "2026-12-14T06:04:35.707Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+    "title": "Anthropic Shares Drop on Lockup Jitters, New OpenAI Model",
+    "titleZh": "Anthropic 股價因鎖倉緊張而下跌，新的 OpenAI 模型",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+    "image": null,
+    "pushedAt": "2026-12-14T06:04:40.298Z"
   }
 ]
