@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
-    "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
-    "titleZh": "聯邦大麻銷售禁令已生效：以下是您需要了解的資訊。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
-    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12xp-hemp-qcwp/12xp-hemp-qcwp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T18:44:43.982Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html",
     "title": "In Washington, D.C., F.B.I. Agents Chafe at Endless Street Patrols",
     "titleZh": "在華盛頓特區，聯邦調查局 (F.B.I.)無盡街頭巡邏隊的特工惱怒",
@@ -2499,7 +2490,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-quake-zkgm/14int-china-quake-zkgm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T17:32:01.469Z"
+    "pushedAt": "2026-12-15T20:03:43.490Z"
   },
   {
     "id": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0",
@@ -3192,7 +3183,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14daily-china-chips-012-hpcg/14daily-china-chips-012-hpcg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T17:31:36.833Z"
+    "pushedAt": "2026-12-15T20:03:19.307Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record",
@@ -4047,7 +4038,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-vietnam-klmt/14g20-live-vietnam-klmt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T17:30:43.044Z"
+    "pushedAt": "2026-12-15T20:02:54.610Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/altman-discussing-common-limits-with-house-and-senate-members",
     "image": null,
     "pushedAt": "2026-12-15T20:02:26.830Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-15/circle-announces-post-quantum-security-measures-video",
+    "title": "Circle Announces ‘Post-Quantum’ Security Measures",
+    "titleZh": "Circle 宣布「後量子」安全措施",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/circle-announces-post-quantum-security-measures-video",
+    "image": null,
+    "pushedAt": "2026-12-15T20:04:09.823Z"
   }
 ]
