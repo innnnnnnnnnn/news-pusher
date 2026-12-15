@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-family-court.html",
-    "title": "Judge Keeps Teen Girl Charged in Subway Attack in Custody",
-    "titleZh": "法官因地鐵攻擊事件被控拘留少女",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-family-court.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11met-subway-hearing-01-pkmc/11met-subway-hearing-01-pkmc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T10:13:17.822Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html",
     "title": "What We Know About Liang Jiecai’s Fatal Subway Attack",
     "titleZh": "我們對梁傑才地鐵致命攻擊事件的了解",
@@ -7061,8 +7052,8 @@
     "titleZh": "威斯敏斯特的翻修辯論一團糟",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6bdd1028-e80d-47cd-80bb-2c6d2d996441?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F91f0afdb-f25b-472f-90e3-3d96c7d5534a.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-15T11:50:10.060Z"
+    "image": null,
+    "pushedAt": "2026-12-15T14:11:48.207Z"
   },
   {
     "id": "https://www.ft.com/content/28a8f10a-e0d0-45af-b111-14c6f3314020",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/b3f71542-b225-49a4-9b1a-b551458f5f6e?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-15T14:11:19.424Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-15/two-planes-collide-at-jfk-airport-video",
+    "title": "Two Planes Collide at JFK Airport",
+    "titleZh": "甘迺迪機場兩架飛機相撞",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/two-planes-collide-at-jfk-airport-video",
+    "image": null,
+    "pushedAt": "2026-12-15T14:12:16.554Z"
   }
 ]
