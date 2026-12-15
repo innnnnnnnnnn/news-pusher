@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/masters-in-business-with-gary-gensler-video",
-    "title": "Former Sec Chair Warns of AI Bubble: Masters in Business with Gary Gensler",
-    "titleZh": "前秘書長警告人工智慧泡沫：加里·詹斯勒 (Gary Gensler) 的商業碩士",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/masters-in-business-with-gary-gensler-video",
-    "image": null,
-    "pushedAt": "2026-12-12T20:25:08.823Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-money-12-11-2026-video",
     "title": "Chanos Talks Nvidia, AI, & PE; Wealth Tax",
     "titleZh": "查諾斯談論 Nvidia、AI 和 PE；財富稅",
@@ -906,7 +897,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
     "image": null,
-    "pushedAt": "2026-12-15T11:13:22.096Z"
+    "pushedAt": "2026-12-15T13:34:57.028Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-12/why-america-s-biggest-law-firms-keep-collapsing-video",
@@ -2679,7 +2670,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html",
     "image": "https://static01.nyt.com/images/2026/12/13/obituaries/13xp-nutribullet-promo-01/13xp-nutribullet-promo-01-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-15T11:12:57.086Z"
+    "pushedAt": "2026-12-15T13:34:32.818Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus",
@@ -6873,7 +6864,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-s-industrial-output-unexpectedly-slows-as-growth-woes-bite",
     "image": null,
-    "pushedAt": "2026-12-15T11:12:00.574Z"
+    "pushedAt": "2026-12-15T13:34:08.205Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/key-takeaways-from-the-g20-so-far-according-to-analyst-video",
@@ -7115,8 +7106,8 @@
     "titleZh": "中國11月經濟活動放緩",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdddbcd2a-ca4d-45c6-a121-9aee3d08f758.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-15T11:14:11.832Z"
+    "image": null,
+    "pushedAt": "2026-12-15T13:35:21.982Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/rakuten-s-credit-risk-jumps-the-most-among-major-japanese-firms",
@@ -7134,7 +7125,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/7qvqwmt2u?ref=rss",
     "image": "https://cdn.flipso.com/p/7qvqwmt2u_square.jpg",
-    "pushedAt": "2026-12-15T11:15:36.232Z"
+    "pushedAt": "2026-12-15T13:36:11.732Z"
   },
   {
     "id": "https://flipso.com/p/47lp6skfo",
@@ -8457,7 +8448,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/nyc-budget-gap-could-hit-12-7-billion-in-ai-bust-comptroller",
     "image": null,
-    "pushedAt": "2026-12-15T11:14:41.195Z"
+    "pushedAt": "2026-12-15T13:35:47.132Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb00a8910-9a40-47c9-af8d-7bd15c066204.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-15T13:33:40.091Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/bp-trading-profits-average-5-billion-over-past-five-years",
+    "title": "BP Trading Profits Average $5 Billion Over Past Five Years",
+    "titleZh": "過去 5 年 BP 平均交易利潤為 50 億美元",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/bp-trading-profits-average-5-billion-over-past-five-years",
+    "image": null,
+    "pushedAt": "2026-12-15T13:36:37.888Z"
   }
 ]
