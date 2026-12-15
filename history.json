@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-    "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
-    "titleZh": "基輔汽車炸彈爆炸，烏克蘭首都發生新型襲擊",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-ukraine-car-bomb-wbgp/11int-ukraine-car-bomb-wbgp-mediumSquareAt3X-v3.jpg",
-    "pushedAt": "2026-12-14T12:24:41.859Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-11/at1-bond-investors-are-underpricing-risk-of-skipped-repayments",
-    "title": "AT1 Bond Investors Are Underpricing Risk of Skipped Repayments",
-    "titleZh": "AT1 債券投資者低估了跳過還款的風險",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/at1-bond-investors-are-underpricing-risk-of-skipped-repayments",
-    "image": null,
-    "pushedAt": "2026-12-11T11:57:48.860Z"
-  },
-  {
     "id": "https://flipso.com/p/3t3yc1z4l",
     "title": "I'm Back to Daily-Driving a BlackBerry... Kind of",
     "titleZh": "我又回到日常駕駛黑莓手機了……有點像",
@@ -8998,5 +8980,23 @@
     "url": "https://flipso.com/p/hyk9a32q3?ref=rss",
     "image": "https://cdn.flipso.com/p/hyk9a32q3_square.jpg",
     "pushedAt": "2026-12-15T04:26:27.376Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
+    "title": "What to Know About the U.S. Blockade of Cuba",
+    "titleZh": "關於美國對古巴的封鎖需要了解什麼",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Cuba-WTK-bptw/11int-Cuba-WTK-bptw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T04:26:56.460Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/singapore-home-sales-fall-in-retreat-from-year-high-purchases",
+    "title": "Singapore Home Sales Fall in Retreat From Year-High Purchases",
+    "titleZh": "新加坡房屋銷售量較去年最高的購買量回落",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/singapore-home-sales-fall-in-retreat-from-year-high-purchases",
+    "image": null,
+    "pushedAt": "2026-12-15T04:27:00.684Z"
   }
 ]
