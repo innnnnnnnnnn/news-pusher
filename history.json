@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-    "title": "Iran War Could Usher in a New Energy World Order",
-    "titleZh": "伊朗戰爭可能會迎來新的能源世界秩序",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-energy-outlook--01-bwml/12biz-energy-outlook--01-bwml-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-15T15:07:49.502Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
     "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
     "titleZh": "警方求助於人工智慧，尋求更多工具來幫助解決槍支犯罪",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
     "image": "https://static01.nyt.com/images/2026/12/14/business/12Biz-How-TIAA/12Biz-How-TIAA-mediumSquareAt3X-v2.jpg",
     "pushedAt": "2026-12-15T17:24:38.954Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+    "title": "The Electrical Grid That Couldn’t Stay Current",
+    "titleZh": "無法保持最新​​狀態的電網",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13bizsun-grid-qzjc/13bizsun-grid-qzjc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T17:25:08.340Z"
   }
 ]
