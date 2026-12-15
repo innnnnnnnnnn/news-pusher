@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
-    "title": "Me, Svalbard and the World’s Last Seeds",
-    "titleZh": "Me, Svalbard and the World’s Last Seeds",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
-    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13gettleman-times-insider-bqfl/13gettleman-times-insider-bqfl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T22:46:14.366Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
     "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
     "titleZh": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-private-sector-records-sharpest-drop-since-may-2020",
     "image": null,
     "pushedAt": "2026-12-15T23:06:50.984Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+    "title": "Families of Detained Scholars in China Look to Trump",
+    "titleZh": "中國被拘留學者家屬寄望川普",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/13SCI-G20-DETAINED-SCHOLARS-01/13SCI-G20-DETAINED-SCHOLARS-01-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T23:07:19.547Z"
   }
 ]
