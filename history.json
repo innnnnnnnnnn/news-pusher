@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html",
-    "title": "I’m Done With Efficiency",
-    "titleZh": "請讓我遠離生產力",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html",
-    "image": "https://static01.nyt.com/images/2026/12/13/opinion/13mccaulley-image/13mccaulley-image-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-13T10:05:37.897Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
     "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
     "titleZh": "國防部稱霍爾木茲油輪遇難，船上有 19 名印度船員",
@@ -1239,7 +1230,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
     "image": null,
-    "pushedAt": "2026-12-15T20:23:40.625Z"
+    "pushedAt": "2026-12-15T22:39:25.068Z"
   },
   {
     "id": "https://flipso.com/p/obwxwaynz",
@@ -4236,7 +4227,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
     "image": "https://static01.nyt.com/images/2026/09/24/multimedia/00obit-Metuktire-ADV-02-qlvh/00obit-Metuktire-ADV-02-qlvh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T20:22:27.130Z"
+    "pushedAt": "2026-12-15T22:38:36.191Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
@@ -7125,7 +7116,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T20:22:51.608Z"
+    "pushedAt": "2026-12-15T22:39:00.801Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/hungary-holds-rates-as-central-bank-opts-for-caution-over-cuts",
@@ -7134,7 +7125,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/hungary-holds-rates-as-central-bank-opts-for-caution-over-cuts",
     "image": null,
-    "pushedAt": "2026-12-15T20:24:05.319Z"
+    "pushedAt": "2026-12-15T22:39:49.485Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/investors-stick-to-america-first-trade-as-global-stocks-rally",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-kushner-putin-mgwf/15dc-kushner-putin-mgwf-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-15T22:37:17.682Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month",
+    "title": "Allstate Hit by Suspected AI-Driven Cyberattacks Last Month",
+    "titleZh": "Allstate 上個月遭受疑似人工智慧驅動的網路攻擊",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month",
+    "image": null,
+    "pushedAt": "2026-12-15T22:40:15.275Z"
   }
 ]
