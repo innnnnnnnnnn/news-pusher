@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
-    "title": "Oil Prices Drop to Lowest Level in Months",
-    "titleZh": "油價跌至數月來最低水平",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
-    "image": null,
-    "pushedAt": "2026-12-15T04:44:03.203Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html",
     "title": "How Amanda Seyfried Decided to Play Elizabeth Holmes Again",
     "titleZh": "阿曼達塞佛瑞如何決定再次扮演伊莉莎白霍姆斯",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/us-europe-divide-may-widen-over-russia-policy-mancini-video",
     "image": null,
     "pushedAt": "2026-12-15T06:22:37.062Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
+    "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
+    "titleZh": "民主黨人向畢馬威詢問川普如何使用委內瑞拉石油資金的詳細信息",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-venezuela-kpmg-vlzh/11dc-venezuela-kpmg-vlzh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T06:23:04.507Z"
   }
 ]
