@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/opinion-ai-s-unusual-disconnect-video",
-    "title": "AI’s Unusual Disconnect",
-    "titleZh": "人工智慧異常的脫節",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/opinion-ai-s-unusual-disconnect-video",
-    "image": null,
-    "pushedAt": "2026-12-11T20:14:28.730Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/quantum-space-ceo-on-the-next-space-race-video",
     "title": "Quantum Space CEO on the Next Space Race",
     "titleZh": "量子空間執行長談下一次太空競賽",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/e7kdmbgop?ref=rss",
     "image": null,
     "pushedAt": "2026-12-15T09:33:14.982Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
+    "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
+    "titleZh": "布盧門撒爾敦促谷歌調查潛在的學校技術“壟斷”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-google-schools-antitrust-twpv/11biz-google-schools-antitrust-twpv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T09:33:44.310Z"
   }
 ]
