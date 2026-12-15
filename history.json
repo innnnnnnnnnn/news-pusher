@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f",
-    "title": "Japan grapples with ‘omni-flation’ after decades of cheap living",
-    "titleZh": "日本在幾十年的廉價生活後努力應對“全面通膨”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-12T23:15:21.532Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027",
-    "title": "World Economy Latest: Fed Raises Rates, Signals Additional Tightening in 2027",
-    "titleZh": "世界經濟最新消息：聯準會升息，暗示 2027 年進一步緊縮",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027",
-    "image": null,
-    "pushedAt": "2026-12-13T09:31:18.173Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-12/jet2-joins-ryanair-flagging-third-party-breach-of-passenger-data",
     "title": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
     "titleZh": "Jet2 與瑞安航空一起舉報第三方違反乘客資料的行為",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
     "image": "https://static01.nyt.com/images/2026/12/04/multimedia/DC-AI-BALLISTICS-01-jwpv/DC-AI-BALLISTICS-01-jwpv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-15T17:26:12.639Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+    "title": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine",
+    "titleZh": "俄羅斯業者如何利用人工智慧引誘外國人捲入烏克蘭戰爭",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-ai-gfbw/15dc-ai-gfbw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T17:26:43.212Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
+    "title": "A Former Tesla Executive Could Succeed Mary Barra at G.M.",
+    "titleZh": "特斯拉前高層可能接替通用汽車的瑪麗巴拉 (Mary Barra)",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-gm-president-02-wktm/15biz-gm-president-02-wktm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T17:26:47.703Z"
   }
 ]
