@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
-    "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
-    "titleZh": "民主黨尋求廢除川普關稅和限制貿易戰的方法",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-trump-tariffs-01-bpcf/11dc-trump-tariffs-01-bpcf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T06:03:48.910Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
     "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
     "titleZh": "上訴法院裁定五角大廈懲罰馬克凱利的努力是非法的",
@@ -8538,7 +8529,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/iraq-s-oil-discounts-keep-crude-flowing-through-strait-of-hormuz",
     "image": null,
-    "pushedAt": "2026-12-15T05:03:56.194Z"
+    "pushedAt": "2026-12-15T07:21:20.082Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/obituaries/william-carpenter-dead.html",
@@ -8547,7 +8538,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/obituaries/william-carpenter-dead.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10obit-carpenter-vjqt/10obit-carpenter-vjqt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T05:04:25.706Z"
+    "pushedAt": "2026-12-15T07:21:44.298Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11Trav-Carnival-Pollution-wkgz/11Trav-Carnival-Pollution-wkgz-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-15T07:20:52.740Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-15/alibaba-exec-s-firm-was-alleged-nvidia-smuggler-s-client-video",
+    "title": "Alibaba Exec’s Firm Was Alleged Nvidia Smuggler's Client",
+    "titleZh": "阿里巴巴高層的公司被指控為 Nvidia 走私者的客戶",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/alibaba-exec-s-firm-was-alleged-nvidia-smuggler-s-client-video",
+    "image": null,
+    "pushedAt": "2026-12-15T07:22:12.281Z"
   }
 ]
