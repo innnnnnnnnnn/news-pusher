@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad",
-    "title": "Space is becoming the next battlefield",
-    "titleZh": "太空正在成為下一個戰場",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-13T04:55:00.082Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-11/us-backs-latin-america-tech-fund-to-counter-chinese-influence",
-    "title": "US Backs Latin America Tech Fund to Counter Chinese Influence",
-    "titleZh": "美國支持拉丁美洲科技基金以對抗中國的影響",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-backs-latin-america-tech-fund-to-counter-chinese-influence",
-    "image": null,
-    "pushedAt": "2026-12-11T18:25:36.369Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-open-interest-12-11-2026-video",
     "title": "AI Jitters Persist as Brent Drops Below $85",
     "titleZh": "布蘭特原油價格跌破 85 美元，人工智慧的不安情緒持續存在",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
     "image": "https://static01.nyt.com/images/2026/12/11/business/00biz-mediated/00biz-mediated-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-15T10:04:57.239Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html",
+    "title": "How to End Hamas’s Rule in Gaza",
+    "titleZh": "如何結束哈馬斯在加薩的統治",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15mcgurk-kcjh/15mcgurk-kcjh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T10:05:29.127Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
+    "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
+    "titleZh": "被川普盯上的聯準會理事麗莎·庫克的律師引發了對「伏擊」的擔憂",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cook-lvfb/11dc-cook-lvfb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T10:05:32.928Z"
   }
 ]
