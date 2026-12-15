@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video",
-    "title": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
-    "titleZh": "Netflix 因據報導價值 40 億美元的世界盃轉播權交易而上漲 |結束鐘聲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video",
-    "image": null,
-    "pushedAt": "2026-12-12T12:32:31.073Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-goolsbee-sees-risk-officials-are-behind-on-inflation",
     "title": "Fed’s Goolsbee Sees Risk Officials Are Behind on Inflation",
     "titleZh": "聯準會古爾斯比認為風險官員在通膨方面落後",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-brief-12-15-2026-video",
     "image": null,
     "pushedAt": "2026-12-15T13:04:26.920Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
+    "title": "America needs more Buffett, less bitcoin",
+    "titleZh": "美國需要更多的巴菲特，而不是比特幣",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
+    "image": null,
+    "pushedAt": "2026-12-15T13:04:54.586Z"
   }
 ]
