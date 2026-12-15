@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-12/by-the-way-headlines-you-may-have-missed-video",
-    "title": "By The Way: Headlines You May Have Missed",
-    "titleZh": "順便說一句：您可能錯過的頭條新聞",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-12/by-the-way-headlines-you-may-have-missed-video",
-    "image": null,
-    "pushedAt": "2026-12-13T02:46:10.854Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
     "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
     "titleZh": "加里寧格勒，波羅的海上的俄羅斯飛地如何成為歐洲的爆發點",
@@ -7183,12 +7174,12 @@
   },
   {
     "id": "https://www.ft.com/content/d0378c81-d13d-4bcb-ba99-caa34ac629cc",
-    "title": "Berlin police start evicting historic squat after battle with UK landlord",
+    "title": "Berlin police clash with activists during eviction of historic squat",
     "titleZh": "柏林警方在與英國房東發生爭執後開始驅逐歷史性的佔屋",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d0378c81-d13d-4bcb-ba99-caa34ac629cc?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T16:22:09.015Z"
+    "pushedAt": "2026-12-15T18:47:45.142Z"
   },
   {
     "id": "https://www.ft.com/content/b4cdd186-40ce-4828-99c4-399121632a14",
@@ -7197,7 +7188,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b4cdd186-40ce-4828-99c4-399121632a14",
     "image": null,
-    "pushedAt": "2026-12-15T16:23:22.654Z"
+    "pushedAt": "2026-12-15T18:48:11.985Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/united-states/2026/12/15/donald-trumps-seized-tankers-are-absurdly-costly",
     "image": null,
     "pushedAt": "2026-12-15T18:47:17.686Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-s-ypf-mulls-restarting-oil-imports-after-9-year-pause",
+    "title": "Argentina’s YPF Mulls Restarting Oil Imports After 9-Year Pause",
+    "titleZh": "阿根廷YPF考慮在暫停9年後重啟石油進口",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-s-ypf-mulls-restarting-oil-imports-after-9-year-pause",
+    "image": null,
+    "pushedAt": "2026-12-15T18:48:40.759Z"
   }
 ]
