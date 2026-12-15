@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
-    "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
-    "titleZh": "最高法院將審查川普的美國檢察官任命",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-scotus-usatty-pgmq/00dc-scotus-usatty-pgmq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T15:16:04.841Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power",
     "title": "For Texas Data Centers, Saving Water Means Using More Power",
     "titleZh": "對於德州資料中心來說，節約用水意味著使用更多電力",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6a5743b5-4009-46d2-9316-0dc5121c5497.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-15T13:16:14.881Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/hungary-holds-rates-as-central-bank-opts-for-caution-over-cuts",
+    "title": "Hungary Holds Rates as Central Bank Opts for Caution Over Cuts",
+    "titleZh": "匈牙利維持利率不變，央行選擇謹慎降息",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/hungary-holds-rates-as-central-bank-opts-for-caution-over-cuts",
+    "image": null,
+    "pushedAt": "2026-12-15T13:18:25.977Z"
   }
 ]
