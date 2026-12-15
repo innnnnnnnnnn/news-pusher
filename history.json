@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/84e92c75-df62-47ae-be78-660e0ada6433",
-    "title": "At least there’s one UK company that will not get taken over on the cheap",
-    "titleZh": "至少有一家英國公司不會被廉價收購",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/84e92c75-df62-47ae-be78-660e0ada6433?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T06:30:44.283Z"
-  },
-  {
     "id": "https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia",
     "title": "How Putin’s war is wrecking Russia",
     "titleZh": "普丁的戰爭如何摧毀俄羅斯",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/bond-traders-bet-big-on-december-rally-slashing-10-year-yields",
     "image": null,
     "pushedAt": "2026-12-15T22:30:17.055Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/us/im-going-to-kill-you-dashcam-video-recorded-slain-drivers-rage.html",
+    "title": "Dashcam Video Recorded Slain Driver Olivia Kim Quinn’s Rage",
+    "titleZh": "行車記錄器影片記錄了被殺司機奧利維亞·金·奎因的憤怒",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/im-going-to-kill-you-dashcam-video-recorded-slain-drivers-rage.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-sf-road-rage-bwjf/15nat-sf-road-rage-bwjf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T22:30:46.524Z"
   }
 ]
