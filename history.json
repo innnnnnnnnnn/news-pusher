@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/inside-trump-s-white-house-as-covid-19-took-hold-video",
-    "title": "Inside Trump’s White House as Covid-19 Took Hold",
-    "titleZh": "Covid-19 爆發時川普的白宮內部",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-trump-s-white-house-as-covid-19-took-hold-video",
-    "image": null,
-    "pushedAt": "2026-12-12T13:12:37.543Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
     "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
     "titleZh": "考古學家在古代努比亞教堂內發現了罕見的細節",
@@ -1140,7 +1131,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
     "image": "https://static01.nyt.com/images/2026/12/11/science/11sci-pigeon-drones/11sci-pigeon-drones-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T11:01:14.945Z"
+    "pushedAt": "2026-12-15T13:21:42.496Z"
   },
   {
     "id": "https://www.ft.com/content/52363f4f-e124-4c4b-ae1a-701f0e7fcc38",
@@ -8052,7 +8043,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/south-african-inflation-expectations-fall-supporting-rate-hold",
     "image": null,
-    "pushedAt": "2026-12-15T10:59:59.864Z"
+    "pushedAt": "2026-12-15T13:21:18.155Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/insight-with-haslinda-amin-12-15-2026-video",
@@ -8439,7 +8430,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/movies/the-holiday-movie-watch-party.html",
     "image": null,
-    "pushedAt": "2026-12-15T11:01:42.121Z"
+    "pushedAt": "2026-12-15T13:22:07.558Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html",
@@ -8448,7 +8439,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html",
     "image": null,
-    "pushedAt": "2026-12-15T11:01:45.733Z"
+    "pushedAt": "2026-12-15T13:22:32.396Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/de-cos-backed-by-european-parliament-to-become-ecb-president",
     "image": null,
     "pushedAt": "2026-12-15T13:20:49.332Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+    "title": "G20 Live Updates: World Leaders to Focus on Energy Security and A.I.",
+    "titleZh": "G20 即時更新：世界領導人將專注於能源安全和人工智慧",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo-cgtw/15g20-live-promo-cgtw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T13:23:01.246Z"
   }
 ]
