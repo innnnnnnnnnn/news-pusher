@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/54e7396b-b02a-4b04-b720-6a73dd9ccbb5",
-    "title": "UK petrol cars discounted more heavily than EVs amid battle for market share",
-    "titleZh": "在爭奪市場份額的過程中，英國汽油車的折扣比電動車更大",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/54e7396b-b02a-4b04-b720-6a73dd9ccbb5?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T04:17:46.501Z"
-  },
-  {
     "id": "https://www.ft.com/content/9ae0a86f-c0d3-494b-848e-810a47b06fdc",
     "title": "Iran is losing control of its proxies",
     "titleZh": "伊朗正失去對其代理人的控制",
@@ -2166,7 +2157,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-quake-zkgm/14int-china-quake-zkgm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T20:03:43.490Z"
+    "pushedAt": "2026-12-15T22:19:34.879Z"
   },
   {
     "id": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0",
@@ -2859,7 +2850,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14daily-china-chips-012-hpcg/14daily-china-chips-012-hpcg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T20:03:19.307Z"
+    "pushedAt": "2026-12-15T22:19:10.041Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record",
@@ -3678,7 +3669,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/14biz-ev-battery-01-czvw/14biz-ev-battery-01-czvw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T20:01:59.865Z"
+    "pushedAt": "2026-12-15T22:18:18.412Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/zimbabwe-pays-a-further-20-million-in-farm-seizure-compensation",
@@ -3714,7 +3705,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-vietnam-klmt/14g20-live-vietnam-klmt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T20:02:54.610Z"
+    "pushedAt": "2026-12-15T22:18:44.378Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
@@ -8673,7 +8664,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/circle-announces-post-quantum-security-measures-video",
     "image": null,
-    "pushedAt": "2026-12-15T20:04:09.823Z"
+    "pushedAt": "2026-12-15T22:19:59.943Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
@@ -8682,7 +8673,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12xp-hemp-qcwp/12xp-hemp-qcwp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T20:04:39.033Z"
+    "pushedAt": "2026-12-15T22:20:24.589Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/trump-xi-to-discuss-ai-guardrails-at-g20-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/lula-seeks-deeper-ties-with-xi-in-critical-minerals-ai-at-g20",
     "image": null,
     "pushedAt": "2026-12-15T22:17:50.303Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
+    "title": "When the Nazis Stole Our Photo Trove",
+    "titleZh": "當納粹偷走了我們的照片庫時",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00-PROJECTS-175-PARIS-ARCHIVES-BURGESS-11-bgcj/00-PROJECTS-175-PARIS-ARCHIVES-BURGESS-11-bgcj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T22:20:51.096Z"
   }
 ]
