@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
-    "title": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
-    "titleZh": "參議院擬通過支出法案以避免停工",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cong-hpkf/11dc-cong-hpkf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T16:36:17.388Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/ai-credit-bust-is-coming-next-year-td-s-mikkelsen-says",
     "title": "AI Credit ‘Bust’ Is Coming Next Year, TD’s Mikkelsen Says",
     "titleZh": "道明銀行的米克爾森表示，人工智慧信貸「破產」明年即將到來",
@@ -8542,12 +8533,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video",
-    "title": "Nvidia Said to Give Amazon Buy Now, Pay Later Chips Deal (Video)",
+    "title": "Nvidia Said to Give Amazon Buy Now, Pay Later Chips Deal",
     "titleZh": "據說英偉達將向亞馬遜提供「先買後付」晶片交易（影片）",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video",
     "image": null,
-    "pushedAt": "2026-12-15T07:45:57.272Z"
+    "pushedAt": "2026-12-15T10:12:17.835Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-15/uk-pound-faces-test-as-slowing-wage-growth-complicates-boe-rate-outlook",
@@ -8556,7 +8547,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/uk-pound-faces-test-as-slowing-wage-growth-complicates-boe-rate-outlook",
     "image": null,
-    "pushedAt": "2026-12-15T07:46:28.015Z"
+    "pushedAt": "2026-12-15T10:12:42.864Z"
   },
   {
     "id": "https://flipso.com/p/o1w686qfm",
@@ -8565,7 +8556,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/o1w686qfm?ref=rss",
     "image": "https://cdn.flipso.com/p/o1w686qfm_square.jpg",
-    "pushedAt": "2026-12-15T07:46:57.704Z"
+    "pushedAt": "2026-12-15T10:13:09.569Z"
   },
   {
     "id": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-canada-autos-tgfb/11int-canada-autos-tgfb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-15T10:11:48.609Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification",
+    "title": "Meta Fined €275 Million by French Watchdog Over Ad Verification",
+    "titleZh": "Meta 因廣告驗證被法國監管機構罰款 2.75 億歐元",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification",
+    "image": null,
+    "pushedAt": "2026-12-15T10:14:02.768Z"
   }
 ]
