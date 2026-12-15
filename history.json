@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/86dca238-6e84-4786-9bda-f6226d77ebf7",
-    "title": "The horribly high cost of jerks at work",
-    "titleZh": "工作中混蛋的代價高得可怕",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/86dca238-6e84-4786-9bda-f6226d77ebf7?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2db7b517-3433-4217-95d9-d15e199770bb.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-14T04:30:42.548Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
-    "title": "AI Crash Risk Gets Xi’s Attention as China Faces Off With US",
-    "titleZh": "中國與美國對抗之際，人工智慧的威脅引起了習近平的關注",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
-    "image": null,
-    "pushedAt": "2026-12-14T08:57:40.503Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
     "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
     "titleZh": "法官無限期阻止川普政府關閉華盛頓高爾夫球場",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-computer-exports-to-southeast-asia-surged-before-latest-curbs",
     "image": null,
     "pushedAt": "2026-12-15T22:34:10.588Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia",
+    "title": "How Putin’s war is wrecking Russia",
+    "titleZh": "普丁的戰爭如何摧毀俄羅斯",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia",
+    "image": null,
+    "pushedAt": "2026-12-15T22:34:39.454Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
+    "title": "Disney World and the paradox at the heart of America’s economy",
+    "titleZh": "迪士尼世界與美國經濟核心的悖論",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
+    "image": null,
+    "pushedAt": "2026-12-15T22:34:43.002Z"
   }
 ]
