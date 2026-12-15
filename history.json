@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/12/opinion/gta-moral-instruction-plato.html",
-    "title": "How Should a (Carjacking, Drug-Dealing) Person Be?",
-    "titleZh": "一個（劫車、販毒）人應該怎樣？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/opinion/gta-moral-instruction-plato.html",
-    "image": "https://static01.nyt.com/images/2026/12/12/opinion/12marsh/12marsh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T18:23:22.122Z"
-  },
-  {
     "id": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30",
     "title": "Belgian government collapses over budget crisis",
     "titleZh": "比利時政府因預算危機垮台",
@@ -7575,7 +7566,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/87b6050f-ad26-45c4-859d-98ab80e9c55d?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T17:11:03.668Z"
+    "pushedAt": "2026-12-15T19:38:54.319Z"
   },
   {
     "id": "https://www.ft.com/content/86456843-6a53-4517-b295-d653ebf0b906",
@@ -7583,8 +7574,8 @@
     "titleZh": "貝萊德支持的美國公用事業公司尋求在價格凍結到期後升息 18%",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/86456843-6a53-4517-b295-d653ebf0b906?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-15T17:11:28.298Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Faa9b0ece-e352-4e0b-8ce0-698b61ead31d.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-15T19:39:21.235Z"
   },
   {
     "id": "https://www.ft.com/content/18d3cba8-6c01-4108-9828-909259d719fa",
@@ -7593,7 +7584,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/18d3cba8-6c01-4108-9828-909259d719fa?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T17:11:52.932Z"
+    "pushedAt": "2026-12-15T19:39:46.072Z"
   },
   {
     "id": "https://www.ft.com/content/14e73304-ea6a-46d6-b638-52a7d205f52f",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-crypto-12-15-2026-video",
     "image": null,
     "pushedAt": "2026-12-15T19:38:00.013Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-15/companies-are-under-attack-dragonfly-s-hadick-video",
+    "title": "Companies Are Under Attack: Dragonfly’s Hadick",
+    "titleZh": "公司受到攻擊：蜻蜓公司的哈迪克",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/companies-are-under-attack-dragonfly-s-hadick-video",
+    "image": null,
+    "pushedAt": "2026-12-15T19:40:13.348Z"
   }
 ]
