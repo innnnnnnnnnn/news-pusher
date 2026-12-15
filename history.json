@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/3t3yc1z4l",
-    "title": "I'm Back to Daily-Driving a BlackBerry... Kind of",
-    "titleZh": "我又回到日常駕駛黑莓手機了……有點像",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/3t3yc1z4l?ref=rss",
-    "image": "https://cdn.flipso.com/p/3t3yc1z4l_square.jpg",
-    "pushedAt": "2026-12-13T14:28:42.051Z"
-  },
-  {
     "id": "https://flipso.com/p/m8ag8woc6",
     "title": "The retirement I never asked for",
     "titleZh": "我從未要求過的退休生活",
@@ -8196,7 +8187,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-posts-revenue-that-tops-estimates-on-cloud-demand-video",
     "image": null,
-    "pushedAt": "2026-12-15T02:10:09.351Z"
+    "pushedAt": "2026-12-15T04:27:28.765Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/singapore-home-sales-fall-in-retreat-from-year-high-purchases",
     "image": null,
     "pushedAt": "2026-12-15T04:27:00.684Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+    "title": "Is Oracle betting the house on OpenAI?",
+    "titleZh": "Oracle 將賭注押在 OpenAI 上嗎？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+    "image": null,
+    "pushedAt": "2026-12-15T04:27:55.878Z"
   }
 ]
