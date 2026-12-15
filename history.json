@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3",
-    "title": "Stocks slide and dollar surges after Fed signals further rate rises",
-    "titleZh": "聯準會暗示進一步升息後股市下滑，美元飆升",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T06:32:26.899Z"
-  },
-  {
-    "id": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8",
-    "title": "Eleven dead and over 1,700 injured in Serbian arms factory explosions",
-    "titleZh": "塞爾維亞軍工廠爆炸",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T04:28:06.977Z"
-  },
-  {
     "id": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f",
     "title": "Japan grapples with ‘omni-flation’ after decades of cheap living",
     "titleZh": "日本在幾十年的廉價生活後努力應對“全面通膨”",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-energy-outlook--01-bwml/12biz-energy-outlook--01-bwml-mediumSquareAt3X-v2.jpg",
     "pushedAt": "2026-12-15T17:25:36.499Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+    "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+    "titleZh": "盧比奧、萬斯和馬斯克在川普主辦的 G20 晚宴上與俄羅斯總統拉夫羅夫舉行派對",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-russia-rubio-hvtz/15g20-live-russia-rubio-hvtz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T17:26:10.210Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+    "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+    "titleZh": "警方求助於人工智慧，尋求更多工具來幫助解決槍支犯罪",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/DC-AI-BALLISTICS-01-jwpv/DC-AI-BALLISTICS-01-jwpv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T17:26:12.639Z"
   }
 ]
