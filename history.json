@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html",
-    "title": "Donating to Charity Has an Added Bonus This Year: A Tax Deduction",
-    "titleZh": "今年捐款給慈善機構還有額外獎勵：減稅",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/business/11biz-adviser/11biz-adviser-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-15T04:19:14.366Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-11/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude",
-    "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
-    "titleZh": "沙烏地阿拉伯原油在地中海主要港口恢復裝油",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude",
-    "image": null,
-    "pushedAt": "2026-12-11T14:05:02.885Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-11/wells-fargo-sees-more-stock-selling-until-s-p-500-crosses-7-400",
-    "title": "Wells Fargo Sees More Stock Selling Until S&P 500 Crosses 7,400",
-    "titleZh": "富國銀行預計標普 500 指數將繼續拋售至 7,400 點",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/wells-fargo-sees-more-stock-selling-until-s-p-500-crosses-7-400",
-    "image": null,
-    "pushedAt": "2026-12-11T14:08:31.650Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/consumers-overcome-holiday-inflation-headwinds-goldman-video",
     "title": "Resilient Consumers Overcome Holiday Inflation Headwinds: Goldman Sachs",
     "titleZh": "高盛：堅韌的消費者克服假日通膨阻力",
@@ -303,7 +276,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-trump-tariffs-01-bpcf/11dc-trump-tariffs-01-bpcf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T03:52:28.966Z"
+    "pushedAt": "2026-12-15T06:03:48.910Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
@@ -8313,7 +8286,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/japan-s-takaichi-conveys-concerns-to-eu-over-pending-iaa-law",
     "image": null,
-    "pushedAt": "2026-12-15T03:52:54.930Z"
+    "pushedAt": "2026-12-15T06:04:13.136Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/australia-axes-crypto-atm-provider-s-registration-amid-crackdown",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6619e20f-8ebb-4ac0-9bc0-2017e7314ef1.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-15T06:03:21.206Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/opinion/europe-putin-serbia-ukraine.html",
+    "title": "2027 Will Be Europe’s Crucible Year",
+    "titleZh": "2027 年將是歐洲嚴峻的一年",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/opinion/europe-putin-serbia-ukraine.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15stephens-btvj/15stephens-btvj-mediumSquareAt3X-v3.jpg",
+    "pushedAt": "2026-12-15T06:04:40.118Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/india-commerce-minister-piyush-goyal-us-purchases-intention-not-pledge",
+    "title": "India Says $500 Billion US Purchases an Intention, Not a Pledge",
+    "titleZh": "印度稱5000億美元購買美國是出於意圖，而不是承諾",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-commerce-minister-piyush-goyal-us-purchases-intention-not-pledge",
+    "image": null,
+    "pushedAt": "2026-12-15T06:04:43.247Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/india-edible-oil-shortage-el-nino-ships-stranded-storage-tanks",
+    "title": "India’s Rush to Avert Edible Oil Shortage Leaves Ships Stranded",
+    "titleZh": "印度急於避免食用油短缺導致船隻擱淺",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-edible-oil-shortage-el-nino-ships-stranded-storage-tanks",
+    "image": null,
+    "pushedAt": "2026-12-15T06:04:47.775Z"
   }
 ]
