@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/brasilia-em-off",
-    "title": "Brasília em Off",
-    "titleZh": "巴西利亞出發",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/brasilia-em-off",
-    "image": null,
-    "pushedAt": "2026-12-11T13:36:51.917Z"
-  },
-  {
     "id": "https://www.economist.com/china/2026/12/11/drum-tower-newsletter-an-arms-race-in-space",
     "title": "Drum Tower newsletter: An arms race in space",
     "titleZh": "鼓樓通訊：太空軍備競賽",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/f8742877-de1a-4b1b-a0e3-11a919e729c4?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3b592028-0f97-41ef-b400-187d81123d8e.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-15T03:13:20.961Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/09/the-economist-pro-newsletter-will-china-take-all-manufacturing",
+    "title": "The Economist Pro newsletter: Will China take all manufacturing?",
+    "titleZh": "《經濟學人》專業通訊：中國會接手所有製造業嗎？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/09/the-economist-pro-newsletter-will-china-take-all-manufacturing",
+    "image": null,
+    "pushedAt": "2026-12-15T03:13:49.474Z"
   }
 ]
