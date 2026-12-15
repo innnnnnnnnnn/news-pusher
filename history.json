@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13",
-    "title": "Is India’s bet on data centres too much?",
-    "titleZh": "印度對資料中心的賭注是否過多？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-12T20:31:34.614Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
     "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
     "titleZh": "聖誕市集排隊的哈利波特與囚徒",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/irregular-triples-valuation-to-1-5-billion-in-fundraising",
     "image": null,
     "pushedAt": "2026-12-15T15:40:12.670Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+    "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+    "titleZh": "來自法國裡維埃拉的坎城市長影響了法國的選舉",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13france-Lisnard-01-cbjz/13france-Lisnard-01-cbjz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T15:40:40.795Z"
   }
 ]
