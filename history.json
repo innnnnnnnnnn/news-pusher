@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/0nwxmanzm",
-    "title": "What the Old Internet Was and Why It Was Better",
-    "titleZh": "舊互聯網是什麼以及為什麼它更好",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/0nwxmanzm?ref=rss",
-    "image": "https://cdn.flipso.com/p/0nwxmanzm_square.jpg",
-    "pushedAt": "2026-12-14T16:09:13.395Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-12/nasdaq-ceo-pushes-for-global-effort-to-fight-fraud-video",
     "title": "Nasdaq CEO Pushes for Global Effort to Fight Fraud",
     "titleZh": "納斯達克執行長推動全球努力打擊欺詐",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/opinion-the-cyberattacks-flood-is-just-beginning-video",
     "image": null,
     "pushedAt": "2026-12-15T18:56:02.990Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html",
+    "title": "Deadly Explosion Comes as Serbia Awaits a New Government",
+    "titleZh": "塞爾維亞等待新政府之際發生致命爆炸",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-politics-zgkc/12serbia-explosion-politics-zgkc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T18:56:32.337Z"
   }
 ]
