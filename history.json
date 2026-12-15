@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
-    "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
-    "titleZh": "最後的中期選舉：週六路易斯安那州眾議院決選的訊息。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
-    "image": "https://static01.nyt.com/images/2026/12/12/us/12pol-louisiana-wtw/12pol-louisiana-wtw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-13T01:23:59.538Z"
-  },
-  {
     "id": "https://flipso.com/p/lh2kegj0w",
     "title": "Fingers on One Hand",
     "titleZh": "一隻手的手指",
@@ -681,7 +672,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d527a12a-28cf-4497-a8c2-d95828b584ce?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T18:10:10.113Z"
+    "pushedAt": "2026-12-15T20:29:37.123Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
@@ -6972,7 +6963,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-science-winners-promo-gjwk/15nat-science-winners-promo-gjwk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T18:09:45.013Z"
+    "pushedAt": "2026-12-15T20:29:12.439Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-15/wall-street-s-new-problem-is-too-much-stock",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/one-rock-weighs-potential-bid-for-gerresheimer",
     "image": null,
     "pushedAt": "2026-12-15T20:28:44.516Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users",
+    "title": "Microsoft’s AI Copilot Passes 80 Million Active Weekly Users",
+    "titleZh": "微軟 AI Copilot 每週活躍用戶數突破 8,000 萬",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users",
+    "image": null,
+    "pushedAt": "2026-12-15T20:30:03.871Z"
   }
 ]
