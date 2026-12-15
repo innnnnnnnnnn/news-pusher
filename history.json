@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
-    "title": "America’s packaging giant is back in its box",
-    "titleZh": "美國包裝大廠重回巔峰",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
-    "image": null,
-    "pushedAt": "2026-12-15T09:17:50.417Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-video",
     "title": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold",
     "titleZh": "隨著人工智慧儲蓄的興起，高盛計劃削減初級銀行家的招聘",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/b4cdd186-40ce-4828-99c4-399121632a14",
     "image": null,
     "pushedAt": "2026-12-15T09:30:50.249Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+    "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+    "titleZh": "駭客洩露了哈利王子、比爾蓋茲和更多領導人的護照詳細信息",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-passports-tgwk/11xp-passports-tgwk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T09:31:19.184Z"
   }
 ]
