@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/9ae0a86f-c0d3-494b-848e-810a47b06fdc",
-    "title": "Iran is losing control of its proxies",
-    "titleZh": "伊朗正失去對其代理人的控制",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/9ae0a86f-c0d3-494b-848e-810a47b06fdc",
-    "image": null,
-    "pushedAt": "2026-12-13T19:28:55.877Z"
-  },
-  {
     "id": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
     "title": "AI boom drives record rise in computer prices",
     "titleZh": "人工智慧熱潮推動電腦價格創紀錄上漲",
@@ -6243,7 +6234,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-plane-collision-handout/15xp-plane-collision-handout-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-15T20:05:33.292Z"
+    "pushedAt": "2026-12-15T22:21:19.156Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/ipo-backlog-builds-in-europe-after-bleak-year-for-new-listings",
@@ -7138,12 +7129,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
-    "title": "US Stocks Decline on Rate Hike Fears; Oracle Up on Earnings",
+    "title": "US Stocks Tumble on Rate Hike Fears; Oracle Up on Earnings",
     "titleZh": "甲骨文增強人工智慧貿易樂觀情緒，美國股指期貨上漲",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
     "image": null,
-    "pushedAt": "2026-12-15T20:05:58.700Z"
+    "pushedAt": "2026-12-15T22:21:44.925Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
     "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00-PROJECTS-175-PARIS-ARCHIVES-BURGESS-11-bgcj/00-PROJECTS-175-PARIS-ARCHIVES-BURGESS-11-bgcj-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-15T22:20:51.096Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+    "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap",
+    "titleZh": "由於聯準會升息押注堅定，亞洲股市將下跌：市場結束",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+    "image": null,
+    "pushedAt": "2026-12-15T22:22:11.805Z"
   }
 ]
