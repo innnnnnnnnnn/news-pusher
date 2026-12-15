@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-11/india-ipo-fundraising-hits-record-for-third-straight-year",
-    "title": "India IPO Fundraising Hits Record for Third Straight Year",
-    "titleZh": "印度IPO募款量連續第三年創歷史新高",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/india-ipo-fundraising-hits-record-for-third-straight-year",
-    "image": null,
-    "pushedAt": "2026-12-11T11:47:30.966Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-11/uk-wage-settlements-are-forecast-to-soften-boe-survey-shows",
-    "title": "BOE Surveys Show Wages, Inflation Expectations Are Under Control",
-    "titleZh": "英國央行調查顯示薪資和通膨預期均受到控制",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/uk-wage-settlements-are-forecast-to-soften-boe-survey-shows",
-    "image": null,
-    "pushedAt": "2026-12-12T08:54:30.232Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-    "title": "What to Know About the U.S. Blockade of Cuba",
-    "titleZh": "關於美國對古巴的封鎖需要了解什麼",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Cuba-WTK-bptw/11int-Cuba-WTK-bptw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T02:24:30.101Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
-    "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
-    "titleZh": "川普在12月會議前致函聯準會官員敦促降息",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T14:28:18.729Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
     "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
     "titleZh": "基輔汽車炸彈爆炸，烏克蘭首都發生新型襲擊",
@@ -8998,5 +8962,41 @@
     "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-15T04:25:40.774Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/rakuten-s-credit-risk-jumps-the-most-among-major-japanese-firms",
+    "title": "Rakuten’s Credit Risk Jumps the Most Among Major Japanese Firms",
+    "titleZh": "樂天的信用風險在日本主要企業中增幅最大",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/rakuten-s-credit-risk-jumps-the-most-among-major-japanese-firms",
+    "image": null,
+    "pushedAt": "2026-12-15T04:26:11.783Z"
+  },
+  {
+    "id": "https://flipso.com/p/7qvqwmt2u",
+    "title": "Long and lovely lava valleys on Luna: A human-curated & created web gallery against the…",
+    "titleZh": "月球上漫長而可愛的熔岩山谷：一個人工策劃和創建的網絡畫廊，反對...",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/7qvqwmt2u?ref=rss",
+    "image": "https://cdn.flipso.com/p/7qvqwmt2u_square.jpg",
+    "pushedAt": "2026-12-15T04:26:17.393Z"
+  },
+  {
+    "id": "https://flipso.com/p/47lp6skfo",
+    "title": "Two Notes for the Front Door: The Deep History of a Door Chime",
+    "titleZh": "前門的兩個注意事項：門鈴的深厚歷史",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/47lp6skfo?ref=rss",
+    "image": "https://cdn.flipso.com/p/47lp6skfo_square.jpg",
+    "pushedAt": "2026-12-15T04:26:22.121Z"
+  },
+  {
+    "id": "https://flipso.com/p/hyk9a32q3",
+    "title": "The Yorkshire food expert travelling Europe tasting new cheeses",
+    "titleZh": "約克郡食品專家遊歷歐洲品嚐新乳酪",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/hyk9a32q3?ref=rss",
+    "image": "https://cdn.flipso.com/p/hyk9a32q3_square.jpg",
+    "pushedAt": "2026-12-15T04:26:27.376Z"
   }
 ]
