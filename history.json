@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/power-on-amazon-s-panay-on-plans-for-a-mobile-alexa-video",
-    "title": "Power On: Amazon’s Panos Panay on Plans to Take Alexa Mobile",
-    "titleZh": "啟動：亞馬遜的 Panos Panay 計畫推出 Alexa Mobile",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/power-on-amazon-s-panay-on-plans-for-a-mobile-alexa-video",
-    "image": null,
-    "pushedAt": "2026-12-12T04:49:38.312Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
     "title": "Inside the Tumult at New York Public Radio",
     "titleZh": "紐約公共廣播電台的騷動內部",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/kazakh-central-bank-to-deploy-up-to-3-billion-for-growth-plan",
     "image": null,
     "pushedAt": "2026-12-15T12:05:09.429Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+    "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+    "titleZh": "馬裡蘭州因失業系統遭受網路攻擊而宣布進入緊急狀態",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-unemployment-cvpj/11dc-unemployment-cvpj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T12:05:37.781Z"
   }
 ]
