@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html",
-    "title": "House Passes Farm Bill, but Its Fate Remains Uncertain",
-    "titleZh": "眾議院通過農業法案，但其命運仍不確定",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-farm-bill.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-farmbill-gvpb/11dc-farmbill-gvpb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T19:54:05.597Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/nyc-lawmakers-say-mamdani-underestimates-revenue-by-7-5-billion",
     "title": "NYC Lawmakers Project $7.5 Billion in Additional Tax Revenue",
     "titleZh": "紐約市立法者稱 Mamdani 低估收入 75 億美元",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/brussels-latest-startup-lobby-wants-one-european-market-video",
     "image": null,
     "pushedAt": "2026-12-15T09:18:17.560Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/12/09/why-karachi-one-of-the-worlds-least-liveable-cities-keeps-growing",
+    "title": "Why Karachi, one of the world’s least liveable cities, keeps growing",
+    "titleZh": "為什麼卡拉奇這個世界上最不適合居住的城市之一卻不斷成長",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/12/09/why-karachi-one-of-the-worlds-least-liveable-cities-keeps-growing",
+    "image": null,
+    "pushedAt": "2026-12-15T09:18:45.387Z"
   }
 ]
