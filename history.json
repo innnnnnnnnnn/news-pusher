@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
-    "title": "Reading the Fed’s Projections Like a Pro.",
-    "titleZh": "像專業人士一樣解讀聯準會的預測。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
-    "image": null,
-    "pushedAt": "2026-12-12T08:09:22.612Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-10-cut-in-jr-hiring-as-ai-takes-over-tasks-video",
-    "title": "Goldman Eyes 10% Cut in Junior Hiring as AI Takes Over Tasks",
-    "titleZh": "隨著人工智慧接管工作，高盛計劃削減 10% 的初級員工招聘",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-10-cut-in-jr-hiring-as-ai-takes-over-tasks-video",
-    "image": null,
-    "pushedAt": "2026-12-11T21:25:02.891Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update",
     "title": "OpenAI Unveils New Astra AI Model After Backlash to Prior Update",
     "titleZh": "OpenAI 在對先前更新的強烈反對後推出新的 Astra AI 模型",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-science-winners-promo-gjwk/15nat-science-winners-promo-gjwk-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-15T11:01:50.339Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-15/wall-street-s-new-problem-is-too-much-stock",
+    "title": "Wall Street’s New Problem Is Too Much Stock",
+    "titleZh": "華爾街的新問題是庫存太多",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/wall-street-s-new-problem-is-too-much-stock",
+    "image": null,
+    "pushedAt": "2026-12-15T11:02:21.293Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/features/2026-12-15/us-shale-turns-to-deep-oil-drilling-to-defend-energy-dominance",
+    "title": "US Shale Turns to Deep Oil Drilling to Defend Energy Dominance",
+    "titleZh": "美國頁岩轉向深層石油鑽探捍衛能源主導地位",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/features/2026-12-15/us-shale-turns-to-deep-oil-drilling-to-defend-energy-dominance",
+    "image": null,
+    "pushedAt": "2026-12-15T11:02:26.807Z"
   }
 ]
