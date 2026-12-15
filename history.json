@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/where-to-eat-in-london-this-christmas-video",
-    "title": "Where to Eat in London When the Christmas Crowds Get Too Much",
-    "titleZh": "今年聖誕節倫敦哪裡吃飯（影片）",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/where-to-eat-in-london-this-christmas-video",
-    "image": null,
-    "pushedAt": "2026-12-11T20:30:51.236Z"
-  },
-  {
-    "id": "https://www.ft.com/content/fba8c5b7-1444-4304-bedf-9041e8dc33be",
-    "title": "John Healey vows to watch UK fuel retailers ‘like a hawk’",
-    "titleZh": "約翰·希利發誓要「像鷹一樣」關注英國燃料零售商",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/fba8c5b7-1444-4304-bedf-9041e8dc33be?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-15T05:23:55.782Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
-    "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
-    "titleZh": "川普針對聯準會理事的律師擔心司法部計劃“伏擊”",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cook-lvfb/11dc-cook-lvfb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T07:41:03.077Z"
-  },
-  {
     "id": "https://www.ft.com/content/8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad",
     "title": "Space is becoming the next battlefield",
     "titleZh": "太空正在成為下一個戰場",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/uniqa-agrees-to-buy-majority-stake-in-turkish-insurer-hepiyi",
     "image": null,
     "pushedAt": "2026-12-15T10:04:16.887Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html",
+    "title": "Airport Strikes in Europe: What to Know About Potential Delays and Cancellations",
+    "titleZh": "歐洲機場罷工：關於潛在延誤和取消的信息",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15Trav-Europe-Strikes-explainer-vpmq/15Trav-Europe-Strikes-explainer-vpmq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T10:04:48.217Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/business/factories-defense-department-cyber-standards.html",
+    "title": "Small Factories Struggle to Meet Defense Department Cyber Standards",
+    "titleZh": "小工廠努力滿足國防部網路標準",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/business/factories-defense-department-cyber-standards.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-defense-cybersecurity-01-chkt/14biz-defense-cybersecurity-01-chkt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T10:04:52.912Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
+    "title": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.",
+    "titleZh": "媒體就是技術，技術就是媒體。這對你是否有好處是一個懸而未決的問題。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/business/00biz-mediated/00biz-mediated-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T10:04:57.239Z"
   }
 ]
