@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
-    "title": "Fears Loom Among American Muslims After Mosque Shooting in Milwaukee",
-    "titleZh": "密爾瓦基清真寺槍擊事件後，美國穆斯林陷入恐懼",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
-    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12nat-muslim-worries-lhqj/12nat-muslim-worries-lhqj-mediumSquareAt3X-v3.jpg",
-    "pushedAt": "2026-12-13T10:58:47.295Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/12/world/europe/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows.html",
     "title": "Serbia’s arms industry for years sold to Ukraine’s military, an audit shows.",
     "titleZh": "審計顯示，塞爾維亞的軍火工業多年來一直出售給烏克蘭軍方。",
@@ -3201,7 +3192,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-bp-north-sea-mqzk/14biz-bp-north-sea-mqzk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T17:23:38.764Z"
+    "pushedAt": "2026-12-15T19:52:07.238Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/cooling-inflation-key-for-europe-markets-goldman-s-bell-video",
@@ -8353,12 +8344,12 @@
   },
   {
     "id": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45",
-    "title": "UK court rejects Mercuria’s challenge to Hormuz freight benchmark",
+    "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
     "titleZh": "英國法院駁回摩科瑞對霍爾木茲貨運基準的質疑",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T17:24:05.605Z"
+    "pushedAt": "2026-12-15T19:52:31.551Z"
   },
   {
     "id": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7",
@@ -8366,8 +8357,8 @@
     "titleZh": "帝國品牌拒絕奧馳亞和日本菸草的收購要約",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-15T17:24:09.690Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb0e06ba7-d26b-48d4-b164-d7966f0c413a.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-15T19:52:56.832Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
@@ -8376,7 +8367,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html",
     "image": "https://static01.nyt.com/images/2026/12/14/business/12Biz-How-TIAA/12Biz-How-TIAA-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-15T17:24:38.954Z"
+    "pushedAt": "2026-12-15T19:53:22.278Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
@@ -8385,7 +8376,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
     "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13bizsun-grid-qzjc/13bizsun-grid-qzjc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T17:25:08.340Z"
+    "pushedAt": "2026-12-15T19:53:46.751Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/any-fraud-will-be-seen-onchain-figure-ceo-video",
     "image": null,
     "pushedAt": "2026-12-15T19:50:22.650Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-15/bitcoin-faithful-lose-their-religion-cash-out-video",
+    "title": "Bitcoin Faithful Lose Their Religion, Cash Out",
+    "titleZh": "比特幣忠實者失去宗教信仰，套現",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/bitcoin-faithful-lose-their-religion-cash-out-video",
+    "image": null,
+    "pushedAt": "2026-12-15T19:54:14.253Z"
   }
 ]
