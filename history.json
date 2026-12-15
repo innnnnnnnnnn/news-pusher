@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/8b1f6c61-e9e6-4171-a8c7-925eb082caeb",
-    "title": "The problem with the ‘big money’ Christmas gift",
-    "titleZh": "「大筆錢」聖誕禮物的問題",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/8b1f6c61-e9e6-4171-a8c7-925eb082caeb",
-    "image": null,
-    "pushedAt": "2026-12-13T03:48:08.117Z"
-  },
-  {
-    "id": "https://www.ft.com/content/d54b3636-d94d-497c-b748-77877b943adf",
-    "title": "Lawrence Abu Hamdan, the ‘detective of sound’, leads a listening tour of London",
-    "titleZh": "「聲音偵探」勞倫斯·阿布·哈姆丹帶領倫敦聆聽之旅",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d54b3636-d94d-497c-b748-77877b943adf",
-    "image": null,
-    "pushedAt": "2026-12-13T03:48:32.699Z"
-  },
-  {
     "id": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45",
     "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
     "titleZh": "Anthropic 的早期支持者指責人工智慧實驗室將利潤置於安全之上",
@@ -2688,7 +2670,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space",
     "image": null,
-    "pushedAt": "2026-12-15T13:57:50.225Z"
+    "pushedAt": "2026-12-15T16:13:09.932Z"
   },
   {
     "id": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
@@ -2697,7 +2679,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
     "image": null,
-    "pushedAt": "2026-12-15T13:58:14.641Z"
+    "pushedAt": "2026-12-15T16:13:34.549Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/nab-sees-rba-cutting-rates-to-3-85-next-year-starting-in-may",
@@ -4722,7 +4704,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
     "image": null,
-    "pushedAt": "2026-12-15T13:58:39.598Z"
+    "pushedAt": "2026-12-15T16:13:59.919Z"
   },
   {
     "id": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e",
@@ -8079,7 +8061,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/ai-agent-wars-could-leave-consumers-with-fewer-choices",
     "image": null,
-    "pushedAt": "2026-12-15T13:57:23.967Z"
+    "pushedAt": "2026-12-15T16:12:44.337Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/blackrock-warns-nigeria-election-poses-risk-to-credit-profile",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/ai-financing-frenzy-upends-20-year-stock-market-squeeze-video",
     "image": null,
     "pushedAt": "2026-12-15T16:12:16.021Z"
+  },
+  {
+    "id": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972",
+    "title": "Trump-Xi bonhomie conceals deep US-China tensions",
+    "titleZh": "川普與習近平的友善掩蓋了中美之間深刻的緊張關係",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fca40addd-25b4-41b8-a806-d2730d44db57.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-15T16:14:28.398Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-15/chipotle-grill-backlash-cloudflare-moves-on-deal-news-video",
+    "title": "Chipotle Grill Backlash; Cloudflare Moves on Deal News | Stock Movers",
+    "titleZh": "Chipotle 烤架反彈； Cloudflare 推進交易新聞 |庫存搬運工",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/chipotle-grill-backlash-cloudflare-moves-on-deal-news-video",
+    "image": null,
+    "pushedAt": "2026-12-15T16:14:33.699Z"
   }
 ]
