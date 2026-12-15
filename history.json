@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/2604e18c-4fb1-45b5-b458-b74fc6fea305",
-    "title": "France’s free-market radical taking on Marine Le Pen",
-    "titleZh": "法國自由市場激進分子對馬琳·勒龐的挑戰",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/2604e18c-4fb1-45b5-b458-b74fc6fea305?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T04:14:21.925Z"
-  },
-  {
     "id": "https://www.ft.com/content/85ddf31e-8496-4bab-ad63-5db2f6920cba",
     "title": "Gadi Eisenkot expected to take more ‘strategic’ approach to Iran",
     "titleZh": "加迪·艾森科特預計將對伊朗採取更具「戰略性」的做法",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-surges-on-ai-cloud-growth-closing-bell-video",
     "image": null,
     "pushedAt": "2026-12-15T21:32:01.767Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+    "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+    "titleZh": "數千人響應內塔尼亞胡的呼籲，抗議以色列新政府",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-protest-topart-01-lqvp/12int-israel-protest-topart-01-lqvp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T21:32:29.781Z"
   }
 ]
