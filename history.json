@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/how-ai-could-be-supercharging-global-cyberattacks-video",
-    "title": "How AI Could Be Supercharging Global Cyberattacks",
-    "titleZh": "人工智慧如何增強全球網路攻擊",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/how-ai-could-be-supercharging-global-cyberattacks-video",
-    "image": null,
-    "pushedAt": "2026-12-11T16:12:12.327Z"
-  },
-  {
     "id": "https://www.ft.com/content/e0a6405f-105a-43d4-bb88-d8de8ac66708",
     "title": "UK chip entrepreneur behind Graphcore launches new venture",
     "titleZh": "Graphcore 背後的英國晶片創業家推出新企業",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/xi-arrives-for-g20-banquet-dinner-at-mar-a-lago-video",
     "image": null,
     "pushedAt": "2026-12-15T02:44:38.400Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+    "title": "California Supreme Court Weighs Newsom Death Row Commutations",
+    "titleZh": "加州最高法院權衡紐瑟姆死囚減刑",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14nat-ca-communications-lfmj/14nat-ca-communications-lfmj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T02:55:05.824Z"
   }
 ]
