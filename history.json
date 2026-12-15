@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
-    "title": "Trump Expands Use of Political Appointees Across Federal Government",
-    "titleZh": "川普擴大在聯邦政府中使用政治任命人員",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
-    "image": "https://static01.nyt.com/images/2026/12/10/us/dc-appointees-top/dc-appointees-top-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-12T23:56:09.725Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
     "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
     "titleZh": "墮胎權支持者在中期選舉後看到新的機會",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/starlink-set-sights-on-wireless-market-video",
     "image": null,
     "pushedAt": "2026-12-15T17:34:58.707Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-15/trump-downplays-expectations-for-xi-dinner-at-g20-video",
+    "title": "Trump Downplays Expectations for Xi Dinner at G20",
+    "titleZh": "川普淡化對習近平 G20 晚宴的期望",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/trump-downplays-expectations-for-xi-dinner-at-g20-video",
+    "image": null,
+    "pushedAt": "2026-12-15T17:36:44.096Z"
   }
 ]
