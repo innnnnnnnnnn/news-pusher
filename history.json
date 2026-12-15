@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html",
-    "title": "Trump Inaugural Fund Moved Nearly $170 Million to His Library",
-    "titleZh": "川普就職基金將近 1.7 億美元轉移到他的圖書館",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-trump-library-qjgw/11dc-trump-library-qjgw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-11T20:28:43.233Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/power-on-amazon-s-bet-on-humanoid-robots",
-    "title": "Power On: Amazon’s Bet on Humanoid Robots",
-    "titleZh": "啟動：亞馬遜押注人形機器人",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/power-on-amazon-s-bet-on-humanoid-robots",
-    "image": null,
-    "pushedAt": "2026-12-12T09:49:39.636Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/we-have-to-change-the-60-40-model-pwc-s-crow-video",
-    "title": "We Have to Change The 60/40 Model: PwC’s Crow",
-    "titleZh": "我們必須改變 60/40 模型：普華永道的 Crow",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/we-have-to-change-the-60-40-model-pwc-s-crow-video",
-    "image": null,
-    "pushedAt": "2026-12-11T20:43:46.919Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/private-credit-has-to-come-to-new-reckoning-crow-video",
     "title": "Private Credit Has To Come To ‘New Reckoning: Crow",
     "titleZh": "私人信貸必須進行“新清算：Crow”",
@@ -6792,7 +6765,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/n2euvf9k5?ref=rss",
     "image": "https://cdn.flipso.com/p/n2euvf9k5_square.jpg",
-    "pushedAt": "2026-12-15T10:06:01.325Z"
+    "pushedAt": "2026-12-15T12:25:09.269Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/zscaler-ceo-chaudhry-on-crowdstrike-deal-video",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/stocks-rise-after-oracle-results-g-20-summit-day-2-video",
     "image": null,
     "pushedAt": "2026-12-15T12:24:41.150Z"
+  },
+  {
+    "id": "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c",
+    "title": "Whoever masters AI phobia will succeed Trump",
+    "titleZh": "誰克服了人工智慧恐懼症，誰就能接替川普",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F66959639-160d-459c-a8c4-7f2ddf420903.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-15T12:25:37.691Z"
+  },
+  {
+    "id": "https://www.ft.com/content/b421feec-566b-4545-9dbc-60070c3d5aaf",
+    "title": "Burnham denies weakening British support for Ukraine",
+    "titleZh": "伯納姆否認英國對烏克蘭的支持減弱",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/b421feec-566b-4545-9dbc-60070c3d5aaf?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F13a841a2-99ff-46d5-b9d3-9eab57c6d800.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-15T12:25:41.572Z"
+  },
+  {
+    "id": "https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6",
+    "title": "IMF to approve fresh funding for Ukraine",
+    "titleZh": "國際貨幣基金組織批准向烏克蘭提供新資金",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F20c14558-cc6f-4755-bcab-bbe7ed17c43c.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-15T12:25:46.236Z"
   }
 ]
