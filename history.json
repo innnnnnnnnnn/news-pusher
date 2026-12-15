@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
-    "title": "Midterms End With Republican Victories in Louisiana House Runoffs",
-    "titleZh": "中期選舉以共和黨在路易斯安那州眾議院決選中獲勝而結束",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
-    "image": null,
-    "pushedAt": "2026-12-13T15:13:49.294Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-13/india-clears-parliament-expansion-law-in-political-win-for-modi",
-    "title": "India Clears Parliament Expansion Law in Political Win for Modi",
-    "titleZh": "印度透過議會擴張法為莫迪贏得政治勝利",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-clears-parliament-expansion-law-in-political-win-for-modi",
-    "image": null,
-    "pushedAt": "2026-12-13T14:30:16.676Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-13/wisetech-s-white-says-plan-in-place-but-he-s-not-retiring-soon",
-    "title": "WiseTech’s White Says Plan in Place But He’s Not Retiring Soon",
-    "titleZh": "慧諮科技的懷特表示計畫已經到位，但他不會很快退休",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-13/wisetech-s-white-says-plan-in-place-but-he-s-not-retiring-soon",
-    "image": null,
-    "pushedAt": "2026-12-14T03:14:40.750Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
     "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
     "titleZh": "數千人響應內塔尼亞胡的呼籲，抗議以色列新政府",
@@ -8484,7 +8457,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/74e50af6-c43e-48f6-be0c-379688fde6ea?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T19:03:31.346Z"
+    "pushedAt": "2026-12-15T21:21:58.392Z"
   },
   {
     "id": "https://www.ft.com/content/89d4acd9-e09f-41d9-8bc7-6ae5b8d41123",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/d4057925-6f9e-44a5-9596-9017963f7dd1?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-15T21:18:59.685Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html",
+    "title": "Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas",
+    "titleZh": "另一名美國特工在明尼阿波利斯被指控，反對從德克薩斯州引渡",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15minn-charges-castro-charges-1-hbmt/15minn-charges-castro-charges-1-hbmt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T21:22:25.217Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/us/civil-rights-cold-cases-review-board-congress-trump.html",
+    "title": "Trump Holds Power to Decide Future of an Agency Related to Civil Rights Era",
+    "titleZh": "川普有權決定與民權時代相關的機構的未來",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/civil-rights-cold-cases-review-board-congress-trump.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-cold-cases-SWAP-cpkj/15nat-cold-cases-SWAP-cpkj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T21:22:28.233Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-15/the-big-switcheroo-in-markets-this-year",
+    "title": "The Big Switcheroo in Markets This Year",
+    "titleZh": "今年市場的大轉變",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/the-big-switcheroo-in-markets-this-year",
+    "image": null,
+    "pushedAt": "2026-12-15T21:22:31.691Z"
   }
 ]
