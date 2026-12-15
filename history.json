@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/b8a8239e-0deb-4723-98f7-5a9ef1860a07",
-    "title": "A Club Med for nationalists",
-    "titleZh": "民族主義者的 Club Med",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/b8a8239e-0deb-4723-98f7-5a9ef1860a07?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-13T09:15:52.193Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-12/abu-dhabi-wants-wall-street-to-bring-more-than-just-money",
     "title": "Abu Dhabi Wants Wall Street to Bring More Than Just Money",
     "titleZh": "阿布達比希望華爾街帶來的不只是金錢",
@@ -1986,7 +1977,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-China-RareEarths-01-zkph/14Biz-China-RareEarths-01-zkph-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T16:07:22.824Z"
+    "pushedAt": "2026-12-15T18:31:12.059Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-13/australia-mulls-tighter-regulations-for-private-credit-funds",
@@ -4299,7 +4290,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11BIZ-Neoclouds-mzpt/11BIZ-Neoclouds-mzpt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T16:06:57.982Z"
+    "pushedAt": "2026-12-15T18:30:46.879Z"
   },
   {
     "id": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
@@ -7206,7 +7197,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-skorea-ai-kwzp/15xp-skorea-ai-kwzp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T16:06:32.896Z"
+    "pushedAt": "2026-12-15T18:30:22.277Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/senegal-s-president-passes-budget-by-decree-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15Russia-ukraine-exchange-01-gtql/15Russia-ukraine-exchange-01-gtql-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-15T18:29:54.402Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html",
+    "title": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal",
+    "titleZh": "阿肯色州首席大法官對律師考試舞弊醜聞打破沉默",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-arkansas-justice-tmhk/15nat-arkansas-justice-tmhk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T18:31:39.704Z"
   }
 ]
