@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018",
-    "title": "Oil tumbles to four-month low over Iran peace hopes",
-    "titleZh": "伊朗和平希望推動油價跌至四個月低點",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-12T23:52:51.110Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/anthropic-ant-ipo-analyst-recommendations-due-as-ai-stock-fears-linger",
     "title": "Anthropic (ANT) IPO Analyst Recommendations Due as AI Stock Fears Linger",
     "titleZh": "由於人工智慧股票的擔憂揮之不去，Anthropic (ANT) IPO 分析師建議到期",
@@ -4920,7 +4911,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
     "image": null,
-    "pushedAt": "2026-12-15T01:46:51.500Z"
+    "pushedAt": "2026-12-15T04:02:47.852Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
@@ -4929,7 +4920,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
     "image": null,
-    "pushedAt": "2026-12-15T01:47:16.386Z"
+    "pushedAt": "2026-12-15T04:03:13.371Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
@@ -7935,7 +7926,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
     "image": "https://static01.nyt.com/images/2026/09/24/multimedia/00obit-Metuktire-ADV-02-qlvh/00obit-Metuktire-ADV-02-qlvh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T01:47:41.816Z"
+    "pushedAt": "2026-12-15T04:03:39.671Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-s-ipo-stocks-outshine-market-fueling-optimism-for-2027",
     "image": null,
     "pushedAt": "2026-12-15T04:02:18.418Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+    "title": "OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO",
+    "titleZh": "OpenAI 在 IPO 前利用中國廣告公司增加收入",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+    "image": null,
+    "pushedAt": "2026-12-15T04:04:06.802Z"
   }
 ]
