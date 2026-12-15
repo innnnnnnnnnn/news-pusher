@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-open-interest-12-11-2026-video",
-    "title": "AI Jitters Persist as Brent Drops Below $85",
-    "titleZh": "布蘭特原油價格跌破 85 美元，人工智慧的不安情緒持續存在",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-open-interest-12-11-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-11T20:40:01.291Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/executive-dialogue-financing-china-s-transition-video",
-    "title": "Executive Dialogue: Financing China’s Transition",
-    "titleZh": "高階主管對話：為中國轉型提供融資",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/executive-dialogue-financing-china-s-transition-video",
-    "image": null,
-    "pushedAt": "2026-12-11T20:41:40.918Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/yen-hovers-near-levels-strategists-flag-for-intervention-risks",
     "title": "Yen Hovers Near Levels Strategists Flag for Intervention Risks",
     "titleZh": "日圓徘徊在策略師標記的干預風險等級附近",
@@ -5586,7 +5568,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/89664f1a-4c2b-4f86-afa9-efd787585ddb",
     "image": null,
-    "pushedAt": "2026-12-15T07:41:27.647Z"
+    "pushedAt": "2026-12-15T10:06:26.585Z"
   },
   {
     "id": "https://www.ft.com/content/b05eadc0-83ec-4924-8587-a9a260306a46",
@@ -5595,7 +5577,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b05eadc0-83ec-4924-8587-a9a260306a46?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T07:41:52.016Z"
+    "pushedAt": "2026-12-15T10:07:15.864Z"
   },
   {
     "id": "https://www.ft.com/content/b873a70e-4aeb-4c00-a316-ee9db7a20319",
@@ -7215,7 +7197,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/n2euvf9k5?ref=rss",
     "image": "https://cdn.flipso.com/p/n2euvf9k5_square.jpg",
-    "pushedAt": "2026-12-15T07:40:38.672Z"
+    "pushedAt": "2026-12-15T10:06:01.325Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/zscaler-ceo-chaudhry-on-crowdstrike-deal-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cook-lvfb/11dc-cook-lvfb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-15T10:05:32.928Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+    "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+    "titleZh": "美國制裁導致農場癱瘓，古巴農業崩潰",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/world/15int-cuba-food/15int-cuba-food-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T10:07:42.092Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+    "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+    "titleZh": "加迪·艾森科特如何透過陰謀和欺騙成為以色列總理",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-israel-eisenkot-ticktock-1-bfzj/00int-israel-eisenkot-ticktock-1-bfzj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T10:07:45.765Z"
   }
 ]
