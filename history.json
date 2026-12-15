@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0",
-    "title": "Meloni scuppers extension of EU carbon trading system",
-    "titleZh": "梅洛尼阻止歐盟碳交易體系的擴展",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-13T12:44:03.325Z"
-  },
-  {
     "id": "https://www.ft.com/content/19f763aa-bb30-4702-baed-3a87fabbf023",
     "title": "Struggling endowment’s aggressive turnaround bets draw scrutiny",
     "titleZh": "陷入困境的捐贈基金激進的扭轉賭注引起密切關注",
@@ -2220,7 +2211,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
     "image": null,
-    "pushedAt": "2026-12-15T15:33:06.345Z"
+    "pushedAt": "2026-12-15T17:56:09.513Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-canada-letter-pblf/12int-canada-letter-pblf-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-15T17:55:41.533Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html",
+    "title": "Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight",
+    "titleZh": "科技巨頭、億萬富翁和夏奇拉：邁阿密成為 G20 聚光燈下的焦點",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-miami-scene-SWAP-01-gzhv/15nat-miami-scene-SWAP-01-gzhv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T17:56:38.136Z"
   }
 ]
