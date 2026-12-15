@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/a8a8cb6e-5acc-4a75-9c4e-86c8579fa113",
-    "title": "Stockpickers: Chemring, AJ Bell, Topps Tiles",
-    "titleZh": "選股者：Chemring、AJ Bell、Topps Tiles",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a8a8cb6e-5acc-4a75-9c4e-86c8579fa113",
-    "image": null,
-    "pushedAt": "2026-12-13T03:41:12.004Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident",
     "title": "Deloitte US Payroll Data Hacked in September Cyber Incident",
     "titleZh": "德勤美國薪資數據在 9 月網路事件中遭到駭客攻擊",
@@ -7665,7 +7656,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/rakuten-s-credit-risk-jumps-the-most-among-major-japanese-firms",
     "image": null,
-    "pushedAt": "2026-12-15T09:00:09.158Z"
+    "pushedAt": "2026-12-15T11:15:09.322Z"
   },
   {
     "id": "https://flipso.com/p/7qvqwmt2u",
@@ -7674,7 +7665,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/7qvqwmt2u?ref=rss",
     "image": "https://cdn.flipso.com/p/7qvqwmt2u_square.jpg",
-    "pushedAt": "2026-12-15T09:00:35.769Z"
+    "pushedAt": "2026-12-15T11:15:36.232Z"
   },
   {
     "id": "https://flipso.com/p/47lp6skfo",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/nyc-budget-gap-could-hit-12-7-billion-in-ai-bust-comptroller",
     "image": null,
     "pushedAt": "2026-12-15T11:14:41.195Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
+    "title": "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm",
+    "titleZh": "由於黃氏的審查持續不斷，英偉達股價大幅波動",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
+    "image": null,
+    "pushedAt": "2026-12-15T11:16:26.730Z"
   }
 ]
