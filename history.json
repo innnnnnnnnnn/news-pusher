@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/7c4488d2-e88c-427a-8736-9eedf4388bbc",
-    "title": "How often do you pick up a pen?",
-    "titleZh": "你多久拿起一支筆？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/7c4488d2-e88c-427a-8736-9eedf4388bbc?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-13T03:46:54.245Z"
-  },
-  {
     "id": "https://www.ft.com/content/8b1f6c61-e9e6-4171-a8c7-925eb082caeb",
     "title": "The problem with the ‘big money’ Christmas gift",
     "titleZh": "「大筆錢」聖誕禮物的問題",
@@ -8641,12 +8632,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/europe-headed-for-record-monthly-lng-imports-as-demand-surges",
-    "title": "Europe Headed for Record Monthly LNG Imports as Demand Surges",
+    "title": "Europe Heads for Record Monthly LNG Imports as Demand Surges",
     "titleZh": "隨著需求激增，歐洲每月液化天然氣進口量將創下歷史新高",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/europe-headed-for-record-monthly-lng-imports-as-demand-surges",
     "image": null,
-    "pushedAt": "2026-12-15T13:56:26.936Z"
+    "pushedAt": "2026-12-15T16:11:23.471Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
@@ -8655,7 +8646,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
     "image": null,
-    "pushedAt": "2026-12-15T13:56:55.014Z"
+    "pushedAt": "2026-12-15T16:11:48.623Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/us-china-trade-truce-heading-for-extension-ustr-greer-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/private-school-in-rich-tech-enclave-eyes-60-million-muni-sale",
     "image": null,
     "pushedAt": "2026-12-15T16:10:31.242Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-15/ai-financing-frenzy-upends-20-year-stock-market-squeeze-video",
+    "title": "The AI Financing Frenzy Upends a 20-Year Stock-Market Squeeze",
+    "titleZh": "人工智慧融資狂潮顛覆了長達 20 年的股市緊縮局面",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/ai-financing-frenzy-upends-20-year-stock-market-squeeze-video",
+    "image": null,
+    "pushedAt": "2026-12-15T16:12:16.021Z"
   }
 ]
