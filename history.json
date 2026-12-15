@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
-    "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
-    "titleZh": "上訴法院裁定五角大廈懲罰馬克凱利的努力是非法的",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
-    "image": "https://static01.nyt.com/images/2026/07/24/multimedia/00dc-kelly-photo-gwkj/00dc-kelly-photo-gwkj-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-12T10:22:13.573Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/us/american-bar-association-accreditation-trump-administration.html",
     "title": "How Trump’s Move Against Bar Association Accreditation Could Affect Law Education",
     "titleZh": "川普反對律師協會認證的舉動如何影響法律教育",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/alibaba-exec-s-firm-was-alleged-nvidia-smuggler-s-client-video",
     "image": null,
     "pushedAt": "2026-12-15T07:22:12.281Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+    "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
+    "titleZh": "民主黨尋求廢除川普關稅和限制貿易戰的方法",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-trump-tariffs-01-bpcf/11dc-trump-tariffs-01-bpcf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T07:22:40.539Z"
   }
 ]
