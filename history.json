@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c",
-    "title": "US Senate averts shutdown by passing short-term funding bill",
-    "titleZh": "美國參議院通過短期融資法案避免關門",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-13T12:35:21.467Z"
-  },
-  {
-    "id": "https://flipso.com/p/5krlsjnf4",
-    "title": "Detecting unreported random number generator usage in scientific papers and datasets",
-    "titleZh": "檢測科學論文和資料集中未報告的隨機數產生器的使用情況",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/5krlsjnf4?ref=rss",
-    "image": "https://cdn.flipso.com/p/5krlsjnf4_square.jpg",
-    "pushedAt": "2026-12-14T10:06:32.053Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects",
     "title": "Woolworths Shelves Empty as Stores Feel Cyberattack Impact",
     "titleZh": "由於商店感受到網路攻擊的影響，Woolworths 貨架變少",
@@ -1824,7 +1806,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
     "image": null,
-    "pushedAt": "2026-12-15T12:15:11.976Z"
+    "pushedAt": "2026-12-15T14:34:17.270Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
@@ -8998,5 +8980,23 @@
     "url": "https://flipso.com/p/m7d792l6b?ref=rss",
     "image": null,
     "pushedAt": "2026-12-15T14:33:49.685Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/profit-starved-clo-managers-experiment-with-new-deal-structures",
+    "title": "Profit-Starved CLO Managers Experiment With New Deal Structures",
+    "titleZh": "利潤匱乏的 CLO 經理嘗試新交易結構",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/profit-starved-clo-managers-experiment-with-new-deal-structures",
+    "image": null,
+    "pushedAt": "2026-12-15T14:34:45.430Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates",
+    "title": "Mercuria Loses Case Over Baltic Exchange Iran War Tanker Rates",
+    "titleZh": "摩科瑞在波羅的海交易所伊朗戰爭油輪費率案中敗訴",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates",
+    "image": null,
+    "pushedAt": "2026-12-15T14:34:49.385Z"
   }
 ]
