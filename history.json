@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-    "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
-    "titleZh": "加里寧格勒，波羅的海上的俄羅斯飛地如何成為歐洲的爆發點",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-russia-kaliningrad-plzq/12int-russia-kaliningrad-plzq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T16:48:21.431Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/12/world/europe/weeks-after-an-election-serbia-is-still-awaiting-a-new-government.html",
-    "title": "Weeks after an election, Serbia is still awaiting a new government.",
-    "titleZh": "選舉幾週後，塞爾維亞仍在等待新政府。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/world/europe/weeks-after-an-election-serbia-is-still-awaiting-a-new-government.html",
-    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-politics-zgkc/12serbia-explosion-politics-zgkc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T13:56:34.109Z"
-  },
-  {
-    "id": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674",
-    "title": "Virgin Atlantic latest airline snared in data breach",
-    "titleZh": "維珍航空最新一家航空公司陷入資料洩露",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T03:58:09.832Z"
-  },
-  {
-    "id": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369",
-    "title": "Iran expands attacks to throttle Gulf oil exports",
-    "titleZh": "伊朗擴大襲擊以遏制海灣石油出口",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T04:02:55.291Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-12/congress-faces-year-end-fight-over-defense-and-nvidia-video",
     "title": "Congress Faces Year-End Fight Over Defense and Nvidia",
     "titleZh": "國會面臨國防和英偉達的年終之爭",
@@ -7197,7 +7161,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-passports-tgwk/11xp-passports-tgwk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T16:23:47.718Z"
+    "pushedAt": "2026-12-15T18:49:09.314Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
@@ -7206,7 +7170,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
     "image": null,
-    "pushedAt": "2026-12-15T16:24:12.533Z"
+    "pushedAt": "2026-12-15T18:49:34.256Z"
   },
   {
     "id": "https://flipso.com/p/m5m52m5dq",
@@ -8998,5 +8962,41 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-s-ypf-mulls-restarting-oil-imports-after-9-year-pause",
     "image": null,
     "pushedAt": "2026-12-15T18:48:40.759Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+    "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
+    "titleZh": "英國大使川普備忘錄外洩後下令進行調查",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-uk-ambassador-1-qtvf/15int-uk-ambassador-1-qtvf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T18:50:03.852Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-15/starlink-sets-its-sights-on-the-wireless-market-video",
+    "title": "Starlink Sets Its Sights on the Wireless Market",
+    "titleZh": "Starlink 將目光投向無線市場",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/starlink-sets-its-sights-on-the-wireless-market-video",
+    "image": null,
+    "pushedAt": "2026-12-15T18:50:08.555Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-15/method-security-ceo-ai-cyber-defenses-need-an-overhaul-video",
+    "title": "Method Security CEO: AI Cyber Defenses Need an Overhaul",
+    "titleZh": "Method Security CEO：人工智慧網路防禦需要徹底改革",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/method-security-ceo-ai-cyber-defenses-need-an-overhaul-video",
+    "image": null,
+    "pushedAt": "2026-12-15T18:50:14.185Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-15/anthropic-compute-efficiency-sets-it-apart-mizuho-says-video",
+    "title": "Anthropic’s Compute Efficiency Sets It Apart, Mizuho Says",
+    "titleZh": "Mizuho 表示，Anthropic 的運算效率使其與眾不同",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-15/anthropic-compute-efficiency-sets-it-apart-mizuho-says-video",
+    "image": null,
+    "pushedAt": "2026-12-15T18:50:19.030Z"
   }
 ]
