@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6",
-    "title": "Brazil backs ‘big tech tax’, inflaming US tensions",
-    "titleZh": "巴西支持“巨額科技稅”，加劇美國緊張局勢",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-12T09:56:19.675Z"
-  },
-  {
     "id": "https://www.ft.com/content/1b374d81-8985-4cdf-86d8-bd8e6a38ad20",
     "title": "HMRC email blunder reveals higher interest write-off policy",
     "titleZh": "英國稅務海關總署電子郵件錯誤揭示了更高的利息沖銷政策",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/thailand-to-charge-foreign-tourists-13-despite-falling-arrivals",
     "image": null,
     "pushedAt": "2026-12-15T07:10:51.363Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html",
+    "title": "At Least 2 Injured in Plane Collision at J.F.K.",
+    "titleZh": "甘迺迪機場發生飛機相撞事件 至少 2 人受傷",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-collision.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-plane-collision-twpc/15xp-plane-collision-twpc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T07:11:22.149Z"
   }
 ]
