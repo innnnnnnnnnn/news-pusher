@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-    "title": "Families of Detained Scholars in China Look to Trump",
-    "titleZh": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/13SCI-G20-DETAINED-SCHOLARS-01/13SCI-G20-DETAINED-SCHOLARS-01-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T22:45:49.933Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
     "title": "Me, Svalbard and the World’s Last Seeds",
     "titleZh": "Me, Svalbard and the World’s Last Seeds",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/bankers-who-rode-asia-data-center-boom-brace-for-sharp-slowdown",
     "image": null,
     "pushedAt": "2026-12-15T23:06:22.821Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-private-sector-records-sharpest-drop-since-may-2020",
+    "title": "Australia’s Private Sector Records Sharpest Drop Since May 2020",
+    "titleZh": "澳洲私部門創 2020 年 5 月以來最大跌幅",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-private-sector-records-sharpest-drop-since-may-2020",
+    "image": null,
+    "pushedAt": "2026-12-15T23:06:50.984Z"
   }
 ]
