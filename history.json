@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/odd-lots-us-government-got-10-of-intel-is-nvidia-next-video",
-    "title": "Odd Lots: The US Government Got 10% of Intel. Is Nvidia Next?",
-    "titleZh": "奇怪的事情：美國政府獲得了英特爾 10% 的股份。下一個是英偉達嗎？",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/odd-lots-us-government-got-10-of-intel-is-nvidia-next-video",
-    "image": null,
-    "pushedAt": "2026-12-11T20:17:56.319Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
-    "title": "Netflix Is Said to Strike $3.5 Billion World Cup Deal as It Expands Live Sports",
-    "titleZh": "據稱 Netflix 斥資超過 35 億美元購買美國世界盃轉播權",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11Biz-Netflix-FIFA-02-lfck/11Biz-Netflix-FIFA-02-lfck-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T09:58:53.217Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/us-treasury-helps-venezuela-pay-nearly-3-billion-in-idb-debt",
     "title": "US Treasury Helps Venezuela Pay About $3 Billion in IDB Debt",
     "titleZh": "美國財政部幫助委內瑞拉償還近 30 億美元的 IDB 債務",
@@ -3435,7 +3417,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/398381f7-1115-427e-b30b-af6345633b82?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T07:37:43.146Z"
+    "pushedAt": "2026-12-15T10:01:00.779Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html",
@@ -5208,7 +5190,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-israel-eisenkot-iran-mtzg/14int-israel-eisenkot-iran-mtzg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T07:38:32.516Z"
+    "pushedAt": "2026-12-15T10:01:52.104Z"
   },
   {
     "id": "https://www.ft.com/content/1129bac1-bfcb-4162-b94a-2f5c8175fda6",
@@ -7809,7 +7791,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/int-thailand-drugs-promo/int-thailand-drugs-tbwm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T07:39:50.363Z"
+    "pushedAt": "2026-12-15T10:02:18.358Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
@@ -8223,7 +8205,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11db-huang-bftk/11db-huang-bftk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T07:37:18.830Z"
+    "pushedAt": "2026-12-15T10:00:36.263Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/china-s-economy-disappoints-again-in-november-video",
@@ -8232,7 +8214,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/china-s-economy-disappoints-again-in-november-video",
     "image": null,
-    "pushedAt": "2026-12-15T07:38:07.710Z"
+    "pushedAt": "2026-12-15T10:01:26.962Z"
   },
   {
     "id": "https://www.ft.com/content/87e9d3b1-e293-48aa-bb46-1cba41f74101",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/jpmorgan-s-ward-says-some-tech-derating-has-gone-too-far-video",
     "image": null,
     "pushedAt": "2026-12-15T09:54:12.312Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
+    "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
+    "titleZh": "人工智慧.预订了我波多黎各之旅的各个方面。事情是這樣的。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
+    "image": null,
+    "pushedAt": "2026-12-15T10:02:45.038Z"
+  },
+  {
+    "id": "https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html",
+    "title": "Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy",
+    "titleZh": "美國擠壓經濟，古巴面臨飢餓（和機會）",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15vid-cuba-food-fbwq/15vid-cuba-food-fbwq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T10:02:50.623Z"
   }
 ]
