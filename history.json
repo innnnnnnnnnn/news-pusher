@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/92dcb18e-f424-4f96-a080-c6bc40511d61",
-    "title": "Offices are busy again — so why won’t investors buy them?",
-    "titleZh": "辦公室再次忙碌起來——那麼為什麼投資者不購買它們呢？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/92dcb18e-f424-4f96-a080-c6bc40511d61?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-13T22:27:33.422Z"
-  },
-  {
     "id": "https://www.ft.com/content/f24ec7a0-f825-4acd-bb63-b4a200538462",
     "title": "Zombie ETFs lurk in shadow of the boom",
     "titleZh": "殭屍ETF潛伏在繁榮的陰影下",
@@ -8718,7 +8709,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/m7d792l6b?ref=rss",
     "image": null,
-    "pushedAt": "2026-12-15T14:33:49.685Z"
+    "pushedAt": "2026-12-15T16:50:31.500Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/profit-starved-clo-managers-experiment-with-new-deal-structures",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
     "image": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-15T16:50:03.678Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+    "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
+    "titleZh": "因基督徒迫害而逃往美國的男子返回厄立特里亞",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-eritrea-deportation-1-ltwq/15int-eritrea-deportation-1-ltwq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T16:51:00.608Z"
   }
 ]
