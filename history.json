@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/mm3tircdz",
-    "title": "How Diplomats See the World",
-    "titleZh": "外交官如何看待世界",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/mm3tircdz?ref=rss",
-    "image": "https://cdn.flipso.com/p/mm3tircdz_square.jpg",
-    "pushedAt": "2026-12-14T15:25:42.768Z"
-  },
-  {
-    "id": "https://flipso.com/p/4x3ids5co",
-    "title": "Weird & Quirky Websites (2026-12-11)",
-    "titleZh": "奇怪的網站 (2026-12-11)",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/4x3ids5co?ref=rss",
-    "image": "https://cdn.flipso.com/p/4x3ids5co_square.jpg",
-    "pushedAt": "2026-12-14T13:43:02.985Z"
-  },
-  {
     "id": "https://www.ft.com/content/885b01a5-0f47-408f-80d3-9ddf0cec1518",
     "title": "The divisions laid bare on Israel’s streets",
     "titleZh": "以色列街頭的分裂暴露無遺",
@@ -537,7 +519,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
     "image": null,
-    "pushedAt": "2026-12-15T13:34:57.028Z"
+    "pushedAt": "2026-12-15T15:50:22.463Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-12/why-america-s-biggest-law-firms-keep-collapsing-video",
@@ -2310,7 +2292,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html",
     "image": "https://static01.nyt.com/images/2026/12/13/obituaries/13xp-nutribullet-promo-01/13xp-nutribullet-promo-01-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-15T13:34:32.818Z"
+    "pushedAt": "2026-12-15T15:49:58.085Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus",
@@ -6504,7 +6486,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-s-industrial-output-unexpectedly-slows-as-growth-woes-bite",
     "image": null,
-    "pushedAt": "2026-12-15T13:34:08.205Z"
+    "pushedAt": "2026-12-15T15:49:33.532Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/key-takeaways-from-the-g20-so-far-according-to-analyst-video",
@@ -8626,9 +8608,9 @@
     "title": "Trump to meet Xi at G20 in Miami",
     "titleZh": "川普將在邁阿密 G20 峰會上與習近平會面",
     "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af",
+    "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb00a8910-9a40-47c9-af8d-7bd15c066204.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-15T13:33:40.091Z"
+    "pushedAt": "2026-12-15T15:49:08.784Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/bp-trading-profits-average-5-billion-over-past-five-years",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-us-to-deepen-economic-security-ties-under-trade-pact",
     "image": null,
     "pushedAt": "2026-12-15T15:48:40.640Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html",
+    "title": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
+    "titleZh": "他們在矽谷工作，但會飛回來參加期末考。他們是“Vibeschooling”。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00biz-AI-vibeschoolers-01-lgfw/00biz-AI-vibeschoolers-01-lgfw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T15:50:49.748Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/peru-mining-overhaul-risks-driving-thousands-further-underground",
+    "title": "Peru Mining Overhaul Risks Driving Thousands Further Underground",
+    "titleZh": "秘魯礦業大修可能導致數千人進一步進入地下",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/peru-mining-overhaul-risks-driving-thousands-further-underground",
+    "image": null,
+    "pushedAt": "2026-12-15T15:50:52.759Z"
   }
 ]
