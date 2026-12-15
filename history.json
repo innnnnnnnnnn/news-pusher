@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
-    "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
-    "titleZh": "川普希望降低利率。這就是推動他們走得更高的原因。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
-    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-trump-economy-kbgc/09dc-fed-trump-economy-kbgc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-12T08:10:35.644Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/databricks-targets-wall-street-with-new-ai-product-video",
     "title": "Databricks Targets Wall Street With New AI Product",
     "titleZh": "Databricks 推出新人工智慧產品瞄準華爾街",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/latin-america-s-surprise-laggard-is-caught-in-a-rates-bind",
     "image": null,
     "pushedAt": "2026-12-15T11:11:01.534Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
+    "title": "Should America steal technology from foreign firms?",
+    "titleZh": "美國應該從外國公司竊取技術嗎？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
+    "image": null,
+    "pushedAt": "2026-12-15T11:11:31.082Z"
   }
 ]
