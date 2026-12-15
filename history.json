@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30",
-    "title": "Belgian government collapses over budget crisis",
-    "titleZh": "比利時政府因預算危機垮台",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-13T11:10:05.518Z"
-  },
-  {
     "id": "https://www.economist.com/united-states/2026/12/12/a-series-of-sordid-scandals-discredits-american-sports-betting",
     "title": "A series of sordid scandals discredits American sports betting",
     "titleZh": "一系列骯髒醜聞損害了美國體育博彩的聲譽",
@@ -7116,7 +7107,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T17:13:36.596Z"
+    "pushedAt": "2026-12-15T19:41:30.134Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
@@ -7125,7 +7116,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-canada-autos-tgfb/11int-canada-autos-tgfb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T17:14:32.791Z"
+    "pushedAt": "2026-12-15T19:42:19.949Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification",
@@ -7593,7 +7584,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/14e73304-ea6a-46d6-b638-52a7d205f52f?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T17:12:18.039Z"
+    "pushedAt": "2026-12-15T19:40:41.098Z"
   },
   {
     "id": "https://www.bloomberg.com/news/features/2026-12-15/us-cargo-theft-surges-as-crime-rings-target-ai-chips-and-crypto-gear",
@@ -8371,12 +8362,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/icahn-enterprises-downgraded-by-moody-s-on-key-person-risk",
-    "title": "Icahn Enterprises Downgraded by Moody’s On “Key Person Risk”",
+    "title": "Icahn Enterprises Downgraded by Moody’s On ‘Key Person Risk’",
     "titleZh": "穆迪因「關鍵人物風險」下調伊坎企業評級",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/icahn-enterprises-downgraded-by-moody-s-on-key-person-risk",
     "image": null,
-    "pushedAt": "2026-12-15T17:12:44.154Z"
+    "pushedAt": "2026-12-15T19:41:05.631Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/ai-usage-to-value-in-phase-3-of-buildout-says-aguirre-video",
@@ -8385,7 +8376,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/ai-usage-to-value-in-phase-3-of-buildout-says-aguirre-video",
     "image": null,
-    "pushedAt": "2026-12-15T17:14:05.105Z"
+    "pushedAt": "2026-12-15T19:41:54.844Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/companies-are-under-attack-dragonfly-s-hadick-video",
     "image": null,
     "pushedAt": "2026-12-15T19:40:13.348Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/short-term-treasuries-advance-as-s-p-500-slide-spurs-haven-bids",
+    "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
+    "titleZh": "標普 500 指數下滑刺激避險買盤，短期國債上漲",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/short-term-treasuries-advance-as-s-p-500-slide-spurs-haven-bids",
+    "image": null,
+    "pushedAt": "2026-12-15T19:42:45.306Z"
   }
 ]
