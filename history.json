@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735",
-    "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
-    "titleZh": "美國消費者囤積商品並取消航班以應對科技混亂",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T03:22:59.270Z"
-  },
-  {
     "id": "https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0",
     "title": "Meloni scuppers extension of EU carbon trading system",
     "titleZh": "梅洛尼阻止歐盟碳交易體系的擴展",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-surveillance-12-15-2026-video",
     "image": null,
     "pushedAt": "2026-12-15T17:55:12.624Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
+    "title": "Canada’s National Security Shifts to Meet a Brave New World",
+    "titleZh": "加拿大國家安全轉變以迎接美麗新世界",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-canada-letter-pblf/12int-canada-letter-pblf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T17:55:41.533Z"
   }
 ]
