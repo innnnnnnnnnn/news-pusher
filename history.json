@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c",
-    "title": "US officials optimistic about post-Netanyahu Israel",
-    "titleZh": "美國官員對內塔尼亞胡後的以色列持樂觀態度",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa40458ee-5291-4b65-8d0a-1dc3d9e0df98.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-12T03:55:20.876Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/higher-ed-needs-restored-trust-says-dartmouth-president-video",
     "title": "Higher Ed Needs to Restore Trust of American People, Says Dartmouth President",
     "titleZh": "達特茅斯校長表示，高等教育需要恢復美國人民的信任",
@@ -1059,7 +1050,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Venezuela-WTK-ljbg/11int-Venezuela-WTK-ljbg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T06:24:47.933Z"
+    "pushedAt": "2026-12-15T08:47:37.389Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
@@ -2076,7 +2067,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
     "image": "https://static01.nyt.com/images/2026/12/11/science/11sci-pigeon-drones/11sci-pigeon-drones-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T06:24:23.692Z"
+    "pushedAt": "2026-12-15T08:47:12.591Z"
   },
   {
     "id": "https://www.ft.com/content/52363f4f-e124-4c4b-ae1a-701f0e7fcc38",
@@ -2877,7 +2868,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/13SCI-G20-DETAINED-SCHOLARS-01/13SCI-G20-DETAINED-SCHOLARS-01-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T06:25:36.765Z"
+    "pushedAt": "2026-12-15T08:48:27.355Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
@@ -3102,7 +3093,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d527a12a-28cf-4497-a8c2-d95828b584ce?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T06:25:12.373Z"
+    "pushedAt": "2026-12-15T08:48:02.446Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
@@ -8101,12 +8092,12 @@
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
-    "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam",
+    "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
     "titleZh": "美國表示已與印度和越南達成貿易協定",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-trade-deals-qbft/14dc-trade-deals-qbft-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T06:23:59.399Z"
+    "pushedAt": "2026-12-15T08:46:47.889Z"
   },
   {
     "id": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/insight-with-haslinda-amin-12-15-2026-video",
     "image": null,
     "pushedAt": "2026-12-15T08:46:18.314Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/pharma-jewelry-exporters-seen-gaining-from-india-us-trade-deal",
+    "title": "Pharma, Jewelry Exporters Seen Gaining From India, US Trade Deal",
+    "titleZh": "製藥、珠寶出口商從印度和美國貿易協定中獲益",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/pharma-jewelry-exporters-seen-gaining-from-india-us-trade-deal",
+    "image": null,
+    "pushedAt": "2026-12-15T08:48:54.187Z"
   }
 ]
