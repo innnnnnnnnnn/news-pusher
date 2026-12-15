@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c",
-    "title": "‘High-value’ Hargreaves Lansdown customers at risk of scams",
-    "titleZh": "「高價值」Hargreaves Lansdown 客戶面臨詐騙風險",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-12T09:56:43.365Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html",
     "title": "Carnival Agrees to Pay $10.1 Million for Wastewater Violations",
     "titleZh": "嘉年華同意為廢水違規行為支付 1,010 萬美元",
@@ -8470,12 +8461,12 @@
   },
   {
     "id": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d",
-    "title": "Nvidia tells Amazon it can delay chip payments for up to a year",
+    "title": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips",
     "titleZh": "英偉達告訴亞馬遜，它可以將晶片付款推遲最多一年",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-15T05:02:47.829Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F75500a1c-269c-4638-87e8-b2220049362f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-15T07:15:40.791Z"
   },
   {
     "id": "https://www.ft.com/content/fb4051ac-8f6f-4e57-bcc3-42f17c1594b7",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/uk-jobless-rate-rises-wages-slow-before-boe-rates-decision",
     "image": null,
     "pushedAt": "2026-12-15T07:15:12.188Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
+    "title": "Nvidia Lets Amazon Delay AI Chip Payments for Up to a Year, FT Reports",
+    "titleZh": "根據英國《金融時報》報道，英偉達允許亞馬遜將人工智慧晶片付款推遲一年",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
+    "image": null,
+    "pushedAt": "2026-12-15T07:16:08.619Z"
   }
 ]
