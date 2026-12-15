@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73",
-    "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
-    "titleZh": "川普稱普丁同意烏克蘭假期停火",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-13T04:23:03.304Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
-    "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
-    "titleZh": "布盧門撒爾敦促谷歌調查潛在的學校技術“壟斷”",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-google-schools-antitrust-twpv/11biz-google-schools-antitrust-twpv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T09:29:46.900Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-11/opinion-ai-s-unusual-disconnect-video",
     "title": "AI’s Unusual Disconnect",
     "titleZh": "人工智慧異常的脫節",
@@ -3453,7 +3435,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/crh0x93of?ref=rss",
     "image": "https://cdn.flipso.com/p/crh0x93of_square.jpg",
-    "pushedAt": "2026-12-15T07:09:53.432Z"
+    "pushedAt": "2026-12-15T09:32:16.779Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-13/israel-s-eisenkot-plans-to-visit-trump-at-mar-a-lago-next-week",
@@ -8596,12 +8578,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech",
-    "title": "Korea Stocks Sink as Global Rate-Hike Fears Hit Banks and Tech",
+    "title": "Korean Stocks, Won Tumble as Global Rate-Hike Concerns Mount",
     "titleZh": "由於全球升息擔憂打擊銀行和科技業，韓國股市下跌",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech",
     "image": null,
-    "pushedAt": "2026-12-15T07:10:21.454Z"
+    "pushedAt": "2026-12-15T09:32:42.752Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/thailand-to-charge-foreign-tourists-13-despite-falling-arrivals",
@@ -8998,5 +8980,23 @@
     "url": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
     "image": null,
     "pushedAt": "2026-12-15T09:31:48.223Z"
+  },
+  {
+    "id": "https://flipso.com/p/m5m52m5dq",
+    "title": "Why Scientists Can’t Recreate the Sound of Stradivarius Violins: The Mystery of Their…",
+    "titleZh": "為什麼科學家無法重現史特拉底瓦里小提琴的聲音：他們的秘密...",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/m5m52m5dq?ref=rss",
+    "image": "https://cdn.flipso.com/p/m5m52m5dq_square.jpg",
+    "pushedAt": "2026-12-15T09:33:10.915Z"
+  },
+  {
+    "id": "https://flipso.com/p/e7kdmbgop",
+    "title": "Mecari — Japanese pronunciation & pitch accent predictor",
+    "titleZh": "Mecari — 日文發音和音高口音預測器",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/e7kdmbgop?ref=rss",
+    "image": null,
+    "pushedAt": "2026-12-15T09:33:14.982Z"
   }
 ]
