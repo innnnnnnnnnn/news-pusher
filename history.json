@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-12/congress-faces-year-end-fight-over-defense-and-nvidia-video",
-    "title": "Congress Faces Year-End Fight Over Defense and Nvidia",
-    "titleZh": "國會面臨國防和英偉達的年終之爭",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-12/congress-faces-year-end-fight-over-defense-and-nvidia-video",
-    "image": null,
-    "pushedAt": "2026-12-13T05:07:59.587Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
     "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
     "titleZh": "比特幣忠實信徒正在失去他們的宗教信仰並套現",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/anthropic-compute-efficiency-sets-it-apart-mizuho-says-video",
     "image": null,
     "pushedAt": "2026-12-15T18:50:19.030Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+    "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+    "titleZh": "加里寧格勒，波羅的海上的俄羅斯飛地如何成為歐洲的爆發點",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-russia-kaliningrad-plzq/12int-russia-kaliningrad-plzq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-15T18:50:47.459Z"
   }
 ]
