@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc",
-    "title": "UK Atomic Energy Authority hit by cyber incident",
-    "titleZh": "英國原子能管理局遭遇網路事件",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T04:52:00.406Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
     "title": "Nvidia’s Business Model Faces Major Overhaul",
     "titleZh": "英偉達的商業模式面臨重大改革",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/15/opinion/medical-diagnosis-suffering-relief.html",
     "image": "https://static01.nyt.com/images/2026/12/15/opinion/15Levinovitz-image/15Levinovitz-image-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-15T18:35:11.238Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
+    "title": "Checks and Balance newsletter: Medicare for Some",
+    "titleZh": "檢查與平衡時事通訊：某些人的醫療保險",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
+    "image": null,
+    "pushedAt": "2026-12-15T18:35:39.863Z"
   }
 ]
