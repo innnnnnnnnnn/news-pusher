@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/china/2026/12/07/china-is-opening-up-to-the-world-30-days-at-a-time",
-    "title": "China is opening up to the world, 30 days at a time",
-    "titleZh": "中國向世界開放30天",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/china/2026/12/07/china-is-opening-up-to-the-world-30-days-at-a-time",
-    "image": null,
-    "pushedAt": "2026-12-14T16:13:29.415Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-counts-on-le-pen-not-ousting-him-over-budget-move",
     "title": "Le Pen Drops Threat to Topple Premier, Easing France Budget Path",
     "titleZh": "法國總理指望勒龐不會因預算變動而罷免他",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/uk-water-firms-get-3-1-billion-spending-boost-ahead-of-reforms",
     "image": null,
     "pushedAt": "2026-12-15T07:36:21.224Z"
+  },
+  {
+    "id": "https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e",
+    "title": "South Korea takes on ChatGPT with its own free AI service",
+    "titleZh": "韓國推出免費人工智慧服務挑戰ChatGPT",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-15T07:36:51.530Z"
   }
 ]
