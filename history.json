@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
-    "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
-    "titleZh": "一家公司稱其已將鴿子變成了無人機。科學家們大喊冤枉。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/science/11sci-pigeon-drones/11sci-pigeon-drones-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T15:38:31.838Z"
-  },
-  {
     "id": "https://www.ft.com/content/52363f4f-e124-4c4b-ae1a-701f0e7fcc38",
     "title": "Europe becomes net plastics importer as domestic production falls",
     "titleZh": "由於國內產量下降，歐洲成為塑膠淨進口國",
@@ -8420,8 +8411,8 @@
     "titleZh": "英偉達的治理薄弱值得警惕",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/0310604e-8473-45c9-a5a6-9ad4ee3adf57",
-    "image": null,
-    "pushedAt": "2026-12-15T16:37:27.684Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd46dea1a-b4c5-4a6c-bfca-b70a964bd7d3.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-15T19:04:10.068Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/trump-hails-trump-route-as-canada-mexico-pivot-away-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-15T19:03:41.877Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/blackrock-joins-aqr-in-offering-hedge-fund-with-income-tax-break",
+    "title": "BlackRock Joins AQR in Offering Hedge Fund With Income-Tax Break",
+    "titleZh": "貝萊德 (BlackRock) 加入 AQR 提供對沖基金所得稅減免政策",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/blackrock-joins-aqr-in-offering-hedge-fund-with-income-tax-break",
+    "image": null,
+    "pushedAt": "2026-12-15T19:04:37.686Z"
   }
 ]
