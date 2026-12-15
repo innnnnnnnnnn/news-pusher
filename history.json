@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
-    "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
-    "titleZh": "幫助將 MAGA 帶到拉丁美洲的川普盟友",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
-    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00int-bolivia-maga-zjbk/00int-bolivia-maga-zjbk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T08:09:01.706Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
     "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
     "titleZh": "一項新的研究表明，載體蝸牛會主動選擇收集什麼",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/openai-s-skydive-brings-mac-voice-control-privacy-risks-video",
     "image": null,
     "pushedAt": "2026-12-15T00:20:05.752Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/indonesian-bond-yields-at-8-are-luring-more-global-investors",
+    "title": "Indonesian Bond Yields at 8% Are Luring More Global Investors",
+    "titleZh": "印尼 8% 的債券殖利率吸引了更多的全球投資者",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/indonesian-bond-yields-at-8-are-luring-more-global-investors",
+    "image": null,
+    "pushedAt": "2026-12-15T00:24:27.801Z"
   }
 ]
