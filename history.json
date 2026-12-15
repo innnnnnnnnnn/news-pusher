@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-11/fed-to-host-financial-stability-conference-on-may-21-cook-says",
-    "title": "Fed to Host Financial Stability Conference on May 21, Cook Says",
-    "titleZh": "庫克稱聯準會將於 5 月 21 日召開金融穩定會議",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-to-host-financial-stability-conference-on-may-21-cook-says",
-    "image": null,
-    "pushedAt": "2026-12-12T17:34:55.635Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-tech-12-11-2026-video",
-    "title": "Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
-    "titleZh": "Nvidia 加強晶片控制，AI 安全警告增多",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-tech-12-11-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-12T00:05:29.302Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
     "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
     "titleZh": "普丁稱川普釋放了被 ICE 扣押的俄羅斯國家新聞記者",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/us-india-trade-deal-confronts-lingering-distrust-video",
     "image": null,
     "pushedAt": "2026-12-15T12:00:28.065Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-15/lagarde-s-early-exit-clouds-the-ecb-s-rate-outlook",
+    "title": "Lagarde’s Early Exit Clouds the ECB’s Rate Outlook",
+    "titleZh": "拉加德的提前退出給歐洲央行的利率前景蒙上陰影",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/lagarde-s-early-exit-clouds-the-ecb-s-rate-outlook",
+    "image": null,
+    "pushedAt": "2026-12-15T12:00:57.827Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-15/trump-hosting-g20-leaders-summit-and-trade-deals",
+    "title": "Trump hosting G20 leaders summit and trade deals",
+    "titleZh": "川普主持G20領袖峰會並達成貿易協議",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/trump-hosting-g20-leaders-summit-and-trade-deals",
+    "image": null,
+    "pushedAt": "2026-12-15T12:01:02.344Z"
   }
 ]
