@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/zimbabwe-pays-a-further-20-million-in-farm-seizure-compensation",
-    "title": "Zimbabwe Pays a Further $20 Million in Farm Seizure Compensation",
-    "titleZh": "津巴布韋再支付 2000 萬美元農場沒收賠償",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/zimbabwe-pays-a-further-20-million-in-farm-seizure-compensation",
-    "image": null,
-    "pushedAt": "2026-12-14T15:54:22.129Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/canadian-dollar-faces-further-weakness-after-cooling-inflation",
-    "title": "Canadian Dollar Faces Further Weakness After Cooling Inflation",
-    "titleZh": "通膨降溫後加幣面臨進一步疲軟",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/canadian-dollar-faces-further-weakness-after-cooling-inflation",
-    "image": null,
-    "pushedAt": "2026-12-14T15:54:25.025Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/mtn-said-to-weigh-2-5-billion-bid-for-south-africa-s-telkom",
     "title": "MTN Said to Weigh $2.5 Billion Bid for South Africa’s Telkom",
     "titleZh": "據稱 MTN 正在考慮以 25 億美元收購南非 Telkom",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/cd85648d-6aa1-474f-8ea3-7fdfdc9a8b89?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-16T17:48:06.430Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+    "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+    "titleZh": "海地集團襲擊事件揭曉，數千人乘海逃離",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T17:48:35.796Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+    "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+    "titleZh": "總經理福特和福特競相在電池領域追趕中國",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/14biz-ev-battery-01-czvw/14biz-ev-battery-01-czvw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T17:48:40.243Z"
   }
 ]
