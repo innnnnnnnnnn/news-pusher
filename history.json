@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/russian-crude-oil-output-resumed-decline-in-november-opec-says",
-    "title": "Russian Crude Oil Output Resumed Decline in November, OPEC Says",
-    "titleZh": "歐佩克稱俄羅斯11月原油產量恢復下降",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/russian-crude-oil-output-resumed-decline-in-november-opec-says",
-    "image": null,
-    "pushedAt": "2026-12-14T15:29:58.146Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/us-stocks-set-to-rebound-as-investors-brace-for-oracle-earnings",
-    "title": "US Stocks Slide as Bank Shares Tumble on Worries Over Economy",
-    "titleZh": "隨著投資人等待甲骨文財報，美國股市將反彈",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-stocks-set-to-rebound-as-investors-brace-for-oracle-earnings",
-    "image": null,
-    "pushedAt": "2026-12-15T03:22:00.503Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/why-it-s-hard-to-make-quantum-computers-powerful-enough-to-crack-encryption",
     "title": "Why It’s Hard to Make Quantum Computers Powerful Enough to Crack Encryption",
     "titleZh": "為什麼很難讓量子電腦強大到足以破解加密",
@@ -8529,7 +8511,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/somalia-amends-laws-to-allow-for-closed-list-electoral-system",
     "image": null,
-    "pushedAt": "2026-12-16T14:02:42.891Z"
+    "pushedAt": "2026-12-16T16:19:23.188Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-avoiding-responsibility-for-anything-tillis-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-treasuries-slip-on-data-as-yield-curve-extends-steepening",
     "image": null,
     "pushedAt": "2026-12-16T16:18:55.246Z"
+  },
+  {
+    "id": "https://www.ft.com/content/e4715f80-4342-45b8-a383-0fe4e5ed00e0",
+    "title": "How Burnham’s £150 levy could leave the BBC richer but more divisive",
+    "titleZh": "伯納姆的 150 英鎊徵稅如何讓 BBC 變得更富有，但也引發更多分歧",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/e4715f80-4342-45b8-a383-0fe4e5ed00e0?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-16T16:19:48.858Z"
+  },
+  {
+    "id": "https://www.ft.com/content/b853c508-895f-48eb-9dff-b79d9cacdfc4",
+    "title": "Where is France’s ‘Lisnardmania’ going to lead?",
+    "titleZh": "法國的「利斯納德狂熱」將走向何方？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/b853c508-895f-48eb-9dff-b79d9cacdfc4",
+    "image": null,
+    "pushedAt": "2026-12-16T16:19:52.374Z"
   }
 ]
