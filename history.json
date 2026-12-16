@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-    "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-    "titleZh": "重大中斷一個月後，微軟宕機影響了雲端服務",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14xp-microsoft-azure-indogo/14xp-microsoft-azure-indogo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T12:11:32.891Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-top-aluminum-maker-tells-court-refinery-is-low-on-ore",
-    "title": "India’s Top Aluminum Maker Tells Court Refinery Is Low on Ore",
-    "titleZh": "印度最大鋁生產商告訴法院煉油廠礦石不足",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-top-aluminum-maker-tells-court-refinery-is-low-on-ore",
-    "image": null,
-    "pushedAt": "2026-12-14T11:26:21.503Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/us-investor-cox-makes-1-000-gain-on-bending-spoons-bet",
     "title": "US Investor Cox Makes 1,000% Gain on Bending Spoons Bet",
     "titleZh": "美國投資者 Cox 押注彎匙可獲得 1,000% 收益",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-g20-china-01-ghqv/16dc-g20-china-01-ghqv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-16T14:40:03.678Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+    "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+    "titleZh": "以色列於 10 月 7 日開始調查，包括內塔尼亞胡先前的行動",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14israel-enquiry-swap-vqtk/14israel-enquiry-swap-vqtk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T14:40:31.119Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
+    "title": "Apple (AAPL), Micron (MU) Announce $8.5 Billion Deal for 5G Modem Memory",
+    "titleZh": "蘋果 (AAPL) 與美光 (MU) 宣布達成 85 億美元的 5G 數據機記憶體交易",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
+    "image": null,
+    "pushedAt": "2026-12-16T14:40:35.465Z"
   }
 ]
