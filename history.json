@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
-    "title": "How Taiwan built a submarine from scratch",
-    "titleZh": "台灣如何從頭開始建造潛水艇",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
-    "image": null,
-    "pushedAt": "2026-12-16T15:16:52.966Z"
-  },
-  {
     "id": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e",
     "title": "North Sea oil is now in the hands of the B-team",
     "titleZh": "北海石油現在掌握在B隊手中",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/venezuela-creditors-holding-26-billion-in-bonds-seek-debt-talks",
     "image": null,
     "pushedAt": "2026-12-16T17:05:02.746Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+    "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+    "titleZh": "人工智慧面臨的深化挑戰資料中心公司",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11BIZ-Neoclouds-mzpt/11BIZ-Neoclouds-mzpt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T17:05:31.596Z"
   }
 ]
