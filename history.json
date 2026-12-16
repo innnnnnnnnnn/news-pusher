@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
-    "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
-    "titleZh": "Google推出 Gemini AI Agent 與 Meta、OpenAI 競爭",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai",
-    "image": null,
-    "pushedAt": "2026-12-14T19:34:43.457Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/armani-works-on-european-restructuring-plan-ahead-of-stake-sale",
-    "title": "Armani Works on European Restructuring Plan Ahead of Stake Sale",
-    "titleZh": "阿瑪尼在出售股份之前製定歐洲重整計劃",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/armani-works-on-european-restructuring-plan-ahead-of-stake-sale",
-    "image": null,
-    "pushedAt": "2026-12-14T19:37:22.090Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/world-leaders-are-in-florida-for-the-g20-summit-video",
     "title": "World Leaders Are in Florida for the G20 Summit",
     "titleZh": "世界領導人齊聚佛羅裡達參加 G20 峰會",
@@ -7980,7 +7962,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
     "image": null,
-    "pushedAt": "2026-12-16T16:59:32.816Z"
+    "pushedAt": "2026-12-16T19:17:36.267Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
@@ -7989,7 +7971,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14xp-microsoft-azure-indogo/14xp-microsoft-azure-indogo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T16:59:56.245Z"
+    "pushedAt": "2026-12-16T19:18:00.275Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/trump-woos-central-asian-leaders-with-deals-and-g20-prestige",
@@ -8998,5 +8980,23 @@
     "url": "https://www.economist.com/business/2026/12/16/why-nobody-wants-luxury-stocks-this-christmas",
     "image": null,
     "pushedAt": "2026-12-16T19:17:09.458Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-16/ramp-ceo-eyes-ipo-as-valuation-hits-78-billion-video",
+    "title": "Ramp CEO Eyes IPO as Valuation Hits $78 Billion",
+    "titleZh": "估值達到 780 億美元 Ramp 執行長考慮 IPO",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/ramp-ceo-eyes-ipo-as-valuation-hits-78-billion-video",
+    "image": null,
+    "pushedAt": "2026-12-16T19:18:26.426Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-16/janus-henderson-sees-strong-ai-demand-despite-tech-rout-video",
+    "title": "Janus Henderson Sees Strong AI Demand Despite Tech Rout",
+    "titleZh": "儘管技術潰敗，Janus Henderson 仍然看到了強大的人工智慧需求",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/janus-henderson-sees-strong-ai-demand-despite-tech-rout-video",
+    "image": null,
+    "pushedAt": "2026-12-16T19:18:30.726Z"
   }
 ]
