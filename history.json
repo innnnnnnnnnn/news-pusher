@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/1129bac1-bfcb-4162-b94a-2f5c8175fda6",
-    "title": "Labour misunderstands the challenges facing the high street",
-    "titleZh": "工黨誤解了商業街面臨的挑戰",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/1129bac1-bfcb-4162-b94a-2f5c8175fda6?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T17:57:07.141Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget",
     "title": "French Premier Survives No-Confidence Vote in Boost for Budget",
     "titleZh": "法國總理倖免於提振預算的不信任投票",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/brunello-cucinelli-s-investor-website-hit-by-cyberattack",
     "image": null,
     "pushedAt": "2026-12-16T13:34:39.059Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+    "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+    "titleZh": "艾森科特如何在以色列對伊朗的態度問題上與內塔尼亞胡決裂",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-israel-eisenkot-iran-mtzg/14int-israel-eisenkot-iran-mtzg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T13:35:08.461Z"
   }
 ]
