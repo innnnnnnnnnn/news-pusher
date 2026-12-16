@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
-    "title": "Space: the final frontier of war",
-    "titleZh": "太空：戰爭的最後疆域",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
-    "image": null,
-    "pushedAt": "2026-12-16T05:46:42.135Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/tycoon-premji-s-family-office-bets-on-infrastructure-assets",
     "title": "The $20 Billion Premji Family Office Looks Beyond Equities",
     "titleZh": "大亨普雷姆吉的家族辦公室押注基礎設施資產",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/biontech-founders-said-to-seek-stronger-control-of-new-venture",
     "image": null,
     "pushedAt": "2026-12-16T06:32:45.656Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
+    "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
+    "titleZh": "2000 年代加拿大總理保羅馬丁去世，享年 88 歲",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13paul-martin-wbjt/13paul-martin-wbjt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T06:33:14.349Z"
   }
 ]
