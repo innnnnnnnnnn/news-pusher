@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/abu-dhabi-borouge-taps-barclays-citi-morgan-stanley-for-uae-share-sale",
-    "title": "Abu Dhabi: Borouge Taps Barclays, Citi, Morgan Stanley for UAE Share Sale",
-    "titleZh": "阿布達比：博祿利用巴克萊、花旗、摩根士丹利出售阿聯酋股票",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/abu-dhabi-borouge-taps-barclays-citi-morgan-stanley-for-uae-share-sale",
-    "image": null,
-    "pushedAt": "2026-12-14T14:01:46.970Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-s-bell-says-falling-inflation-key-for-european-stocks",
-    "title": "Goldman’s Bell Says Falling Inflation Key For European Stocks",
-    "titleZh": "高盛貝爾稱通膨下降是歐洲股市的關鍵",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-s-bell-says-falling-inflation-key-for-european-stocks",
-    "image": null,
-    "pushedAt": "2026-12-14T11:44:59.706Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-14/attractive-opportunities-in-oversold-stocks-chiavarone-video",
-    "title": "Oversold Stocks Represent Attractive Opportunities, Says Federated’s Chiavarone",
-    "titleZh": "Federated 的 Chiavarone 表示，超賣股票代表著有吸引力的機會",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/attractive-opportunities-in-oversold-stocks-chiavarone-video",
-    "image": null,
-    "pushedAt": "2026-12-14T16:31:28.506Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
-    "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
-    "titleZh": "與伊頓火災有關的公用事業高層將退休",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
-    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-edison-ceo-01-pcfw/10biz-edison-ceo-01-pcfw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T16:31:54.100Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/sugar-rises-most-in-two-months-after-india-eases-import-rules",
     "title": "Sugar Rises Most in Two Months After India Eases Import Rules",
     "titleZh": "印度放寬進口規定後兩個月食糖漲幅最大",
@@ -7197,7 +7161,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/162e7531-0a03-47e5-8197-792b49591e81?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-16T12:21:53.218Z"
+    "pushedAt": "2026-12-16T14:53:11.741Z"
   },
   {
     "id": "https://www.ft.com/content/3cfc59a2-83e5-4160-836f-aa9e9e0d2c22",
@@ -8998,5 +8962,41 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
     "image": null,
     "pushedAt": "2026-12-16T14:52:44.466Z"
+  },
+  {
+    "id": "https://www.ft.com/content/006386b2-a53a-4d03-9504-eed5fc8b60a7",
+    "title": "AI build-out ‘more than twice as expensive as the telecoms bubble’",
+    "titleZh": "人工智慧建設“成本是電信泡沫的兩倍多”",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/006386b2-a53a-4d03-9504-eed5fc8b60a7",
+    "image": null,
+    "pushedAt": "2026-12-16T14:53:37.907Z"
+  },
+  {
+    "id": "https://www.ft.com/content/3818f71a-5d12-41b2-beb2-d4c447a3ed04",
+    "title": "Hearn family explores £1bn-plus sale of boxing and darts empire",
+    "titleZh": "赫恩家族探索以逾10億英鎊出售拳擊和飛鏢帝國",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/3818f71a-5d12-41b2-beb2-d4c447a3ed04?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-16T14:53:41.980Z"
+  },
+  {
+    "id": "https://www.ft.com/content/a56e7e18-a810-452c-a8a0-1aa5c3416342",
+    "title": "Tackling the global energy affordability challenge",
+    "titleZh": "應對全球能源負擔能力挑戰",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/a56e7e18-a810-452c-a8a0-1aa5c3416342",
+    "image": null,
+    "pushedAt": "2026-12-16T14:53:46.763Z"
+  },
+  {
+    "id": "https://www.ft.com/content/44f5285e-5808-483a-b8f8-9fa50b637022",
+    "title": "AI and responsibility: who shoulders the burden?",
+    "titleZh": "人工智慧與責任：誰來負責？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/44f5285e-5808-483a-b8f8-9fa50b637022",
+    "image": null,
+    "pushedAt": "2026-12-16T14:53:49.239Z"
   }
 ]
