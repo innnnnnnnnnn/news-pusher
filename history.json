@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
-    "title": "Anthropic Shares Drop on IPO Lockup Expiry, New OpenAI Model",
-    "titleZh": "Anthropic 股價因鎖倉緊張而下跌，新的 OpenAI 模型",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
-    "image": null,
-    "pushedAt": "2026-12-14T10:38:58.739Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html",
     "title": "The Big A.I. Safety Risk We’re Ignoring",
     "titleZh": "大人工智慧我們忽視的安全風險",
@@ -4389,7 +4380,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15trav-ai-booking-mgvj/15trav-ai-booking-mgvj-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-16T08:48:15.333Z"
+    "pushedAt": "2026-12-16T11:15:02.377Z"
   },
   {
     "id": "https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html",
@@ -7584,7 +7575,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-16/stonepeak-s-naghdy-on-asia-s-ai-infrastructure-build-out-video",
     "image": null,
-    "pushedAt": "2026-12-16T08:48:39.562Z"
+    "pushedAt": "2026-12-16T11:15:28.601Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/india-investors-rank-reform-concerns-above-ai-bofa-survey-says",
     "image": null,
     "pushedAt": "2026-12-16T11:14:34.311Z"
+  },
+  {
+    "id": "https://www.ft.com/content/8f7c6853-e74d-4477-9e65-6ca472567bea",
+    "title": "Ten-year plan will propose spending cuts, says Burnham",
+    "titleZh": "伯納姆表示，十年計畫將提議削減開支",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/8f7c6853-e74d-4477-9e65-6ca472567bea?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-16T11:15:54.403Z"
   }
 ]
