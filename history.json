@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
-    "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
-    "titleZh": "英國石油公司 (BP) 達成 36 億美元協議出售其最後的北海業務",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-bp-north-sea-mqzk/14biz-bp-north-sea-mqzk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T11:39:13.000Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/cooling-inflation-key-for-europe-markets-goldman-s-bell-video",
     "title": "Cooling Inflation Key for Europe Markets, Goldman’s Bell Says",
     "titleZh": "高盛貝爾表示，冷卻通膨是歐洲市場的關鍵",
@@ -3426,7 +3417,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/o1w686qfm?ref=rss",
     "image": "https://cdn.flipso.com/p/o1w686qfm_square.jpg",
-    "pushedAt": "2026-12-16T11:35:40.709Z"
+    "pushedAt": "2026-12-16T14:03:12.391Z"
   },
   {
     "id": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530",
@@ -3435,7 +3426,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-16T11:36:05.635Z"
+    "pushedAt": "2026-12-16T14:03:36.448Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/qatar-appears-to-resume-nearly-all-operable-lng-production-units",
@@ -6180,7 +6171,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
     "image": null,
-    "pushedAt": "2026-12-16T11:37:30.567Z"
+    "pushedAt": "2026-12-16T14:04:24.213Z"
   },
   {
     "id": "https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
@@ -8443,12 +8434,12 @@
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-    "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests",
+    "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
     "titleZh": "艾森科特譴責反政府抗議中針對阿拉伯人的攻擊",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T11:36:32.857Z"
+    "pushedAt": "2026-12-16T14:04:00.212Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/french-premier-survives-no-confidence-vote-in-budget-win",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-avoiding-responsibility-for-anything-tillis-video",
     "image": null,
     "pushedAt": "2026-12-16T14:02:44.821Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
+    "title": "New Legislation Would Prohibit Betting on Drug Trials and Approvals",
+    "titleZh": "新立法將禁止對藥物試驗和批准進行投注",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-drug-wagers-cqpv/16biz-drug-wagers-cqpv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T14:04:50.126Z"
   }
 ]
