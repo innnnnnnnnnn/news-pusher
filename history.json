@@ -1,113 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-14/right-wing-protest-rocks-tel-aviv-video",
-    "title": "Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
-    "titleZh": "內塔尼亞胡誓言在特拉維夫右翼抗議活動中繼續戰鬥",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/right-wing-protest-rocks-tel-aviv-video",
-    "image": null,
-    "pushedAt": "2026-12-14T08:13:00.140Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/taiwan-dollar-tests-decade-long-link-to-greenback-on-stock-rout",
-    "title": "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout",
-    "titleZh": "股市暴跌，新台幣測試與美元長達十年的聯繫",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/taiwan-dollar-tests-decade-long-link-to-greenback-on-stock-rout",
-    "image": null,
-    "pushedAt": "2026-12-14T08:18:18.735Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/japan-sales-tax-cut-plan-approved-by-parliament-aiding-takaichi",
-    "title": "Takaichi Vows to Ensure Bond Market ‘Trust’ as Sales Tax Passed",
-    "titleZh": "日本國會批准銷售稅減免計劃，助力高市",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/japan-sales-tax-cut-plan-approved-by-parliament-aiding-takaichi",
-    "image": null,
-    "pushedAt": "2026-12-14T22:43:57.034Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce",
-    "title": "Soy Falls as Traders Watch G20 Summit for US-China Trade Clarity",
-    "titleZh": "阿根廷展望與烏克蘭「假期」休戰導緻小麥價格延續跌勢",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce",
-    "image": null,
-    "pushedAt": "2026-12-14T20:46:45.982Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
-    "title": "OpenAI Astra 6.3 Off to Strong Start After Earlier Stumble",
-    "titleZh": "OpenAI Astra 6.3 在先前模型遭遇挫折後取得了強勁的開局",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
-    "image": null,
-    "pushedAt": "2026-12-14T15:17:46.597Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
-    "title": "Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further",
-    "titleZh": "隨著大律師事務所進一步整合，霍金路偉律師事務所 (Hogan Lovells) 和卡希爾戈登 (Cahill Gordon) 合併",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
-    "image": "https://static01.nyt.com/images/2026/12/10/business/10Biz-Lawfirm-Merger-1/10Biz-Lawfirm-Merger-1-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T13:01:17.500Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
-    "title": "Emerging-Market Currencies Drop as Fed Rate Path Boosts Dollar",
-    "titleZh": "新興市場股市因科技股反彈而反彈，韓元引領外匯上漲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
-    "image": null,
-    "pushedAt": "2026-12-15T00:03:16.941Z"
-  },
-  {
-    "id": "https://www.ft.com/content/82fca8ee-ecdf-4170-a78f-896cda73e5d0",
-    "title": "Australia’s biggest retailer takes $117mn sales hit from cyber attacks",
-    "titleZh": "澳洲最大零售商因網路攻擊遭受 1.8 億澳元銷售額損失",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/82fca8ee-ecdf-4170-a78f-896cda73e5d0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T20:28:46.687Z"
-  },
-  {
-    "id": "https://www.ft.com/content/8b8464dc-6411-4d90-8bc0-f54f1ef87fb1",
-    "title": "Putin’s virtual return to the G20 poses dilemmas for Europe",
-    "titleZh": "普丁虛擬重返G20為歐洲帶來困境",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/8b8464dc-6411-4d90-8bc0-f54f1ef87fb1?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T13:02:08.939Z"
-  },
-  {
-    "id": "https://www.ft.com/content/bec17da3-9c66-4251-a1e6-48d1f7f8e517",
-    "title": "How rating agencies raised grades",
-    "titleZh": "評級機構如何提高評級",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/bec17da3-9c66-4251-a1e6-48d1f7f8e517?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T18:05:22.208Z"
-  },
-  {
-    "id": "https://www.ft.com/content/443471d8-9e37-4698-b730-93f6fd577ddc",
-    "title": "MPR preview: Bank of England’s December meeting",
-    "titleZh": "MPR 預覽：英格蘭銀行 12 月會議",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/443471d8-9e37-4698-b730-93f6fd577ddc",
-    "image": null,
-    "pushedAt": "2026-12-16T04:31:08.326Z"
-  },
-  {
-    "id": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409",
-    "title": "Global regulators intensify scrutiny of hedge fund trading in government bonds",
-    "titleZh": "全球監管機構加強對沖基金政府債券交易的審查",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T18:07:23.234Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/hedge-funds-basis-trades-risk-more-scrutiny-under-fsb-proposals",
     "title": "Hedge Funds’ Basis Trades Risk More Scrutiny Under FSB Proposals",
     "titleZh": "根據金融穩定委員會的提議，對沖基金的基差交易面臨更多審查的風險",
@@ -7323,7 +7215,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html",
     "image": null,
-    "pushedAt": "2026-12-16T08:38:28.816Z"
+    "pushedAt": "2026-12-16T11:02:07.428Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
@@ -8376,7 +8268,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a2b10ee3-216f-4b1c-b70b-356039893890?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-16T08:38:04.640Z"
+    "pushedAt": "2026-12-16T11:01:42.306Z"
   },
   {
     "id": "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872",
@@ -8998,5 +8890,113 @@
     "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html",
     "image": "https://static01.nyt.com/images/2026/06/15/multimedia/15int-social-media-bans-wtk-HFO-top-qzwg/15int-social-media-bans-wtk-HFO-top-qzwg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-16T11:01:12.808Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+    "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+    "titleZh": "Nvidia 醜聞和人工智慧正在破壞川普與中國的緩和關係",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-china-zftk/15dc-g20-china-zftk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T11:02:32.243Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html",
+    "title": "Why Are Nvidia’s Chips So Important to the A.I. Race?",
+    "titleZh": "為什麼 Nvidia 的晶片對人工智慧如此重要種族？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/science/10SCI-AI-CHIPS/10SCI-AI-CHIPS-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T11:02:34.343Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/dining/best-new-restaurants-new-york-2026.html",
+    "title": "The Best New Restaurants in New York for 2026",
+    "titleZh": "2026 年紐約最佳新餐廳",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/dining/best-new-restaurants-new-york-2026.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16FD-BEST-NYC-RESTAURANTS-cover1-bvmw/16FD-BEST-NYC-RESTAURANTS-cover1-bvmw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T11:02:38.928Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/dining/best-desserts-america-2026.html",
+    "title": "Our Favorite Desserts in America for 2026",
+    "titleZh": "2026 年美國最受歡迎的甜點",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/dining/best-desserts-america-2026.html",
+    "image": null,
+    "pushedAt": "2026-12-16T11:02:42.916Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/dining/best-dishes-new-york-2026.html",
+    "title": "The Best Dishes in New York in 2026",
+    "titleZh": "2026 年紐約最佳菜餚",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/dining/best-dishes-new-york-2026.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16FD-BEST-NYC-DISHES-cover2-mglb/16FD-BEST-NYC-DISHES-cover2-mglb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T11:02:46.638Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/dining/best-dishes-america-2026.html",
+    "title": "These Are Our Best Dishes in America for 2026",
+    "titleZh": "這些是我們 2026 年美國最好的菜餚",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/dining/best-dishes-america-2026.html",
+    "image": null,
+    "pushedAt": "2026-12-16T11:02:50.543Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/magazine/aipac-israel-democrats-congress.html",
+    "title": "How AIPAC Lost Washington",
+    "titleZh": "AIPAC 如何失去華盛頓",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/magazine/aipac-israel-democrats-congress.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-aipac-topperimage/20mag-aipac-topperimage-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T11:02:54.264Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/magazine/aipac-israel-elections-congress-influence.html",
+    "title": "Five Takeaways From The Times’s Report on AIPAC’s Declining Influence",
+    "titleZh": "《泰晤士報》關於 AIPAC 影響力下降的報導的五個要點",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/magazine/aipac-israel-elections-congress-influence.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20mag-AIPAC-takeaways-mgtf/20mag-AIPAC-takeaways-mgtf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T11:03:00.015Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/us/alex-pretti-jesus-ochoa-shooting-timeline.html",
+    "title": "Alex Pretti’s Fatal Encounter With Immigration Agents: A Second-by-Second Account",
+    "titleZh": "亞歷克斯·普雷蒂 (Alex Pretti) 與移民代理的致命遭遇：逐秒敘述",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/alex-pretti-jesus-ochoa-shooting-timeline.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15minn-charges-timeline-ljbv/15minn-charges-timeline-ljbv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T11:03:04.096Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/nyregion/brooklyn-building-collapses-contractor.html",
+    "title": "Subcontractor in Brooklyn Building Collapse Was Fined in Earlier Death",
+    "titleZh": "布魯克林大樓倒塌分包商因過早死亡被罰款",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/nyregion/brooklyn-building-collapses-contractor.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-flatbush-collapse-top-hfvg/16met-flatbush-collapse-top-hfvg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T11:03:07.642Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html",
+    "title": "Warren Buffett, Susie Buffett and a Marriage That Led to a $160 Billion Fortune Being Given Away",
+    "titleZh": "華倫巴菲特、蘇西巴菲特以及一場導致 1600 億美元財富被贈與的婚姻",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16ST-SUSIE-BUFFETT-03-zcpt/16ST-SUSIE-BUFFETT-03-zcpt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T11:03:12.375Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/nyregion/subway-8-men-killed.html",
+    "title": "These Were the 8 People Killed in the NYC Subway This Year",
+    "titleZh": "這是今年在紐約地鐵遇難的 8 人",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/nyregion/subway-8-men-killed.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-subway-deaths-new-top-qjpv/16met-subway-deaths-new-top-qjpv-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-16T11:03:17.181Z"
   }
 ]
