@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/venezuela-oil-production-hits-a-multi-year-high-rodriguez-says",
-    "title": "Venezuela Oil Production Hits a Multi-Year High, Rodríguez Says",
-    "titleZh": "羅德里格斯稱委內瑞拉石油產量創多年新高",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/venezuela-oil-production-hits-a-multi-year-high-rodriguez-says",
-    "image": null,
-    "pushedAt": "2026-12-14T20:11:46.458Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/treasuries-rise-as-gains-fade-for-us-stocks-and-oil-prices",
     "title": "Treasuries Rise as Gains Fade for US Stocks and Oil Prices",
     "titleZh": "隨著美國股市和油價漲幅回落，國債上漲",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-16/trump-is-advocating-for-putin-says-former-nato-commander-video",
     "image": null,
     "pushedAt": "2026-12-16T20:04:50.635Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+    "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+    "titleZh": "川普媒體股東批准與核融合公司合併",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-trumpmedia-merger-qbtl/14biz-trumpmedia-merger-qbtl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T20:05:18.118Z"
   }
 ]
