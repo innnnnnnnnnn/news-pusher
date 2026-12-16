@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html",
-    "title": "Do High Interest Rates Actually Bring Down Prices?",
-    "titleZh": "高利率真的會降低價格嗎？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html",
-    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-inflation-sub-wcmg/10biz-inflation-sub-wcmg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T08:04:40.231Z"
-  },
-  {
-    "id": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
-    "title": "War or no war, Abu Dhabi wants to be the capital of capital",
-    "titleZh": "無論有沒有戰爭，阿布達比都想成為首都",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
-    "image": null,
-    "pushedAt": "2026-12-15T23:57:27.958Z"
-  },
-  {
     "id": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
     "title": "A research-fraud scandal rattles economics",
     "titleZh": "研究詐欺醜聞擾亂經濟",
@@ -1743,7 +1725,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/443471d8-9e37-4698-b730-93f6fd577ddc",
     "image": null,
-    "pushedAt": "2026-12-15T21:52:59.097Z"
+    "pushedAt": "2026-12-16T00:12:53.263Z"
   },
   {
     "id": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409",
@@ -4992,7 +4974,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/09/the-economist-pro-newsletter-will-china-take-all-manufacturing",
     "image": null,
-    "pushedAt": "2026-12-15T21:52:33.703Z"
+    "pushedAt": "2026-12-16T00:12:28.878Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/thailand-courts-locals-with-3-deals-to-counter-tourism-slump",
@@ -6261,7 +6243,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d5b70dfe-88df-47dd-a58a-b8472af7054f",
     "image": null,
-    "pushedAt": "2026-12-15T21:53:23.494Z"
+    "pushedAt": "2026-12-16T00:13:16.791Z"
   },
   {
     "id": "https://www.ft.com/content/b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d",
@@ -6693,7 +6675,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d6a21f28-5ab1-4731-bed5-9d1cd9525148?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T21:53:48.183Z"
+    "pushedAt": "2026-12-16T00:13:41.724Z"
   },
   {
     "id": "https://www.ft.com/content/9dee9393-969e-438e-bc1d-5d38dcf11190",
@@ -6702,7 +6684,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/9dee9393-969e-438e-bc1d-5d38dcf11190?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T21:54:12.623Z"
+    "pushedAt": "2026-12-16T00:14:06.183Z"
   },
   {
     "id": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2",
@@ -8998,5 +8980,23 @@
     "url": "https://flipso.com/p/qlrspy7xe?ref=rss",
     "image": "https://cdn.flipso.com/p/qlrspy7xe_square.jpg",
     "pushedAt": "2026-12-16T00:09:53.218Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
+    "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
+    "titleZh": "交易員權衡油價下跌和美國通膨高企，金價持穩",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
+    "image": null,
+    "pushedAt": "2026-12-16T00:14:32.647Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/abbott-says-tsmc-to-build-22-6-billion-chipmaking-site-in-texas",
+    "title": "Abbott Says TSMC to Build $22.6 Billion Chipmaking Site in Texas",
+    "titleZh": "雅培稱台積電將斥資 226 億美元在德州建立晶片製造基地",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/abbott-says-tsmc-to-build-22-6-billion-chipmaking-site-in-texas",
+    "image": null,
+    "pushedAt": "2026-12-16T00:14:36.373Z"
   }
 ]
