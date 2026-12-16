@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/hong-kong-bourse-to-launch-local-dollar-yuan-futures-in-march",
-    "title": "Hong Kong Bourse to Launch Local Dollar-Yuan Futures in March",
-    "titleZh": "香港交易所將於三月推出本地美元兌人民幣期貨",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/hong-kong-bourse-to-launch-local-dollar-yuan-futures-in-march",
-    "image": null,
-    "pushedAt": "2026-12-14T10:08:22.868Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
     "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
     "titleZh": "川普瞄準的聯準會理事將面臨白宮新的審查",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/00xp-montessori-PROMO-hvzw/00xp-montessori-PROMO-hvzw-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-16T13:20:03.744Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
+    "title": "Why Did We Evolve to Dream? Scientists Want to Know.",
+    "titleZh": "為什麼我們會進化成夢想？科學家想知道。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/science/14SCI-UNKNOWNS-DREAMS-promo-still/14SCI-UNKNOWNS-DREAMS-promo-still-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T13:20:33.548Z"
   }
 ]
