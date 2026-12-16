@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/nab-sees-rba-cutting-rates-to-3-85-next-year-starting-in-may",
-    "title": "NAB Sees RBA Cutting Rates to 3.85% Next Year, Starting in May",
-    "titleZh": "NAB 預計 RBA 明年 5 月開始降息至 3.85%",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/nab-sees-rba-cutting-rates-to-3-85-next-year-starting-in-may",
-    "image": null,
-    "pushedAt": "2026-12-14T15:25:17.587Z"
-  },
-  {
     "id": "https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia",
     "title": "The Nvidia scandal might be good for South-East Asia",
     "titleZh": "英偉達醜聞可能對東南亞有利",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/leaders/2026/12/10/what-to-do-about-the-increasing-risk-of-war-in-space",
     "image": null,
     "pushedAt": "2026-12-16T07:09:03.766Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
+    "title": "How to stave off a cryptographic crisis",
+    "titleZh": "如何避免密碼危機",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
+    "image": null,
+    "pushedAt": "2026-12-16T07:09:32.649Z"
   }
 ]
