@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/929aca67-5a53-4a4e-bc45-3dff216b0421",
-    "title": "Burnham targets linking of EU and UK electricity markets",
-    "titleZh": "安迪·伯納姆的目標是連接歐盟和英國電力市場",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/929aca67-5a53-4a4e-bc45-3dff216b0421?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-15T05:00:08.764Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
     "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
     "titleZh": "川普媒體股東批准與核融合公司合併",
@@ -3327,7 +3318,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
     "image": null,
-    "pushedAt": "2026-12-16T17:33:52.071Z"
+    "pushedAt": "2026-12-16T19:51:07.455Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/us-china-trade-truce-heading-for-extension-ustr-greer-video",
@@ -3687,7 +3678,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-16T17:35:10.778Z"
+    "pushedAt": "2026-12-16T19:52:19.193Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/chipotle-grill-backlash-cloudflare-moves-on-deal-news-video",
@@ -4110,7 +4101,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/46fd1786-fe39-4d01-a3e2-d5081d69dc32?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-16T17:31:44.953Z"
+    "pushedAt": "2026-12-16T19:49:53.652Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/opinion/medical-diagnosis-suffering-relief.html",
@@ -4128,7 +4119,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
     "image": null,
-    "pushedAt": "2026-12-16T17:34:16.638Z"
+    "pushedAt": "2026-12-16T19:51:31.592Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/colombia-raises-2027-minimum-wage-10-1-pressuring-central-bank",
@@ -8520,7 +8511,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-16/volatility-s-the-price-of-admission-says-ponczek-video",
     "image": null,
-    "pushedAt": "2026-12-16T17:32:34.678Z"
+    "pushedAt": "2026-12-16T19:50:17.902Z"
   },
   {
     "id": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436",
@@ -8528,8 +8519,8 @@
     "titleZh": "英偉達高層接手與黃有染的員工的職責",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T17:33:02.037Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8ead3575-f159-4512-bd8e-d6532aae7115.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-16T19:50:42.483Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
@@ -8538,7 +8529,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
     "image": null,
-    "pushedAt": "2026-12-16T17:34:43.939Z"
+    "pushedAt": "2026-12-16T19:51:55.473Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-16T19:49:26.266Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-16/goldman-to-top-us-equity-sale-ranks-video",
+    "title": "Goldman to Top US Equity Sale Ranks",
+    "titleZh": "高盛位居美國股票銷售榜首",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/goldman-to-top-us-equity-sale-ranks-video",
+    "image": null,
+    "pushedAt": "2026-12-16T19:52:45.268Z"
   }
 ]
