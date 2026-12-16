@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-14/norwegian-supermarket-on-it-s-cyber-backup-plan-video",
-    "title": "Norwegian Supermarket on It's Cyber Backup Plan",
-    "titleZh": "挪威超市實施網路備份計劃",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/norwegian-supermarket-on-it-s-cyber-backup-plan-video",
-    "image": null,
-    "pushedAt": "2026-12-14T19:25:38.298Z"
-  },
-  {
     "id": "https://www.ft.com/content/4818fbc8-e0ec-445f-92be-2c1d0670723a",
     "title": "Can the US and Europe make each other great again?",
     "titleZh": "美國和歐洲能否再次偉大？",
@@ -3750,7 +3741,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
     "image": null,
-    "pushedAt": "2026-12-16T14:41:54.945Z"
+    "pushedAt": "2026-12-16T17:01:12.975Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
@@ -3759,7 +3750,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15db-orcl-qgcj/15db-orcl-qgcj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T14:44:25.765Z"
+    "pushedAt": "2026-12-16T17:02:00.973Z"
   },
   {
     "id": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d",
@@ -4200,7 +4191,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16Biz-China-Tech-Controls-01-tqfz/16Biz-China-Tech-Controls-01-tqfz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T14:44:02.127Z"
+    "pushedAt": "2026-12-16T17:01:37.069Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/raizen-launches-1-7-billion-local-bond-sale-in-debt-overhaul",
     "image": null,
     "pushedAt": "2026-12-16T17:00:46.018Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
+    "title": "Google to Let Schools Opt Out of AI in Search Under FTC Deal",
+    "titleZh": "根據聯邦貿易委員會協議，谷歌將允許學校選擇退出人工智慧搜索",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
+    "image": null,
+    "pushedAt": "2026-12-16T17:02:26.019Z"
   }
 ]
