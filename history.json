@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e1a03c74-d607-4fb8-83cc-7dacca3b1eba",
-    "title": "UK waters down green jet fuel rules after airline lobbying",
-    "titleZh": "英國在航空公司遊說後淡化了綠色航空燃油規則",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e1a03c74-d607-4fb8-83cc-7dacca3b1eba?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-15T06:08:24.069Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video",
     "title": "Google, Microsoft, Jane Street Back AI Cooling Startup Karman",
     "titleZh": "Google和微軟支援人工智慧冷卻新創公司 Karman",
@@ -3633,7 +3624,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-ukraine-pressure-wbml/15int-ukraine-pressure-wbml-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T18:31:58.550Z"
+    "pushedAt": "2026-12-16T20:51:31.413Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
@@ -4263,7 +4254,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/12/a-series-of-sordid-scandals-discredits-american-sports-betting",
     "image": null,
-    "pushedAt": "2026-12-16T18:32:45.916Z"
+    "pushedAt": "2026-12-16T20:51:55.049Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
@@ -4272,7 +4263,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
     "image": null,
-    "pushedAt": "2026-12-16T18:33:09.354Z"
+    "pushedAt": "2026-12-16T20:52:19.072Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
@@ -7957,12 +7948,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/us-treasuries-slip-on-data-as-yield-curve-extends-steepening",
-    "title": "US Treasuries Slip on Data as Yield Curve Extends Steepening",
+    "title": "Treasuries Slide on Data as Yield Curve Extends Steepening",
     "titleZh": "隨著殖利率曲線進一步陡峭，美國公債因數據下滑",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-treasuries-slip-on-data-as-yield-curve-extends-steepening",
     "image": null,
-    "pushedAt": "2026-12-16T18:33:33.023Z"
+    "pushedAt": "2026-12-16T20:52:43.926Z"
   },
   {
     "id": "https://www.ft.com/content/e4715f80-4342-45b8-a383-0fe4e5ed00e0",
@@ -8497,12 +8488,12 @@
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html",
-    "title": "Mike Johnson Never Promised You It Would Be Pretty",
+    "title": "Mike Johnson’s Tumultuous Run as House Speaker Concludes",
     "titleZh": "麥克約翰遜從未向你承諾過它會很漂亮",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-johnson-lkpf/16dc-johnson-lkpf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T18:33:59.731Z"
+    "pushedAt": "2026-12-16T20:53:09.585Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/style/nancy-pelosi-power-dressing-legacy.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-16/illiquidity-risk-underappreciated-in-alts-yoseloff-video",
     "image": null,
     "pushedAt": "2026-12-16T20:51:04.402Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+    "title": "The Resurgence of Hamas",
+    "titleZh": "哈馬斯的復興",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-theworld-gaza-hamas-01-jfgv-promo/17int-theworld-gaza-hamas-01-jfgv-promo-mediumSquareAt3X-v3.jpg",
+    "pushedAt": "2026-12-16T20:53:37.539Z"
   }
 ]
