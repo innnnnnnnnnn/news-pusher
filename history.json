@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video",
-    "title": "AI Trade Doubts Lift Treasury Demand as Growth Cools",
-    "titleZh": "隨著經濟成長放緩，人工智慧貿易疑慮提振國債需求",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video",
-    "image": null,
-    "pushedAt": "2026-12-14T10:15:14.762Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/india-rate-swaps-signal-traders-see-end-to-rbi-s-hiking-cycle",
     "title": "India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle",
     "titleZh": "印度利率掉期訊號交易員看到印度央行升息週期結束",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce",
     "image": null,
     "pushedAt": "2026-12-16T07:13:03.339Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+    "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
+    "titleZh": "價值 2 億美元的被盜 Nvidia 晶片在加州被追回",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-chips-theft-ljzq/16xp-chips-theft-ljzq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T07:13:33.475Z"
   }
 ]
