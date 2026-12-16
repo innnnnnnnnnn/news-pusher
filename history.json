@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/13/opinion/america-criticism-global-influence.html",
-    "title": "Why the Anglosphere Can’t Quit America",
-    "titleZh": "世界怨恨美國。仍然無法逃脫它的吸引力。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/13/opinion/america-criticism-global-influence.html",
-    "image": "https://static01.nyt.com/images/2026/12/13/opinion/13perry-image/13perry-image-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-14T10:13:07.864Z"
-  },
-  {
     "id": "https://www.ft.com/content/d527a12a-28cf-4497-a8c2-d95828b584ce",
     "title": "A year of unintended consequences",
     "titleZh": "發生意想不到後果的一年",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-15/japan-trade-deficit-widens-as-energy-imports-overshadow-exports",
     "image": null,
     "pushedAt": "2026-12-16T00:16:27.916Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+    "title": "European banks lack continental scale. Can they bulk up?",
+    "titleZh": "歐洲銀行缺乏大陸規模。他們能壯大起來嗎？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+    "image": null,
+    "pushedAt": "2026-12-16T00:16:59.395Z"
   }
 ]
