@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-14/luxury-car-market-trends-for-2027",
-    "title": "Luxury Car Market Trends for 2027",
-    "titleZh": "2027 年豪華車市場趨勢",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/luxury-car-market-trends-for-2027",
-    "image": null,
-    "pushedAt": "2026-12-14T23:30:45.645Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
     "title": "Cloudflare Signs $8.6 Billion Computing Deal With Top AI Lab",
     "titleZh": "Cloudflare 與主要 AI 實驗室簽署 86 億美元的運算協議",
@@ -744,7 +735,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/int-thailand-drugs-promo/int-thailand-drugs-tbwm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T20:37:22.632Z"
+    "pushedAt": "2026-12-16T22:49:55.441Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
@@ -3871,12 +3862,12 @@
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
-    "title": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
+    "title": "This Blood Test Promises Early Cancer Detection. For Many Patients, It Sows Confusion",
     "titleZh": "專家警告說，血液檢測可能會導致癌症搜尋無果而終",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15sci-cancer-test-odyssey2-01-tbwz/15sci-cancer-test-odyssey2-01-tbwz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T20:36:59.134Z"
+    "pushedAt": "2026-12-16T22:49:31.815Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-warns-of-risk-posed-by-tech-driven-selloff",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-16/marriott-vacations-worldwide-ceo-on-2027-outlook-video",
     "image": null,
     "pushedAt": "2026-12-16T22:49:05.374Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+    "title": "Resy Service Is Crippled as Company Fights ‘Suspicious Activity’",
+    "titleZh": "Resy 服務因公司打擊「可疑活動」而癱瘓",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-resy/16xp-resy-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-16T22:50:20.901Z"
   }
 ]
