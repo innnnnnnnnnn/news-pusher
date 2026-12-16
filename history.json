@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps",
-    "title": "South Korea to Offer AI Agent Access via Text, Calls, Apps",
-    "titleZh": "韓國將透過簡訊、電話和應用程式提供人工智慧代理訪問",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps",
-    "image": null,
-    "pushedAt": "2026-12-14T14:13:55.690Z"
-  },
-  {
-    "id": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31",
-    "title": "Russian spies attacked UK energy sector this summer, says Burnham",
-    "titleZh": "伯納姆表示，俄羅斯間諜今年夏天襲擊了英國能源部門",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T23:51:30.623Z"
-  },
-  {
     "id": "https://www.ft.com/content/09dad2bf-b8bb-4bd9-b1bb-cd2f5d6a3079",
     "title": "Watchdog warns private equity not to interfere in auditors’ work",
     "titleZh": "監管機構警告私募股權公司不要幹預審計師的工作",
@@ -5703,7 +5685,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-ukraine-pressure-wbml/15int-ukraine-pressure-wbml-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T09:09:14.926Z"
+    "pushedAt": "2026-12-16T11:32:09.307Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
@@ -7242,7 +7224,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
     "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-pope-cardinals-pbqm/13int-pope-cardinals-pbqm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T09:08:00.305Z"
+    "pushedAt": "2026-12-16T11:31:19.312Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
@@ -7251,7 +7233,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
     "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-Israel-Government-mgtp/13int-Israel-Government-mgtp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T09:08:25.103Z"
+    "pushedAt": "2026-12-16T11:31:44.271Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/australia-falls-further-behind-peers-on-productivity-imf-says",
@@ -8998,5 +8980,23 @@
     "url": "https://flipso.com/p/bvq7ulf1l?ref=rss",
     "image": "https://cdn.flipso.com/p/bvq7ulf1l_square.jpg",
     "pushedAt": "2026-12-16T11:30:50.968Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/botswana-slashes-deficit-to-2-91-0n-lower-spending-windfall",
+    "title": "Botswana Slashes Deficit to 2.91% 0n Lower Spending, Windfall",
+    "titleZh": "波札那將赤字削減至 2.91% 0n 支出減少，意外之財",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/botswana-slashes-deficit-to-2-91-0n-lower-spending-windfall",
+    "image": null,
+    "pushedAt": "2026-12-16T11:32:38.793Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/pound-volatility-jumps-as-inflation-complicates-boe-rate-path",
+    "title": "Pound Volatility Jumps as Inflation Complicates BOE Rate Path",
+    "titleZh": "通膨使英國央行利率路徑複雜化，英鎊波動性大幅上升",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/pound-volatility-jumps-as-inflation-complicates-boe-rate-path",
+    "image": null,
+    "pushedAt": "2026-12-16T11:32:42.133Z"
   }
 ]
