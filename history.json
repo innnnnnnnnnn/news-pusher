@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf",
-    "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
-    "titleZh": "埃克森美孚將斥資 450 億美元批准液化天然氣工廠，力爭成為全球天然氣“強國”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T07:52:01.555Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
-    "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
-    "titleZh": "Fermat 上漲 10%，押注巨災債券抵禦市場動盪",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
-    "image": null,
-    "pushedAt": "2026-12-14T09:20:42.847Z"
-  },
-  {
     "id": "https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6",
     "title": "Will markets deliver a ‘Santa rally’ this Christmas?",
     "titleZh": "今年聖誕節市集會帶來「聖誕老人集會」嗎？",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-intel-nvidia-kbfg/15dc-intel-nvidia-kbfg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-16T00:18:57.346Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+    "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+    "titleZh": "教宗良十四世將任命紐約的羅納德·A·希克斯為紅衣主教",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-pope-cardinals-pbqm/13int-pope-cardinals-pbqm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T00:19:24.448Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+    "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+    "titleZh": "即使抗議活動爆發，艾森科特仍在以色列工作",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-Israel-Government-mgtp/13int-Israel-Government-mgtp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T00:19:26.632Z"
   }
 ]
