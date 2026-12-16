@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-14/five-questions-with-skyroot-ceo-pawan-chandana-video",
-    "title": "Five Questions With Skyroot CEO Pawan Chandana",
-    "titleZh": "Skyroot 執行長 Pawan Chandana 的五個問題",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/five-questions-with-skyroot-ceo-pawan-chandana-video",
-    "image": null,
-    "pushedAt": "2026-12-14T10:29:49.931Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/energy-aspects-says-oil-market-precariously-balanbced-video",
     "title": "Energy Aspects Says Oil Market 'Precariously Balanced'",
     "titleZh": "能源方面稱石油市場為「不穩定平衡」（影片）",
@@ -7638,7 +7629,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-16T09:41:29.705Z"
+    "pushedAt": "2026-12-16T12:05:30.386Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/washington-signals-embrace-of-a-strong-dollar-now-fueled-by-ai",
     "image": null,
     "pushedAt": "2026-12-16T12:05:02.346Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+    "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+    "titleZh": "川普的特使維特科夫和庫許納觀察俄羅斯與烏克蘭的囚犯交換",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T12:05:58.762Z"
   }
 ]
