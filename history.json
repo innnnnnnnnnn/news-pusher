@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
-    "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
-    "titleZh": "甲骨文的成長不太可能挽救庫存，擺脫 2001 年以來最糟糕的一年",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
-    "image": null,
-    "pushedAt": "2026-12-14T20:43:12.650Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/14/briefing/alejandro-betancourt-venezuela-oil.html",
     "title": "Trump’s Oil Man",
     "titleZh": "川普的石油人",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp",
     "image": null,
     "pushedAt": "2026-12-16T14:48:29.638Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+    "title": "Supreme Court Will Hear Trump’s Appeal of $83 Million E. Jean Carroll Payment",
+    "titleZh": "最高法院將審理川普關於支付 8,300 萬美元 E. Jean Carroll 款項的上訴",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-scotus-carroll-wfzb/00dc-scotus-carroll-wfzb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T14:48:58.116Z"
   }
 ]
