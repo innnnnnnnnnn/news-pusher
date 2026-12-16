@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/china-unveils-major-tax-reform-plan-in-move-to-spur-consumption",
-    "title": "China Moves to Spur Consumption With Major Tax Overhaul Plan",
-    "titleZh": "中國宣布重大稅制改革計畫以刺激消費",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-unveils-major-tax-reform-plan-in-move-to-spur-consumption",
-    "image": null,
-    "pushedAt": "2026-12-15T06:12:05.002Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/hochul-urges-trump-to-bolster-cyber-defenses-as-ai-fears-grow",
     "title": "Hochul Urges Trump to Bolster Cyber Defenses as AI Fears Grow",
     "titleZh": "隨著人工智慧恐懼的加劇，霍赫爾敦促川普加強網路防禦",
@@ -7647,7 +7638,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-16T12:08:07.342Z"
+    "pushedAt": "2026-12-16T14:37:46.573Z"
   },
   {
     "id": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14daily-china-chips-012-hpcg/14daily-china-chips-012-hpcg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-16T14:37:18.598Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+    "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+    "titleZh": "隨著觀眾前往其他地方，英國宣布 BBC 新的家庭費用",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-UK-BBC-gtfj/16int-UK-BBC-gtfj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T14:38:13.606Z"
   }
 ]
