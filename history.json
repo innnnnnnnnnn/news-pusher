@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/us-investor-cox-makes-1-000-gain-on-bending-spoons-bet",
-    "title": "US Investor Cox Makes 1,000% Gain on Bending Spoons Bet",
-    "titleZh": "美國投資者 Cox 押注彎匙可獲得 1,000% 收益",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/us-investor-cox-makes-1-000-gain-on-bending-spoons-bet",
-    "image": null,
-    "pushedAt": "2026-12-14T16:13:55.647Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-14/goldman-sachs-ai-push-threatens-entry-level-jobs-on-wall-street",
     "title": "Goldman Sachs’ AI Push Threatens Entry-Level Jobs on Wall Street",
     "titleZh": "高盛的人工智慧推動威脅華爾街的入門工作",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
     "image": null,
     "pushedAt": "2026-12-16T14:40:35.465Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+    "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+    "titleZh": "重大中斷一個月後，微軟宕機影響了雲端服務",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14xp-microsoft-azure-indogo/14xp-microsoft-azure-indogo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T14:41:03.263Z"
   }
 ]
