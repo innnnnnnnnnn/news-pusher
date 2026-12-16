@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over",
-    "title": "The era of internet anonymity is over",
-    "titleZh": "網路匿名時代已經結束",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over",
-    "image": null,
-    "pushedAt": "2026-12-16T19:46:47.959Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk",
     "title": "Meta Ordered to Allow AI Rivals Access to WhatsApp by UK",
     "titleZh": "英國下令 Meta 允許 AI 競爭對手存取 WhatsApp",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-16/how-much-should-ai-be-used-in-schools-video",
     "image": null,
     "pushedAt": "2026-12-16T21:24:26.465Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/boj-set-to-cap-year-with-most-rate-hikes-in-37-years-day-guide",
+    "title": "BOJ Set to Cap Year With Most Rate Hikes in 37 Years: Day Guide",
+    "titleZh": "日本央行將迎來 37 年來最大幅度升息：日內指南",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/boj-set-to-cap-year-with-most-rate-hikes-in-37-years-day-guide",
+    "image": null,
+    "pushedAt": "2026-12-16T21:24:55.313Z"
   }
 ]
