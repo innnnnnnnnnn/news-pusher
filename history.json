@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-14/carney-modi-seal-trade-and-defense-pacts-video",
-    "title": "Carney, Modi Seal Trade and Defense Pacts",
-    "titleZh": "卡尼和莫迪簽署貿易和國防協定",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/carney-modi-seal-trade-and-defense-pacts-video",
-    "image": null,
-    "pushedAt": "2026-12-14T02:26:55.201Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-13/boj-s-key-business-sentiment-gauge-rises-supporting-rate-hike",
     "title": "Tankan Rises to Highest Since 1991, Bolsters Case for BOJ Hike",
     "titleZh": "日本央行關鍵商業信心指標上升，支持升息",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-16/putin-sees-donbas-capture-by-june-sources-say-video",
     "image": null,
     "pushedAt": "2026-12-16T05:56:53.302Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+    "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+    "titleZh": "英國領導人指責俄羅斯對能源產業進行網路攻擊",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+    "image": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-uk-russia-new1-jkhl/13int-uk-russia-new1-jkhl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T05:57:20.809Z"
   }
 ]
