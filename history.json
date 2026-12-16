@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e",
-    "title": "North Sea oil is now in the hands of the B-team",
-    "titleZh": "北海石油現在掌握在B隊手中",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-15T04:51:41.729Z"
-  },
-  {
     "id": "https://www.ft.com/content/25537a16-34ea-4e36-9df9-dc1d09f9016e",
     "title": "Burnham must avoid the consensus trap on social care",
     "titleZh": "伯納姆必須避免社會關懷的共識陷阱",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11BIZ-Neoclouds-mzpt/11BIZ-Neoclouds-mzpt-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-16T17:05:31.596Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
+    "title": "How Taiwan built a submarine from scratch",
+    "titleZh": "台灣如何從頭開始建造潛水艇",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
+    "image": null,
+    "pushedAt": "2026-12-16T17:06:01.058Z"
   }
 ]
