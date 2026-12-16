@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html",
-    "title": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
-    "titleZh": "一隻逃跑的老虎在印度被抓獲，結束了為期一周的瘋狂搜尋",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html",
-    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13xp-tiger-topart-01-lmwp/13xp-tiger-topart-01-lmwp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T00:24:18.468Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
     "title": "Apple 2027 Product Roadmap: iPhone 20, Glasses, Robot, M7; iOS 28 Multitasking",
     "titleZh": "蘋果2027年產品路線圖：iPhone 20、眼鏡、機器人、M7； iOS 28 多工處理",
@@ -1032,7 +1023,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/10/the-millionaires-v-zohran-mamdani",
     "image": null,
-    "pushedAt": "2026-12-15T23:54:38.148Z"
+    "pushedAt": "2026-12-16T02:04:51.845Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-14/za-bank-ceo-on-cybersecurity-business-video",
@@ -4101,7 +4092,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/19ee0877-5519-4e18-8754-fd62da70e088?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-15T23:55:01.758Z"
+    "pushedAt": "2026-12-16T02:05:15.934Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
@@ -5073,7 +5064,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/fa2f3a8b-f163-450c-8f5e-8eadc8d00521?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F05971104-ab66-4fcf-b8dd-b56da4e7c031.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-15T23:55:26.006Z"
+    "pushedAt": "2026-12-16T02:05:39.757Z"
   },
   {
     "id": "https://www.ft.com/content/3df5e0d2-81d3-478e-aeb1-39a2697661de",
@@ -7179,7 +7170,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
     "image": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T23:55:49.470Z"
+    "pushedAt": "2026-12-16T02:06:03.664Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
@@ -8277,7 +8268,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
     "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-protest-topart-01-lqvp/12int-israel-protest-topart-01-lqvp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T23:54:13.311Z"
+    "pushedAt": "2026-12-16T02:04:27.755Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/foreign-holdings-of-us-treasuries-climb-to-highest-since-june",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/shfe-intervenes-in-copper-again-as-shanghai-fog-disrupts-imports",
     "image": null,
     "pushedAt": "2026-12-16T01:56:48.076Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/china-telecom-backed-dito-misses-debt-interest-payment",
+    "title": "China Telecom-Backed DITO Misses Debt Interest Payment",
+    "titleZh": "中國電信支持的 DITO 未能支付債務利息",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-telecom-backed-dito-misses-debt-interest-payment",
+    "image": null,
+    "pushedAt": "2026-12-16T02:06:29.552Z"
   }
 ]
