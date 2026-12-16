@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-at-a-stumbling-point-says-jpmorgan-s-yoder-video",
-    "title": "AI Trade at a ‘Stumbling Point’ After 4 Years, JPMorgan’s Yoder Says",
-    "titleZh": "摩根大通的 Yoder 表示，人工智慧交易四年後陷入“絆腳石”",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-at-a-stumbling-point-says-jpmorgan-s-yoder-video",
-    "image": null,
-    "pushedAt": "2026-12-14T18:49:14.411Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices",
     "title": "Fed’s Musalem Says ‘a Few’ More Rate Hikes Needed",
     "titleZh": "聯準會穆薩利姆表示需要「再加息幾次」來抑制物價上漲",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14db-trump-xi-ftqp/14db-trump-xi-ftqp-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-16T16:43:33.184Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/us/holiday-costs-callout.html",
+    "title": "Have High Costs Damped Your Holiday Plans?",
+    "titleZh": "高成本是否阻礙了您的假期計畫？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/holiday-costs-callout.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-holiday-callout-wvbk/15nat-holiday-callout-wvbk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T16:44:02.916Z"
   }
 ]
