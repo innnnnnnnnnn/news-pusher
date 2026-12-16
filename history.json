@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/14/briefing/alejandro-betancourt-venezuela-oil.html",
-    "title": "Trump’s Oil Man",
-    "titleZh": "川普的石油人",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/14/briefing/alejandro-betancourt-venezuela-oil.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14themorning-venezuela2-htpq/14themorning-venezuela2-htpq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-14T19:00:36.922Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/abu-dhabi-borouge-taps-barclays-citi-morgan-stanley-for-uae-share-sale",
     "title": "Abu Dhabi: Borouge Taps Barclays, Citi, Morgan Stanley for UAE Share Sale",
     "titleZh": "阿布達比：博祿利用巴克萊、花旗、摩根士丹利出售阿聯酋股票",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-scotus-carroll-wfzb/00dc-scotus-carroll-wfzb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-16T14:48:58.116Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
+    "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
+    "titleZh": "OpenAI 表示更多網站授予 ChatGPT AI 代理存取權限",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
+    "image": null,
+    "pushedAt": "2026-12-16T14:52:44.466Z"
   }
 ]
