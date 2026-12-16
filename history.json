@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
-    "title": "Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt",
-    "titleZh": "Anthropic 為資料中心債務提供罕見的利息成本補貼",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
-    "image": null,
-    "pushedAt": "2026-12-14T23:32:54.749Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
     "title": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
     "titleZh": "法官交易對司法部起訴科米機密洩密的努力造成打擊",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/37cfb266-5e55-4d70-aed8-5aa3b8fd40fa?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-16T22:57:58.361Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/opinion/cancer-blood-test-galleri.html",
+    "title": "A New Test Screens for Cancer in the Blood, but Will It Save Lives?",
+    "titleZh": "一項新的測試可以篩檢血液中的癌症，但它能挽救生命嗎？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/opinion/cancer-blood-test-galleri.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16lamas-czmg/16lamas-czmg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T22:59:17.928Z"
   }
 ]
