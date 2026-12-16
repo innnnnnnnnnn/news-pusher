@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/beeae325-9d2d-4f42-af26-9d19e11c4e1f",
-    "title": "The secretive founder of Temu plans share sale: why now?",
-    "titleZh": "Temu 的神秘創始人計劃出售股票：為什麼是現在？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/beeae325-9d2d-4f42-af26-9d19e11c4e1f",
-    "image": null,
-    "pushedAt": "2026-12-15T05:29:31.791Z"
-  },
-  {
-    "id": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d",
-    "title": "FirstFT: Investors bet against ‘the house’",
-    "titleZh": "FirstFT：投資者做空“房子”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-14T18:04:56.921Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month",
     "title": "Saudi Arabia Says Crude Production Retreated 12% Last Month",
     "titleZh": "沙烏地告訴歐佩克，上個月原油產量下降了 12%",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-16/anthropic-rebounds-stmicroelectronics-amazon-deal-video",
     "image": null,
     "pushedAt": "2026-12-16T16:14:36.784Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/texas-approves-chevron-power-plant-for-microsoft-data-center",
+    "title": "Texas Approves Chevron Power Plant for Microsoft Data Center",
+    "titleZh": "德州批准雪佛龍發電廠用於微軟資料中心",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/texas-approves-chevron-power-plant-for-microsoft-data-center",
+    "image": null,
+    "pushedAt": "2026-12-16T16:15:06.063Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election",
+    "title": "France’s Economic Gloom to Persist Through Presidential Election",
+    "titleZh": "法國經濟低迷將持續到總統選舉",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election",
+    "image": null,
+    "pushedAt": "2026-12-16T16:15:09.840Z"
   }
 ]
