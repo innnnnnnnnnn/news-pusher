@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/398381f7-1115-427e-b30b-af6345633b82",
-    "title": "National leaders head to Miami",
-    "titleZh": "國家領導人前往邁阿密",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/398381f7-1115-427e-b30b-af6345633b82?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T00:02:19.222Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html",
-    "title": "N.Y. Archbishop Will Become a Top Adviser to Pope Leo as a Cardinal",
-    "titleZh": "紐約大主教將成為教宗利奧樞機主教的高級顧問",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/13/us/ny-archbishop-ronald-hicks-cardinal.html",
-    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13met-cardinal-hicks-qwgm/13met-cardinal-hicks-qwgm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-13T23:38:32.084Z"
-  },
-  {
     "id": "https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e",
     "title": "Burnham and von der Leyen will not boycott Putin’s G20 summit video call",
     "titleZh": "伯納姆和科斯塔不會抵制普丁在 G20 峰會上的視訊通話",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-japan-marriage/11xp-japan-marriage-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-16T05:04:01.639Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
+    "title": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year",
+    "titleZh": "人工智慧推動的交易將華爾街推至每年 5 兆美元的邊緣",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
+    "image": null,
+    "pushedAt": "2026-12-16T05:04:31.836Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/burnham-s-go-slow-double-act-with-healey-is-running-out-of-road",
+    "title": "Burnham’s Go-Slow Double Act With Healey Is Running Out of Road",
+    "titleZh": "伯納姆與希利的慢節奏雙人表演已經無路可走",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/burnham-s-go-slow-double-act-with-healey-is-running-out-of-road",
+    "image": null,
+    "pushedAt": "2026-12-16T05:04:35.782Z"
   }
 ]
