@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/25537a16-34ea-4e36-9df9-dc1d09f9016e",
-    "title": "Burnham must avoid the consensus trap on social care",
-    "titleZh": "伯納姆必須避免社會關懷的共識陷阱",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/25537a16-34ea-4e36-9df9-dc1d09f9016e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-15T04:52:32.013Z"
-  },
-  {
     "id": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs",
     "title": "Vietnam’s leader courts Trump to try to head off steep tariffs.",
     "titleZh": "越南領導人向川普示好，試圖阻止高額關稅。",
@@ -825,7 +816,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-Europe-Banknotes-02-kmjg/14Biz-Europe-Banknotes-02-kmjg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T14:47:38.895Z"
+    "pushedAt": "2026-12-16T17:06:27.990Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
@@ -834,7 +825,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
     "image": "https://static01.nyt.com/images/2026/09/24/multimedia/00obit-Metuktire-ADV-02-qlvh/00obit-Metuktire-ADV-02-qlvh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T14:48:03.579Z"
+    "pushedAt": "2026-12-16T17:06:51.977Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely",
@@ -6585,7 +6576,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d9ca4b76-1cea-4f1c-abda-89548599f792?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-16T14:49:26.504Z"
+    "pushedAt": "2026-12-16T17:08:04.855Z"
   },
   {
     "id": "https://www.ft.com/content/902d295e-8e87-409a-83e9-9bb81bd44e23",
@@ -8443,21 +8434,21 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp",
-    "title": "Nvidia Promotes Healthcare Executive After Huang Affair With VP",
+    "title": "Nvidia Moves Part of Healthcare Role to New VP in Huang Fallout",
     "titleZh": "黃仁勳與副總裁發生戀情後，英偉達提拔醫療保健主管",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp",
     "image": null,
-    "pushedAt": "2026-12-16T14:48:29.638Z"
+    "pushedAt": "2026-12-16T17:07:15.591Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
-    "title": "Supreme Court Will Hear Trump’s Appeal of $83 Million E. Jean Carroll Payment",
+    "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
     "titleZh": "最高法院將審理川普關於支付 8,300 萬美元 E. Jean Carroll 款項的上訴",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-scotus-carroll-wfzb/00dc-scotus-carroll-wfzb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T14:48:58.116Z"
+    "pushedAt": "2026-12-16T17:07:40.806Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
     "image": null,
     "pushedAt": "2026-12-16T17:06:01.058Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-16/luckey-s-bank-erebor-to-counter-chinese-influence-video",
+    "title": "Palmer Luckey's Bank Signs Deal With Taiwan Fund to Counter China",
+    "titleZh": "Palmer Luckey 銀行與台灣基金簽署協議以對抗中國",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/luckey-s-bank-erebor-to-counter-chinese-influence-video",
+    "image": null,
+    "pushedAt": "2026-12-16T17:08:31.751Z"
   }
 ]
