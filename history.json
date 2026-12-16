@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
-    "title": "Dozens of Miners Missing After Deadly Blast in India",
-    "titleZh": "印度致命爆炸後數十名礦工失踪",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-india-mine-hcmz/14int-india-mine-hcmz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T14:57:05.495Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/nonprofits-urge-schools-not-to-give-up-ai-claims-against-google",
-    "title": "Nonprofits Urge Schools Not to Give Up AI Claims Against Google",
-    "titleZh": "非營利組織敦促學校不要放棄針對Google的人工智慧主張",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/nonprofits-urge-schools-not-to-give-up-ai-claims-against-google",
-    "image": null,
-    "pushedAt": "2026-12-14T16:30:12.670Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo",
     "title": "ClickHouse Lands $500 Million, Eyes 2028 IPO",
     "titleZh": "ClickHouse 融資 5 億美元，著眼於 2028 年 IPO",
@@ -1986,7 +1968,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/11/drum-tower-newsletter-an-arms-race-in-space",
     "image": null,
-    "pushedAt": "2026-12-16T14:35:58.727Z"
+    "pushedAt": "2026-12-16T16:53:46.811Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/australia-hit-by-wave-of-cyberattacks-video",
@@ -3777,7 +3759,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15cul-broadway-profit-tjfh/15cul-broadway-profit-tjfh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T14:35:35.107Z"
+    "pushedAt": "2026-12-16T16:53:22.766Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/china-s-record-dollar-receipts-signal-source-of-yuan-support",
@@ -5091,7 +5073,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-15/leveraged-positions-adds-to-crypto-volatility-leverton-video",
     "image": null,
-    "pushedAt": "2026-12-16T14:36:22.845Z"
+    "pushedAt": "2026-12-16T16:54:11.031Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
@@ -8475,7 +8457,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/bf291329-7b4b-4006-a3e6-db7f63e80e5e?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd6a583d2-10b6-46a9-94b3-82dda9964ff4.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-16T14:36:50.742Z"
+    "pushedAt": "2026-12-16T16:54:35.057Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
@@ -8484,7 +8466,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14daily-china-chips-012-hpcg/14daily-china-chips-012-hpcg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T14:37:18.598Z"
+    "pushedAt": "2026-12-16T16:54:58.876Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus",
     "image": null,
     "pushedAt": "2026-12-16T16:52:55.643Z"
+  },
+  {
+    "id": "https://www.ft.com/content/9af56ac5-7d25-4b5b-a181-9e32fab24188",
+    "title": "In Italy, football fans are cheering for Mussolini",
+    "titleZh": "在義大利，球迷們為墨索里尼歡呼",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/9af56ac5-7d25-4b5b-a181-9e32fab24188?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-16T16:55:25.557Z"
+  },
+  {
+    "id": "https://www.ft.com/content/adfd5c18-2b99-441b-b0bb-89333424f5de",
+    "title": "AI filmmaking risks turning us into passive consumers of culture",
+    "titleZh": "人工智慧電影製作可能會讓我們變成文化的被動消費者",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/adfd5c18-2b99-441b-b0bb-89333424f5de",
+    "image": null,
+    "pushedAt": "2026-12-16T16:55:31.862Z"
   }
 ]
