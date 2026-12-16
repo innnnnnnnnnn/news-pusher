@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance",
-    "title": "Xi Kicks Off G20 Diplomacy With EU, Merz Talks as Trump Awaits",
-    "titleZh": "布魯塞爾加強貿易立場，習近平與歐盟領袖舉行會談",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance",
-    "image": null,
-    "pushedAt": "2026-12-14T05:13:34.248Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
     "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
     "titleZh": "2000 年代加拿大總理保羅馬丁去世，享年 88 歲",
@@ -276,7 +267,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/10/seeking-limits-on-deportations",
     "image": null,
-    "pushedAt": "2026-12-16T04:09:36.699Z"
+    "pushedAt": "2026-12-16T06:24:04.056Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/10/hollywood-wants-a-handout-from-congress",
@@ -285,7 +276,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/10/hollywood-wants-a-handout-from-congress",
     "image": null,
-    "pushedAt": "2026-12-16T04:10:00.746Z"
+    "pushedAt": "2026-12-16T06:24:27.922Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/10/the-millionaires-v-zohran-mamdani",
@@ -7944,7 +7935,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html",
     "image": null,
-    "pushedAt": "2026-12-16T04:10:25.926Z"
+    "pushedAt": "2026-12-16T06:24:52.541Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/a2b10ee3-216f-4b1c-b70b-356039893890?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-16T06:23:36.528Z"
+  },
+  {
+    "id": "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872",
+    "title": "AI-assisted cyber attack could block cash withdrawals, Burnham warns",
+    "titleZh": "伯納姆警告說，人工智慧輔助的網路攻擊可能會阻止現金提取",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/269c762d-e1bb-415d-a677-e065a96e9872?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbb987a7f-fae0-47ae-b185-9903deb9c1ac.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-16T06:25:20.025Z"
   }
 ]
