@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/v2gw5dhkb",
-    "title": "Joggins Fossil Cliffs — Reptiles, Giant Millipedes And Ancient Rainforests",
-    "titleZh": "喬金斯化石懸崖 — 爬蟲類、巨型千足蟲和古雨林",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/v2gw5dhkb?ref=rss",
-    "image": "https://cdn.flipso.com/p/v2gw5dhkb_square.jpg",
-    "pushedAt": "2026-12-15T22:36:50.189Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
-    "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips",
-    "titleZh": "DeepSeek 發布基於 Nvidia、華為晶片訓練的 AI 升級",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
-    "image": null,
-    "pushedAt": "2026-12-14T16:25:06.987Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
     "title": "Dozens of Miners Missing After Deadly Blast in India",
     "titleZh": "印度致命爆炸後數十名礦工失踪",
@@ -6666,7 +6648,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
     "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosion-WTK-01-ljhm/13int-serbia-explosion-WTK-01-ljhm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T14:35:11.229Z"
+    "pushedAt": "2026-12-16T16:52:23.160Z"
   },
   {
     "id": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-16T16:51:55.348Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-16/one-to-two-hikes-not-enough-says-win-thin-video",
+    "title": "1-2 Hikes Not Enough to Stop 'Steamroller of an Economy,' Says Win Thin",
+    "titleZh": "溫·薄 (Win Thin) 表示，1-2 次升息不足以阻止“經濟過熱”",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/one-to-two-hikes-not-enough-says-win-thin-video",
+    "image": null,
+    "pushedAt": "2026-12-16T16:52:50.889Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus",
+    "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
+    "titleZh": "歐佩克主席拒絕對全球石油過剩的普遍預測",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus",
+    "image": null,
+    "pushedAt": "2026-12-16T16:52:55.643Z"
   }
 ]
