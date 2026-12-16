@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo",
-    "title": "ClickHouse Lands $500 Million, Eyes 2028 IPO",
-    "titleZh": "ClickHouse 融資 5 億美元，著眼於 2028 年 IPO",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo",
-    "image": null,
-    "pushedAt": "2026-12-14T16:30:37.880Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
     "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
     "titleZh": "自黃仁勳回歸以來，英偉達股價回吐漲幅",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/adfd5c18-2b99-441b-b0bb-89333424f5de",
     "image": null,
     "pushedAt": "2026-12-16T16:55:31.862Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+    "title": "Dozens of Miners Missing After Deadly Blast in India",
+    "titleZh": "印度致命爆炸後數十名礦工失踪",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-india-mine-hcmz/14int-india-mine-hcmz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-16T16:56:00.945Z"
   }
 ]
