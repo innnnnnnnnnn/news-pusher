@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia",
-    "title": "The Nvidia scandal might be good for South-East Asia",
-    "titleZh": "英偉達醜聞可能對東南亞有利",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/asia/2026/12/10/the-nvidia-scandal-might-be-good-for-south-east-asia",
-    "image": null,
-    "pushedAt": "2026-12-16T05:53:10.971Z"
-  },
-  {
     "id": "https://flipso.com/p/3sbw8h94o",
     "title": "The Atari 7800 Plus: Remaining True to the Original",
     "titleZh": "Atari 7800 Plus：保持原味",
@@ -1851,7 +1842,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-16T05:02:04.711Z"
+    "pushedAt": "2026-12-16T07:10:00.220Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
@@ -2256,7 +2247,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-japan-jlvh/14g20-live-japan-jlvh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T05:03:09.562Z"
+    "pushedAt": "2026-12-16T07:11:37.322Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/10/gavin-newsom-is-a-fighter-is-that-what-america-wants",
@@ -8052,7 +8043,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups",
     "image": null,
-    "pushedAt": "2026-12-16T05:03:34.907Z"
+    "pushedAt": "2026-12-16T07:12:01.651Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/south-korean-won-falls-1-as-investors-sell-tech-bank-stocks",
@@ -8448,7 +8439,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T05:02:32.829Z"
+    "pushedAt": "2026-12-16T07:10:24.632Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/india-salary-review-may-stall-fiscal-repair-morgan-stanley-says",
@@ -8457,7 +8448,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/india-salary-review-may-stall-fiscal-repair-morgan-stanley-says",
     "image": null,
-    "pushedAt": "2026-12-16T05:02:35.819Z"
+    "pushedAt": "2026-12-16T07:10:48.715Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-into-china-how-it-works",
@@ -8466,7 +8457,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-into-china-how-it-works",
     "image": null,
-    "pushedAt": "2026-12-16T05:02:41.280Z"
+    "pushedAt": "2026-12-16T07:11:12.982Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
     "image": null,
     "pushedAt": "2026-12-16T07:09:32.649Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-16/uk-inflation-stands-still-for-the-first-time-in-six-months",
+    "title": "UK Inflation Stands Still for the First Time in Six Months",
+    "titleZh": "英國通膨六個月來首次保持穩定",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/uk-inflation-stands-still-for-the-first-time-in-six-months",
+    "image": null,
+    "pushedAt": "2026-12-16T07:12:29.256Z"
   }
 ]
