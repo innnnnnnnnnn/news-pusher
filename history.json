@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530",
-    "title": "UK wage growth fails to keep up with inflation for the first time since 2023",
-    "titleZh": "英國秋季薪資成長放緩",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-17T08:13:23.310Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/qatar-appears-to-resume-nearly-all-operable-lng-production-units",
-    "title": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
-    "titleZh": "卡達似乎將恢復幾乎所有可運作的液化天然氣生產裝置",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/qatar-appears-to-resume-nearly-all-operable-lng-production-units",
-    "image": null,
-    "pushedAt": "2026-12-15T10:34:24.031Z"
-  },
-  {
     "id": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71",
     "title": "UK regulator ditches £9.1bn car finance compensation scheme",
     "titleZh": "英國監管機構放棄 91 億英鎊的汽車金融補償計劃",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/17/business/ai-factory-warehouse-sites.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00biz-sqft-site-selection-04-kbwq/00biz-sqft-site-selection-04-kbwq-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-17T10:06:44.957Z"
+  },
+  {
+    "id": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125",
+    "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
+    "titleZh": "民主黨調查川普司法部「未能」調查黃仁勳案",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F069f0ba6-078c-486d-a851-b7e54c66bbfe.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-17T10:07:16.098Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat",
+    "title": "Nvidia Fallout Prompts Probe of FBI, DOJ by Key House Democrat",
+    "titleZh": "Nvidia 事件引發眾議院民主黨關鍵人物對 FBI 和 DOJ 進行調查",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat",
+    "image": null,
+    "pushedAt": "2026-12-17T10:07:19.682Z"
   }
 ]
