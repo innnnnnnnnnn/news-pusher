@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-15/fintech-needs-to-sell-trust-security-hadick-video",
-    "title": "Fintech Needs To Sell Trust, Security: Hadick",
-    "titleZh": "金融科技需要出售信任與安全：哈迪克",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/fintech-needs-to-sell-trust-security-hadick-video",
-    "image": null,
-    "pushedAt": "2026-12-15T21:49:11.904Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-crypto-12-15-2026-video",
     "title": "Bitcoin Falls Below $45K, Crypto Security, New Congress",
     "titleZh": "比特幣跌破 4.5 萬美元、加密貨幣安全、新國會",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/fertility-startup-kindbody-divesting-clinics-pivoting-business",
     "image": null,
     "pushedAt": "2026-12-17T23:05:02.837Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
+    "title": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
+    "titleZh": "法官駁回針對聯合健康的醫療保險詐欺訴訟",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-uhc-pqfg/15biz-uhc-pqfg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T23:05:32.538Z"
   }
 ]
