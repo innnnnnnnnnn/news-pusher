@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ff6fa6e4-b69a-413f-be3f-40e61c688275",
-    "title": "Italian judge censured for using AI to help write rulings",
-    "titleZh": "義大利法官因使用人工智慧幫助撰寫裁決而受到譴責",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ff6fa6e4-b69a-413f-be3f-40e61c688275?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T04:19:30.127Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/ai-proposal-would-ease-chile-tech-rules-in-bid-for-investment",
     "title": "AI Proposal Would Ease Chile Tech Rules in Bid for Investment",
     "titleZh": "人工智慧提案將放寬智利科技投資競標規則",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
     "image": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-17T18:46:59.064Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+    "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
+    "titleZh": "因基督徒迫害而逃往美國的男子返回厄立特里亞",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-eritrea-deportation-1-ltwq/15int-eritrea-deportation-1-ltwq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T18:47:27.370Z"
   }
 ]
