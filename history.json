@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/b4cdd186-40ce-4828-99c4-399121632a14",
-    "title": "Mixed UK labour market does not require an imminent rate rise",
-    "titleZh": "英國勞動市場好壞參半，並不需要立即升息",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/b4cdd186-40ce-4828-99c4-399121632a14",
-    "image": null,
-    "pushedAt": "2026-12-15T18:48:11.985Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-    "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-    "titleZh": "駭客洩露了哈利王子、比爾蓋茲和更多領導人的護照詳細信息",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-passports-tgwk/11xp-passports-tgwk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T18:49:09.314Z"
-  },
-  {
-    "id": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
-    "title": "America’s packaging giant is back in its box",
-    "titleZh": "美國包裝大廠重回巔峰",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
-    "image": null,
-    "pushedAt": "2026-12-16T17:39:10.615Z"
-  },
-  {
     "id": "https://flipso.com/p/m5m52m5dq",
     "title": "Why Scientists Can’t Recreate the Sound of Stradivarius Violins: The Mystery of Their…",
     "titleZh": "為什麼科學家無法重現史特拉底瓦里小提琴的聲音：他們的秘密...",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/europe-fines-tiktok-record-1-9-billion-for-addictive-design",
     "image": null,
     "pushedAt": "2026-12-17T11:06:31.449Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+    "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+    "titleZh": "Nvidia 的秘密、高壓影響活動如何重塑人工智慧規則",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00dc-nvidia-lobbying-1-mpzj/00dc-nvidia-lobbying-1-mpzj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T11:07:00.396Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
+    "title": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
+    "titleZh": "川普的司法部仍在向各州尋求敏感選民數據",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-doj-voter-fraud-hunt-zvgb/17pol-doj-voter-fraud-hunt-zvgb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T11:07:03.795Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/nyregion/private-school-sexual-assault.html",
+    "title": "Elite NYC Private School Ignored Signs of Sexual Abuse by Teacher, Lawsuit Says",
+    "titleZh": "訴訟稱紐約市精英私立學校忽視了教師性虐待的跡象",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/nyregion/private-school-sexual-assault.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-packer-lawsuit-top-01-thfj/16met-packer-lawsuit-top-01-thfj-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-17T11:07:09.472Z"
   }
 ]
