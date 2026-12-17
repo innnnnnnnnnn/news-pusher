@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/d5b70dfe-88df-47dd-a58a-b8472af7054f",
-    "title": "European Central Bank’s last rate rise under Lagarde",
-    "titleZh": "拉加德領導下歐洲央行最後一次升息",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d5b70dfe-88df-47dd-a58a-b8472af7054f",
-    "image": null,
-    "pushedAt": "2026-12-17T05:57:03.013Z"
-  },
-  {
-    "id": "https://www.ft.com/content/b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d",
-    "title": "Burnham promises chip investment as part of AI plan",
-    "titleZh": "伯納姆承諾晶片投資作為人工智慧計畫的一部分",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-15T19:41:30.134Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
     "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
     "titleZh": "加拿大向汽車製造商支付費用以封存工廠並保留工人，直到川普離開",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/17/arts/television/late-night-jensen-huang-foreign.html",
     "image": null,
     "pushedAt": "2026-12-17T11:57:03.958Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+    "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+    "titleZh": "加迪·艾森科特如何透過陰謀和欺騙成為以色列總理",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-israel-eisenkot-ticktock-1-bfzj/00int-israel-eisenkot-ticktock-1-bfzj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T11:57:32.536Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+    "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+    "titleZh": "美國制裁導致農場癱瘓，古巴農業崩潰",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/world/15int-cuba-food/15int-cuba-food-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T11:57:36.724Z"
   }
 ]
