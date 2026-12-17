@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/46fd1786-fe39-4d01-a3e2-d5081d69dc32",
-    "title": "How Africa could grow faster",
-    "titleZh": "非洲如何才能更快成長",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/46fd1786-fe39-4d01-a3e2-d5081d69dc32?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-17T11:36:17.619Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/15/opinion/medical-diagnosis-suffering-relief.html",
     "title": "A Diagnosis Can Be a Blessing or a Curse",
     "titleZh": "診斷可以是祝福，也可以是詛咒",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-17/epstein-veto-shows-rift-between-trump-gop-video",
     "image": null,
     "pushedAt": "2026-12-17T20:49:15.696Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+    "title": "Russia and Ukraine Swap Record Number of POWs",
+    "titleZh": "俄羅斯和烏克蘭交換戰俘數量創紀錄",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15Russia-ukraine-exchange-01-gtql/15Russia-ukraine-exchange-01-gtql-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T20:49:44.963Z"
   }
 ]
