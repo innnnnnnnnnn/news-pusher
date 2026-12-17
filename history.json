@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/b72c579c-a827-40da-ba04-028646159bb4",
-    "title": "Putin steals Trump’s thunder in Miami",
-    "titleZh": "普丁在邁阿密搶了川普的風頭",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/b72c579c-a827-40da-ba04-028646159bb4?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T04:06:38.091Z"
-  },
-  {
     "id": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf",
     "title": "Punting on a Santa rally?",
     "titleZh": "參加聖誕老人集會？",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-bkzp/17lutnick-bkzp-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-17T16:14:32.095Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval",
+    "title": "Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval",
+    "titleZh": "Oracle-OpenAI 新墨西哥州資料中心燃氣管道獲得批准",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval",
+    "image": null,
+    "pushedAt": "2026-12-17T16:15:01.330Z"
   }
 ]
