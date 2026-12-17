@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71",
-    "title": "UK regulator ditches £9.1bn car finance compensation scheme",
-    "titleZh": "英國監管機構放棄 91 億英鎊的汽車金融補償計劃",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T14:13:35.532Z"
-  },
-  {
-    "id": "https://www.ft.com/content/bee788d5-43d1-455b-bb65-fca571c01a8f",
-    "title": "AstraZeneca to buy biotech Rhythm for $11.2bn",
-    "titleZh": "阿斯特捷利康以 112 億美元收購生技公司 Rhythm",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/bee788d5-43d1-455b-bb65-fca571c01a8f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-15T20:01:34.676Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
-    "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
-    "titleZh": "甘迺迪機場發生飛機相撞事件 至少 3 人受傷",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-plane-collision-handout/15xp-plane-collision-handout-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-17T08:24:14.809Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/ipo-backlog-builds-in-europe-after-bleak-year-for-new-listings",
     "title": "IPO Backlog Builds in Europe After Bleak Year for New Listings",
     "titleZh": "繼新上市慘淡一年後，歐洲 IPO 積壓數量不斷增加",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat",
     "image": null,
     "pushedAt": "2026-12-17T10:07:19.682Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html",
+    "title": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
+    "titleZh": "伊波拉向大城市逼近，惡夢迫在眉睫",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00int-ebola-threat-promo/00int-ebola-threat-2-gzcb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T10:10:10.041Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html",
+    "title": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails",
+    "titleZh": "多倫多機場的行李調換騙局如何將傳單送入外國監獄",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-canada-bags-qjwm/15xp-canada-bags-qjwm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T10:10:11.966Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-17/hl-klemove-is-said-to-consider-250-million-ipo-of-indian-unit",
+    "title": "HL Klemove Is Said to Consider $250 Million IPO of Indian Unit",
+    "titleZh": "據稱 HL Klemove 正在考慮印度子公司 2.5 億美元的首次公開募股",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/hl-klemove-is-said-to-consider-250-million-ipo-of-indian-unit",
+    "image": null,
+    "pushedAt": "2026-12-17T10:10:13.889Z"
   }
 ]
