@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/b3f71542-b225-49a4-9b1a-b551458f5f6e",
-    "title": "Thames Water falls behind on critical infrastructure upgrades",
-    "titleZh": "泰晤士水務公司在關鍵基礎設施升級方面落後",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/b3f71542-b225-49a4-9b1a-b551458f5f6e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T03:49:25.999Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/two-planes-collide-at-jfk-airport-video",
     "title": "Two Planes Collide at JFK Airport",
     "titleZh": "甘迺迪機場兩架飛機相撞",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books",
     "image": null,
     "pushedAt": "2026-12-17T15:53:05.108Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-15/from-origin-to-sainsbury-s-tracking-cyberattacks-and-outages",
+    "title": "From Cucinelli to Orlen: Tracking Cyberattacks and Outages",
+    "titleZh": "從 Cucinelli 到 Orlen：追蹤網路攻擊和中斷",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/from-origin-to-sainsbury-s-tracking-cyberattacks-and-outages",
+    "image": null,
+    "pushedAt": "2026-12-17T15:53:31.801Z"
   }
 ]
