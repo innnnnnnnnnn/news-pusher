@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/banks-take-losses-on-parkview-loan-backed-by-beijing-property",
-    "title": "Banks Take Losses on Parkview Loan Backed by Beijing Property",
-    "titleZh": "北京地產支持的僑福貸款銀行蒙受損失",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/banks-take-losses-on-parkview-loan-backed-by-beijing-property",
-    "image": null,
-    "pushedAt": "2026-12-15T02:32:25.845Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/14/business/states-sue-federal-regulator-over-new-prediction-market-rule.html",
-    "title": "States Sue Federal Regulator Over New Prediction Market Rule",
-    "titleZh": "各州就新的預測市場規則起訴聯邦監管機構",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/14/business/states-sue-federal-regulator-over-new-prediction-market-rule.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-states-cftc-bzhq/14biz-states-cftc-bzhq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T02:32:59.552Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
     "title": "China Wants to Encourage Spending, but Consumers Are Holding Back",
     "titleZh": "中國希望鼓勵消費，但消費者卻在猶豫",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/features/2026-12-17/lapland-tourism-boom-is-causing-problems-in-santa-s-village",
     "image": null,
     "pushedAt": "2026-12-17T05:03:14.516Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+    "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
+    "titleZh": "《Have I Been Pwned》的創作者 Troy Hunt 已被 Pwned 35 次",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/world/17int-oz-hack-awer/17int-oz-hack-awer-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T05:03:46.416Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
+    "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
+    "titleZh": "假曲棍球運動員只有一個目標：到達亞利桑那州",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17pakistan-hockey-kjzf/17pakistan-hockey-kjzf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T05:03:52.194Z"
   }
 ]
