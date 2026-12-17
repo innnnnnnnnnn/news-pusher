@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/features/2026-12-15/us-shale-turns-to-deep-oil-drilling-to-defend-energy-dominance",
-    "title": "US Shale Turns to Deep Oil Drilling to Defend Energy Dominance",
-    "titleZh": "美國頁岩轉向深層石油鑽探捍衛能源主導地位",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/features/2026-12-15/us-shale-turns-to-deep-oil-drilling-to-defend-energy-dominance",
-    "image": null,
-    "pushedAt": "2026-12-15T17:18:33.244Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/sri-lanka-s-growth-slows-more-than-expected-as-energy-costs-bite",
-    "title": "Sri Lanka Growth Hits Three-Year Low Amid War, Weather Shock",
-    "titleZh": "由於能源成本下降，斯里蘭卡經濟成長放緩幅度超乎預期",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/sri-lanka-s-growth-slows-more-than-expected-as-energy-costs-bite",
-    "image": null,
-    "pushedAt": "2026-12-16T05:30:47.344Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/latin-america-s-surprise-laggard-is-caught-in-a-rates-bind",
     "title": "Latin America’s Surprise Laggard Is Caught in a Rates Bind",
     "titleZh": "拉丁美洲意外落後者陷入利率束縛",
@@ -8322,7 +8304,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-17/what-a-major-compute-buyer-is-seeing-in-the-market-video",
     "image": null,
-    "pushedAt": "2026-12-17T09:40:58.028Z"
+    "pushedAt": "2026-12-17T12:14:53.591Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/uk-s-burnham-vows-clear-direction-and-to-restore-hope-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/china-s-cold-winter-tests-the-limits-of-global-coal-supplies",
     "image": null,
     "pushedAt": "2026-12-17T12:13:36.739Z"
+  },
+  {
+    "id": "https://www.ft.com/content/40303be3-8633-4a75-a386-139af4f9093d",
+    "title": "What is in Andy Burnham’s 10-year plan?",
+    "titleZh": "安迪伯納姆的十年計畫是什麼？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/40303be3-8633-4a75-a386-139af4f9093d?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-17T12:15:22.596Z"
+  },
+  {
+    "id": "https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9",
+    "title": "Ikea to open up to 300 smaller stores across Europe",
+    "titleZh": "宜家將在歐洲開設多達 300 家小型商店",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-17T12:15:25.936Z"
   }
 ]
