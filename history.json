@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-15/private-credit-s-next-big-test-video",
-    "title": "Private Credit’s Next Big Test",
-    "titleZh": "私人信貸的下一個重大考驗",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/private-credit-s-next-big-test-video",
-    "image": null,
-    "pushedAt": "2026-12-15T19:50:50.129Z"
-  },
-  {
     "id": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45",
     "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
     "titleZh": "英國法院駁回摩科瑞對霍爾木茲貨運基準的質疑",
@@ -8637,7 +8628,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-17T16:47:45.627Z"
+    "pushedAt": "2026-12-17T19:03:27.373Z"
   },
   {
     "id": "https://www.ft.com/content/32254b5b-fd87-4578-a5ed-f9bc2f54007a",
@@ -8645,8 +8636,8 @@
     "titleZh": "伯納姆呼籲時間和增稅",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/32254b5b-fd87-4578-a5ed-f9bc2f54007a?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-17T16:47:49.578Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc1a78de5-6208-40f4-aa47-30e9db7eeb91.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-17T19:03:52.939Z"
   },
   {
     "id": "https://www.ft.com/content/a60a1c7e-c2a6-42b6-a387-1f593c899748",
@@ -8655,7 +8646,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a60a1c7e-c2a6-42b6-a387-1f593c899748?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-17T16:47:54.338Z"
+    "pushedAt": "2026-12-17T19:04:16.751Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/resy-s-outage-wreaks-havoc-for-diners-restaurants-during-busy-holiday-season",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/banxico-holds-key-interest-rate-at-6-25-after-surprise-cut",
     "image": null,
     "pushedAt": "2026-12-17T19:03:00.783Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+    "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
+    "titleZh": "Lutnick 參議院關於 Nvidia 和 Megaspeed 的證詞要點",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T19:04:41.975Z"
   }
 ]
