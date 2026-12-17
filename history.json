@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
-    "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-    "titleZh": "普丁透過影片加入G20。然後他的幽靈出沒於山頂。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-G20-jtgm/14dc-G20-jtgm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T15:25:59.157Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
     "titleZh": "2 白宮助理在幫助川普安撫 Nvidia 關於黃的問題上發揮了作用",
@@ -420,7 +411,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/int-thailand-drugs-promo/int-thailand-drugs-tbwm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T22:49:55.441Z"
+    "pushedAt": "2026-12-17T01:11:33.231Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
@@ -6855,7 +6846,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
     "image": null,
-    "pushedAt": "2026-12-16T22:50:48.655Z"
+    "pushedAt": "2026-12-17T01:12:24.173Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/somalia-amends-laws-to-allow-for-closed-list-electoral-system",
@@ -8677,12 +8668,12 @@
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-    "title": "Resy Service Is Crippled as Company Fights ‘Suspicious Activity’",
+    "title": "Restaurants and Diners in Limbo Tonight as Online Reservation System Goes Dark",
     "titleZh": "Resy 服務因公司打擊「可疑活動」而癱瘓",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-resy/16xp-resy-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-16T22:50:20.901Z"
+    "pushedAt": "2026-12-17T01:11:57.974Z"
   },
   {
     "id": "https://www.ft.com/content/37cfb266-5e55-4d70-aed8-5aa3b8fd40fa",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
     "image": null,
     "pushedAt": "2026-12-17T01:07:13.357Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
+    "title": "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show",
+    "titleZh": "文件顯示，谷歌在為孩子們帶來人工智慧方面表現得很“硬核”",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
+    "image": null,
+    "pushedAt": "2026-12-17T01:12:53.199Z"
   }
 ]
