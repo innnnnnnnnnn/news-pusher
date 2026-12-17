@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-15/chipotle-grill-backlash-cloudflare-moves-on-deal-news-video",
-    "title": "Chipotle Grill Backlash; Cloudflare Moves on Deal News | Stock Movers",
-    "titleZh": "Chipotle 烤架反彈； Cloudflare 推進交易新聞 |庫存搬運工",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/chipotle-grill-backlash-cloudflare-moves-on-deal-news-video",
-    "image": null,
-    "pushedAt": "2026-12-15T18:38:14.961Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
     "title": "JPMorgan Slashes 2027 S&P 500 Target to 7,700 on AI Risks",
     "titleZh": "摩根大通將 2027 年標準普爾 500 指數目標下調至最低 7,700 點",
@@ -8250,7 +8241,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/yen-jumps-ahead-of-boj-as-traders-mull-intervention-risk",
     "image": null,
-    "pushedAt": "2026-12-17T15:53:59.985Z"
+    "pushedAt": "2026-12-17T18:08:02.900Z"
   },
   {
     "id": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-17/want-to-hear-from-bessent-rubio-on-nvidia-sen-warren-video",
     "image": null,
     "pushedAt": "2026-12-17T18:01:01.243Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+    "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+    "titleZh": "谷歌推出人工智慧的決定兒童用",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-google-ai-kids-tjmv/17biz-google-ai-kids-tjmv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T18:08:34.148Z"
   }
 ]
