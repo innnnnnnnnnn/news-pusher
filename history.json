@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f8742877-de1a-4b1b-a0e3-11a919e729c4",
-    "title": "Where the world’s arms dealers meet",
-    "titleZh": "防務展向美國、北韓和伊朗開放",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f8742877-de1a-4b1b-a0e3-11a919e729c4?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-15T12:29:09.781Z"
-  },
-  {
     "id": "https://www.economist.com/business/2026/12/09/the-economist-pro-newsletter-will-china-take-all-manufacturing",
     "title": "The Economist Pro newsletter: Will China take all manufacturing?",
     "titleZh": "《經濟學人》專業通訊：中國會接手所有製造業嗎？",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/int-thailand-drugs-promo/int-thailand-drugs-tbwm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-17T05:19:33.753Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
+    "title": "States Sue Federal Regulator Over New Prediction Market Rule",
+    "titleZh": "各州就新的預測市場規則起訴聯邦監管機構",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-states-cftc-bzhq/14biz-states-cftc-bzhq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T05:20:01.353Z"
   }
 ]
