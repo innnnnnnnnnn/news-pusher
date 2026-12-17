@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
-    "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
-    "titleZh": "英國大使川普備忘錄外洩後下令進行調查",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-uk-ambassador-1-qtvf/15int-uk-ambassador-1-qtvf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T18:55:31.351Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/starlink-sets-its-sights-on-the-wireless-market-video",
     "title": "Starlink Sets Its Sights on the Wireless Market",
     "titleZh": "Starlink 將目光投向無線市場",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
     "image": null,
     "pushedAt": "2026-12-17T21:11:02.018Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/15/donald-trumps-seized-tankers-are-absurdly-costly",
+    "title": "Donald Trump’s seized tankers are absurdly costly",
+    "titleZh": "唐納德·川普被扣押的油輪代價高昂得荒謬",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/15/donald-trumps-seized-tankers-are-absurdly-costly",
+    "image": null,
+    "pushedAt": "2026-12-17T21:11:30.947Z"
   }
 ]
