@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-15/ai-optimism-meets-job-cuts-video",
-    "title": "AI Optimism Meets Job Cuts",
-    "titleZh": "人工智慧樂觀與裁員",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/ai-optimism-meets-job-cuts-video",
-    "image": null,
-    "pushedAt": "2026-12-15T20:23:16.310Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/imperial-rejects-initial-bid-from-altria-japan-tobacco-ft",
     "title": "Imperial Rejects Initial Bid From Altria, Japan Tobacco: FT",
     "titleZh": "帝國菸草公司拒絕日本菸草公司奧馳亞的初步收購要約：英國《金融時報》",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigation.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-arkansas-qvwb/00nat-arkansas-qvwb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-17T20:09:52.945Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
+    "title": "Stocks Rally After Months of Steep Losses",
+    "titleZh": "股市在經歷數月的大幅下跌後反彈",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
+    "image": null,
+    "pushedAt": "2026-12-17T20:13:48.151Z"
   }
 ]
