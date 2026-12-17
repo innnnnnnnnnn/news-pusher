@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-15/key-takeaways-from-the-g20-so-far-according-to-analyst-video",
-    "title": "Key Takeaways From the G20 So Far, According to Analyst",
-    "titleZh": "分析師表示，G20 峰會迄今的主要收穫",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/key-takeaways-from-the-g20-so-far-according-to-analyst-video",
-    "image": null,
-    "pushedAt": "2026-12-15T04:23:29.813Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/philippine-tycoon-s-vista-land-faces-make-or-break-debt-deadline",
-    "title": "Philippine Tycoon’s Vista Land Faces Make-or-Break Debt Test",
-    "titleZh": "菲律賓大亨的維斯塔土地面臨成敗的債務期限",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/philippine-tycoon-s-vista-land-faces-make-or-break-debt-deadline",
-    "image": null,
-    "pushedAt": "2026-12-15T10:16:36.772Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/zambia-wins-1-43-billion-imf-deal-with-vow-of-fiscal-discipline",
     "title": "Zambia Wins $1.43 Billion IMF Deal With Vow to Curb Spending",
     "titleZh": "贊比亞憑藉財政紀律誓言贏得 14.3 億美元的國際貨幣基金組織協議",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/the-world-isn-t-ready-for-the-decline-of-people",
     "image": null,
     "pushedAt": "2026-12-17T05:01:04.831Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+    "title": "Trump Vetoes Epstein Files Bill",
+    "titleZh": "川普否決愛潑斯坦提交的法案",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-epstein-hfo-qzgw/00dc-epstein-hfo-qzgw-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-17T05:01:36.149Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
+    "title": "Congress Passes Sweeping Bill to Prevent Midair Collisions",
+    "titleZh": "國會通過全面法案以防止空中相撞",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-rotor-vjwh/16dc-rotor-vjwh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T05:01:40.509Z"
   }
 ]
