@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-warns-of-risk-posed-by-tech-driven-selloff",
-    "title": "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
-    "titleZh": "加拿大央行警告科技驅動的拋售帶來的風險",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-warns-of-risk-posed-by-tech-driven-selloff",
-    "image": null,
-    "pushedAt": "2026-12-16T08:49:29.521Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/leveraged-positions-adds-to-crypto-volatility-leverton-video",
     "title": "Leveraged Positions Adds to Crypto Volatility: Leverton",
     "titleZh": "槓桿部位增加了加密貨幣的波動性：Leverton",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-17/revolve-s-fashion-dir-on-brands-best-positioned-amid-ai-video",
     "image": null,
     "pushedAt": "2026-12-17T22:50:56.879Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
+    "title": "This Blood Test Promises Early Cancer Detection. For Many Patients, It Sows Confusion",
+    "titleZh": "這種血液檢查有望早期發現癌症。對許多患者來說，它造成了混亂",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15sci-cancer-test-odyssey2-01-tbwz/15sci-cancer-test-odyssey2-01-tbwz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T22:51:25.319Z"
   }
 ]
