@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-15/senegal-s-president-passes-budget-by-decree-video",
-    "title": "Senegal’s President Passes Budget by Decree",
-    "titleZh": "塞內加爾總統透過法令通過預算（影片）",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/senegal-s-president-passes-budget-by-decree-video",
-    "image": null,
-    "pushedAt": "2026-12-15T11:29:55.320Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/dubai-s-dp-world-considers-selling-london-gateway-stake-to-fund-expansion",
     "title": "Dubai’s DP World Considers Selling London Gateway Stake to Fund Expansion",
     "titleZh": "杜拜 DP World 考慮出售 London Gateway 股權以資助擴張",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-bond-market-s-long-winter-may-be-ending",
     "image": null,
     "pushedAt": "2026-12-17T10:46:54.013Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+    "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+    "titleZh": "韓國在人工智慧領域保持領先的計劃比賽：所有人免費參加",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-skorea-ai-kwzp/15xp-skorea-ai-kwzp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T10:47:24.911Z"
   }
 ]
