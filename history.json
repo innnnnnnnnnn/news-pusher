@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
-    "title": "Should America steal technology from foreign firms?",
-    "titleZh": "美國應該從外國公司竊取技術嗎？",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/12/09/should-america-steal-technology-from-foreign-firms",
-    "image": null,
-    "pushedAt": "2026-12-16T17:21:02.484Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/russia-resumes-crude-shipments-to-syria-after-halting-in-summer",
-    "title": "Russia Resumes Crude Shipments to Syria After Halting in Summer",
-    "titleZh": "俄羅斯在夏季停止後恢復對敘利亞的原油運輸",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/russia-resumes-crude-shipments-to-syria-after-halting-in-summer",
-    "image": null,
-    "pushedAt": "2026-12-15T11:12:28.284Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/nyc-budget-gap-could-hit-12-7-billion-in-ai-bust-comptroller",
-    "title": "NYC Warns Budget Gap Could Top $12 Billion in Worst-Case AI Bust",
-    "titleZh": "紐約市主計長表示人工智慧泡沫破滅後紐約市預算缺口可能達 127 億美元",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/nyc-budget-gap-could-hit-12-7-billion-in-ai-bust-comptroller",
-    "image": null,
-    "pushedAt": "2026-12-15T20:39:09.863Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
     "title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
     "titleZh": "由於黃氏的審查持續不斷，英偉達股價大幅波動",
@@ -6080,8 +6053,8 @@
     "titleZh": "美國指控兩名 WHSmith 前高管欺詐",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c4ccbdbe-a84f-413b-8675-b0ecddb9ab9a?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-17T08:29:45.173Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0ebdc19c-49aa-4bf8-ab26-ef0c6000fbf7.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-17T12:18:11.218Z"
   },
   {
     "id": "https://www.ft.com/content/f37099fc-a8b5-44cc-a0bc-ae97367622f0",
@@ -7656,7 +7629,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/265a0e68-8330-4d88-839a-99dd73fff373?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-17T09:41:53.262Z"
+    "pushedAt": "2026-12-17T12:17:16.345Z"
   },
   {
     "id": "https://www.ft.com/content/be832267-3437-45e5-989a-a3804206a05c",
@@ -7665,7 +7638,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/be832267-3437-45e5-989a-a3804206a05c?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-17T09:42:16.908Z"
+    "pushedAt": "2026-12-17T12:17:46.647Z"
   },
   {
     "id": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
@@ -7674,7 +7647,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
     "image": null,
-    "pushedAt": "2026-12-17T09:43:03.652Z"
+    "pushedAt": "2026-12-17T12:18:37.514Z"
   },
   {
     "id": "https://www.ft.com/content/708be6a3-58b1-4b3c-b916-686a50d47f50",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
     "image": null,
     "pushedAt": "2026-12-17T12:16:47.432Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-17/the-pulse-12-17-2026-video",
+    "title": "Trump Vetoes Epstein Files Bill, Lutnick Faces Nvidia Grilling",
+    "titleZh": "川普否決愛潑斯坦提交的法案，盧特尼克面臨英偉達的拷問",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-pulse-12-17-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-17T12:19:04.599Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-17/what-will-it-take-to-revive-nvidia-shares-video",
+    "title": "What Will It Take to Revive Nvidia Shares?",
+    "titleZh": "要如何重振英偉達股價？",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-17/what-will-it-take-to-revive-nvidia-shares-video",
+    "image": null,
+    "pushedAt": "2026-12-17T12:19:10.195Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-17/a-key-financial-metric-in-china-logs-a-worrying-milestone",
+    "title": "A Key Financial Metric in China Logs a Worrying Milestone",
+    "titleZh": "中國的一項關鍵財務指標創下了令人擔憂的里程碑",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/a-key-financial-metric-in-china-logs-a-worrying-milestone",
+    "image": null,
+    "pushedAt": "2026-12-17T12:19:15.729Z"
   }
 ]
