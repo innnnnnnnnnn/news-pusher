@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
-    "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
-    "titleZh": "警方求助於人工智慧，尋求更多工具來幫助解決槍支犯罪",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/DC-AI-BALLISTICS-01-jwpv/DC-AI-BALLISTICS-01-jwpv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T09:21:36.309Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
     "title": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine",
     "titleZh": "俄羅斯業者如何利用人工智慧引誘外國人捲入烏克蘭戰爭",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/17/opinion/population-census-america.html",
     "image": null,
     "pushedAt": "2026-12-17T19:24:50.235Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+    "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+    "titleZh": "盧比奧、萬斯和馬斯克在川普主辦的 G20 晚宴上與俄羅斯總統拉夫羅夫舉行派對",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/us/15g20-live-russia-rubio/15g20-live-russia-rubio-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-17T19:25:19.263Z"
   }
 ]
