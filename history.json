@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d",
-    "title": "BP to shrink oil output in chief O’Neill’s strategy overhaul",
-    "titleZh": "英國石油公司承諾在策略改革中削減成本和借款",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T03:05:49.332Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/hungary-holds-rates-as-central-bank-opts-for-caution-over-cuts",
     "title": "Hungary Boosts Monetary Policy Caution as Inflation Quickens",
     "titleZh": "匈牙利維持利率不變，央行選擇謹慎降息",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/julius-baer-settles-with-staffer-who-alleged-iran-russia-ties",
     "image": null,
     "pushedAt": "2026-12-17T14:29:39.570Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
+    "title": "Is Oracle’s Good News Enough to Bolster the A.I. Rally?",
+    "titleZh": "甲骨文的好消息足以支持人工智慧嗎？集會？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15db-orcl-qgcj/15db-orcl-qgcj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T14:30:15.433Z"
   }
 ]
