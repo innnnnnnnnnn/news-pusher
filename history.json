@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-smaller-diy-pension-funds-are-making-just-1-a-year",
-    "title": "Australia’s Smaller DIY Pension Funds Are Making Just 1% a Year",
-    "titleZh": "澳洲規模較小的 DIY 退休基金年收益僅 1%",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-smaller-diy-pension-funds-are-making-just-1-a-year",
-    "image": null,
-    "pushedAt": "2026-12-15T06:57:43.974Z"
-  },
-  {
     "id": "https://www.ft.com/content/95e9dc76-f8d5-45ae-92b4-8e3656eda078",
     "title": "Serbia blast intensifies Europe’s ammunition shortage",
     "titleZh": "塞爾維亞爆炸加劇歐洲彈藥短缺",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-17T05:25:33.230Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+    "title": "Is Oracle betting the house on OpenAI?",
+    "titleZh": "Oracle 將賭注押在 OpenAI 上嗎？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+    "image": null,
+    "pushedAt": "2026-12-17T05:26:01.294Z"
   }
 ]
