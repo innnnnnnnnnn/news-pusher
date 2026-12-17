@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
-    "title": "When Disaster Aid Suddenly Stops",
-    "titleZh": "當災難援助突然停止時",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/15cli-newsletter-Gelles-01/15cli-newsletter-Gelles-01-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T22:39:41.456Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
     "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
     "titleZh": "塞爾維亞炸藥廠爆炸造成至少 11 人死亡、數百人受傷",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
     "image": null,
     "pushedAt": "2026-12-17T23:49:30.593Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+    "title": "Europe’s banks measure up to America’s better than you might think",
+    "titleZh": "歐洲銀行的表現比你想像的還要好",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+    "image": null,
+    "pushedAt": "2026-12-17T23:49:58.487Z"
   }
 ]
