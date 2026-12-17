@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
-    "title": "Fed’s Williams Says More Rate Hikes Needed to Curb Inflation",
-    "titleZh": "聯準會威廉斯表示需要採取更多緊縮政策來抑制通膨",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
-    "image": null,
-    "pushedAt": "2026-12-16T07:47:47.219Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-    "title": "Russia and Ukraine Swap Record Number of POWs",
-    "titleZh": "俄羅斯和烏克蘭交換戰俘數量創紀錄",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15Russia-ukraine-exchange-01-gtql/15Russia-ukraine-exchange-01-gtql-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T18:45:17.517Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html",
-    "title": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal",
-    "titleZh": "阿肯色州首席大法官對律師考試舞弊醜聞打破沉默",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-arkansas-justice-tmhk/15nat-arkansas-justice-tmhk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T23:15:37.481Z"
-  },
-  {
     "id": "https://www.ft.com/content/46fd1786-fe39-4d01-a3e2-d5081d69dc32",
     "title": "How Africa could grow faster",
     "titleZh": "非洲如何才能更快成長",
@@ -924,7 +897,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
     "image": null,
-    "pushedAt": "2026-12-17T18:32:08.017Z"
+    "pushedAt": "2026-12-17T20:48:13.098Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html",
@@ -3255,7 +3228,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-philippines-impeachment-01-htmb/16int-philippines-impeachment-01-htmb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T18:31:44.447Z"
+    "pushedAt": "2026-12-17T20:47:48.104Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
@@ -4335,7 +4308,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
     "image": null,
-    "pushedAt": "2026-12-17T18:32:34.310Z"
+    "pushedAt": "2026-12-17T20:48:39.148Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-16/luckey-s-bank-erebor-to-counter-chinese-influence-video",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/senators-probe-favored-spacex-treatment-in-broadband-program",
     "image": null,
     "pushedAt": "2026-12-17T20:47:20.041Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-17/etfs-just-had-their-biggest-year-ever",
+    "title": "ETFs Just Had Their Biggest Year Ever",
+    "titleZh": "ETF 剛剛迎來有史以來最強勁的一年",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/etfs-just-had-their-biggest-year-ever",
+    "image": null,
+    "pushedAt": "2026-12-17T20:49:07.692Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-17/yardeni-sees-bull-market-continuing-into-2027-video",
+    "title": "Yardeni Sees Bull Market Continuing Into 2027",
+    "titleZh": "亞德尼認為多頭市場將持續到 2027 年",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-17/yardeni-sees-bull-market-continuing-into-2027-video",
+    "image": null,
+    "pushedAt": "2026-12-17T20:49:11.824Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-17/epstein-veto-shows-rift-between-trump-gop-video",
+    "title": "Epstein Veto, Lutnick Hearing Show Rifts Between Trump, GOP",
+    "titleZh": "愛潑斯坦否決、盧特尼克聽證會顯示川普與共和黨之間存在分歧",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-17/epstein-veto-shows-rift-between-trump-gop-video",
+    "image": null,
+    "pushedAt": "2026-12-17T20:49:15.696Z"
   }
 ]
