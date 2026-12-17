@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3df5e0d2-81d3-478e-aeb1-39a2697661de",
-    "title": "A defiant Putin at the G20",
-    "titleZh": "G20 峰會上挑釁的普京",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3df5e0d2-81d3-478e-aeb1-39a2697661de?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-15T09:59:18.498Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
     "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers",
     "titleZh": "英偉達緩解安全疑慮的努力可能會打擊其客戶",
@@ -2463,7 +2454,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/46fd1786-fe39-4d01-a3e2-d5081d69dc32?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-17T04:56:15.245Z"
+    "pushedAt": "2026-12-17T07:05:41.810Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/opinion/medical-diagnosis-suffering-relief.html",
@@ -7350,7 +7341,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-17T04:55:49.744Z"
+    "pushedAt": "2026-12-17T07:05:18.631Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-16/goldman-to-top-us-equity-sale-ranks-video",
@@ -8078,8 +8069,8 @@
     "titleZh": "Anthrotic 資料中心合作夥伴因 50 億美元債務出售而支付高昂的借貸成本",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6511c960-4840-47c1-a6b9-8bed77c3a62a.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-17T04:56:40.202Z"
+    "image": null,
+    "pushedAt": "2026-12-17T07:06:04.906Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off",
@@ -8286,7 +8277,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html",
     "image": null,
-    "pushedAt": "2026-12-17T04:57:05.442Z"
+    "pushedAt": "2026-12-17T07:06:29.087Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/blackrock-asia-private-credit-fund-seals-no-deals-amid-extension",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/indian-banks-face-worst-cash-crunch-in-21-months-on-tax-outflows",
     "image": null,
     "pushedAt": "2026-12-17T07:04:52.573Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-17/goldman-australia-recession-risk-rising-housing-drop",
+    "title": "Goldman Sees Australia Recession Risk Rising, 17% Housing Drop",
+    "titleZh": "高盛認為澳洲經濟衰退風險上升，房價下跌 17%",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/goldman-australia-recession-risk-rising-housing-drop",
+    "image": null,
+    "pushedAt": "2026-12-17T07:06:54.721Z"
   }
 ]
