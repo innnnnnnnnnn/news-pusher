@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-    "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-    "titleZh": "塞爾維亞炸藥廠爆炸造成至少 11 人死亡、數百人受傷",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/12serbia-explosion-live-header-carr/13serbia-explosion-live-header-start-pjhv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T09:23:43.763Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/altman-discussing-common-limits-with-house-and-senate-members",
     "title": "Altman Discussing ‘Common Limits’ with House and Senate Members",
     "titleZh": "奧特曼與眾議院和參議院議員討論“共同限制”",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
     "image": null,
     "pushedAt": "2026-12-17T23:49:58.487Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
+    "title": "When Disaster Aid Suddenly Stops",
+    "titleZh": "當災難援助突然停止時",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/15cli-newsletter-Gelles-01/15cli-newsletter-Gelles-01-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T23:50:27.580Z"
   }
 ]
