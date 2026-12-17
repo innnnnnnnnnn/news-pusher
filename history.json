@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/hungary-central-bank-interest-rates-global-risks-cuts",
-    "title": "Hungary Set to Hold Rates as Global Risks Temper Calls for Cuts",
-    "titleZh": "全球風險緩和要求降息，匈牙利將維持利率不變",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/hungary-central-bank-interest-rates-global-risks-cuts",
-    "image": null,
-    "pushedAt": "2026-12-15T09:47:43.882Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-15/the-asia-trade-12-15-2026-video",
-    "title": "US-India Trade Deal at G20, Oracle Fails to Dispel AI Worries",
-    "titleZh": "G20 美印貿易協定甲骨文未能消除人工智慧擔憂",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/the-asia-trade-12-15-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-15T05:08:27.386Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/bok-bank-korea-inflation-could-raise-economic-costs-interest-rate",
     "title": "BOK Warns Late Response to Inflation Could Raise Economic Costs",
     "titleZh": "韓國央行警告，對通膨反應遲緩可能會增加經濟成本",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-17T06:54:24.532Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
+    "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
+    "titleZh": "川普否決愛潑斯坦文件法案立即引起兩黨譴責",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-veto-reaction-cgqk/17xp-veto-reaction-cgqk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T06:54:51.681Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+    "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
+    "titleZh": "「一個又一個地打電話給醫院」：韓國的急診修復尚未到達病患手中",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-skorea-ER-wgpj/15int-skorea-ER-wgpj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T06:54:54.201Z"
   }
 ]
