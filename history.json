@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/15/opinion/medical-diagnosis-suffering-relief.html",
-    "title": "A Diagnosis Can Be a Blessing or a Curse",
-    "titleZh": "診斷可以是祝福，也可以是詛咒",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/opinion/medical-diagnosis-suffering-relief.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/opinion/15Levinovitz-image/15Levinovitz-image-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T08:01:46.415Z"
-  },
-  {
     "id": "https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
     "title": "Checks and Balance newsletter: Medicare for Some",
     "titleZh": "檢查與平衡時事通訊：某些人的醫療保險",
@@ -7898,8 +7889,8 @@
     "titleZh": "盧特尼克將因英偉達晶片醜聞而受到美國立法者的質詢",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe682896a-dfe9-4603-a376-3e46c0562654.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-17T18:32:59.376Z"
+    "image": null,
+    "pushedAt": "2026-12-17T20:50:13.769Z"
   },
   {
     "id": "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd",
@@ -7908,7 +7899,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd",
     "image": null,
-    "pushedAt": "2026-12-17T18:33:23.371Z"
+    "pushedAt": "2026-12-17T20:50:38.721Z"
   },
   {
     "id": "https://www.ft.com/content/e44f611b-d37f-4a7d-be80-e13a223b8f09",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15Russia-ukraine-exchange-01-gtql/15Russia-ukraine-exchange-01-gtql-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-17T20:49:44.963Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
+    "title": "Half a Century of Punk",
+    "titleZh": "半世紀的龐克",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
+    "image": null,
+    "pushedAt": "2026-12-17T20:51:05.740Z"
   }
 ]
