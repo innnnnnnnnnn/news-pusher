@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html",
-    "title": "Donating to Charity Has an Added Bonus This Year: A Tax Deduction",
-    "titleZh": "今年捐款給慈善機構還有額外獎勵：減稅",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/business/11biz-adviser/11biz-adviser-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-15T08:28:53.667Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/us-satellite-navigation-firm-china-military-link-taiwan-claims-geospatial-security",
     "title": "US Satellite Firm Denies China Military Link After Taiwan Claims",
     "titleZh": "台灣聲稱擁有主權後，美國衛星公司否認與中國有軍事聯繫",
@@ -2697,7 +2688,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
     "image": null,
-    "pushedAt": "2026-12-17T06:05:36.101Z"
+    "pushedAt": "2026-12-17T08:11:20.840Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
@@ -6387,7 +6378,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-treasuries-slip-on-data-as-yield-curve-extends-steepening",
     "image": null,
-    "pushedAt": "2026-12-17T06:05:59.196Z"
+    "pushedAt": "2026-12-17T08:11:44.309Z"
   },
   {
     "id": "https://www.ft.com/content/e4715f80-4342-45b8-a383-0fe4e5ed00e0",
@@ -7431,7 +7422,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-theworld-gaza-hamas-01-jfgv-promo/17int-theworld-gaza-hamas-01-jfgv-promo-mediumSquareAt3X-v3.jpg",
-    "pushedAt": "2026-12-17T06:07:09.305Z"
+    "pushedAt": "2026-12-17T08:12:08.030Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html",
@@ -7440,7 +7431,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-sf-shooting-legal-qjhp/16nat-sf-shooting-legal-qjhp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T06:07:32.610Z"
+    "pushedAt": "2026-12-17T08:12:31.481Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-16/bruce-richards-sees-winner-take-all-market-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/swiss-government-lifts-inflation-forecast-after-snb-warning",
     "image": null,
     "pushedAt": "2026-12-17T08:10:54.421Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-17/finland-s-recovery-faces-uncertainty-over-data-center-wave",
+    "title": "Finland’s Recovery Faces Uncertainty Over Data Center Wave",
+    "titleZh": "芬蘭的復甦面臨資料中心浪潮的不確定性",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/finland-s-recovery-faces-uncertainty-over-data-center-wave",
+    "image": null,
+    "pushedAt": "2026-12-17T08:12:56.674Z"
   }
 ]
