@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
-    "title": "The Universities Coming Out Ahead Under Trump",
-    "titleZh": "川普領導下的大學脫穎而出",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-science-winners-promo-gjwk/15nat-science-winners-promo-gjwk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T22:44:36.062Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-15/wall-street-s-new-problem-is-too-much-stock",
     "title": "Wall Street’s New Problem Is Too Much Stock",
     "titleZh": "華爾街的新問題是庫存太多",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-17/ai-gives-teen-hackers-skills-once-reserved-for-nations-video",
     "image": null,
     "pushedAt": "2026-12-17T12:10:57.359Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+    "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+    "titleZh": "英國領導人伯納姆誓言廢除上議院並以選舉產生的參議院取代",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T12:11:29.092Z"
   }
 ]
