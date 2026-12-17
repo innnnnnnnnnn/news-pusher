@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e",
-    "title": "US bank stocks slide as high rates and cyber risks threaten ‘Goldilocks’ era",
-    "titleZh": "隨著銀行獲利面臨的威脅加大，美國銀行的連勝動能逐漸減弱",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3550cfee-d3db-4973-861b-7b147a04c118.png?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-16T05:05:02.940Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/tether-s-27-billion-gold-and-bitcoin-btc-bets-in-focus-after-rout",
     "title": "Tether’s $27 Billion Gold and Bitcoin (BTC) Bets in Focus After Rout",
     "titleZh": "Tether 270 億美元的黃金和比特幣 (BTC) 押注在慘敗後成為焦點",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/live-blog/2026-12-17/ecb-rate-decision-and-lagarde-briefing",
     "image": null,
     "pushedAt": "2026-12-17T12:31:02.548Z"
+  },
+  {
+    "id": "https://www.ft.com/content/8350bdbc-fb23-4391-a493-c7a3f94c9f21",
+    "title": "Bank of England holds rates at 4%",
+    "titleZh": "英格蘭銀行將利率維持在4%",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/8350bdbc-fb23-4391-a493-c7a3f94c9f21",
+    "image": null,
+    "pushedAt": "2026-12-17T12:31:33.746Z"
   }
 ]
