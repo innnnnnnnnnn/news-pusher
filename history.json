@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work",
-    "title": "Anthropic CEO Amodei Spending More Time on AI Lab's Biology Work",
-    "titleZh": "Anthropic 執行長 Amodei 將更多時間投入 AI 實驗室的生物學工作",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work",
-    "image": null,
-    "pushedAt": "2026-12-16T18:18:45.794Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/irregular-triples-valuation-to-1-5-billion-in-fundraising",
     "title": "Irregular Triples Valuation to $1.5 Billion in Fundraising",
     "titleZh": "非常規融資使估值翻三倍至 15 億美元",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-import-prices-rise-on-record-increase-in-capital-goods-costs",
     "image": null,
     "pushedAt": "2026-12-17T17:11:03.155Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+    "title": "The U.S. Has the Chips but China Controls the Robots",
+    "titleZh": "美國有晶片但中國控制機器人",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16Biz-China-Tech-Controls-01-tqfz/16Biz-China-Tech-Controls-01-tqfz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T17:11:30.416Z"
   }
 ]
