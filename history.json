@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/ipo-backlog-builds-in-europe-after-bleak-year-for-new-listings",
-    "title": "IPO Backlog Builds in Europe After Bleak Year for New Listings",
-    "titleZh": "繼新上市慘淡一年後，歐洲 IPO 積壓數量不斷增加",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/ipo-backlog-builds-in-europe-after-bleak-year-for-new-listings",
-    "image": null,
-    "pushedAt": "2026-12-15T10:46:33.896Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/unicredit-upgraded-by-s-p-as-commerzbank-to-lower-italy-exposure",
     "title": "UniCredit Upgraded by S&P as Commerzbank to Lower Italy Exposure",
     "titleZh": "標準普爾將裕信銀行升級為德國商業銀行，以降低義大利風險敞口",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/hl-klemove-is-said-to-consider-250-million-ipo-of-indian-unit",
     "image": null,
     "pushedAt": "2026-12-17T10:10:13.889Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+    "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
+    "titleZh": "甘迺迪機場飛機相撞造成至少 3 人受傷",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-plane-collision-handout/15xp-plane-collision-handout-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-17T10:10:43.743Z"
   }
 ]
