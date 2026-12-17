@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
-    "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
-    "titleZh": "民主黨人向畢馬威詢問川普如何使用委內瑞拉石油資金的詳細信息",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
-    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-venezuela-kpmg-vlzh/11dc-venezuela-kpmg-vlzh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-15T08:45:27.407Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
     "title": "Oil Prices Drop to Lowest Level in Months",
     "titleZh": "油價跌至數月來最低水平",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-17/ai-deals-give-stocks-a-shot-at-stability-3-minutes-mliv-video",
     "image": null,
     "pushedAt": "2026-12-17T08:55:06.281Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-17/chinese-investors-bought-french-debt-in-boost-for-bruised-market",
+    "title": "Chinese Investors Bought French Debt in Boost for Bruised Market",
+    "titleZh": "中國投資者購買法國國債以提振受損的市場",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/chinese-investors-bought-french-debt-in-boost-for-bruised-market",
+    "image": null,
+    "pushedAt": "2026-12-17T08:56:47.165Z"
   }
 ]
