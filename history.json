@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/brazil-s-police-search-ex-governor-s-properties-in-master-probe",
-    "title": "Brazil’s Police Search Ex-Governor’s Properties in Master Probe",
-    "titleZh": "巴西警方在主調查中搜索前州長的財產",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/brazil-s-police-search-ex-governor-s-properties-in-master-probe",
-    "image": null,
-    "pushedAt": "2026-12-15T13:26:39.940Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-15/texas-data-center-boom-faces-a-reality-check",
-    "title": "Texas Data Center Boom Faces a Reality Check",
-    "titleZh": "德州資料中心的繁榮面臨現實檢驗",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/texas-data-center-boom-faces-a-reality-check",
-    "image": null,
-    "pushedAt": "2026-12-15T13:32:43.297Z"
-  },
-  {
-    "id": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af",
-    "title": "Trump says Zelenskyy should resign to secure peace in Ukraine",
-    "titleZh": "川普將在邁阿密 G20 峰會上與習近平會面",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff8b4fcc0-9806-471e-8437-ad70982fba1e.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-16T03:14:02.014Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/bp-trading-profits-average-5-billion-over-past-five-years",
     "title": "BP Lifts Lid on Trading Unit’s $5 Billion-a-Year Profit Haul",
     "titleZh": "過去 5 年 BP 平均交易利潤為 50 億美元",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/ai-cyberattacks-among-top-threats-facing-ireland-minister-says",
     "image": null,
     "pushedAt": "2026-12-17T15:19:29.858Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/12/17/will-sheikh-hasina-return-to-bangladesh",
+    "title": "Will Sheikh Hasina return to Bangladesh?",
+    "titleZh": "謝赫哈西娜會返回孟加拉嗎？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/12/17/will-sheikh-hasina-return-to-bangladesh",
+    "image": null,
+    "pushedAt": "2026-12-17T15:20:00.331Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/12/17/japans-prime-minister-produces-a-feeble-defence-budget",
+    "title": "Japan’s prime minister produces a feeble defence budget",
+    "titleZh": "日本首相公佈的國防預算微薄",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/12/17/japans-prime-minister-produces-a-feeble-defence-budget",
+    "image": null,
+    "pushedAt": "2026-12-17T15:20:04.847Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
+    "title": "U.S. Population Grows at Lowest Rate in History, Census Numbers Show",
+    "titleZh": "人口普查數據顯示，美國人口成長率為歷史最低",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-census-zcfh/17nat-census-zcfh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T15:20:09.855Z"
   }
 ]
