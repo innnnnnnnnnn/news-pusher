@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/congo-customs-temporarily-bars-copper-exports-by-45-producers",
-    "title": "Congo Customs Temporarily Bars Copper Exports by 45 Producers",
-    "titleZh": "剛果海關暫時禁止 45 家生產商出口銅",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/congo-customs-temporarily-bars-copper-exports-by-45-producers",
-    "image": null,
-    "pushedAt": "2026-12-15T14:24:39.468Z"
-  },
-  {
     "id": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da",
     "title": "UK government scraps low-emissions hydrogen target",
     "titleZh": "英國政府取消低排放氫氣目標",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/d24b3dab-4e81-4000-acb9-06745fdebfae?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-17T16:07:48.853Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+    "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+    "titleZh": "委內瑞拉赦免1000多人，其中包括政治犯",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15venezuela-rights-01-gmqf/15venezuela-rights-01-gmqf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-17T16:08:17.380Z"
   }
 ]
