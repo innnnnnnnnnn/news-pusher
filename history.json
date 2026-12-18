@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-avoiding-responsibility-for-anything-tillis-video",
-    "title": "Lutnick Avoiding ‘Responsibility for Anything,’ Says Sen. Tillis",
-    "titleZh": "蒂利斯參議員表示，盧特尼克避免“對任何事情承擔責任”",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-avoiding-responsibility-for-anything-tillis-video",
-    "image": null,
-    "pushedAt": "2026-12-16T16:20:20.330Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
     "title": "Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals",
     "titleZh": "新立法將禁止對藥物試驗和批准進行投注",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-18/salesforce-s-million-dollar-defense-bet-video",
     "image": null,
     "pushedAt": "2026-12-18T18:17:52.123Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+    "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+    "titleZh": "德國各州投票探討禁止極右翼選擇黨",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18germany-afd-ltfk/18germany-afd-ltfk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T18:20:29.732Z"
   }
 ]
