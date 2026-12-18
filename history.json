@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
-    "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
-    "titleZh": "在川普的G20舞台上，歐洲仍處於有利位置",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-G20-Europe-01-bwkf/16int-G20-Europe-01-bwkf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T13:10:12.666Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
     "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
     "titleZh": "美國對古巴經濟的接管已經開始",
@@ -5613,7 +5604,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-china-car-ban-qgth/17biz-china-car-ban-qgth-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T10:47:52.785Z"
+    "pushedAt": "2026-12-18T13:14:14.559Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
@@ -7979,8 +7970,8 @@
     "titleZh": "日本批准全面國防改革以應對日益增長的威脅",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1bb3d75a-6ea0-42ef-8fb5-22d2b83372db.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-18T10:48:42.002Z"
+    "image": null,
+    "pushedAt": "2026-12-18T13:14:39.325Z"
   },
   {
     "id": "https://www.ft.com/content/d1f5b15b-8c13-4bec-b45e-6bd25a439330",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/belgian-coalition-collapse-risks-market-trust-central-bank-says",
     "image": null,
     "pushedAt": "2026-12-18T13:13:19.330Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+    "title": "US Stock Futures Slip as Micron’s Outlook Cools AI Fervor",
+    "titleZh": "隨著美光科技的前景冷卻人工智慧熱潮，美國股指期貨下跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+    "image": null,
+    "pushedAt": "2026-12-18T13:15:06.599Z"
   }
 ]
