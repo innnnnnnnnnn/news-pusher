@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-16/riksbank-holds-rate-and-sees-lower-chance-of-start-of-year-hike",
-    "title": "Riksbank Holds Rate and Says Hike in Early 2027 Less Likely",
-    "titleZh": "瑞典央行維持利率不變並表示 2027 年初升息的可能性較小",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/riksbank-holds-rate-and-sees-lower-chance-of-start-of-year-hike",
-    "image": null,
-    "pushedAt": "2026-12-16T17:18:22.519Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
-    "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
-    "titleZh": "在霍爾木茲海峽遇難的水手家屬在將他們帶回家方面面臨障礙",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00biz-hormuz-deaths-accountability-20-tcwg/00biz-hormuz-deaths-accountability-20-tcwg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T13:00:18.578Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
     "title": "How Hackers Are Stealing Your Deepest Secrets",
     "titleZh": "駭客如何竊取您最深的秘密",
@@ -8043,7 +8025,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-nz-mine-fmkp/16int-nz-mine-fmkp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T10:44:02.822Z"
+    "pushedAt": "2026-12-18T13:06:58.661Z"
   },
   {
     "id": "https://www.ft.com/content/6692743e-56d1-4f27-9b7e-f1ea9cd19da5",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8c8723a8-5d73-463e-af80-9b48b2f0db6b.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-18T13:06:31.164Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-18/markets-may-have-priced-in-too-much-on-fed-hikes-foley-video",
+    "title": "Markets May Have Priced-in Too Much on Fed Hikes, Says Rabobank’s Foley",
+    "titleZh": "荷蘭合作銀行的弗利表示，市場可能對聯準會升息的定價過高",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-18/markets-may-have-priced-in-too-much-on-fed-hikes-foley-video",
+    "image": null,
+    "pushedAt": "2026-12-18T13:07:25.590Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-18/central-banks-end-2026-treading-carefully-as-2027-risks-stack-up",
+    "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
+    "titleZh": "2026 年結束之際，各國央行謹慎行事，因應 2027 年風險疊加",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/central-banks-end-2026-treading-carefully-as-2027-risks-stack-up",
+    "image": null,
+    "pushedAt": "2026-12-18T13:07:31.678Z"
   }
 ]
