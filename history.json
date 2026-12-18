@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/44f5285e-5808-483a-b8f8-9fa50b637022",
-    "title": "AI and responsibility: who shoulders the burden?",
-    "titleZh": "人工智慧與責任：誰來負責？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/44f5285e-5808-483a-b8f8-9fa50b637022",
-    "image": null,
-    "pushedAt": "2026-12-17T04:37:06.313Z"
-  },
-  {
-    "id": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82",
-    "title": "Alleged conman inserted himself into US-Iran talks",
-    "titleZh": "涉嫌騙子介入美伊談判",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb0a25e76-06a1-4a48-9bb3-c27c64551794.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-17T13:58:58.915Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-16/nvidia-would-remain-exceptional-without-huang-ferragu-video",
-    "title": "Nvidia Would Remain ‘Exceptional Company’ Without Huang, Ferragu Says",
-    "titleZh": "費拉古表示，如果沒有黃仁勳，英偉達仍將是“傑出公司”",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/nvidia-would-remain-exceptional-without-huang-ferragu-video",
-    "image": null,
-    "pushedAt": "2026-12-16T17:23:26.156Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/us-business-activity-expands-at-slowest-pace-in-nine-months",
     "title": "US Business Activity Expands at Slowest Pace in Nine Months",
     "titleZh": "美國商業活動擴張速度為九個月來最慢",
@@ -7170,7 +7143,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
     "image": null,
-    "pushedAt": "2026-12-18T17:08:04.330Z"
+    "pushedAt": "2026-12-18T19:38:57.532Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-tech-12-18-2026-video",
     "image": null,
     "pushedAt": "2026-12-18T19:35:07.606Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-18/clo-mixes-private-credit-syndicated-debt-in-first-for-us-market",
+    "title": "CLO Mixes Private Credit, Syndicated Debt in First for US Market",
+    "titleZh": "CLO 首次在美國市場混合私人信貸和銀團債務",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/clo-mixes-private-credit-syndicated-debt-in-first-for-us-market",
+    "image": null,
+    "pushedAt": "2026-12-18T19:39:26.767Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-18/brazil-eyes-more-panda-bonds-in-effort-to-expand-global-presence",
+    "title": "Brazil Eyes More Panda Bonds in Effort to Expand Global Presence",
+    "titleZh": "巴西著眼於發行更多熊貓債券以擴大全球影響力",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/brazil-eyes-more-panda-bonds-in-effort-to-expand-global-presence",
+    "image": null,
+    "pushedAt": "2026-12-18T19:39:31.089Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video",
+    "title": "Synopsys Marks 40 Years as AI Reshapes Chip Design",
+    "titleZh": "Synopsys 慶祝 AI 重塑晶片設計 40 週年",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video",
+    "image": null,
+    "pushedAt": "2026-12-18T19:39:34.023Z"
   }
 ]
