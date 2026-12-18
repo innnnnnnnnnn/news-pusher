@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-16/us-manufacturing-output-declines-for-first-time-since-august",
-    "title": "US Manufacturing Output Declines for First Time Since August",
-    "titleZh": "美國製造業產自八月以來首次下降",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-manufacturing-output-declines-for-first-time-since-august",
-    "image": null,
-    "pushedAt": "2026-12-17T04:24:00.071Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
     "title": "China Fends Off Another Push to Curb Its Cheap Exports",
     "titleZh": "中國抵禦了另一次限制其廉價出口的努力",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-18/morningstar-ai-trade-faces-monetization-test-in-2027-video",
     "image": null,
     "pushedAt": "2026-12-18T19:09:18.069Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+    "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+    "titleZh": "隨著觀眾前往其他地方，英國宣布 BBC 新的家庭費用",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-UK-BBC-gtfj/16int-UK-BBC-gtfj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T19:09:46.762Z"
   }
 ]
