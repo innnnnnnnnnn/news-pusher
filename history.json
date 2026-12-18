@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/3n4k141al",
-    "title": "This could be the last...",
-    "titleZh": "這可能是最後一次...",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/3n4k141al?ref=rss",
-    "image": "https://cdn.flipso.com/p/3n4k141al_square.jpg",
-    "pushedAt": "2026-12-17T21:53:03.443Z"
-  },
-  {
     "id": "https://flipso.com/p/ixkiwmm31",
     "title": "Historic England’s Vanishing Archive",
     "titleZh": "歷史悠久的英格蘭正在消失的檔案",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-india-crash-wtk-cjlg/18int-india-crash-wtk-cjlg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T06:50:46.229Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-18/micron-s-outlook-falls-short-of-expectations-video",
+    "title": "Micron’s Outlook Falls Short of Expectations",
+    "titleZh": "美光的前景未達預期",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-18/micron-s-outlook-falls-short-of-expectations-video",
+    "image": null,
+    "pushedAt": "2026-12-18T06:51:15.915Z"
   }
 ]
