@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/2f546327-a4bc-4966-8d68-25646e5de5f0",
-    "title": "Evri hit with UK fraud probe over driver payments",
-    "titleZh": "埃夫里因司機付款遭到英國詐欺調查",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/2f546327-a4bc-4966-8d68-25646e5de5f0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T22:09:59.183Z"
-  },
-  {
     "id": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83",
     "title": "Corporate America to boost prices sharply again in 2027",
     "titleZh": "美國企業界將於 2027 年再次大幅漲價",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/Michelin-inspectors-cover1-mwzb/Michelin-inspectors-cover1-mwzb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T16:40:03.870Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+    "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
+    "titleZh": "聯準會對銀行規則的投票顯示了川普的影響力",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18DC-FED-03-fqjm/18DC-FED-03-fqjm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T16:40:33.926Z"
   }
 ]
