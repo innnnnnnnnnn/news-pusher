@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/japan-trade-deficit-widens-as-energy-imports-overshadow-exports",
-    "title": "Japan Trade Deficit Widens as Energy Imports Offset Exports",
-    "titleZh": "由於能源進口抵銷出口，日本貿易赤字擴大",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/japan-trade-deficit-widens-as-energy-imports-overshadow-exports",
-    "image": null,
-    "pushedAt": "2026-12-16T11:28:12.055Z"
-  },
-  {
     "id": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
     "title": "European banks lack continental scale. Can they bulk up?",
     "titleZh": "歐洲銀行缺乏大陸規模。他們能壯大起來嗎？",
@@ -1833,7 +1824,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T03:01:20.088Z"
+    "pushedAt": "2026-12-18T05:19:29.235Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/french-premier-survives-no-confidence-vote-in-budget-win",
@@ -2391,7 +2382,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-drug-wagers-cqpv/16biz-drug-wagers-cqpv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T03:02:43.577Z"
+    "pushedAt": "2026-12-18T05:20:19.298Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
@@ -3885,7 +3876,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-theworld-gaza-hamas-01-jfgv-promo/17int-theworld-gaza-hamas-01-jfgv-promo-mediumSquareAt3X-v3.jpg",
-    "pushedAt": "2026-12-18T03:00:55.583Z"
+    "pushedAt": "2026-12-18T05:19:05.033Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html",
@@ -7341,7 +7332,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/9b07b531-9202-48b0-b3e6-2184a697a353",
     "image": null,
-    "pushedAt": "2026-12-18T03:03:34.496Z"
+    "pushedAt": "2026-12-18T05:20:44.776Z"
   },
   {
     "id": "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e",
@@ -8547,7 +8538,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-tpusa-opening-day-hvpk/17pol-tpusa-opening-day-hvpk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T03:02:15.544Z"
+    "pushedAt": "2026-12-18T05:19:55.200Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6af5149e-3596-4fdb-8b56-41e95da42702.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-18T05:17:46.482Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html",
+    "title": "Dan Bishop, Who Led Trump’s Election Fraud Inquiry, Resigns",
+    "titleZh": "領導川普選舉舞弊調查的丹畢曉普辭職",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-bishop-gzjw/17dc-bishop-gzjw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T05:21:11.335Z"
   }
 ]
