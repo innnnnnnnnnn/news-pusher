@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
-    "title": "Apple (AAPL), Micron (MU) Announce $8.5 Billion Deal for 5G Modem Memory Product",
-    "titleZh": "蘋果 (AAPL) 與美光 (MU) 宣布達成 85 億美元的 5G 數據機記憶體交易",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory",
-    "image": null,
-    "pushedAt": "2026-12-16T19:17:36.267Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-    "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-    "titleZh": "重大中斷一個月後，微軟宕機影響了雲端服務",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14xp-microsoft-azure-indogo/14xp-microsoft-azure-indogo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T11:12:09.377Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/trump-woos-central-asian-leaders-with-deals-and-g20-prestige",
     "title": "Trump Woos Central Asian Leaders With Deals and G20 Prestige",
     "titleZh": "川普透過交易和 G20 威望拉攏中亞領導人",
@@ -6270,7 +6252,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-israel-tmbj/18int-uk-israel-tmbj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T16:44:27.048Z"
+    "pushedAt": "2026-12-18T19:16:20.053Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
@@ -6279,7 +6261,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T16:44:52.630Z"
+    "pushedAt": "2026-12-18T19:16:44.950Z"
   },
   {
     "id": "https://www.ft.com/content/a6f185d7-dbcf-44db-8e91-22eec44207bb",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-g20-china-01-ghqv/16dc-g20-china-01-ghqv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T19:15:52.102Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
+    "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+    "titleZh": "幣安 63 億美元破紀錄竊盜案背後的神秘公司",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
+    "image": null,
+    "pushedAt": "2026-12-18T19:17:14.267Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-18/china-s-ai-advances-put-us-chip-controls-to-the-test-video",
+    "title": "China’s AI Advances Put US Chip Controls to the Test",
+    "titleZh": "中國人工智慧的進步讓美國的晶片控制面臨考驗",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-18/china-s-ai-advances-put-us-chip-controls-to-the-test-video",
+    "image": null,
+    "pushedAt": "2026-12-18T19:17:19.003Z"
   }
 ]
