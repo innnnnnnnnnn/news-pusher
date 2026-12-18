@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
-    "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
-    "titleZh": "美國收緊人工智慧晶片出口規定後，甲骨文將向客戶退還133億美元",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T13:01:16.017Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/india-tax-squeezes-traders-in-world-s-costliest-stock-futures-market",
     "title": "India Tax Squeezes Traders in World’s Costliest Stock Futures Market",
     "titleZh": "印度稅收擠壓世界上最昂貴股票期貨市場的交易者的壓力",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/bse-brings-options-trading-fees-in-line-with-bigger-rival-nse",
     "image": null,
     "pushedAt": "2026-12-18T06:14:10.341Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html",
+    "title": "Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms",
+    "titleZh": "民主黨人稱國土安全部向諾姆支持者的公司提供了 14 億美元",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17DC-DHS-fjtv/17DC-DHS-fjtv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T06:18:02.894Z"
   }
 ]
