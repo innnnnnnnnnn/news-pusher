@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-16/trump-s-g20-summit",
-    "title": "Trump’s G20 summit",
-    "titleZh": "川普G20峰會",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/trump-s-g20-summit",
-    "image": null,
-    "pushedAt": "2026-12-16T18:54:06.633Z"
-  },
-  {
     "id": "https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27",
     "title": "The world should tell China to strengthen its currency",
     "titleZh": "世界應該告訴中國加強人民幣匯率",
@@ -2976,7 +2967,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17pakistan-hockey-kjzf/17pakistan-hockey-kjzf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T13:26:35.046Z"
+    "pushedAt": "2026-12-18T15:42:42.788Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/sweden-s-modvion-raises-11-million-for-wooden-wind-towers",
@@ -5964,7 +5955,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-morocco-1-cvpm/17int-morocco-1-cvpm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T13:27:00.760Z"
+    "pushedAt": "2026-12-18T15:43:07.580Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/8a9908c1-7df3-413e-9463-c0df8b47e284?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-18T15:42:15.228Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+    "title": "Barons, Earls and Boris’ Assistant: The Dying Days of the House of Lords?",
+    "titleZh": "男爵、伯爵和鮑里斯的助手：上議院的垂死歲月？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-lords-01-bmjt/18int-uk-lords-01-bmjt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T15:43:32.028Z"
   }
 ]
