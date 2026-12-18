@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
-    "title": "Gold Retreats as Dollar Extends Rally and US Rate Concerns Mount",
-    "titleZh": "交易員權衡油價下跌和美國通膨高企，金價持穩",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
-    "image": null,
-    "pushedAt": "2026-12-16T23:53:59.279Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-16/abbott-says-tsmc-to-build-22-6-billion-chipmaking-site-in-texas",
-    "title": "Abbott Says TSMC to Build $22.6 Billion Chipmaking Site in Texas",
-    "titleZh": "雅培稱台積電將斥資 226 億美元在德州建立晶片製造基地",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/abbott-says-tsmc-to-build-22-6-billion-chipmaking-site-in-texas",
-    "image": null,
-    "pushedAt": "2026-12-16T00:14:36.373Z"
-  },
-  {
-    "id": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
-    "title": "War or no war, Abu Dhabi wants to be the capital of capital",
-    "titleZh": "無論有沒有戰爭，阿布達比都想成為首都",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
-    "image": null,
-    "pushedAt": "2026-12-17T08:06:04.056Z"
-  },
-  {
-    "id": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
-    "title": "A research-fraud scandal rattles economics",
-    "titleZh": "研究詐欺醜聞擾亂經濟",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
-    "image": null,
-    "pushedAt": "2026-12-17T08:07:19.260Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/japan-trade-deficit-widens-as-energy-imports-overshadow-exports",
     "title": "Japan Trade Deficit Widens as Energy Imports Offset Exports",
     "titleZh": "由於能源進口抵銷出口，日本貿易赤字擴大",
@@ -8998,5 +8962,41 @@
     "url": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-iran-deportation-1-blhq/15int-iran-deportation-1-blhq-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T05:16:52.109Z"
+  },
+  {
+    "id": "https://www.ft.com/content/76befb67-a397-42d6-925e-700a8690a5d0",
+    "title": "The fragmenting world order",
+    "titleZh": "支離破碎的世界秩序",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/76befb67-a397-42d6-925e-700a8690a5d0?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F11e54e7b-c43c-4911-a6c8-c08c767bb02f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-18T05:17:23.943Z"
+  },
+  {
+    "id": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f",
+    "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
+    "titleZh": "為什麼世界應該期待「金髮女孩」人工智慧恐慌",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F41c55235-cd8b-4c02-b36c-46bfa0768460.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-18T05:17:31.819Z"
+  },
+  {
+    "id": "https://www.ft.com/content/ad7dc5fd-38ea-4d88-b4f8-d14a4e3a38ac",
+    "title": "Young people’s mental health is improving — why?",
+    "titleZh": "年輕人的心理健康狀況正在改善—為什麼？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/ad7dc5fd-38ea-4d88-b4f8-d14a4e3a38ac?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbdbebe87-474b-44e0-aed6-d61794ac3fc2.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-18T05:17:37.002Z"
+  },
+  {
+    "id": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94",
+    "title": "France set to adopt budget after Lecornu proposes more generous pensions",
+    "titleZh": "在勒科爾努提議更慷慨的養老金後，法國將通過預算",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6af5149e-3596-4fdb-8b56-41e95da42702.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-18T05:17:46.482Z"
   }
 ]
