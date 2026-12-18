@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
-    "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
-    "titleZh": "川普以他的方式、以他的品牌將 G20 帶入他的世界",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-trump-top-bpjz/15dc-trump-top-bpjz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T12:51:02.224Z"
-  },
-  {
     "id": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
     "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
     "titleZh": "美國收緊人工智慧晶片出口規定後，甲骨文將向客戶退還133億美元",
@@ -1347,7 +1338,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-G20-Europe-01-bwkf/16int-G20-Europe-01-bwkf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T03:53:03.193Z"
+    "pushedAt": "2026-12-18T06:12:52.696Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
@@ -7629,7 +7620,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/12/checks-and-balance-newsletter-medicare-for-some",
     "image": null,
-    "pushedAt": "2026-12-18T03:52:38.486Z"
+    "pushedAt": "2026-12-18T06:12:28.324Z"
   },
   {
     "id": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c",
@@ -8092,12 +8083,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
-    "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+    "title": "Gold Slips as Japan’s Rate Hike Adds to Global Tightening Trend",
     "titleZh": "隨著美元走軟和風險偏好回升，黃金維持上漲",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
     "image": null,
-    "pushedAt": "2026-12-18T02:32:28.299Z"
+    "pushedAt": "2026-12-18T06:12:03.910Z"
   },
   {
     "id": "https://www.ft.com/content/32172922-e667-4fcc-ba46-e50267fcc7f7",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/477b6ef2-2cef-41b4-97bf-412c18f935e6?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-18T06:11:35.904Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-17/bse-brings-options-trading-fees-in-line-with-bigger-rival-nse",
+    "title": "High-Speed Traders in India Face Fresh Hit as BSE Hikes Fees",
+    "titleZh": "瘋牛症交易所 (BSE) 費用上漲，印度高速交易商面臨新的打擊",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/bse-brings-options-trading-fees-in-line-with-bigger-rival-nse",
+    "image": null,
+    "pushedAt": "2026-12-18T06:14:10.341Z"
   }
 ]
