@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-    "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-    "titleZh": "稀土短缺增加了川普與習近平會面的風險",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-China-RareEarths-01-zkph/14Biz-China-RareEarths-01-zkph-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T21:48:55.680Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-16/the-china-show-12-16-2026-video",
-    "title": "AI Guardrails in Focus as Trump Hosts Xi for Post-G20 Dinner",
-    "titleZh": "川普接待習近平參加 G20 峰會後的晚宴，人工智慧護欄成為焦點",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-china-show-12-16-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-16T07:44:00.199Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease",
     "title": "Anthropic Leads AI Stock Rebound on New Model Buzz, Chip Relief",
     "titleZh": "隨著晶片需求擔憂緩解，Anthropic 引領 AI 股票反彈",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/18/arts/television/sports-documentaries.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-sports-docs-vlkf/18cul-sports-docs-vlkf-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T10:03:24.432Z"
+  },
+  {
+    "id": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+    "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
+    "titleZh": "真主黨示威活動關閉貝魯特街道",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+    "image": null,
+    "pushedAt": "2026-12-18T10:03:54.143Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+    "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+    "titleZh": "智利消防隊員引發了一場致命火災。警察仍然問為什麼。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T10:03:58.970Z"
   }
 ]
