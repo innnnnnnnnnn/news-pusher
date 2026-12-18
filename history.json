@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-16/french-premier-survives-no-confidence-vote-in-budget-win",
-    "title": "French Premier Survives No-Confidence Vote in Budget Win",
-    "titleZh": "法國總理在預算案中倖免於不信任投票",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/french-premier-survives-no-confidence-vote-in-budget-win",
-    "image": null,
-    "pushedAt": "2026-12-16T11:37:02.593Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-16/hedge-funds-in-24-7-markets-find-no-easy-path-to-rich-returns",
-    "title": "Hedge Funds in 24/7 Markets Race to Unlock New Trading Profits",
-    "titleZh": "24/7 市場中的對沖基金沒有找到獲得豐厚回報的捷徑",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/hedge-funds-in-24-7-markets-find-no-easy-path-to-rich-returns",
-    "image": null,
-    "pushedAt": "2026-12-16T14:08:43.670Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/fed-chairman-warsh-s-favorite-us-job-market-gauge-raises-eyebrows",
     "title": "Fed Chairman Warsh’s Favorite US Job Market Gauge Raises Eyebrows",
     "titleZh": "聯準會主席沃什最喜歡的美國就業市場指標引起關注",
@@ -8998,5 +8980,23 @@
     "url": "https://flipso.com/p/660bco4yi?ref=rss",
     "image": "https://cdn.flipso.com/p/660bco4yi_square.jpg",
     "pushedAt": "2026-12-18T15:07:44.550Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+    "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+    "titleZh": "艾森科特譴責以色列反政府抗議活動中針對阿拉伯人的攻擊",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T15:08:13.495Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
+    "title": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
+    "titleZh": "卡爾伊坎 (Carl Icahn) 250 億美元的財富是如何消失的",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/business/00biz-icahn-trouble/00biz-icahn-trouble-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T15:08:18.602Z"
   }
 ]
