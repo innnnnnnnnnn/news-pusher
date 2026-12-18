@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232",
-    "title": "Turkey threatens retaliation against ‘Made in Europe’ rules",
-    "titleZh": "土耳其威脅對「歐洲製造」規則進行報復",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-18T15:56:08.697Z"
-  },
-  {
-    "id": "https://www.ft.com/content/d658d5f6-7f75-413c-9df8-98aeb9f67186",
-    "title": "The mystic meaning of the JPMorgan Pyramid",
-    "titleZh": "摩根大通金字塔的神秘意義",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d658d5f6-7f75-413c-9df8-98aeb9f67186?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F14fc419c-5a13-4a7b-8862-90e62de1d859.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-17T03:08:40.768Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
     "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
     "titleZh": "中國人工智慧與英偉達斷絕關係公司擔心成為“炮灰”",
@@ -4452,7 +4434,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/n4nyoluc5?ref=rss",
     "image": null,
-    "pushedAt": "2026-12-18T14:38:56.815Z"
+    "pushedAt": "2026-12-18T17:01:02.029Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/ross-perot-jr-on-ai-boom-data-centers-and-legacy-video",
@@ -6450,7 +6432,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989",
     "image": null,
-    "pushedAt": "2026-12-18T14:40:15.469Z"
+    "pushedAt": "2026-12-18T17:03:17.354Z"
   },
   {
     "id": "https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
@@ -6459,7 +6441,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
     "image": null,
-    "pushedAt": "2026-12-18T14:40:40.548Z"
+    "pushedAt": "2026-12-18T17:03:42.715Z"
   },
   {
     "id": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898",
@@ -6909,7 +6891,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
     "image": null,
-    "pushedAt": "2026-12-18T14:39:50.847Z"
+    "pushedAt": "2026-12-18T17:01:56.758Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/imf-urges-poland-to-cut-budget-deficit-to-ward-off-shocks",
@@ -8655,7 +8637,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6267afdf-f98c-45cc-9e6f-adc6c2bf4bd6",
     "image": null,
-    "pushedAt": "2026-12-18T14:39:22.943Z"
+    "pushedAt": "2026-12-18T17:01:28.935Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-18T16:49:40.901Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
+    "title": "Jacky Liang’s Immigrant Story Resonates for Funeral Mourners",
+    "titleZh": "梁學友的移民故事引起葬禮哀悼者的共鳴",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18subway-funeral-voices-01-dhef/18met-subway-funeral-promo-930am-ET-fwpz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T17:05:00.943Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-family-mangione.html",
+    "title": "Ahead of Luigi Mangione Sentence, Brian Thompson Family Writes to Court",
+    "titleZh": "在 Luigi Mangione 宣判前，布萊恩湯普森 (Brian Thompson) 家人寫信給法庭",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/nyregion/brian-thompson-family-mangione.html",
+    "image": "https://static01.nyt.com/images/2026/08/15/multimedia/18met-mangione-thompson-family2/15MET-MANGIONE-LEDEALL-print-02-qlgc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T17:05:05.697Z"
   }
 ]
