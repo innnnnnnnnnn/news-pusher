@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/16/dining/best-new-restaurants-new-york-2026.html",
-    "title": "The Best New Restaurants in New York for 2026",
-    "titleZh": "2026 年紐約最佳新餐廳",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/dining/best-new-restaurants-new-york-2026.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16FD-BEST-NYC-RESTAURANTS-cover1-bvmw/16FD-BEST-NYC-RESTAURANTS-cover1-bvmw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T18:03:02.333Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/16/dining/best-desserts-america-2026.html",
     "title": "Our Favorite Desserts in America for 2026",
     "titleZh": "2026 年美國最受歡迎的甜點",
@@ -627,7 +618,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-recall-bread/16xp-recall-bread-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T11:23:37.054Z"
+    "pushedAt": "2026-12-18T13:52:16.332Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
@@ -7980,7 +7971,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/neocloud-stocks-struggle-with-ai-doubts-but-analysts-don-t-care",
     "image": null,
-    "pushedAt": "2026-12-18T11:24:01.232Z"
+    "pushedAt": "2026-12-18T13:52:40.970Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html",
     "image": "https://static01.nyt.com/images/2026/06/15/multimedia/15int-social-media-bans-wtk-HFO-top-qzwg/15int-social-media-bans-wtk-HFO-top-qzwg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T13:51:48.463Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-18/canada-retail-sales-set-to-cool-as-autos-fall-gas-prices-ease",
+    "title": "Canada Retail Sales Set to Cool as Autos Fall, Gas Prices Ease",
+    "titleZh": "隨著汽車銷售下降、汽油價格下跌，加拿大零售銷售將降溫",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/canada-retail-sales-set-to-cool-as-autos-fall-gas-prices-ease",
+    "image": null,
+    "pushedAt": "2026-12-18T13:53:08.878Z"
   }
 ]
