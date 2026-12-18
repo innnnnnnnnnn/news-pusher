@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
-    "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
-    "titleZh": "英國石油公司 (BP) 達成 36 億美元協議出售其最後的北海業務",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-bp-north-sea-mqzk/14biz-bp-north-sea-mqzk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T08:14:57.299Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-brief-12-16-2026-video",
     "title": "Bloomberg Brief 12/16/2026",
     "titleZh": "彭博簡報 2026 年 12 月 16 日",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/abu-dhabi-royal-s-firm-eyes-untapped-potential-in-venezuela-gold-mines",
     "image": null,
     "pushedAt": "2026-12-18T18:31:16.933Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
+    "title": "Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals",
+    "titleZh": "擬議的立法將禁止對藥物試驗和批准進行投注",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-drug-wagers-cqpv/16biz-drug-wagers-cqpv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T18:31:44.812Z"
   }
 ]
