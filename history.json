@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets",
-    "title": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
-    "titleZh": "央行寬鬆押注導致中國 10 年期公債殖利率跌至 1.5% 以下",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets",
-    "image": null,
-    "pushedAt": "2026-12-16T06:43:06.527Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-16/india-s-100-million-plus-ipos-shine-as-nifty-struggles",
     "title": "India’s $100 Million-Plus IPOs Shine as Nifty Struggles",
     "titleZh": "印度 1 億美元以上的 IPO 在 Nifty 的掙扎中大放異彩",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/bni-replaces-private-credit-in-indonesia-pharma-shareholder-deal",
     "image": null,
     "pushedAt": "2026-12-18T07:11:18.678Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+    "title": "5 Takeaways From the G20 Summit",
+    "titleZh": "G20 高峰會的 5 個要點",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-takeaways-kpbz/15dc-g20-takeaways-kpbz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T07:11:46.864Z"
   }
 ]
