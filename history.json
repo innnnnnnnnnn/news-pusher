@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-    "title": "Canada and India Reach Sweeping Trade Deal",
-    "titleZh": "加拿大和印度達成全面貿易協議",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T10:08:44.443Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video",
     "title": "US Pens Trade Deal With Vietnam at G20",
     "titleZh": "美國在 G20 峰會上與越南達成貿易協議",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-curbs-on-chip-access-put-banner-year-for-thai-stocks-at-risk",
     "image": null,
     "pushedAt": "2026-12-18T00:45:28.412Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html",
+    "title": "If Scaring People on Climate Change Didn’t Work, What Will?",
+    "titleZh": "如果在氣候變遷問題上嚇唬人們不起作用，那什麼才有效呢？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/opinion/17opinions-climate/17opinions-climate-mediumSquareAt3X-v2.png",
+    "pushedAt": "2026-12-18T01:17:19.801Z"
   }
 ]
