@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
-    "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
-    "titleZh": "塞爾維亞工廠爆炸符合混亂的模式",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
-    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosions-cqpt/13int-serbia-explosions-cqpt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T20:34:06.815Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-16/asian-coal-hits-three-year-high-as-china-cold-snap-boosts-demand",
-    "title": "Asian Coal Hits Three-Year High as China Cold Snap Boosts Demand",
-    "titleZh": "中國寒流提振需求，亞洲煤炭價格創三年新高",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-coal-hits-three-year-high-as-china-cold-snap-boosts-demand",
-    "image": null,
-    "pushedAt": "2026-12-16T04:18:16.688Z"
-  },
-  {
     "id": "https://www.economist.com/leaders/2026/12/10/a-surprising-welcome-shift-in-chinas-justice-system",
     "title": "A surprising, welcome shift in China’s justice system",
     "titleZh": "中國司法系統令人驚訝且受歡迎的轉變",
@@ -5433,7 +5415,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
     "image": null,
-    "pushedAt": "2026-12-18T04:43:38.217Z"
+    "pushedAt": "2026-12-18T06:59:31.519Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
@@ -5442,7 +5424,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-iran-gold-surveillance-fcbz/17int-iran-gold-surveillance-fcbz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T04:44:02.524Z"
+    "pushedAt": "2026-12-18T06:59:55.772Z"
   },
   {
     "id": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html",
@@ -7674,7 +7656,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say",
     "image": null,
-    "pushedAt": "2026-12-18T04:44:27.382Z"
+    "pushedAt": "2026-12-18T07:00:20.059Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html",
@@ -8466,7 +8448,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-18/boj-s-inflation-concerns-merit-hawkish-stance-analyst-video",
     "image": null,
-    "pushedAt": "2026-12-18T04:45:19.698Z"
+    "pushedAt": "2026-12-18T07:00:44.104Z"
   },
   {
     "id": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/live-blog/2026-12-18/ftse-100-live-pound-bonds-burnham-boe-ai-stocks-micron-what-s-moving-uk-markets-right-now-markets-today",
     "image": null,
     "pushedAt": "2026-12-18T06:59:04.026Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-18/more-boj-rate-increases-expected-advisory-ceo-video",
+    "title": "More BOJ Rate Increases Expected: Advisory CEO",
+    "titleZh": "預計日本央行將進一步升息：顧問首席執行官",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-18/more-boj-rate-increases-expected-advisory-ceo-video",
+    "image": null,
+    "pushedAt": "2026-12-18T07:01:11.846Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-18/citi-and-hsbc-see-record-winning-streak-for-european-stocks",
+    "title": "Citi and HSBC See Record Winning Streak for European Stocks",
+    "titleZh": "花旗和匯豐銀行看到歐洲股市創紀錄的連勝紀錄",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/citi-and-hsbc-see-record-winning-streak-for-european-stocks",
+    "image": null,
+    "pushedAt": "2026-12-18T07:01:15.869Z"
   }
 ]
