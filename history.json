@@ -1,59 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/162e7531-0a03-47e5-8197-792b49591e81",
-    "title": "Europe’s luxury emporiums confront the end of China’s shopping spree",
-    "titleZh": "歐洲奢侈品商場面臨中國購物狂潮的終結",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/162e7531-0a03-47e5-8197-792b49591e81?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T14:53:11.741Z"
-  },
-  {
-    "id": "https://www.ft.com/content/3cfc59a2-83e5-4160-836f-aa9e9e0d2c22",
-    "title": "UK fintech survivors show the value of hard-won self-knowledge",
-    "titleZh": "英國金融科技倖存者展現了來之不易的自知之明的價值",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3cfc59a2-83e5-4160-836f-aa9e9e0d2c22?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T17:13:21.777Z"
-  },
-  {
-    "id": "https://www.ft.com/content/c9dccd80-b55e-4d12-a5c8-1eefe527d7e7",
-    "title": "How can I ensure a family heirloom stays in the family?",
-    "titleZh": "如何確保傳家寶留在家裡？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/c9dccd80-b55e-4d12-a5c8-1eefe527d7e7?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T17:13:45.845Z"
-  },
-  {
-    "id": "https://www.ft.com/content/a06b5fea-f700-4f5f-9552-18eff6735bd5",
-    "title": "Ex-Lloyd’s CEO sues for £10mn over cycling brain injury",
-    "titleZh": "勞合社前執行長因騎行造成腦損傷起訴索賠 1000 萬英鎊",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a06b5fea-f700-4f5f-9552-18eff6735bd5?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T17:14:09.819Z"
-  },
-  {
-    "id": "https://www.ft.com/content/72b64d11-fa7d-4c15-92b6-9d999c001395",
-    "title": "How Warren Buffett built his trillion dollar empire",
-    "titleZh": "華倫·巴菲特如何建立他的萬億美元帝國",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/72b64d11-fa7d-4c15-92b6-9d999c001395?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T14:55:29.943Z"
-  },
-  {
-    "id": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e",
-    "title": "FirstFT: Borrowing against AI chips tops $200bn",
-    "titleZh": "FirstFT：以人工智慧晶片為抵押的借款突破2000億美元",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T05:24:33.462Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
     "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
     "titleZh": "稀土短缺增加了川普與習近平會面的風險",
@@ -8998,5 +8944,59 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-18/ubs-cio-on-how-to-build-more-diversified-2027-portfolio-video",
     "image": null,
     "pushedAt": "2026-12-18T09:57:05.334Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
+    "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
+    "titleZh": "遊覽康乃狄克州的「標誌性鄉村」聖誕電影拍攝地",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
+    "image": null,
+    "pushedAt": "2026-12-18T10:02:54.660Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+    "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
+    "titleZh": "巨大生物科學公司推動滅絕物種復興的內幕",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T10:03:00.083Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
+    "title": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
+    "titleZh": "仲裁公司如何為醫療保健設定天價",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00dc-arbitrators-top-gtlq/00dc-arbitrators-top-gtlq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T10:03:04.666Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+    "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+    "titleZh": "CoreWeave 正在支撐人工智慧繁榮。如果它崩潰了怎麼辦？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T10:03:10.360Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+    "title": "Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+    "titleZh": "巨型生物科學公司稱重新創造了滅絕的恐狼。這就是真正發生的事情。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T10:03:17.541Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/arts/television/sports-documentaries.html",
+    "title": "Michael Jordan Started a TV Arms Race. The Stockpiles Are Shrinking.",
+    "titleZh": "麥可喬丹開始了電視軍備競賽。庫存正在減少。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/arts/television/sports-documentaries.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-sports-docs-vlkf/18cul-sports-docs-vlkf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T10:03:24.432Z"
   }
 ]
