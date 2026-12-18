@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-16/avantor-ceo-addresses-investor-concerns-video",
-    "title": "Avantor CEO Addresses Investor Concerns",
-    "titleZh": "Avantor 執行長解決投資者的擔憂",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/avantor-ceo-addresses-investor-concerns-video",
-    "image": null,
-    "pushedAt": "2026-12-16T19:36:59.342Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-    "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-    "titleZh": "有毒氣體和柴油洩漏：在川普的領導下，污染者卻逍遙法外",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00cli-pollution-enforcement-stillpromo/00cli-pollution-enforcement-stillpromo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T22:55:21.013Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
     "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
     "titleZh": "谷歌同意支付 10 億美元，讓學生無需人工智慧即可在線搜索",
@@ -2589,7 +2571,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
     "image": null,
-    "pushedAt": "2026-12-18T21:10:23.294Z"
+    "pushedAt": "2026-12-18T23:50:17.392Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
@@ -5775,7 +5757,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9a711211-cb34-4ceb-9627-196e285cf06e.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-18T21:09:58.547Z"
+    "pushedAt": "2026-12-18T23:49:53.474Z"
   },
   {
     "id": "https://www.ft.com/content/57fea90e-731e-4928-83e5-1fbd2a2e3194",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-18/the-close-12-18-2026-video",
     "image": null,
     "pushedAt": "2026-12-18T23:49:26.457Z"
+  },
+  {
+    "id": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b",
+    "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+    "titleZh": "川普與不和的內閣成員盧特尼克和貝森特會面",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd8de3595-3a27-437d-b24d-bca16e21d081.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-18T23:50:44.388Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+    "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+    "titleZh": "美國將數十家公司列入貿易黑名單",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T23:50:48.749Z"
   }
 ]
