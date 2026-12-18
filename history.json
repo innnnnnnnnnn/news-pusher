@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html",
-    "title": "2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash",
-    "titleZh": "兩名空中交通管制員因在致命的拉瓜迪亞空難當晚提前離開而被解僱",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html",
-    "image": "https://static01.nyt.com/images/2026/03/23/multimedia/15met-laguardia-atc/15met-laguardia-atc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T09:29:19.362Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups",
     "title": "Mettle Closes $335 Million Debut Fund to Back India AI Startups",
     "titleZh": "Mettle 完成 3.35 億美元首期基金以支持印度人工智慧新創公司",
@@ -6521,8 +6512,8 @@
     "titleZh": "歐洲央行將利率調高四分之一個百分點至2.75%",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc75392cd-dcd1-47e3-9ae2-e2f30f55877b.png?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-18T03:13:29.507Z"
+    "image": null,
+    "pushedAt": "2026-12-18T05:35:43.964Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/trump-stablecoin-sheds-3-billion-in-latest-hit-to-crypto-empire",
@@ -7269,7 +7260,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-google-ai-kids-tjmv/17biz-google-ai-kids-tjmv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T03:11:47.734Z"
+    "pushedAt": "2026-12-18T05:34:05.687Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide",
@@ -7278,7 +7269,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide",
     "image": null,
-    "pushedAt": "2026-12-18T03:13:04.234Z"
+    "pushedAt": "2026-12-18T05:35:19.592Z"
   },
   {
     "id": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579",
@@ -7912,12 +7903,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-    "title": "Asian Stocks Rise, Yen Pares Gain as BOJ Hikes: Markets Wrap",
+    "title": "Asian Stock Rally Cools, Yen Holds Gains After BOJ: Markets Wrap",
     "titleZh": "亞洲股市將因人工智慧復興而上漲，債券下跌：市場結束",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
     "image": null,
-    "pushedAt": "2026-12-18T03:12:12.174Z"
+    "pushedAt": "2026-12-18T05:34:31.317Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video",
@@ -7926,7 +7917,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video",
     "image": null,
-    "pushedAt": "2026-12-18T03:12:38.463Z"
+    "pushedAt": "2026-12-18T05:34:55.297Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/doubleline-s-bill-campbell-on-equity-rally-bond-outlook-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/asia/2026/12/13/india-is-embarrassing-itself-with-its-approach-to-pakistan",
     "image": null,
     "pushedAt": "2026-12-18T05:33:38.101Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/us/orthodox-synogogue-guns-shabbat-silver-spring-maryland.html",
+    "title": "Synagogues Are Under Threat. Should Members Be Allowed to Carry Guns?",
+    "titleZh": "猶太教堂受到威脅。應該允許會員攜帶槍枝嗎？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/us/orthodox-synogogue-guns-shabbat-silver-spring-maryland.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-synagogue-guns-1-fchb/17nat-synagogue-guns-1-fchb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T05:36:10.252Z"
   }
 ]
