@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-16/brunello-cucinelli-s-investor-website-hit-by-cyberattack",
-    "title": "Brunello Cucinelli’s Investor Website Hit by Cyberattack",
-    "titleZh": "Brunello Cucinelli 的投資者網站遭受網路攻擊",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/brunello-cucinelli-s-investor-website-hit-by-cyberattack",
-    "image": null,
-    "pushedAt": "2026-12-16T15:54:19.398Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-    "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-    "titleZh": "艾森科特如何在以色列對伊朗的態度問題上與內塔尼亞胡決裂",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-israel-eisenkot-iran-mtzg/14int-israel-eisenkot-iran-mtzg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T10:03:48.697Z"
-  },
-  {
     "id": "https://www.ft.com/content/b8e5a35f-b590-455f-b623-422c037384d9",
     "title": "Why strongmen are so weak abroad",
     "titleZh": "為什麼國外強人那麼弱",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-mangione-uhc-wqft/18met-mangione-uhc-wqft-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T18:00:46.563Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html",
+    "title": "Another Jensen Huang Bombshell",
+    "titleZh": "黃仁勳又一個重磅炸彈",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16db-huang-lvfp/16db-huang-lvfp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T18:01:16.807Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-18/the-best-video-games-of-2026",
+    "title": "The Best Video Games of 2026",
+    "titleZh": "2026 年最佳電玩遊戲",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/the-best-video-games-of-2026",
+    "image": null,
+    "pushedAt": "2026-12-18T18:01:21.385Z"
   }
 ]
