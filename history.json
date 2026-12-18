@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/bf250e74-7381-4e5f-b029-86b3e13cf5e0",
-    "title": "Indonesia raises interest rates for fifth time this year",
-    "titleZh": "印尼今年第五次升息",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/bf250e74-7381-4e5f-b029-86b3e13cf5e0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T17:16:18.398Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-16/hsbc-faces-8-5-billion-equity-reduction-on-china-bank-stake",
-    "title": "HSBC Faces $8.5 Billion Equity Reduction on China Bank Stake",
-    "titleZh": "匯豐銀行因持有中國銀行股份而面臨 85 億美元股權減持",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/hsbc-faces-8-5-billion-equity-reduction-on-china-bank-stake",
-    "image": null,
-    "pushedAt": "2026-12-16T10:03:08.951Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/rare-back-to-back-beats-embolden-european-bulls-taking-stock",
     "title": "Rare Back-to-Back Beats Embolden European Bulls: Taking Stock",
     "titleZh": "罕見的背對背節拍鼓舞了歐洲多頭：盤點",
@@ -8061,7 +8043,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/de-cos-steps-down-as-bis-chief-ahead-of-his-switch-to-lead-ecb",
     "image": null,
-    "pushedAt": "2026-12-18T10:43:38.643Z"
+    "pushedAt": "2026-12-18T13:05:23.820Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-to-build-platform-to-warn-of-ai-supply-chain-disruptions",
     "image": null,
     "pushedAt": "2026-12-18T13:04:56.306Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
+    "title": "The Costs of Lutnick’s Blame-Game Defense",
+    "titleZh": "盧特尼克的指責遊戲辯護的成本",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18db-lutnick-tgjp/18db-lutnick-tgjp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T13:05:53.311Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
+    "title": "Warby Parker’s Next Big Bet: Smart Glasses",
+    "titleZh": "Warby Parker 的下一個大賭注：智慧眼鏡",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18db-warby-parker-hqpg/18db-warby-parker-hqpg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T13:05:57.978Z"
   }
 ]
