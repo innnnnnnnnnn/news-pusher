@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
-    "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
-    "titleZh": "最高法院將審理川普關於支付 8,300 萬美元 E. Jean Carroll 款項的上訴",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-scotus-carroll-wfzb/00dc-scotus-carroll-wfzb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T23:58:04.781Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
     "title": "OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents",
     "titleZh": "OpenAI 表示更多網站授予 ChatGPT AI 代理存取權限",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html",
     "image": "https://static01.nyt.com/images/2026/12/18/lens/SINK-HOLE-01/SINK-HOLE-01-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T19:20:25.911Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+    "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+    "titleZh": "墨西哥記者對下令對她實施酷刑的男子伸張正義",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+    "image": null,
+    "pushedAt": "2026-12-18T19:20:55.997Z"
   }
 ]
