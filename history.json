@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-into-china-how-it-works",
-    "title": "Nvidia Chip Smuggling Into China: How It Works",
-    "titleZh": "Nvidia 晶片走私到中國：它是如何運作的",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-into-china-how-it-works",
-    "image": null,
-    "pushedAt": "2026-12-18T07:24:02.401Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
     "title": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
     "titleZh": "她在法國結婚。日本會承認她的妻子嗎？",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/2c5b609a-9b2b-4d54-8bb2-efe3c709c715?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-18T08:31:50.319Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+    "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+    "titleZh": "學校、工廠、企業：伊朗因能源危機而停工",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T08:32:18.725Z"
   }
 ]
