@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
-    "title": "Google to Pay $1 Billion, Let Schools Limit AI in Searches",
-    "titleZh": "根據聯邦貿易委員會協議，谷歌將允許學校選擇退出人工智慧搜索",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal",
-    "image": null,
-    "pushedAt": "2026-12-17T04:29:00.925Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/16/business/federal-prosecutors-narrow-mark-walter-investigation.html",
-    "title": "Federal Prosecutors Narrow Mark Walter Investigation",
-    "titleZh": "聯邦檢察官縮小馬克·沃爾特調查範圍",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/business/federal-prosecutors-narrow-mark-walter-investigation.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-Walter-DOJ-kbfp/16biz-Walter-DOJ-kbfp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T17:04:57.803Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/venezuela-creditors-holding-26-billion-in-bonds-seek-debt-talks",
     "title": "Venezuela Creditors Holding $26 Billion in Bonds Seek Debt Talks",
     "titleZh": "持有260億美元債券的委內瑞拉債權人尋求債務談判",
@@ -177,7 +159,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-Walter-DOJ-kbfp/16biz-Walter-DOJ-kbfp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T20:45:11.335Z"
+    "pushedAt": "2026-12-18T23:19:42.803Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/gold-bars-sent-to-london-from-argentina-stir-trouble-for-milei",
@@ -3714,7 +3696,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00int-ebola-threat-promo/00int-ebola-threat-2-gzcb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T20:45:36.686Z"
+    "pushedAt": "2026-12-18T23:20:06.756Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html",
@@ -4452,7 +4434,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-gershkovich-pkcg/17biz-gershkovich-pkcg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T20:46:01.750Z"
+    "pushedAt": "2026-12-18T23:20:30.212Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
     "image": null,
     "pushedAt": "2026-12-18T23:19:14.873Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html",
+    "title": "Thousands of Artworks Suspected as Forgeries Seized in Europe",
+    "titleZh": "歐洲查獲數千件疑似贗品的藝術品",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/arts/18cul-art-seize/18cul-art-seize-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T23:25:57.537Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+    "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+    "titleZh": "Oracle-OpenAI 資料中心天然氣管道延遲三個月",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+    "image": null,
+    "pushedAt": "2026-12-18T23:26:00.642Z"
   }
 ]
