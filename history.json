@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ae388933-c1f2-4c10-97ff-824d19e65112",
-    "title": "Wardrobe.NYC — now in Paris",
-    "titleZh": "Wardrobe.NYC－現在在巴黎",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ae388933-c1f2-4c10-97ff-824d19e65112",
-    "image": null,
-    "pushedAt": "2026-12-16T16:46:55.334Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/16/briefing/trump-xi-g20.html",
     "title": "At the G20 Summit",
     "titleZh": "在G20峰會上",
@@ -8151,7 +8142,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-asian-protest-vtlm/00nat-asian-protest-vtlm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T13:34:28.140Z"
+    "pushedAt": "2026-12-18T15:51:44.812Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-subway-attack.html",
@@ -8169,7 +8160,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/magazine/howard-lutnick-chips-china.html",
     "image": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-context-PROMO/03mag-context-PROMO-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T13:34:52.844Z"
+    "pushedAt": "2026-12-18T15:52:09.798Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
@@ -8178,7 +8169,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00cli-colossal-takeaways-02-cgjh/00cli-colossal-takeaways-02-cgjh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T13:35:17.507Z"
+    "pushedAt": "2026-12-18T15:52:34.792Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/movies/denis-villeneuve-dune-part-three-clip.html",
@@ -8187,7 +8178,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/movies/denis-villeneuve-dune-part-three-clip.html",
     "image": null,
-    "pushedAt": "2026-12-18T13:35:41.466Z"
+    "pushedAt": "2026-12-18T15:52:59.237Z"
   },
   {
     "id": "https://www.nytimes.com/article/luigi-mangione-sentencing-murder-case.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-18/nike-weak-sales-mining-cycle-renews-caterpillar-hopes-video",
     "image": null,
     "pushedAt": "2026-12-18T15:51:16.543Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-18/the-opening-trade-12-18-2026-video",
+    "title": "Micron Tempers AI Optimism, Novo's New Obesity Shot Gets US Nod",
+    "titleZh": "美光緩和 AI 樂觀情緒，Novo 的新減肥方法獲得美國認可",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-18/the-opening-trade-12-18-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-18T15:53:26.277Z"
   }
 ]
