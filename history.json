@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f9a3b43d-1c54-4f65-985f-c29d946cca8e",
-    "title": "Scottish government rejects Burnham’s draft plan to fund BBC",
-    "titleZh": "蘇格蘭政府拒絕伯納姆資助 BBC 的計畫草案",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f9a3b43d-1c54-4f65-985f-c29d946cca8e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-16T12:29:43.315Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video",
     "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
     "titleZh": "Oracle 的雲端繁榮遭遇 Nvidia 的 AI 不安",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/vn4h835nl?ref=rss",
     "image": "https://cdn.flipso.com/p/vn4h835nl_square.jpg",
     "pushedAt": "2026-12-18T00:44:27.739Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
+    "title": "Why Modern Wars Last So Long",
+    "titleZh": "為什麼現代戰爭持續這麼久",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
+    "image": "https://static01.nyt.com/images/2024/12/10/multimedia/16int-theworld-sudan-web/16int-theworld-sudan-01-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T00:44:57.425Z"
   }
 ]
