@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/holiday-spirit-proving-no-match-for-stagflation-in-philippines",
-    "title": "Holiday Spirit Proving No Match for Stagflation in Philippines",
-    "titleZh": "菲律賓的節慶氣氛無法與滯脹相抗衡",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/holiday-spirit-proving-no-match-for-stagflation-in-philippines",
-    "image": null,
-    "pushedAt": "2026-12-16T01:19:58.540Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-15/bankers-who-rode-asia-data-center-boom-brace-for-sharp-slowdown",
-    "title": "Bankers Who Rode Data Center Boom Brace for Deal Slowdown",
-    "titleZh": "乘著亞洲資料中心繁榮的銀行家為急劇放緩做好準備",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/bankers-who-rode-asia-data-center-boom-brace-for-sharp-slowdown",
-    "image": null,
-    "pushedAt": "2026-12-16T12:38:35.155Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-private-sector-records-sharpest-drop-since-may-2020",
     "title": "Australia’s Private Sector Records Sharpest Drop Since May 2020",
     "titleZh": "澳洲私部門創 2020 年 5 月以來最大跌幅",
@@ -6144,7 +6126,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-18T02:49:40.750Z"
+    "pushedAt": "2026-12-18T05:04:52.672Z"
   },
   {
     "id": "https://www.ft.com/content/a0dec830-1937-40f0-8519-c58402c6bdfd",
@@ -7548,7 +7530,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17ukraine-zelensky-01-chqb/17ukraine-zelensky-01-chqb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T02:49:16.351Z"
+    "pushedAt": "2026-12-18T05:04:28.464Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-trump-deposition-cmtp/15biz-trump-deposition-cmtp-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T04:56:37.227Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+    "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+    "titleZh": "英國敦促以色列恢復領事館作為外交重置的一部分",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-israel-tmbj/18int-uk-israel-tmbj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T05:05:20.283Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+    "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+    "titleZh": "德國將賦予情報機構龐大的新權力",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T05:05:25.101Z"
   }
 ]
