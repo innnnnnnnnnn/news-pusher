@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
-    "title": "The big mouths of Donald Trump and Vladimir Putin",
-    "titleZh": "唐納德·特朗普和弗拉基米爾·普丁的大嘴",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
-    "image": null,
-    "pushedAt": "2026-12-18T00:52:14.606Z"
-  },
-  {
-    "id": "https://www.economist.com/international/2026/12/15/before-we-reveal-our-country-of-the-year-we-assess-past-winners",
-    "title": "Before we reveal our country of the year, we assess past winners",
-    "titleZh": "在我們揭曉年度最佳國家之前，我們先評估一下過去的獲獎者",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/international/2026/12/15/before-we-reveal-our-country-of-the-year-we-assess-past-winners",
-    "image": null,
-    "pushedAt": "2026-12-17T10:45:36.614Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-15/lseg-ceo-on-ai-strategy-octus-and-reflexivity-deals-video",
-    "title": "LSEG CEO on AI Strategy, Octus and Reflexivity Deals",
-    "titleZh": "倫敦證券交易所集團執行長談人工智慧策略、Octus 和 Reflexivity 交易",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/lseg-ceo-on-ai-strategy-octus-and-reflexivity-deals-video",
-    "image": null,
-    "pushedAt": "2026-12-16T04:55:19.505Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-15/lula-seeks-deeper-ties-with-xi-in-critical-minerals-ai-at-g20",
     "title": "Xi and Lula Eye Deeper Ties on Critical Minerals, AI at G20",
     "titleZh": "盧拉在 G20 峰會上尋求與習近平在關鍵礦產和人工智慧領域建立更深入的聯繫",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989",
     "image": null,
     "pushedAt": "2026-12-18T03:05:20.534Z"
+  },
+  {
+    "id": "https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
+    "title": "Despite high-tech successes, China’s economy will struggle in 2027",
+    "titleZh": "儘管在高科技方面取得了成功，但2027年中國經濟仍將陷入困境",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
+    "image": null,
+    "pushedAt": "2026-12-18T03:05:48.973Z"
+  },
+  {
+    "id": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898",
+    "title": "Bank of Japan raises rates to 31-year high",
+    "titleZh": "日本央行將利率上調至31年來新高",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F50672620-7c5d-48e0-8d30-ab1be425b0e4.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-18T03:05:57.002Z"
+  },
+  {
+    "id": "https://www.ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079",
+    "title": "FirstFT: US rebuffs Ukraine at fractious G20 summit",
+    "titleZh": "FirstFT：美國在緊張的 G20 峰會上拒絕烏克蘭",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-18T03:05:59.996Z"
   }
 ]
