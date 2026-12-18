@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/china/2026/12/10/chinese-officials-are-taking-a-swing-at-golf",
-    "title": "Chinese officials are taking a swing at golf",
-    "titleZh": "中國官員正在嘗試高爾夫",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/china/2026/12/10/chinese-officials-are-taking-a-swing-at-golf",
-    "image": null,
-    "pushedAt": "2026-12-17T11:51:56.328Z"
-  },
-  {
-    "id": "https://www.economist.com/china/2026/12/10/china-shelters-its-universities-and-their-staff-from-outsiders",
-    "title": "China shelters its universities and their staff from outsiders",
-    "titleZh": "中國保護其大學及其教職人員免受外來者的侵害",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/china/2026/12/10/china-shelters-its-universities-and-their-staff-from-outsiders",
-    "image": null,
-    "pushedAt": "2026-12-17T11:52:22.539Z"
-  },
-  {
-    "id": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
-    "title": "The danger of giving your boss feedback",
-    "titleZh": "向老闆提供回饋的危險",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/12/10/the-danger-of-giving-your-boss-feedback",
-    "image": null,
-    "pushedAt": "2026-12-17T11:54:47.751Z"
-  },
-  {
-    "id": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
-    "title": "The boss of Germany’s warship champion has big ambitions",
-    "titleZh": "德國戰艦冠軍老闆野心大",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/12/10/the-boss-of-germanys-warship-champion-has-big-ambitions",
-    "image": null,
-    "pushedAt": "2026-12-17T11:55:38.662Z"
-  },
-  {
     "id": "https://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
     "title": "China may have found a new way to steal American AI",
     "titleZh": "中國可能找到了竊取美國人工智慧的新方法",
@@ -8151,7 +8115,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/dff0ff5b-b3d4-4e4a-8aaa-b961c20a4b65?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-18T07:51:00.386Z"
+    "pushedAt": "2026-12-18T10:12:04.711Z"
   },
   {
     "id": "https://www.ft.com/content/f69aa407-4797-4e67-9143-47ade47a6c57",
@@ -8998,5 +8962,41 @@
     "url": "https://www.nytimes.com/2026/12/18/opinion/christmas-gifts-fashion-sweatshops-bangladesh.html",
     "image": "https://static01.nyt.com/images/2026/12/20/opinion/18thomas-illo/18thomas-illo-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T10:11:36.717Z"
+  },
+  {
+    "id": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+    "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+    "titleZh": "日本央行在通膨壓力和日圓疲軟的情況下升息",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+    "image": null,
+    "pushedAt": "2026-12-18T10:12:31.441Z"
+  },
+  {
+    "id": "https://www.ft.com/content/372abac8-5cb2-4814-a9b8-ae8981321689",
+    "title": "Germany is emerging from a multiyear slump, says Bundesbank",
+    "titleZh": "德國央行表示，德國正在擺脫多年的衰退",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/372abac8-5cb2-4814-a9b8-ae8981321689?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-18T10:12:34.329Z"
+  },
+  {
+    "id": "https://www.ft.com/content/c6983414-0644-4fad-87ef-e5644279a7f6",
+    "title": "Burnham’s 10-year plan presumes the state knows best",
+    "titleZh": "伯納姆的十年計畫假設州政府最了解",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/c6983414-0644-4fad-87ef-e5644279a7f6?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-18T10:12:38.118Z"
+  },
+  {
+    "id": "https://www.ft.com/content/af4d0802-860b-4def-9b1a-ef2b85e5b3eb",
+    "title": "Apocalypse now — inside the hidden churches of Peru",
+    "titleZh": "現代啟示錄－秘魯隱藏的教堂內",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/af4d0802-860b-4def-9b1a-ef2b85e5b3eb",
+    "image": null,
+    "pushedAt": "2026-12-18T10:12:44.796Z"
   }
 ]
