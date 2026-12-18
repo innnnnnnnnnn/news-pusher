@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html",
-    "title": "Is Turning Point USA at Its Own Turning Point?",
-    "titleZh": "美國正處於轉折點嗎？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-turningpoint-pckm/16nat-turningpoint-pckm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T23:48:36.955Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/raizen-launches-1-7-billion-local-bond-sale-in-debt-overhaul",
     "title": "Raizen Launches $1.7 Billion Local Bond Sale in Debt Overhaul",
     "titleZh": "Raizen 啟動 17 億美元本地債券發售以進行債務改革",
@@ -150,7 +141,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
     "image": null,
-    "pushedAt": "2026-12-18T20:32:54.192Z"
+    "pushedAt": "2026-12-18T23:07:42.883Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
@@ -159,7 +150,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
     "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Israel-Golan-jthl/16int-Israel-Golan-jthl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T20:33:19.118Z"
+    "pushedAt": "2026-12-18T23:08:10.946Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-16/volatility-s-the-price-of-admission-says-ponczek-video",
@@ -1734,7 +1725,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/hudiel0v1?ref=rss",
     "image": "https://cdn.flipso.com/p/hudiel0v1_square.jpg",
-    "pushedAt": "2026-12-18T20:32:28.788Z"
+    "pushedAt": "2026-12-18T23:07:18.390Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/china-creates-space-surveillance-agency-as-rivalry-with-us-grows",
@@ -5406,7 +5397,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-nigeria-blackouts-fzqk/17int-nigeria-blackouts-fzqk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T20:32:04.178Z"
+    "pushedAt": "2026-12-18T23:06:54.723Z"
   },
   {
     "id": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b",
@@ -6180,7 +6171,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-OZ-Royalcommission-jkcv/18int-OZ-Royalcommission-jkcv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T20:31:37.535Z"
+    "pushedAt": "2026-12-18T23:06:30.967Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/farms-dump-milk-eggs-woolworths-hack-strands-supply-cyberattack",
@@ -7539,7 +7530,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-brief-12-18-2026-video",
     "image": null,
-    "pushedAt": "2026-12-18T20:33:44.158Z"
+    "pushedAt": "2026-12-18T23:08:35.429Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/klarna-faces-jump-in-regulatory-burden-on-swedish-deposit-growth",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-ranulph-fiennes-court-1-wmqf/18int-uk-ranulph-fiennes-court-1-wmqf-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T23:06:03.104Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html",
+    "title": "Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges",
+    "titleZh": "被指控押注馬杜羅被捕的士兵大部分罪名被判無罪",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-polymarket-verdict-01-hpzt/18met-polymarket-verdict-01-hpzt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-18T23:09:01.078Z"
   }
 ]
