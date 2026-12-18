@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video",
-    "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
-    "titleZh": "Oracle 的雲端繁榮遭遇 Nvidia 的 AI 不安",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-15T20:32:51.449Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
     "title": "Canada and India Reach Sweeping Trade Deal",
     "titleZh": "加拿大和印度達成全面貿易協議",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
     "image": "https://static01.nyt.com/images/2024/12/10/multimedia/16int-theworld-sudan-web/16int-theworld-sudan-01-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T00:44:57.425Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-18/us-curbs-on-chip-access-put-banner-year-for-thai-stocks-at-risk",
+    "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
+    "titleZh": "美國對晶片准入的限制使泰國股市的豐收年面臨風險",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-curbs-on-chip-access-put-banner-year-for-thai-stocks-at-risk",
+    "image": null,
+    "pushedAt": "2026-12-18T00:45:28.412Z"
   }
 ]
