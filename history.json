@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
-    "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
-    "titleZh": "各州起訴 A.I.公司面臨“極端危險活動”",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T03:43:08.797Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-16/burnham-says-spending-cuts-will-pay-for-his-10-year-plan-for-uk",
     "title": "Burnham Says Spending Cuts Will Pay for His 10-Year UK Plan",
     "titleZh": "伯納姆表示削減開支將為他的英國十年計劃帶來回報",
@@ -7665,7 +7656,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/2c5b609a-9b2b-4d54-8bb2-efe3c709c715?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-18T13:19:53.948Z"
+    "pushedAt": "2026-12-18T15:34:59.893Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
@@ -8700,7 +8691,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/89e30b2e-b0bc-4c74-b493-c20d45ec110c?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-18T13:18:38.140Z"
+    "pushedAt": "2026-12-18T15:34:35.267Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-brief-12-18-2026-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-house-of-lords-burnham.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-lords-01-bmjt/18int-uk-lords-01-bmjt-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-18T15:34:07.712Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off",
+    "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
+    "titleZh": "高盛的卡普蘭表示，在人工智慧獲得回報之前，聯準會必須面對通貨膨脹",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off",
+    "image": null,
+    "pushedAt": "2026-12-18T15:35:27.888Z"
   }
 ]
