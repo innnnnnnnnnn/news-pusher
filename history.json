@@ -1,86 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87",
-    "title": "MPR preview: Bank of Japan’s December meeting",
-    "titleZh": "MPR 預覽：日本央行 12 月會議",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87",
-    "image": null,
-    "pushedAt": "2026-12-19T03:42:53.057Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html",
-    "title": "Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer",
-    "titleZh": "奧斯汀被 ICE 特工槍殺的男子承認襲擊警官有罪",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-TX-ice-austin-1-zcmp/16nat-TX-ice-austin-1-zcmp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-16T23:34:02.900Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
-    "title": "German Far Right, in First Move Since Taking Power, Targets Public TV",
-    "titleZh": "德國極右派自上台以來的第一步行動就是瞄準公共電視",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Germany-AfD-kbmc/16int-Germany-AfD-kbmc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-19T03:48:22.569Z"
-  },
-  {
-    "id": "https://flipso.com/p/iah30050b",
-    "title": "Aturia angustata — A Beautiful Little Beast with a Taste for Seafood",
-    "titleZh": "Aturia angustata－一種美麗的小野獸，喜歡吃海鮮",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/iah30050b?ref=rss",
-    "image": "https://cdn.flipso.com/p/iah30050b_square.jpg",
-    "pushedAt": "2026-12-18T15:10:50.032Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
-    "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
-    "titleZh": "薩爾瓦多軍隊為何在海地與幫派作戰？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-haiti-wtk-vgbz/15int-haiti-wtk-vgbz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-19T03:51:20.489Z"
-  },
-  {
-    "id": "https://www.economist.com/business/2026/12/16/why-nobody-wants-luxury-stocks-this-christmas",
-    "title": "Why nobody wants luxury stocks this Christmas",
-    "titleZh": "為什麼今年聖誕節沒人想要奢侈品股票",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/12/16/why-nobody-wants-luxury-stocks-this-christmas",
-    "image": null,
-    "pushedAt": "2026-12-19T03:53:54.222Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-16/ramp-ceo-eyes-ipo-as-valuation-hits-78-billion-video",
-    "title": "Ramp CEO Eyes IPO as Valuation Hits $78 Billion",
-    "titleZh": "估值達到 780 億美元 Ramp 執行長考慮 IPO",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/ramp-ceo-eyes-ipo-as-valuation-hits-78-billion-video",
-    "image": null,
-    "pushedAt": "2026-12-16T23:51:12.812Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-16/janus-henderson-sees-strong-ai-demand-despite-tech-rout-video",
-    "title": "Janus Henderson Sees Strong AI Demand Despite Tech Rout",
-    "titleZh": "儘管技術潰敗，Janus Henderson 仍然看到了強大的人工智慧需求",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/janus-henderson-sees-strong-ai-demand-despite-tech-rout-video",
-    "image": null,
-    "pushedAt": "2026-12-16T21:37:56.628Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-16/shrinking-number-of-targets-in-the-deals-oil-patch-video",
-    "title": "Shrinking Number of Targets In The ‘Deals Oil Patch’",
-    "titleZh": "「交易石油區」中的目標數量不斷減少",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/shrinking-number-of-targets-in-the-deals-oil-patch-video",
-    "image": null,
-    "pushedAt": "2026-12-16T19:21:02.317Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-16/india-eu-sign-trade-pact-in-shift-away-from-trump-video",
     "title": "India, EU Sign Trade Pact in Shift Away From Trump",
     "titleZh": "印度與歐盟簽署貿易協定，遠離川普",
@@ -402,7 +321,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-theworld-gaza-hamas-01-jfgv-promo/17int-theworld-gaza-hamas-01-jfgv-promo-mediumSquareAt3X-v3.jpg",
-    "pushedAt": "2026-12-19T03:16:57.415Z"
+    "pushedAt": "2026-12-19T05:25:55.210Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html",
@@ -1662,7 +1581,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-19T03:16:31.926Z"
+    "pushedAt": "2026-12-19T05:25:30.238Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html",
@@ -3084,7 +3003,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/n4nyoluc5?ref=rss",
     "image": null,
-    "pushedAt": "2026-12-19T03:17:46.637Z"
+    "pushedAt": "2026-12-19T05:26:45.337Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/ross-perot-jr-on-ai-boom-data-centers-and-legacy-video",
@@ -4227,7 +4146,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
     "image": null,
-    "pushedAt": "2026-12-19T03:17:22.129Z"
+    "pushedAt": "2026-12-19T05:26:20.207Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
@@ -5082,7 +5001,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989",
     "image": null,
-    "pushedAt": "2026-12-19T03:19:27.562Z"
+    "pushedAt": "2026-12-19T05:28:25.483Z"
   },
   {
     "id": "https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
@@ -5091,7 +5010,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/15/despite-high-tech-successes-chinas-economy-will-struggle-in-2027",
     "image": null,
-    "pushedAt": "2026-12-19T03:19:52.349Z"
+    "pushedAt": "2026-12-19T05:28:50.050Z"
   },
   {
     "id": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898",
@@ -5100,7 +5019,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-19T03:21:14.439Z"
+    "pushedAt": "2026-12-19T05:30:04.303Z"
   },
   {
     "id": "https://www.ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079",
@@ -5487,7 +5406,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/76befb67-a397-42d6-925e-700a8690a5d0?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-19T03:16:06.857Z"
+    "pushedAt": "2026-12-19T05:25:05.376Z"
   },
   {
     "id": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f",
@@ -5541,7 +5460,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
     "image": null,
-    "pushedAt": "2026-12-19T03:19:02.569Z"
+    "pushedAt": "2026-12-19T05:28:00.625Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/imf-urges-poland-to-cut-budget-deficit-to-ward-off-shocks",
@@ -6261,7 +6180,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-FSB-kjwf/18int-FSB-kjwf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-19T03:14:20.672Z"
+    "pushedAt": "2026-12-19T05:23:24.789Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-18/ubs-cio-on-how-to-build-more-diversified-2027-portfolio-video",
@@ -6279,7 +6198,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
     "image": null,
-    "pushedAt": "2026-12-19T03:21:39.677Z"
+    "pushedAt": "2026-12-19T05:30:29.471Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
@@ -6288,7 +6207,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
     "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-19T03:22:30.372Z"
+    "pushedAt": "2026-12-19T05:31:18.675Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
@@ -6756,7 +6675,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4b8632cf-8d5b-412a-a044-8820b9600039?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-19T03:13:54.314Z"
+    "pushedAt": "2026-12-19T05:22:59.610Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-18/bull-market-has-upside-into-2027-truist-cio-lerner-says-video",
@@ -7287,7 +7206,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6267afdf-f98c-45cc-9e6f-adc6c2bf4bd6",
     "image": null,
-    "pushedAt": "2026-12-19T03:18:11.858Z"
+    "pushedAt": "2026-12-19T05:27:10.393Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big",
@@ -7656,7 +7575,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
     "image": null,
-    "pushedAt": "2026-12-19T03:20:49.387Z"
+    "pushedAt": "2026-12-19T05:29:39.695Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/cftc-prediction-market-plan-stirs-alarm-in-derivatives-industry",
@@ -8097,7 +8016,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-18/everybody-s-business-is-musk-s-next-frontier-mobile-video",
     "image": null,
-    "pushedAt": "2026-12-19T03:15:41.757Z"
+    "pushedAt": "2026-12-19T05:24:40.652Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-tech-12-18-2026-video",
@@ -8133,7 +8052,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video",
     "image": null,
-    "pushedAt": "2026-12-19T03:22:04.802Z"
+    "pushedAt": "2026-12-19T05:30:53.996Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
@@ -8403,7 +8322,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-19T03:14:47.628Z"
+    "pushedAt": "2026-12-19T05:23:50.272Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html",
@@ -8421,7 +8340,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-dems-ptwj/18dc-dems-ptwj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-19T03:15:16.161Z"
+    "pushedAt": "2026-12-19T05:24:15.769Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-18/magnolia-bakery-s-recipe-for-success-video",
@@ -8736,7 +8655,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
     "image": null,
-    "pushedAt": "2026-12-19T03:18:37.233Z"
+    "pushedAt": "2026-12-19T05:27:35.556Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
@@ -8853,7 +8772,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/ntq0qup9f?ref=rss",
     "image": "https://cdn.flipso.com/p/ntq0qup9f_square.jpg",
-    "pushedAt": "2026-12-19T03:20:21.409Z"
+    "pushedAt": "2026-12-19T05:29:14.782Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
@@ -8998,5 +8917,86 @@
     "url": "https://www.ft.com/content/1dc590be-95dc-4ac1-979b-d53c77606879?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa46c2fbb-f9fe-4485-bcee-43e6152d45a9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-19T05:22:31.210Z"
+  },
+  {
+    "id": "https://www.ft.com/content/55a2d8b7-437c-41b7-9ade-4e391baae4cd",
+    "title": "For a brief moment, a blue bucket promised a more wholesome world",
+    "titleZh": "在短暫的一刻，藍色的水桶承諾了一個更健康的世界",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/55a2d8b7-437c-41b7-9ade-4e391baae4cd",
+    "image": null,
+    "pushedAt": "2026-12-19T05:31:44.303Z"
+  },
+  {
+    "id": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
+    "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
+    "titleZh": "IPO市場的「聖誕頌歌」消息",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
+    "image": null,
+    "pushedAt": "2026-12-19T05:31:48.558Z"
+  },
+  {
+    "id": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
+    "title": "Macquarie hands KCom to lenders after £500mn writedown",
+    "titleZh": "麥格理在減記 5 億英鎊後將 KCom 交給貸方",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
+    "image": null,
+    "pushedAt": "2026-12-19T05:31:52.414Z"
+  },
+  {
+    "id": "https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea",
+    "title": "Car finance fiasco gives banks an unwanted Christmas gift",
+    "titleZh": "汽車金融慘敗給銀行送了一份不受歡迎的聖誕禮物",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-19T05:31:56.811Z"
+  },
+  {
+    "id": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369",
+    "title": "Anthropic analysts take many paths to non-enlightenment",
+    "titleZh": "人擇分析師採取多種途徑通往非啟蒙之路",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-19T05:31:59.848Z"
+  },
+  {
+    "id": "https://www.ft.com/content/d7491da8-a436-4b0d-908e-59c7ea689690",
+    "title": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial",
+    "titleZh": "「事實對我們的大腦來說太不祥了」：西蒙·里奇在他的 OpenAI 電影《人工》中說道",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/d7491da8-a436-4b0d-908e-59c7ea689690",
+    "image": null,
+    "pushedAt": "2026-12-19T05:32:03.319Z"
+  },
+  {
+    "id": "https://www.ft.com/content/5634a936-15de-4ae7-b988-a84120acdf24",
+    "title": "Could Christmas toys of yesteryear beat the stock market?",
+    "titleZh": "昔日的聖誕玩具能否贏得股市？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/5634a936-15de-4ae7-b988-a84120acdf24?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-19T05:32:07.166Z"
+  },
+  {
+    "id": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+    "title": "How AI is warping the job market for software developers",
+    "titleZh": "人工智慧如何改變軟體開發人員的就業市場",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-19T05:32:11.009Z"
+  },
+  {
+    "id": "https://www.ft.com/content/e4807c7e-9a92-4e95-8c56-434517983316",
+    "title": "Avanti! The radical reinvention of Venezia FC",
+    "titleZh": "阿凡提！威尼斯足球俱樂部的徹底革新",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/e4807c7e-9a92-4e95-8c56-434517983316",
+    "image": null,
+    "pushedAt": "2026-12-19T05:32:16.274Z"
   }
 ]
