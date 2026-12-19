@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
-    "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
-    "titleZh": "總經理福特和福特競相在電池領域追趕中國",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/14biz-ev-battery-01-czvw/14biz-ev-battery-01-czvw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T09:30:39.118Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-16/amex-s-exclusive-5-000-black-card-to-get-enhanced-perks-video",
     "title": "Amex’s Exclusive $5,000 Black Card to Get Enhanced Perks in 2027",
     "titleZh": "美國運通獨家 5,000 美元黑卡將於 2027 年獲得更多福利",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing",
     "image": null,
     "pushedAt": "2026-12-19T01:57:04.346Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+    "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+    "titleZh": "海地幫派襲擊事件揭曉 數千人乘海逃離",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-19T01:57:31.568Z"
   }
 ]
