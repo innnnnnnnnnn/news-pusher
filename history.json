@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-    "title": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
-    "titleZh": "聯合國表示，以色列在敘利亞南部的大火造成兩名維和人員死亡",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Israel-Golan-jthl/16int-Israel-Golan-jthl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T23:08:10.946Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-16/volatility-s-the-price-of-admission-says-ponczek-video",
     "title": "Volatility's The Price of Admission Says Ponczek",
     "titleZh": "龐切克表示，波動性是入場的代價",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
     "image": null,
     "pushedAt": "2026-12-19T00:15:18.140Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
+    "title": "Bartleby newsletter: Codename Amnesia",
+    "titleZh": "巴特比通訊：代號失憶症",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/14/bartleby-newsletter-codename-amnesia",
+    "image": null,
+    "pushedAt": "2026-12-19T00:15:45.812Z"
   }
 ]
