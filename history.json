@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html",
-    "title": "NYPD to Deploy 200 Additional Officers in Subway, Addressing Fears After Jacky Liang’s Killing",
-    "titleZh": "紐約警察局將在地鐵增派 200 名警員，解決梁學友被殺後的擔憂",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nypd-subway-tzmw/16met-nypd-subway-tzmw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T14:05:24.852Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/global-funds-favor-japan-stocks-as-2027-playbooks-move-beyond-ai",
     "title": "Global Funds Favor Japan Stocks as 2027 Playbooks Move Beyond AI",
     "titleZh": "2027 年策略超越人工智慧，全球基金青睞日本股市",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
     "image": null,
     "pushedAt": "2026-12-19T21:13:20.724Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+    "title": "Vance Is Jeered During Speech at Conservative Conference",
+    "titleZh": "萬斯在保守黨會議上演講時遭到嘲笑",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+    "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-19T21:35:52.152Z"
   }
 ]
