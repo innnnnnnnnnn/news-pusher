@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-    "title": "Witnessing a Russia-Ukraine Prisoner Swap",
-    "titleZh": "見證俄羅斯與烏克蘭囚犯交換",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-    "image": null,
-    "pushedAt": "2026-12-19T16:49:27.469Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
     "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
     "titleZh": "卡尼從 G20 峰會歸來表示“沒有人能告訴我們該做什麼”",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video",
     "image": null,
     "pushedAt": "2026-12-19T18:27:36.591Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
+    "title": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
+    "titleZh": "川普媒體在核融合合併結束後探索真相社會衍生品",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16biz-trumpmedia-spinoff-mjlt/16biz-trumpmedia-spinoff-mjlt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-19T18:28:04.997Z"
   }
 ]
