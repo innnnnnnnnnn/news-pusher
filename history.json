@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment",
-    "title": "US Equities Set to Extend Gains as AI Deals Boost Sentiment",
-    "titleZh": "人工智慧交易提振市場情緒，美國股指期貨擴大漲幅",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment",
-    "image": null,
-    "pushedAt": "2026-12-17T12:01:30.096Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
     "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
     "titleZh": "國會在激烈的資金鬥爭後批准了退伍軍人法案",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-20T07:00:34.561Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html",
+    "title": "Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash",
+    "titleZh": "在網上強烈反對後，Chipotle 放棄了其烤架上的不粘紙",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-chipotle-twbp/16xp-chipotle-twbp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-20T07:01:03.725Z"
   }
 ]
