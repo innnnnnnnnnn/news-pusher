@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/european-pharma-stock-patent-cliff-reality-check",
-    "title": "European Pharma Stock Rally Faces a Patent-Cliff Reality Check",
-    "titleZh": "歐洲製藥股漲勢面臨專利懸崖現實檢驗",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/european-pharma-stock-patent-cliff-reality-check",
-    "image": null,
-    "pushedAt": "2026-12-17T08:50:19.172Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/tamiflu-offers-no-survival-benefit-flu-patients-intensive-care-study",
-    "title": "Tamiflu Offers No Survival Benefit for Flu Patients in Intensive Care: Study",
-    "titleZh": "研究：達菲對重症監護中的流感患者沒有生存益處",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/tamiflu-offers-no-survival-benefit-flu-patients-intensive-care-study",
-    "image": null,
-    "pushedAt": "2026-12-17T08:54:17.589Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/the-china-show-12-17-2026-video",
     "title": "Lutnick Strikes Combative Tone Ahead of Chips Hearing",
     "titleZh": "盧特尼克在奇普斯聽證會前語氣好鬥",
@@ -3372,7 +3354,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18Biz-Japan-BOJ-01-vkgb/18Biz-Japan-BOJ-01-vkgb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-20T14:27:14.699Z"
+    "pushedAt": "2026-12-20T16:21:43.826Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking",
@@ -4605,7 +4587,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
     "image": null,
-    "pushedAt": "2026-12-20T14:28:05.965Z"
+    "pushedAt": "2026-12-20T16:22:32.936Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
@@ -4614,7 +4596,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-arbitrators-sidebar-khwq/00dc-arbitrators-sidebar-khwq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-20T14:28:33.976Z"
+    "pushedAt": "2026-12-20T16:22:57.471Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-isn-t-necessarily-finished-with-rate-hikes-kazimir-says",
@@ -5946,7 +5928,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
     "image": null,
-    "pushedAt": "2026-12-20T14:27:39.432Z"
+    "pushedAt": "2026-12-20T16:22:08.515Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-18/how-burnham-should-handle-donald-trump-video",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors",
     "image": null,
     "pushedAt": "2026-12-20T16:13:31.743Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html",
+    "title": "The Alex Pretti Case Is the Most Important Murder Case in America",
+    "titleZh": "亞歷克斯·普雷蒂案是美國最重要的謀殺案",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20french-cjwv/20french-cjwv-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-20T16:23:25.685Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
+    "title": "US Employers Rethink Spousal Health Benefits",
+    "titleZh": "美國雇主重新考慮配偶健康福利",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
+    "image": null,
+    "pushedAt": "2026-12-20T16:23:30.212Z"
   }
 ]
