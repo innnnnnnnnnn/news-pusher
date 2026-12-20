@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/bae-invests-in-asml-linked-startup-developing-secure-chips",
-    "title": "BAE Invests in ASML-Linked Startup Developing Secure Chips",
-    "titleZh": "BAE 投資與 ASML 相關的新創公司開發安全晶片",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/bae-invests-in-asml-linked-startup-developing-secure-chips",
-    "image": null,
-    "pushedAt": "2026-12-17T13:00:20.530Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/swiss-government-lifts-inflation-forecast-after-snb-warning",
     "title": "Swiss Government Lifts Inflation Forecast After SNB Warning",
     "titleZh": "瑞士央行警告後瑞士政府上調通膨預測",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
     "image": null,
     "pushedAt": "2026-12-20T19:33:13.089Z"
+  },
+  {
+    "id": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a",
+    "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+    "titleZh": "真主黨支持者在貝魯特市中心動員起來，加深政府對峙",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F92dc5de1-bcec-4aaa-880a-a4dc9da25413.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-20T19:41:32.985Z"
   }
 ]
