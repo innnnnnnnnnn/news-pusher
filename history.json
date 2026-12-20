@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html",
-    "title": "The First Lady Has Done Something Remarkable",
-    "titleZh": "第一夫人做了一些了不起的事情",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/17moaveni-jpgh/17moaveni-jpgh-mediumSquareAt3X-v3.jpg",
-    "pushedAt": "2026-12-17T23:17:50.991Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/canada-s-banks-have-their-eyes-on-europe",
     "title": "Canada's Banks Have Their Eyes on Europe",
     "titleZh": "加拿大銀行將目光投向歐洲",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
     "image": null,
     "pushedAt": "2026-12-20T14:47:27.860Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+    "title": "Iran War Pushed Global Coal Use to a Record High",
+    "titleZh": "伊朗戰爭將全球煤炭使用量推至歷史新高",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17Biz-global-coal-01-qlpf/17Biz-global-coal-01-qlpf-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-20T14:47:56.170Z"
   }
 ]
