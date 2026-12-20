@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
-    "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
-    "titleZh": "川普否決愛潑斯坦文件法案立即引起兩黨譴責",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-veto-reaction-cgqk/17xp-veto-reaction-cgqk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T16:24:52.615Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
-    "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
-    "titleZh": "「一個又一個地打電話給醫院」：韓國的急診修復尚未到達病患手中",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-skorea-ER-wgpj/15int-skorea-ER-wgpj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T20:58:10.237Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/live-blog/2026-12-17/ftse-100-live-updates-boe-rate-decision-pound-bonds-bailey-burnham-speech-ai-stocks-ecb-what-s-moving-uk-markets-right-now-markets-today",
     "title": "FTSE 100 Live: Gilt Yields Rise Ahead of Bank of England Meeting",
     "titleZh": "富時 100 指數即時：英鎊在英格蘭銀行決策之前上漲",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/a0e40c1a-fa00-434d-83e6-30b7b6156499?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-20T16:29:13.014Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
+    "title": "Senators Ban Sexual Relationships With Their Employees",
+    "titleZh": "參議員禁止與其員工發生性關係",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
+    "image": null,
+    "pushedAt": "2026-12-20T16:29:42.741Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+    "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+    "titleZh": "菲律賓副總統薩拉·杜特蒂在彈劾投票中被定罪",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-20T16:29:46.721Z"
   }
 ]
