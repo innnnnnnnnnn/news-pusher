@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
-    "title": "States Sue Federal Regulator Over New Prediction Market Rule",
-    "titleZh": "各州就新的預測市場規則起訴聯邦監管機構",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-states-cftc-bzhq/14biz-states-cftc-bzhq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T16:57:50.227Z"
-  },
-  {
     "id": "https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499",
     "title": "CVC sues rival investors alleging they seized UK outdoor furniture business",
     "titleZh": "CVC 起訴競爭對手投資者，指控他們奪取了英國戶外家具業務",
@@ -2616,7 +2607,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17epstein-live-lawsuit-topart-fphg/17epstein-live-lawsuit-topart-fphg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-20T09:16:37.242Z"
+    "pushedAt": "2026-12-20T11:08:44.037Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/texas-population-boom-sputters-with-slowest-growth-since-1988",
@@ -3309,7 +3300,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
     "image": null,
-    "pushedAt": "2026-12-20T09:15:48.122Z"
+    "pushedAt": "2026-12-20T11:08:19.266Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
@@ -3516,7 +3507,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-20T09:15:23.706Z"
+    "pushedAt": "2026-12-20T11:07:54.188Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/for-tata-a-year-to-forget-ambani-and-adani-emerge-as-winners",
@@ -7925,8 +7916,8 @@
     "titleZh": "伊朗對峙65年來首次威脅美國國防法案",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F35c95c90-0e05-4d00-8815-ae3e5eaf6583.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-20T09:14:58.886Z"
+    "image": null,
+    "pushedAt": "2026-12-20T11:07:28.997Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
@@ -7935,7 +7926,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-canada-letter-wtgp/19int-canada-letter-wtgp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-20T09:17:01.964Z"
+    "pushedAt": "2026-12-20T11:09:08.835Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-20T11:02:27.039Z"
+  },
+  {
+    "id": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+    "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+    "titleZh": "由於對其未來發展存疑，OpenAI 面臨貸款機構更嚴厲的要求",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1ad99f87-85f7-49f4-95bc-a2ce38fdfc53.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-20T11:09:37.361Z"
   }
 ]
