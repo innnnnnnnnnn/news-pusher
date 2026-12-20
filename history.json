@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/yyd7lbdnp",
-    "title": "Snapshot: The Firth of Forth",
-    "titleZh": "快照：福斯灣",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/yyd7lbdnp?ref=rss",
-    "image": "https://cdn.flipso.com/p/yyd7lbdnp_square.jpg",
-    "pushedAt": "2026-12-19T08:39:45.672Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/the-asia-trade-12-17-2026-video",
     "title": "Anthropic Seeks $17B Financing Deal for Nvidia Chips",
     "titleZh": "Anthropic 為 Nvidia 晶片尋求 17B 美元融資",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20pol-vance-TPUSA-pghk/20pol-vance-TPUSA-pghk-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-20T17:14:48.451Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video",
+    "title": "JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027",
+    "titleZh": "JD Vance 因中期虧損而受到批評，市場展望 2027 年",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-20T18:01:11.252Z"
   }
 ]
