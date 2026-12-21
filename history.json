@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
-    "title": "A budget brawl exposed deep divides among Republicans",
-    "titleZh": "預算之爭揭露了共和黨人之間的深刻分歧",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/united-states/2026/12/12/a-budget-brawl-exposed-deep-divides-among-republicans",
-    "image": null,
-    "pushedAt": "2026-12-19T14:52:01.465Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video",
-    "title": "AI Rally Accelerates as Chip Stocks Stage Historic Comeback",
-    "titleZh": "隨著晶片股歷史性捲土重來，人工智慧漲勢加速",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-19T17:41:21.842Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/investors-look-beyond-boj-hike-for-ueda-s-signals-on-next-moves",
     "title": "Investors Look Beyond BOJ Hike for Ueda’s Signals on Next Moves",
     "titleZh": "投資人除了關注日本央行升息之外，也關注上田的下一步行動訊號",
@@ -8133,7 +8115,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17UK-lords-explainer-wfhj/17UK-lords-explainer-wfhj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T16:15:16.582Z"
+    "pushedAt": "2026-12-21T18:27:02.041Z"
   },
   {
     "id": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-21/opinion-this-measles-outbreak-was-preventable-video",
     "image": null,
     "pushedAt": "2026-12-21T18:21:55.524Z"
+  },
+  {
+    "id": "https://www.ft.com/content/ecb46268-b4e5-4860-b894-d9be75f4414c",
+    "title": "Do countries need their own AI models?",
+    "titleZh": "各國需要自己的人工智慧模型嗎？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/ecb46268-b4e5-4860-b894-d9be75f4414c?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-21T18:27:30.057Z"
+  },
+  {
+    "id": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b",
+    "title": "Argentina taps China facility to ease debt repayment concerns",
+    "titleZh": "阿根廷利用中國融資緩解債務償還擔憂",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-21T18:27:34.205Z"
   }
 ]
