@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-central-bank-halves-2027-growth-forecast-as-rates-bite",
-    "title": "Brazil Central Bank Halves 2027 GDP Forecast as Rates Bite",
-    "titleZh": "由於利率上升，巴西央行將 2027 年成長預測下調一半",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-central-bank-halves-2027-growth-forecast-as-rates-bite",
-    "image": null,
-    "pushedAt": "2026-12-17T21:44:18.871Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/live-blog/2026-12-17/ecb-rate-decision-and-lagarde-briefing",
     "title": "ECB Rate Decision, Lagarde Press Conference: Live Updates",
     "titleZh": "歐洲央行利率決定，拉加德記者會：即時更新",
@@ -2868,7 +2859,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-india-crash-wtk-cjlg/18int-india-crash-wtk-cjlg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T04:58:23.320Z"
+    "pushedAt": "2026-12-21T06:45:01.513Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-18/micron-s-outlook-falls-short-of-expectations-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-21/mahdi-no-significant-shift-of-wealth-out-of-uae-video",
     "image": null,
     "pushedAt": "2026-12-21T06:43:24.334Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-21/openai-pauses-experimental-ai-model-video",
+    "title": "OpenAI Pauses Experimental AI Model",
+    "titleZh": "OpenAI 暫停實驗性人工智慧模型",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-pauses-experimental-ai-model-video",
+    "image": null,
+    "pushedAt": "2026-12-21T06:45:26.042Z"
   }
 ]
