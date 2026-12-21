@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/1eb7b2bc-5f50-482b-8d5a-889392d08420",
-    "title": "Auditor BDO admits error in its own accounts",
-    "titleZh": "審計師 BDO 承認自己的帳目有錯誤",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/1eb7b2bc-5f50-482b-8d5a-889392d08420?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-18T03:26:52.285Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/us-jobless-claims-drop-to-181-000-amid-state-cyberattack-fallout",
     "title": "US Jobless Claims Drop to 1960s Levels Amid Cyberattacks",
     "titleZh": "受網路攻擊影響，美國初請失業金人數降至 20 世紀 60 年代水平",
@@ -4299,7 +4290,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
     "image": null,
-    "pushedAt": "2026-12-21T06:49:44.664Z"
+    "pushedAt": "2026-12-21T08:40:09.509Z"
   },
   {
     "id": "https://www.ft.com/content/3d725a0a-d45a-47e2-9c94-12a4058461e1",
@@ -7665,7 +7656,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20pol-vance-TPUSA-pghk/20pol-vance-TPUSA-pghk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T06:50:08.204Z"
+    "pushedAt": "2026-12-21T08:40:33.424Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video",
@@ -8034,7 +8025,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-21/japan-s-cygames-hunts-for-next-breakout-hit-video",
     "image": null,
-    "pushedAt": "2026-12-21T06:50:31.481Z"
+    "pushedAt": "2026-12-21T08:40:56.743Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-europe-rates-lagarde-mbtf/17biz-europe-rates-lagarde-mbtf-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-21T08:39:42.228Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-holds-key-to-how-far-ai-rebound-runs-mliv-video",
+    "title": "Anthropic Holds Key to How Far AI Rebound Runs: Market Analysis",
+    "titleZh": "人擇是人工智慧反彈能走多遠的關鍵：市場分析",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-holds-key-to-how-far-ai-rebound-runs-mliv-video",
+    "image": null,
+    "pushedAt": "2026-12-21T08:41:21.227Z"
   }
 ]
