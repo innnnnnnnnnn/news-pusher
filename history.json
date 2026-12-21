@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/34e6a049-fb49-4da2-8106-f8fcebd855e6",
-    "title": "‘It was an apocalypse’: how a Serbian arms factory exploded",
-    "titleZh": "「這是一場世界末日」：塞爾維亞一家軍工廠如何爆炸",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/34e6a049-fb49-4da2-8106-f8fcebd855e6?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-18T04:26:25.777Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/ai-gives-teen-hackers-skills-once-reserved-for-nations-video",
     "title": "AI Gives Teenage Hackers Skills Once Reserved for Nations",
     "titleZh": "人工智慧為青少年駭客提供了曾經為國家保留的技能",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/x9nrbkioc?ref=rss",
     "image": "https://cdn.flipso.com/p/x9nrbkioc_square.jpg",
     "pushedAt": "2026-12-21T05:24:00.075Z"
+  },
+  {
+    "id": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb",
+    "title": "Bank of England holds rates steady at 4%",
+    "titleZh": "英國央行維持利率穩定在4%",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-21T05:24:27.204Z"
   }
 ]
