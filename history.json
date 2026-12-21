@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
-    "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
-    "titleZh": "伊麗莎白·霍姆斯 (Elizabeth Holmes) 提出動議撤銷 Theranos 欺詐定罪",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T21:10:04.656Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/for-tata-a-year-to-forget-ambani-and-adani-emerge-as-winners",
     "title": "For Tata, a Year to Forget. Ambani and Adani Emerge as Winners",
     "titleZh": "對塔塔來說，這是值得遺忘的一年。安巴尼和阿達尼成為贏家",
@@ -3354,7 +3345,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
     "image": null,
-    "pushedAt": "2026-12-21T19:01:14.072Z"
+    "pushedAt": "2026-12-21T21:18:48.292Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
@@ -7566,7 +7557,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/17/why-some-democrats-dont-want-donald-trumps-education-money",
     "image": null,
-    "pushedAt": "2026-12-21T19:00:49.088Z"
+    "pushedAt": "2026-12-21T21:18:24.636Z"
   },
   {
     "id": "https://www.ft.com/content/3987dba4-8a63-4d8d-b2c9-84d113fcd6e7",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-nigeria-blackouts-fzqk/17int-nigeria-blackouts-fzqk-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-21T21:17:58.029Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-21/openai-expands-in-manhattan-with-new-downtown-office-lease",
+    "title": "OpenAI Expands in Manhattan With New Downtown Office Lease",
+    "titleZh": "OpenAI 在曼哈頓擴張，租用新的市中心辦公室",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-expands-in-manhattan-with-new-downtown-office-lease",
+    "image": null,
+    "pushedAt": "2026-12-21T21:19:13.778Z"
   }
 ]
