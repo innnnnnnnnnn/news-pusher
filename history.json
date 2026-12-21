@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval",
-    "title": "Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval",
-    "titleZh": "Oracle-OpenAI 新墨西哥州資料中心燃氣管道獲得批准",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval",
-    "image": null,
-    "pushedAt": "2026-12-17T20:45:09.589Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/danish-central-bank-matches-ecb-rate-hike-to-defend-krone-peg",
     "title": "Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg",
     "titleZh": "丹麥央行跟隨歐洲央行升息以捍衛克朗掛鉤",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/21/us/gavin-newsom-california-death-row-commutations-errors.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21NAT-NEWSOM-TACTICS-01-zftb/21NAT-NEWSOM-TACTICS-01-zftb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-21T10:57:06.455Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+    "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+    "titleZh": "Lutnick 因 Nvidia 晶片銷往中國而將責任歸咎於 Bessent 和除了他自己之外的所有人",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-bkzp/17lutnick-bkzp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-21T10:57:33.300Z"
   }
 ]
