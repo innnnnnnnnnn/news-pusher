@@ -1,104 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/15/business/factories-defense-department-cyber-standards.html",
-    "title": "Small Factories Struggle to Meet Defense Department Cyber Standards",
-    "titleZh": "小工廠努力滿足國防部網路標準",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/business/factories-defense-department-cyber-standards.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-defense-cybersecurity-01-chkt/14biz-defense-cybersecurity-01-chkt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T21:17:59.948Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
-    "title": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.",
-    "titleZh": "媒體就是技術，技術就是媒體。 Whether That’s Good for You Is an Open Question.",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/business/00biz-mediated/00biz-mediated-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T19:00:00.170Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-    "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-    "titleZh": "川普和平委員會與埃及簽署訓練新加薩警察部隊的協議",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-egypt-BOP-thfv/17int-egypt-BOP-thfv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T04:34:55.791Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/17/briefing/cuba-in-crisis.html",
-    "title": "Behind the Blockade",
-    "titleZh": "封鎖的背後",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/briefing/cuba-in-crisis.html",
-    "image": "https://static01.nyt.com/images/2026/07/27/multimedia/17themorning-int-cuba-depend-6-copy/17themorning-int-cuba-depend-6-copy-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T19:06:20.313Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/17/arts/television/late-night-jensen-huang-foreign.html",
-    "title": "Late Night Can’t Keep Up With Jensen Huang’s Foreign Affairs",
-    "titleZh": "深夜跟不上黃仁勳的外交",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/arts/television/late-night-jensen-huang-foreign.html",
-    "image": null,
-    "pushedAt": "2026-12-17T16:49:13.375Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
-    "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-    "titleZh": "加迪·艾森科特如何透過陰謀和欺騙成為以色列總理",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
-    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-israel-eisenkot-ticktock-1-bfzj/00int-israel-eisenkot-ticktock-1-bfzj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T04:19:53.093Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-    "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-    "titleZh": "美國制裁導致農場癱瘓，古巴農業崩潰",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/world/15int-cuba-food/15int-cuba-food-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T04:20:43.039Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-latest-on-trump-tariff-refunds",
-    "title": "The latest on Trump tariff refunds",
-    "titleZh": "川普關稅退款的最新消息",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-latest-on-trump-tariff-refunds",
-    "image": null,
-    "pushedAt": "2026-12-17T21:30:14.528Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-17/openai-keeps-the-personal-information-you-tell-chatgpt",
-    "title": "OpenAI Keeps The Personal Information You Tell ChatGPT",
-    "titleZh": "OpenAI 保留您告訴 ChatGPT 的個人訊息",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/openai-keeps-the-personal-information-you-tell-chatgpt",
-    "image": null,
-    "pushedAt": "2026-12-17T16:55:24.215Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/amazon-sells-walled-garden-cloud-technology-to-israel-military",
-    "title": "Amazon Sells ‘Walled Garden’ Cloud Technology to Israel Military",
-    "titleZh": "亞馬遜向以色列軍方出售「圍牆花園」雲端技術",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/amazon-sells-walled-garden-cloud-technology-to-israel-military",
-    "image": null,
-    "pushedAt": "2026-12-17T16:55:48.899Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china",
-    "title": "Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China",
-    "titleZh": "鴻海解僱涉嫌向中國出售 Nvidia 晶片的員工",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china",
-    "image": null,
-    "pushedAt": "2026-12-17T16:56:14.004Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible",
     "title": "Bank of England Holds Rates, Says February Hike ‘Possible’",
     "titleZh": "英格蘭銀行維持利率不變，稱二月加息是“可能的”",
@@ -708,7 +609,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters",
     "image": null,
-    "pushedAt": "2026-12-21T03:03:44.274Z"
+    "pushedAt": "2026-12-21T05:16:10.645Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/ai-cyberattacks-among-top-threats-facing-ireland-minister-says",
@@ -726,7 +627,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/17/will-sheikh-hasina-return-to-bangladesh",
     "image": null,
-    "pushedAt": "2026-12-21T03:05:00.214Z"
+    "pushedAt": "2026-12-21T05:17:20.017Z"
   },
   {
     "id": "https://www.economist.com/asia/2026/12/17/japans-prime-minister-produces-a-feeble-defence-budget",
@@ -735,7 +636,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/17/japans-prime-minister-produces-a-feeble-defence-budget",
     "image": null,
-    "pushedAt": "2026-12-21T03:06:16.462Z"
+    "pushedAt": "2026-12-21T05:18:07.106Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
@@ -753,7 +654,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/17/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs",
     "image": null,
-    "pushedAt": "2026-12-21T03:06:41.343Z"
+    "pushedAt": "2026-12-21T05:18:30.533Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/17/the-ultimate-team-bonding-disaster",
@@ -1806,7 +1707,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-21T03:04:34.834Z"
+    "pushedAt": "2026-12-21T05:16:56.627Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/micron-outlook-underwhelms-after-ai-fueled-rally-video",
@@ -7466,8 +7367,8 @@
     "titleZh": "誰想成為烏克蘭駐華盛頓大使？",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc85ea6af-9dad-448f-b24e-ee2d52269225.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-21T03:05:51.273Z"
+    "image": null,
+    "pushedAt": "2026-12-21T05:17:43.059Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
@@ -7620,7 +7521,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/eld1c2c7w?ref=rss",
     "image": "https://cdn.flipso.com/p/eld1c2c7w_square.jpg",
-    "pushedAt": "2026-12-21T03:04:09.630Z"
+    "pushedAt": "2026-12-21T05:16:33.415Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
@@ -7782,7 +7683,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-lebanon-hezbollah-011-qfhl/20int-lebanon-hezbollah-011-qfhl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T03:07:06.597Z"
+    "pushedAt": "2026-12-21T05:18:54.070Z"
   },
   {
     "id": "https://flipso.com/p/gll54zavl",
@@ -8998,5 +8899,104 @@
     "url": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F96c30fb9-b22d-4caf-9fc2-46f0a85f3aa4.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-21T05:15:44.790Z"
+  },
+  {
+    "id": "https://www.ft.com/content/ae8dfb0d-dee3-45bd-92de-3c9758e23d65",
+    "title": "UK-US trade pact has ‘stalled’ in crucial areas, warns business group",
+    "titleZh": "商業團體警告稱，英美貿易協定在關鍵領域“陷入停滯”",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/ae8dfb0d-dee3-45bd-92de-3c9758e23d65?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-21T05:19:18.739Z"
+  },
+  {
+    "id": "https://www.ft.com/content/cd77a621-da72-47e7-8016-5f85f890134b",
+    "title": "Israeli PM Eisenkot prepares to meet with US President Trump",
+    "titleZh": "以色列總理艾森科特準備會見美國總統川普",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/cd77a621-da72-47e7-8016-5f85f890134b?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-21T05:19:21.406Z"
+  },
+  {
+    "id": "https://www.ft.com/content/69229088-763a-4028-9b07-c438525f9126",
+    "title": "Will the New South continue to surge?",
+    "titleZh": "新南線會繼續崛起嗎？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/69229088-763a-4028-9b07-c438525f9126?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-21T05:19:24.591Z"
+  },
+  {
+    "id": "https://www.ft.com/content/93676acd-2072-440a-b38e-21602e03ddd6",
+    "title": "What’s going on at Number 10 North?",
+    "titleZh": "北10號發生了什麼事？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/93676acd-2072-440a-b38e-21602e03ddd6?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-21T05:19:28.927Z"
+  },
+  {
+    "id": "https://www.ft.com/content/347c47dd-63f1-4bab-bee3-36730f9a55a6",
+    "title": "One-share-one-vote is a luxury EU airlines can’t easily afford",
+    "titleZh": "一股一票是歐盟航空公司難以負擔的奢侈",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/347c47dd-63f1-4bab-bee3-36730f9a55a6?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-21T05:19:33.678Z"
+  },
+  {
+    "id": "https://www.ft.com/content/1c6fe6b7-ab5d-4ce8-82ef-cb3a158e39a1",
+    "title": "MoD in talks to salvage UK’s £200mn battery facility with drone orders",
+    "titleZh": "英國國防部正在商談透過無人機訂單挽救英國價值 2 億英鎊的電池設施",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/1c6fe6b7-ab5d-4ce8-82ef-cb3a158e39a1?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-21T05:19:37.165Z"
+  },
+  {
+    "id": "https://www.ft.com/content/62a43ab3-b16c-4129-8f17-be3b5dc11a2f",
+    "title": "Obsessed with . . . chips: where to find London’s finest",
+    "titleZh": "沉迷於 . 。 。薯条：哪里可以找到伦敦最好的薯条",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/62a43ab3-b16c-4129-8f17-be3b5dc11a2f?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-21T05:19:40.540Z"
+  },
+  {
+    "id": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
+    "title": "Influencers under pressure to attract older fans ahead of UK social media ban",
+    "titleZh": "在英國社群媒體禁令之前，有影響力的人面臨著吸引年長粉絲的壓力",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/f995e02f-9c65-4cf4-b52c-24e92d183c83",
+    "image": null,
+    "pushedAt": "2026-12-21T05:19:44.834Z"
+  },
+  {
+    "id": "https://www.ft.com/content/eae8a882-13b4-4cac-b6c2-022131b9f544",
+    "title": "Cristina Kirchner’s living ‘ghost’ haunts Argentina’s left",
+    "titleZh": "克里斯蒂娜·基什內爾的活「幽靈」困擾著阿根廷左翼",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/eae8a882-13b4-4cac-b6c2-022131b9f544?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-21T05:19:48.817Z"
+  },
+  {
+    "id": "https://www.ft.com/content/7ceb57e0-041a-4e8f-88df-3a20eda22eec",
+    "title": "Christmas style under the sun",
+    "titleZh": "陽光下的聖誕風情",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/7ceb57e0-041a-4e8f-88df-3a20eda22eec",
+    "image": null,
+    "pushedAt": "2026-12-21T05:19:52.554Z"
+  },
+  {
+    "id": "https://www.ft.com/content/326c7f32-e997-4eb7-84f1-c8de4ae17bca",
+    "title": "Don’t ribbon-wrap the gift of a first home",
+    "titleZh": "不要用絲帶包裝第一個家的禮物",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/326c7f32-e997-4eb7-84f1-c8de4ae17bca",
+    "image": null,
+    "pushedAt": "2026-12-21T05:19:55.661Z"
   }
 ]
