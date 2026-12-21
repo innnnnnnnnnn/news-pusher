@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b",
-    "title": "Trump’s allies turn on each other as president’s grip on Washington slips",
-    "titleZh": "隨著總統對華盛頓的控制下滑，川普的盟友互相攻擊",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1e144bd4-f198-46f9-9b78-d42cc6c9f2a8.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-18T15:39:41.703Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
     "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
     "titleZh": "伊麗莎白·霍姆斯 (Elizabeth Holmes) 提出動議撤銷 Theranos 欺詐定罪",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/venezuela-scraps-levies-on-businesses-in-sweeping-tax-overhaul",
     "image": null,
     "pushedAt": "2026-12-21T21:17:31.238Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
+    "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+    "titleZh": "尼日利亞面臨24小時內第二次大規模停電",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-nigeria-blackouts-fzqk/17int-nigeria-blackouts-fzqk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-21T21:17:58.029Z"
   }
 ]
