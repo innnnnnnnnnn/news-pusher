@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html",
-    "title": "Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration",
-    "titleZh": "關於美國移民歷史性下降的知識",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/nat-census-wwk-zpkm/nat-census-wwk-zpkm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T21:37:36.568Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/17/opinion/population-census-america.html",
     "title": "America’s Population Is Shrinking. What Happens Next?",
     "titleZh": "美國人口正在萎縮。接下來會發生什麼事？",
@@ -5181,7 +5172,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19Biz-Catalog-Prices-01-bpcq/19Biz-Catalog-Prices-01-bpcq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T11:50:05.103Z"
+    "pushedAt": "2026-12-21T13:51:30.293Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html",
@@ -5190,7 +5181,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html",
     "image": null,
-    "pushedAt": "2026-12-21T11:50:29.180Z"
+    "pushedAt": "2026-12-21T13:51:53.911Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html",
@@ -5199,7 +5190,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html",
     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/18bizsun-victorias-secret-lede-tfmg/18bizsun-victorias-secret-lede-tfmg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T11:50:53.007Z"
+    "pushedAt": "2026-12-21T13:52:17.527Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
@@ -6792,7 +6783,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/dqy2xqh3i?ref=rss",
     "image": "https://cdn.flipso.com/p/dqy2xqh3i_square.jpg",
-    "pushedAt": "2026-12-21T11:51:17.127Z"
+    "pushedAt": "2026-12-21T13:52:41.503Z"
   },
   {
     "id": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-21T13:51:03.166Z"
+  },
+  {
+    "id": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f",
+    "title": "European gas prices tumble as mild weather eases fears of supply crunch",
+    "titleZh": "溫和天氣緩解供應緊縮擔憂，歐洲天然氣價格暴跌",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F96db034c-3aa0-4f7d-9295-141cdf0e9f1f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-21T13:53:09.523Z"
   }
 ]
