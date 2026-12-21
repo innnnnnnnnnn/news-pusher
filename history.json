@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
-    "title": "Japan Declares Its Deflationary Days Over",
-    "titleZh": "日本宣布通貨緊縮時代結束",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18Biz-Japan-BOJ-01-vkgb/18Biz-Japan-BOJ-01-vkgb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T20:07:54.333Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking",
     "title": "Copper Retreats After Rally as Demand Concerns Persist",
     "titleZh": "人工智慧交易刺激獲利了結，銅價每週上漲",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-21T22:20:07.753Z"
+  },
+  {
+    "id": "https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
+    "title": "The big mouths of Donald Trump and Vladimir Putin",
+    "titleZh": "唐納德·特朗普和弗拉基米爾·普丁的大嘴",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
+    "image": null,
+    "pushedAt": "2026-12-21T22:20:35.188Z"
   }
 ]
