@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible",
-    "title": "Bank of England Holds Rates, Says February Hike ‘Possible’",
-    "titleZh": "英格蘭銀行維持利率不變，稱二月加息是“可能的”",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible",
-    "image": null,
-    "pushedAt": "2026-12-18T06:43:27.615Z"
-  },
-  {
     "id": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb",
     "title": "Bank of England holds rates steady at 4%",
     "titleZh": "英國央行維持利率穩定在4%",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/326c7f32-e997-4eb7-84f1-c8de4ae17bca",
     "image": null,
     "pushedAt": "2026-12-21T05:19:55.661Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+    "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+    "titleZh": "川普和平委員會與埃及簽署訓練新加薩警察部隊的協議",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-egypt-BOP-thfv/17int-egypt-BOP-thfv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-21T05:20:23.301Z"
   }
 ]
