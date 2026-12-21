@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
-    "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
-    "titleZh": "甘迺迪機場飛機相撞造成至少 3 人受傷",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-plane-collision-handout/15xp-plane-collision-handout-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-17T17:30:05.425Z"
-  },
-  {
     "id": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530",
     "title": "UK wage growth fails to keep up with inflation for the first time since 2023",
     "titleZh": "英國薪資成長自2023年以來首次未能跟上通膨",
@@ -8133,7 +8124,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-21T00:05:16.289Z"
+    "pushedAt": "2026-12-21T02:07:10.844Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity",
@@ -8439,7 +8430,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T00:04:50.545Z"
+    "pushedAt": "2026-12-21T02:06:45.548Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-canada-bags-qjwm/15xp-canada-bags-qjwm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-21T02:06:16.912Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-21/almonty-s-south-korean-tungsten-plant-surpasses-55-of-capacity",
+    "title": "Almonty’s South Korean Tungsten Plant Surpasses 55% of Capacity",
+    "titleZh": "阿爾蒙蒂韓國鎢廠產能超過 55%",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/almonty-s-south-korean-tungsten-plant-surpasses-55-of-capacity",
+    "image": null,
+    "pushedAt": "2026-12-21T02:07:36.407Z"
   }
 ]
