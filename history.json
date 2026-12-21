@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
-    "title": "Immigration in Outright Decline, for First Time Since 1930s",
-    "titleZh": "人口普查數據顯示，美國人口成長率為歷史最低",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-census-zcfh/17nat-census-zcfh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T22:07:08.250Z"
-  },
-  {
-    "id": "https://www.economist.com/leaders/2026/12/17/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs",
-    "title": "Dog owners want to ban fireworks. Maybe it’s time to ban dogs?",
-    "titleZh": "狗主人希望禁止燃放煙火。也許是時候禁止養狗了？",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/leaders/2026/12/17/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs",
-    "image": null,
-    "pushedAt": "2026-12-21T08:58:47.442Z"
-  },
-  {
     "id": "https://www.economist.com/business/2026/12/17/the-ultimate-team-bonding-disaster",
     "title": "The ultimate team-bonding disaster",
     "titleZh": "團隊凝聚力的終極災難",
@@ -8998,5 +8980,23 @@
     "url": "https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters",
     "image": null,
     "pushedAt": "2026-12-21T10:06:47.703Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/12/17/will-sheikh-hasina-return-to-bangladesh",
+    "title": "Will Sheikh Hasina return to Bangladesh?",
+    "titleZh": "謝赫哈西娜會返回孟加拉嗎？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/12/17/will-sheikh-hasina-return-to-bangladesh",
+    "image": null,
+    "pushedAt": "2026-12-21T10:07:15.013Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/12/17/japans-prime-minister-produces-a-feeble-defence-budget",
+    "title": "Japan’s prime minister produces a feeble defence budget",
+    "titleZh": "日本首相公佈的國防預算微薄",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/12/17/japans-prime-minister-produces-a-feeble-defence-budget",
+    "image": null,
+    "pushedAt": "2026-12-21T10:07:17.736Z"
   }
 ]
