@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
-    "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
-    "titleZh": "盧特尼克稱愛麗絲·黃因英偉達醜聞將被起訴",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-17T19:05:32.377Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/el-nino-lleva-al-limite-el-sistema-energetico-colombiano-video",
     "title": "La sequía provocada por El Niño agrava la escasez de gas natural en Colombia",
     "titleZh": "厄爾尼諾現象加劇哥倫比亞天然氣外洩的後果",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/bond-buyers-fear-a-hangover-as-sweetened-deals-spread-beyond-ai",
     "image": null,
     "pushedAt": "2026-12-21T11:03:16.117Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+    "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+    "titleZh": "國會向川普發送禁止中國汽車的法案",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-china-car-ban-qgth/17biz-china-car-ban-qgth-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-21T11:03:42.420Z"
   }
 ]
