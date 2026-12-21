@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/48f9404c-eab0-4511-9383-52dafcc90fb6",
-    "title": "Moderna shares jump on promising bladder cancer results",
-    "titleZh": "Moderna 股價上漲，因膀胱癌治療結果有希望",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/48f9404c-eab0-4511-9383-52dafcc90fb6?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-18T07:17:15.951Z"
-  },
-  {
-    "id": "https://www.ft.com/content/9e4dd02c-427a-4efd-b92a-b1d263303ad2",
-    "title": "Is the market too bearish on oil?",
-    "titleZh": "市場對石油是否過於看空？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/9e4dd02c-427a-4efd-b92a-b1d263303ad2?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-18T05:01:08.382Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-17/bloomberg-brief-12-17-2026-video",
-    "title": "Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions",
-    "titleZh": "科技股領先美光科技獲利；盧特尼克出庭作證；英國央行、歐洲央行的決定",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-17/bloomberg-brief-12-17-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-18T00:31:18.130Z"
-  },
-  {
     "id": "https://www.ft.com/content/dcc14dd8-9463-4a51-ac23-97449b39a261",
     "title": "EU prosecutors raid headquarters of Spain’s far-right Vox in fraud probe",
     "titleZh": "歐盟檢察官突襲西班牙極右翼 Vox 總部進行詐欺調查",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/3ea0ff6a-23e1-415e-9b4b-a48f07b3dfbf",
     "image": null,
     "pushedAt": "2026-12-21T07:23:15.209Z"
+  },
+  {
+    "id": "https://www.economist.com/international/2026/12/15/our-country-of-the-year-is-always-one-that-did-better-than-expected",
+    "title": "Our country of the year is always one that did better than expected",
+    "titleZh": "我們的年度國家總是表現得比預期更好",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/international/2026/12/15/our-country-of-the-year-is-always-one-that-did-better-than-expected",
+    "image": null,
+    "pushedAt": "2026-12-21T07:23:41.732Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+    "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+    "titleZh": "以色列新總理辦公室稱，他將在海湖莊園會見川普",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17israel-trump-fjtk/17israel-trump-fjtk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-21T07:23:44.203Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
+    "title": "Altria, Japan Tobacco Sweeten Bid for Imperial to £38.50 a Share",
+    "titleZh": "奧馳亞、日本菸草公司將帝國菸草公司的報價提高至每股 38.50 英鎊",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
+    "image": null,
+    "pushedAt": "2026-12-21T07:23:46.877Z"
   }
 ]
