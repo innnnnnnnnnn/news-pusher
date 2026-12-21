@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/texas-population-boom-sputters-with-slowest-growth-since-1988",
-    "title": "Texas Population Boom Falters With Slowest Growth Since 1988",
-    "titleZh": "德州人口成長放緩，成長速度為 1988 年以來最慢",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/texas-population-boom-sputters-with-slowest-growth-since-1988",
-    "image": null,
-    "pushedAt": "2026-12-18T08:58:26.136Z"
-  },
-  {
     "id": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html",
     "title": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
     "titleZh": "關於傑弗瑞愛潑斯坦的大問題：《紐約時報》學到了什麼",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
     "image": null,
     "pushedAt": "2026-12-21T13:47:19.301Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
+    "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
+    "titleZh": "愛潑斯坦受害者起訴司法部，要求放慢更多文件的公佈",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17epstein-live-lawsuit-topart-fphg/17epstein-live-lawsuit-topart-fphg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-21T13:47:47.621Z"
   }
 ]
