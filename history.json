@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-18/sara-duterte-ousted-as-philippines-vp-video",
-    "title": "Sara Duterte Ousted as Philippines’ VP",
-    "titleZh": "薩拉杜特蒂 (Sara Duterte) 被解除菲律賓副總統職務",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/sara-duterte-ousted-as-philippines-vp-video",
-    "image": null,
-    "pushedAt": "2026-12-18T04:50:42.814Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/japan-s-tax-reforms-offer-glimpse-into-takaichi-s-challenges",
     "title": "Japan’s Tax Reforms Offer Glimpse Into Takaichi’s Challenges",
     "titleZh": "日本的稅制改革讓我們一窺高市面臨的挑戰",
@@ -6972,7 +6963,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3ea0ff6a-23e1-415e-9b4b-a48f07b3dfbf",
     "image": null,
-    "pushedAt": "2026-12-21T19:31:26.651Z"
+    "pushedAt": "2026-12-21T21:47:54.053Z"
   },
   {
     "id": "https://www.economist.com/international/2026/12/15/our-country-of-the-year-is-always-one-that-did-better-than-expected",
@@ -6981,7 +6972,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/international/2026/12/15/our-country-of-the-year-is-always-one-that-did-better-than-expected",
     "image": null,
-    "pushedAt": "2026-12-21T19:31:51.688Z"
+    "pushedAt": "2026-12-21T21:48:17.455Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-21/first-half-of-spacex-double-catch-is-complete-video",
     "image": null,
     "pushedAt": "2026-12-21T21:47:27.715Z"
+  },
+  {
+    "id": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae",
+    "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+    "titleZh": "美國議員投票支持全面控制對華人工智慧晶片出口",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2f308a99-f355-4802-9ee7-227eedf1eabb.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-21T21:48:46.060Z"
   }
 ]
