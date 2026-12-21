@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/d6a21f28-5ab1-4731-bed5-9d1cd9525148",
-    "title": "Fed independence triumphs over Trump",
-    "titleZh": "聯準會獨立性戰勝川普",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d6a21f28-5ab1-4731-bed5-9d1cd9525148?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-17T13:34:26.531Z"
-  },
-  {
     "id": "https://www.ft.com/content/1eb7b2bc-5f50-482b-8d5a-889392d08420",
     "title": "Auditor BDO admits error in its own accounts",
     "titleZh": "審計師 BDO 承認自己的帳目有錯誤",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/ukraine-central-bank-backs-oliinyk-as-next-acting-governor",
     "image": null,
     "pushedAt": "2026-12-21T08:39:16.502Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+    "title": "European Central Bank Raises Rates for Third Time This Year",
+    "titleZh": "歐洲央行今年第三次升息",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-europe-rates-lagarde-mbtf/17biz-europe-rates-lagarde-mbtf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-21T08:39:42.228Z"
   }
 ]
