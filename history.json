@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking",
-    "title": "Copper Retreats After Rally as Demand Concerns Persist",
-    "titleZh": "人工智慧交易刺激獲利了結，銅價每週上漲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking",
-    "image": null,
-    "pushedAt": "2026-12-18T21:38:31.798Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
     "title": "When the Nazis Stole Our Photo Trove",
     "titleZh": "當納粹偷走了我們的照片庫時",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin",
     "image": null,
     "pushedAt": "2026-12-21T22:20:35.188Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+    "title": "Japan Declares Its Deflationary Days Over",
+    "titleZh": "日本宣布通貨緊縮時代結束",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18Biz-Japan-BOJ-01-vkgb/18Biz-Japan-BOJ-01-vkgb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-21T22:21:03.465Z"
   }
 ]
