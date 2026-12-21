@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
-    "title": "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’",
-    "titleZh": "阿肯色州最高法院因「不可挽回的傷害」而暫停首席大法官的職務",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-arkansas-gjkt/00nat-arkansas-gjkt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T09:02:44.714Z"
-  },
-  {
-    "id": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0",
-    "title": "New York passes bill targeting Amazon delivery model",
-    "titleZh": "紐約通過針對亞馬遜送貨模式的法案",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-18T06:49:55.374Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/nvidia-scandal-a-major-wildcard-for-trump-huang-in-2027-video",
     "title": "Nvidia Scandal a Major Wildcard for Trump, Huang in 2027",
     "titleZh": "英偉達醜聞是川普、黃仁勳2027年的主要通配符",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
     "image": null,
     "pushedAt": "2026-12-21T16:04:41.301Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble",
+    "title": "Asia Bulletin: Takaichi Sanae’s costly gamble",
+    "titleZh": "亞洲快報：高一早苗的代價高昂的賭博",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble",
+    "image": null,
+    "pushedAt": "2026-12-21T16:05:10.974Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
+    "title": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
+    "titleZh": "密西根州通過法案約束政客披露向影響者支付的款項",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-paid-influence-1-qfvz/17biz-paid-influence-1-qfvz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-21T16:05:13.534Z"
   }
 ]
