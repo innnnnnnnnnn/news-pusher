@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9",
-    "title": "Ikea to open up to 300 smaller stores across Europe",
-    "titleZh": "宜家將在歐洲開設多達 300 家小型商店",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-18T04:31:14.612Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/israeli-spyware-firm-used-ai-to-hack-wechat-users-report-says",
     "title": "Israeli Spyware Firm Used AI to Hack WeChat Users, Report Says",
     "titleZh": "報告指出以色列間諜軟體公司利用人工智慧攻擊微信用戶",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-s-cyberattacks-are-losing-their-sting-for-investors",
     "image": null,
     "pushedAt": "2026-12-21T06:01:18.566Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/21/opinion/every-day-i-stumble-over-my-history.html",
+    "title": "Every Day I Stumble Over My History",
+    "titleZh": "每天我都會絆倒我的歷史",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/21/opinion/every-day-i-stumble-over-my-history.html",
+    "image": null,
+    "pushedAt": "2026-12-21T06:01:48.274Z"
   }
 ]
