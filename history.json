@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba",
-    "title": "AI’s next frontier is the factory floor",
-    "titleZh": "人工智慧的下一個前沿是工廠車間",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdd211b41-9dcd-4580-98ed-136b9be7329f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-18T04:32:33.161Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/us-import-prices-rise-on-record-increase-in-capital-goods-costs",
-    "title": "US Import Prices Rise on Record Jump in Capital Goods Costs",
-    "titleZh": "資本貨物成本創紀錄躍升，美國進口價格上漲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-import-prices-rise-on-record-increase-in-capital-goods-costs",
-    "image": null,
-    "pushedAt": "2026-12-18T06:52:08.172Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
     "title": "The U.S. Has the Chips but China Controls the Robots",
     "titleZh": "美國有晶片但中國控制機器人",
@@ -483,7 +465,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17cli-newsletter-enforcement-01-mlvk/17cli-newsletter-enforcement-01-mlvk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T10:04:17.808Z"
+    "pushedAt": "2026-12-21T11:59:33.422Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/samsung-to-end-oven-production-in-mexico-in-wake-of-tax-ruling",
@@ -3615,7 +3597,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
     "image": "https://static01.nyt.com/images/2026/12/17/business/00biz-icahn-trouble/00biz-icahn-trouble-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T10:05:28.587Z"
+    "pushedAt": "2026-12-21T12:00:44.280Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/world/europe/britain-house-of-lords-burnham.html",
@@ -6270,7 +6252,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19xp-stops-lkmv/19xp-stops-lkmv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T10:05:05.091Z"
+    "pushedAt": "2026-12-21T12:00:20.383Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html",
@@ -6297,7 +6279,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/nyeqlv0ip?ref=rss",
     "image": "https://cdn.flipso.com/p/nyeqlv0ip_square.jpg",
-    "pushedAt": "2026-12-21T10:04:41.299Z"
+    "pushedAt": "2026-12-21T11:59:56.845Z"
   },
   {
     "id": "https://flipso.com/p/g4cyges09",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/us-presses-belgium-to-approve-lockheed-martin-f-35-jet-purchase",
     "image": null,
     "pushedAt": "2026-12-21T11:45:17.855Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-21/fed-s-favorite-inflation-gauge-to-cement-tightening-plans",
+    "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
+    "titleZh": "聯準會最喜歡的通膨指標來鞏固緊縮計劃",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-21/fed-s-favorite-inflation-gauge-to-cement-tightening-plans",
+    "image": null,
+    "pushedAt": "2026-12-21T12:01:09.961Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-21/economics-lessons-from-2026",
+    "title": "Economics Lessons from 2026",
+    "titleZh": "2026 年的經濟學教訓",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-21/economics-lessons-from-2026",
+    "image": null,
+    "pushedAt": "2026-12-21T12:01:12.943Z"
   }
 ]
