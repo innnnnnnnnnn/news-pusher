@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
-    "title": "The U.S. Has the Chips but China Controls the Robots",
-    "titleZh": "美國有晶片但中國控制機器人",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16Biz-China-Tech-Controls-01-tqfz/16Biz-China-Tech-Controls-01-tqfz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T09:05:10.530Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-s-next-move-hangs-on-whether-inflation-hits-home",
-    "title": "The BOE’s Next Move Hangs on Whether Inflation Hits Home",
-    "titleZh": "英格蘭銀行的下一步取決於通膨是否會影響國內市場",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-s-next-move-hangs-on-whether-inflation-hits-home",
-    "image": null,
-    "pushedAt": "2026-12-19T06:47:05.994Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
     "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
     "titleZh": "英國上議院是什麼？為什麼伯納姆想要廢除它？",
@@ -8583,7 +8565,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
     "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-russia-weapons-01-pqzt/15int-russia-weapons-01-pqzt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T10:05:53.823Z"
+    "pushedAt": "2026-12-21T12:01:39.474Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
@@ -8592,7 +8574,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18PROJECTS-175-KAHN-02-hmjl/18PROJECTS-175-KAHN-02-hmjl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T10:06:00.006Z"
+    "pushedAt": "2026-12-21T12:02:03.105Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
@@ -8601,7 +8583,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
     "image": null,
-    "pushedAt": "2026-12-21T10:06:04.190Z"
+    "pushedAt": "2026-12-21T12:02:26.487Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
@@ -8610,7 +8592,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
     "image": "https://static01.nyt.com/images/2026/12/21/travel/21trav-firstclass-guide-food/21trav-firstclass-guide-food-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T10:06:07.424Z"
+    "pushedAt": "2026-12-21T12:02:50.212Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-21/economics-lessons-from-2026",
     "image": null,
     "pushedAt": "2026-12-21T12:01:12.943Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video",
+    "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
+    "titleZh": "Anthropic 加入納斯達克 100 指數，OpenAI 停止實驗性人工智慧模型",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-21T12:03:15.905Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-21/elon-musk-lays-out-sprawling-ambitions-for-spacex",
+    "title": "Elon Musk Lays Out Sprawling Ambitions for SpaceX",
+    "titleZh": "馬斯克 (Elon Musk) 為 SpaceX 制定了宏偉的野心",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-21/elon-musk-lays-out-sprawling-ambitions-for-spacex",
+    "image": null,
+    "pushedAt": "2026-12-21T12:03:20.017Z"
   }
 ]
