@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
-    "title": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
-    "titleZh": "從實驗室獲救的黑猩猩是第一個接受起搏器的人",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
-    "image": null,
-    "pushedAt": "2026-12-21T00:45:35.636Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
     "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
     "titleZh": "金融監理系統有一個金條形的大洞",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
     "image": "https://static01.nyt.com/images/2026/12/20/us/20pol-fec/20pol-fec-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-21T00:53:30.309Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+    "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+    "titleZh": "伊朗如何利用數十億黃金逃避美國制裁",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-Iran-gold-surveillance-02-hfjv/17int-Iran-gold-surveillance-02-hfjv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-21T00:53:58.763Z"
   }
 ]
