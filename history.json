@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a",
-    "title": "ECB raises interest rates a quarter point to 2.75%",
-    "titleZh": "歐洲央行將利率調高四分之一個百分點至2.75%",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-21T07:59:39.860Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/trump-stablecoin-sheds-3-billion-in-latest-hit-to-crypto-empire",
     "title": "Trump Stablecoin Sheds $3 Billion in Latest Hit to Crypto Empire",
     "titleZh": "川普穩定幣對加密貨幣帝國造成 30 億美元損失",
@@ -1293,7 +1284,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble",
     "image": null,
-    "pushedAt": "2026-12-21T06:43:50.353Z"
+    "pushedAt": "2026-12-21T08:32:23.960Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
@@ -7422,7 +7413,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/i8ue1eo86?ref=rss",
     "image": "https://cdn.flipso.com/p/i8ue1eo86_square.jpg",
-    "pushedAt": "2026-12-21T06:44:13.557Z"
+    "pushedAt": "2026-12-21T08:32:47.115Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
     "image": null,
     "pushedAt": "2026-12-21T08:17:31.950Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-21/ubs-donovan-moderate-impact-of-ai-capex-on-inflation-video",
+    "title": "UBS' Donovan Sees 'Moderate' Impact of AI Capex on Inflation",
+    "titleZh": "瑞銀 (UBS) 的多諾萬 (Donovan) 認為人工智慧資本支出對通膨的影響“中等”",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-21/ubs-donovan-moderate-impact-of-ai-capex-on-inflation-video",
+    "image": null,
+    "pushedAt": "2026-12-21T08:33:12.623Z"
   }
 ]
