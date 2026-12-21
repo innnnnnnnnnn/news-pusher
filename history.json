@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/for-tata-a-year-to-forget-ambani-and-adani-emerge-as-winners",
-    "title": "For Tata, a Year to Forget. Ambani and Adani Emerge as Winners",
-    "titleZh": "對塔塔來說，這是值得遺忘的一年。安巴尼和阿達尼成為贏家",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/for-tata-a-year-to-forget-ambani-and-adani-emerge-as-winners",
-    "image": null,
-    "pushedAt": "2026-12-18T08:55:03.173Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/fitch-downgrades-equitrust-the-insurer-sold-by-magic-johnson",
     "title": "Fitch Downgrades EquiTrust, the Insurer Sold by Magic Johnson",
     "titleZh": "惠譽下調魔術師約翰遜出售的保險公司 EquiTrust 的評級",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-expands-in-manhattan-with-new-downtown-office-lease",
     "image": null,
     "pushedAt": "2026-12-21T21:19:13.778Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+    "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+    "titleZh": "伊麗莎白·霍姆斯 (Elizabeth Holmes) 提出動議撤銷 Theranos 欺詐定罪",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-21T21:19:41.606Z"
   }
 ]
