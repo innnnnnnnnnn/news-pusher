@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e6a04833-d4a2-4c36-946a-9e1c6dc51b18",
-    "title": "Wall Street builds an assembly line for injury lawsuits",
-    "titleZh": "華爾街建立傷害訴訟裝配線",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e6a04833-d4a2-4c36-946a-9e1c6dc51b18?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-18T04:44:51.808Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-17/uk-gilts-pare-drop-after-boe-surprises-market-with-rates-on-hold-mxrjki01",
     "title": "Gilts Hold Losses as BOE Signals Delay Rather Than End to Hikes",
     "titleZh": "英國央行宣布維持利率不變，令市場大吃一驚，英國公債下跌",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-asia-trade-12-21-2026-video",
     "image": null,
     "pushedAt": "2026-12-21T07:13:31.734Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/12/17/the-economists-country-of-the-year-for-2026",
+    "title": "The Economist’s Country of the Year for 2026",
+    "titleZh": "《經濟學人》2026 年度國家",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/12/17/the-economists-country-of-the-year-for-2026",
+    "image": null,
+    "pushedAt": "2026-12-21T07:13:58.586Z"
   }
 ]
