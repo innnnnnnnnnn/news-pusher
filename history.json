@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-    "title": "US Stocks Rally for Third Day on AI Ebullience: Markets Wrap",
-    "titleZh": "亞洲股市將因人工智慧復興而上漲，債券下跌：市場結束",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-    "image": null,
-    "pushedAt": "2026-12-19T03:40:48.271Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video",
     "title": "Kroll CEO on Preparing for AI Cyberattack Risks",
     "titleZh": "Kroll 執行長談為人工智慧網路攻擊風險做好準備",
@@ -2949,7 +2940,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
     "image": null,
-    "pushedAt": "2026-12-21T12:48:42.060Z"
+    "pushedAt": "2026-12-21T16:51:58.227Z"
   },
   {
     "id": "https://www.ft.com/content/3d725a0a-d45a-47e2-9c94-12a4058461e1",
@@ -3795,7 +3786,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-glasgow/18xp-glasgow-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T12:47:28.854Z"
+    "pushedAt": "2026-12-21T16:51:06.613Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-18/what-it-takes-to-mint-millionaire-entrepreneurs-video",
@@ -4119,7 +4110,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-21T12:45:53.627Z"
+    "pushedAt": "2026-12-21T16:49:51.553Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
@@ -4128,7 +4119,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T12:46:40.986Z"
+    "pushedAt": "2026-12-21T16:50:16.683Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
@@ -6675,7 +6666,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-21T12:47:04.912Z"
+    "pushedAt": "2026-12-21T16:50:41.708Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-21/japan-s-cygames-hunts-for-next-breakout-hit-video",
@@ -7638,7 +7629,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/ukraine-central-bank-backs-oliinyk-as-next-acting-governor",
     "image": null,
-    "pushedAt": "2026-12-21T12:47:52.325Z"
+    "pushedAt": "2026-12-21T16:51:33.070Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-21/how-ai-could-transform-america-s-infrastructure-video",
     "image": null,
     "pushedAt": "2026-12-21T16:49:22.733Z"
+  },
+  {
+    "id": "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f",
+    "title": "The woeful role of AI in Britain’s 10-year plan",
+    "titleZh": "人工智慧在英國十年計畫中扮演的悲慘角色",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd5e043de-e0b8-4be4-8e80-af2b3e5ec70c.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-21T16:52:26.169Z"
   }
 ]
