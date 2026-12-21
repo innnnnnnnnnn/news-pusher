@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/d79b867f-7b10-4684-8163-ba284c293fc7",
-    "title": "Peers lash out at Burnham’s plans to abolish House of Lords",
-    "titleZh": "同行們猛烈抨擊伯納姆廢除上議院的計劃",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d79b867f-7b10-4684-8163-ba284c293fc7?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdd255145-33bd-4c44-bca3-12f5d4c099bf.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-18T08:36:33.898Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
     "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
     "titleZh": "FDA批准透過血液檢測檢測多種癌症",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/53d07ab0-2b4d-4483-b56d-ac6951073aad?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-21T12:40:54.690Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-video",
+    "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+    "titleZh": "在特工追求自己的目標後，OpenAI 停止了實驗性人工智慧",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-video",
+    "image": null,
+    "pushedAt": "2026-12-21T12:41:22.663Z"
   }
 ]
