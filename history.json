@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
-    "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
-    "titleZh": "參議院小組要求提供有關晶片轉移到中國的情報報告",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-spy-chip-tjpw/18dc-spy-chip-tjpw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T23:35:12.018Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
     "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
     "titleZh": "萬斯警告“革命”，著眼於 2028 年測試民粹主義主題",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/meloni-s-budget-approved-by-lower-house-as-italy-election-looms",
     "image": null,
     "pushedAt": "2026-12-22T22:42:02.620Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/18/donald-trumps-epstein-problem-isnt-going-away",
+    "title": "Donald Trump’s Epstein problem isn’t going away",
+    "titleZh": "唐納德·川普的愛潑斯坦問題不會消失",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/18/donald-trumps-epstein-problem-isnt-going-away",
+    "image": null,
+    "pushedAt": "2026-12-22T22:42:32.018Z"
   }
 ]
