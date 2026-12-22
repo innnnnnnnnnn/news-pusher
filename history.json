@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html",
-    "title": "Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files",
-    "titleZh": "深夜猛烈抨擊川普的「唐尼·德否決」釋放更多愛潑斯坦文件",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html",
-    "image": null,
-    "pushedAt": "2026-12-18T17:34:52.657Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/japan-considers-nuclear-powered-submarines-in-new-security-plans",
     "title": "Japan Considers Nuclear-Powered Subs in New Security Plans",
     "titleZh": "日本在新的安全計畫中考慮核動力潛艇",
@@ -6054,7 +6045,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/international/2026/12/15/our-country-of-the-year-is-always-one-that-did-better-than-expected",
     "image": null,
-    "pushedAt": "2026-12-22T04:21:49.523Z"
+    "pushedAt": "2026-12-22T06:27:04.747Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
@@ -7026,7 +7017,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21db-nyse-thjm/21db-nyse-thjm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T04:19:39.644Z"
+    "pushedAt": "2026-12-22T06:25:24.295Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets",
@@ -7800,7 +7791,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/euegemy97?ref=rss",
     "image": "https://cdn.flipso.com/p/euegemy97_square.jpg",
-    "pushedAt": "2026-12-22T04:18:49.052Z"
+    "pushedAt": "2026-12-22T06:24:34.283Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
@@ -7809,7 +7800,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
     "image": null,
-    "pushedAt": "2026-12-22T04:19:14.505Z"
+    "pushedAt": "2026-12-22T06:24:59.219Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism",
@@ -8052,7 +8043,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/dxiqqbz4q?ref=rss",
     "image": "https://cdn.flipso.com/p/dxiqqbz4q_square.jpg",
-    "pushedAt": "2026-12-22T04:20:06.005Z"
+    "pushedAt": "2026-12-22T06:25:49.625Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
@@ -8061,7 +8052,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-chips-tvjf/21dc-chips-tvjf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T04:20:32.562Z"
+    "pushedAt": "2026-12-22T06:26:14.975Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-21/first-half-of-spacex-double-catch-is-complete-video",
@@ -8070,7 +8061,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-21/first-half-of-spacex-double-catch-is-complete-video",
     "image": null,
-    "pushedAt": "2026-12-22T04:20:59.070Z"
+    "pushedAt": "2026-12-22T06:26:39.736Z"
   },
   {
     "id": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video",
     "image": null,
     "pushedAt": "2026-12-22T06:16:04.363Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
+    "title": "China Slams US ‘Frenzy’ of Chip Curbs, Vows Countermeasures",
+    "titleZh": "中國猛烈抨擊美國晶片限制的“瘋狂”，誓言採取反制措施",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty",
+    "image": null,
+    "pushedAt": "2026-12-22T06:27:32.674Z"
   }
 ]
