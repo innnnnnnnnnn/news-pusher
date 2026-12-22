@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-    "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
-    "titleZh": "蘇格蘭 Irn-Bru 嘉年華有 3 人受傷",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-glasgow/18xp-glasgow-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T20:01:20.849Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-18/what-it-takes-to-mint-millionaire-entrepreneurs-video",
     "title": "What It Takes to Mint Millionaire Entrepreneurs",
     "titleZh": "造就百萬富翁企業家需要什麼",
@@ -6801,7 +6792,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
     "image": null,
-    "pushedAt": "2026-12-22T21:04:54.455Z"
+    "pushedAt": "2026-12-22T23:15:49.668Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
@@ -8790,7 +8781,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T21:04:26.520Z"
+    "pushedAt": "2026-12-22T23:15:25.028Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
     "image": null,
     "pushedAt": "2026-12-22T23:14:56.737Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
+    "title": "SpaceX Successfully Snags Starship in First ‘Double Catch’ Landing",
+    "titleZh": "SpaceX 首次「雙抓」著陸成功捕獲星際飛船",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
+    "image": null,
+    "pushedAt": "2026-12-22T23:16:15.532Z"
   }
 ]
