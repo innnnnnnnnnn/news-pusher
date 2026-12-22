@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html",
-    "title": "Dan Bishop, Who Led Trump’s Election Fraud Inquiry, Resigns",
-    "titleZh": "領導川普選舉舞弊調查的丹畢曉普辭職",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-bishop-gzjw/17dc-bishop-gzjw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T09:59:34.316Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses",
     "title": "Czechs Fear JPMorgan Upgrade Would Backfire and Sink Bonds",
     "titleZh": "捷克人擔心摩根大通升級會適得其反並刺激債券損失",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/164307d7-c695-4afb-b435-a33891216744",
     "image": null,
     "pushedAt": "2026-12-22T03:35:38.464Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+    "title": "Drone Strike in Iraq Kills Several Iranians",
+    "titleZh": "伊拉克無人機攻擊造成數名伊朗人死亡",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+    "image": "https://static01.nyt.com/images/2026/01/21/multimedia/21int-Iraq-Strike-fgpl/21int-Iraq-Strike-fgpl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T03:36:08.760Z"
   }
 ]
