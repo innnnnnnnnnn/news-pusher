@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/cftc-prediction-market-plan-stirs-alarm-in-derivatives-industry",
-    "title": "Prediction Market Plan Stirs Alarm in Derivatives Industry",
-    "titleZh": "CFTC預測市場計畫敲響衍生性商品產業警鐘",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/cftc-prediction-market-plan-stirs-alarm-in-derivatives-industry",
-    "image": null,
-    "pushedAt": "2026-12-18T19:37:15.786Z"
-  },
-  {
     "id": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232",
     "title": "Turkey threatens retaliation against ‘Made in Europe’ rules",
     "titleZh": "土耳其威脅對「歐洲製造」規則進行報復",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
     "image": null,
     "pushedAt": "2026-12-22T17:51:56.837Z"
+  },
+  {
+    "id": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
+    "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
+    "titleZh": "誰應該阻止 Nvidia 晶片進入中國？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
+    "image": null,
+    "pushedAt": "2026-12-22T17:52:26.764Z"
   }
 ]
