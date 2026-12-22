@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/a76046bd-fc1e-48d1-8959-b754f6ae3f48",
-    "title": "Kering boss de Meo turns on Gucci staff in blistering town hall",
-    "titleZh": "開雲集團老闆德梅奧在熱鬧的市政廳向古馳員工發動攻擊",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a76046bd-fc1e-48d1-8959-b754f6ae3f48?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-19T05:02:39.662Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/briefing/cooking-holidays-christmas.html",
     "title": "What to Cook",
     "titleZh": "煮什麼",
@@ -6441,7 +6432,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6178c2c0-653e-4dc0-a6fb-823d6d183b8b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-22T09:24:16.570Z"
+    "pushedAt": "2026-12-22T11:36:28.976Z"
   },
   {
     "id": "https://www.ft.com/content/e071e6ed-fed5-46a8-8830-49ceb1013471",
@@ -6477,7 +6468,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ai-jobs-03-thfm/21biz-ai-jobs-03-thfm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T09:25:33.629Z"
+    "pushedAt": "2026-12-22T11:37:16.896Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
@@ -7431,7 +7422,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
     "image": null,
-    "pushedAt": "2026-12-22T09:23:52.267Z"
+    "pushedAt": "2026-12-22T11:36:04.723Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
@@ -8412,7 +8403,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
     "image": null,
-    "pushedAt": "2026-12-22T09:25:09.379Z"
+    "pushedAt": "2026-12-22T11:36:52.983Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/28fdcd65-953c-4b02-83a1-b09dff576dea?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-22T11:18:27.840Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+    "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+    "titleZh": "美國對人工智慧的限制晶片遭到中國、歐洲和日本的強烈反對",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T11:37:45.303Z"
   }
 ]
