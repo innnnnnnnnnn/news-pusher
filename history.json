@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
-    "title": "Warby Parker’s Next Big Bet: Smart Glasses",
-    "titleZh": "Warby Parker 的下一個大賭注：智慧眼鏡",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18db-warby-parker-hqpg/18db-warby-parker-hqpg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T12:24:16.965Z"
-  },
-  {
     "id": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a",
     "title": "FT People of the Year: Dario and Daniela Amodei",
     "titleZh": "英國《金融時報》年度人物：達裡奧·阿莫代和丹妮拉·阿莫代",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-brief-12-22-2026-video",
     "image": null,
     "pushedAt": "2026-12-22T13:09:43.016Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
+    "title": "The Costs of Lutnick’s Blame-Game Defense",
+    "titleZh": "盧特尼克的指責遊戲辯護的成本",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18db-lutnick-tgjp/18db-lutnick-tgjp-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-22T13:10:12.600Z"
   }
 ]
