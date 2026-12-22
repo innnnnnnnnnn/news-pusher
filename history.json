@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-    "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
-    "titleZh": "美國對古巴經濟的接管已經開始",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T23:04:24.932Z"
-  },
-  {
     "id": "https://www.ft.com/content/89e30b2e-b0bc-4c74-b493-c20d45ec110c",
     "title": "Wealth managers fail to beat ‘simple portfolio’ despite high fees",
     "titleZh": "儘管費用高昂，財富管理機構仍無法擊敗“簡單投資組合”",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/paraguay-plans-2-billion-global-bond-sale-in-post-crisis-test",
     "image": null,
     "pushedAt": "2026-12-22T14:23:41.015Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html",
+    "title": "Americans Splurged While Holiday Shopping, Despite Economic Pressures",
+    "titleZh": "儘管面臨經濟壓力，美國人在假期購物時仍揮霍無度",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html",
+    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-holiday-mastercard-zbwc/00biz-holiday-mastercard-zbwc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T14:24:09.219Z"
   }
 ]
