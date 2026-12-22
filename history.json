@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-brief-12-18-2026-video",
-    "title": "US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate",
-    "titleZh": "美光預測不佳，美國股市下跌；日本央行升息",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-brief-12-18-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-19T12:50:51.772Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/klarna-faces-jump-in-regulatory-burden-on-swedish-deposit-growth",
-    "title": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth",
-    "titleZh": "瑞典存款成長導致克拉納面臨監理負擔增加",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/klarna-faces-jump-in-regulatory-burden-on-swedish-deposit-growth",
-    "image": null,
-    "pushedAt": "2026-12-18T15:49:57.884Z"
-  },
-  {
-    "id": "https://www.ft.com/content/872b6dca-254b-4419-82b8-5507304642a2",
-    "title": "What’s in Burnham’s 10-year plan?",
-    "titleZh": "伯納姆的十年計畫是什麼？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/872b6dca-254b-4419-82b8-5507304642a2?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-19T04:31:13.693Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-18/boj-unlikely-to-deliver-back-to-back-hikes-evercore-video",
     "title": "BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore’s Guha Says",
     "titleZh": "Evercore 的 Guha 表示，日本央行不太可能連續升息",
@@ -3822,7 +3795,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/ofg1vqimh?ref=rss",
     "image": "https://cdn.flipso.com/p/ofg1vqimh_square.jpg",
-    "pushedAt": "2026-12-22T12:18:04.896Z"
+    "pushedAt": "2026-12-22T14:31:01.965Z"
   },
   {
     "id": "https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382",
@@ -8772,7 +8745,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/capitaland-s-singapore-loyalty-app-says-services-down",
     "image": null,
-    "pushedAt": "2026-12-22T12:17:33.540Z"
+    "pushedAt": "2026-12-22T14:30:12.124Z"
   },
   {
     "id": "https://www.bloomberg.com/news/features/2026-12-22/unpaid-rent-and-doge-fallout-batter-housing-market-in-washington",
@@ -8781,7 +8754,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/features/2026-12-22/unpaid-rent-and-doge-fallout-batter-housing-market-in-washington",
     "image": null,
-    "pushedAt": "2026-12-22T12:17:37.231Z"
+    "pushedAt": "2026-12-22T14:30:37.136Z"
   },
   {
     "id": "https://flipso.com/p/0djtu7kns",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
     "image": "https://static01.nyt.com/images/2026/12/22/world/22china-virus/22china-virus-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-22T14:25:55.946Z"
+  },
+  {
+    "id": "https://www.ft.com/content/bfce9957-44a5-4959-b0cc-a729047a0e97",
+    "title": "Zelenskyy names Ukraine’s new ambassadors to US and UK",
+    "titleZh": "澤連斯基任命烏克蘭駐美國和英國新大使",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/bfce9957-44a5-4959-b0cc-a729047a0e97?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-22T14:31:30.205Z"
+  },
+  {
+    "id": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26",
+    "title": "Eisenkot to meet Trump in first foreign trip as Israeli PM",
+    "titleZh": "艾森科特將在作為以色列總理的首次出訪中會見川普",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-22T14:31:34.046Z"
+  },
+  {
+    "id": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f",
+    "title": "Three Iranians killed in drone strike in Iraq",
+    "titleZh": "三名伊朗人在伊拉克無人機攻擊中喪生",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-22T14:31:39.160Z"
   }
 ]
