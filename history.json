@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/russia-holds-key-rate-as-wartime-inflation-proves-stubborn",
-    "title": "Russia Opens Door to Rate Hike as Wartime Inflation Persists",
-    "titleZh": "戰時通膨頑固，俄羅斯維持關鍵利率",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/russia-holds-key-rate-as-wartime-inflation-proves-stubborn",
-    "image": null,
-    "pushedAt": "2026-12-19T12:48:48.656Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-faces-tough-rate-call-as-growth-stalls-decision-guide",
-    "title": "Colombia Faces Tough Rate Call as Growth Stalls: Decision Guide",
-    "titleZh": "由於經濟成長停滯，哥倫比亞面臨嚴厲的利率呼籲：決策指南",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-faces-tough-rate-call-as-growth-stalls-decision-guide",
-    "image": null,
-    "pushedAt": "2026-12-18T10:55:15.467Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/eu-forces-board-another-russian-shadow-fleet-tanker-outside-bloc",
     "title": "EU Forces Board Another Russian Shadow Fleet Tanker Outside Bloc",
     "titleZh": "歐盟軍隊登上歐盟外另一艘俄羅斯影子艦隊油輪",
@@ -8007,7 +7989,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
     "image": "https://static01.nyt.com/images/2026/01/21/multimedia/21int-Iraq-Strike-fgpl/21int-Iraq-Strike-fgpl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T08:04:34.613Z"
+    "pushedAt": "2026-12-22T10:18:14.497Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/soaring-ai-costs-fuel-a-new-market-for-stolen-computing-power",
     "image": null,
     "pushedAt": "2026-12-22T10:17:47.086Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/opinion/ai-jobs-innovation.html",
+    "title": "Why I’m Not an A.I. Doomer",
+    "titleZh": "為什麼我不是人工智慧杜默",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/opinion/ai-jobs-innovation.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22stephens-mhfl/22stephens-mhfl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T10:18:40.428Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html",
+    "title": "A Philosophy of Attention That Is Changing How I Live",
+    "titleZh": "正在改變我生活方式的關注哲學",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/opinion/22eks-ogieblyn-image01/22eks-ogieblyn-image01-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-22T10:18:45.769Z"
   }
 ]
