@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html",
-    "title": "Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break",
-    "titleZh": "布魯克林的大天坑導致總水管破裂後疏散和地鐵延誤",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/lens/SINK-HOLE-01/SINK-HOLE-01-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T21:52:10.759Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
     "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
     "titleZh": "墨西哥記者對下令對她實施酷刑的男子伸張正義",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-theworld-tb-ai-01-ktmp-promo/23int-theworld-tb-ai-01-ktmp-promo-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-22T20:39:25.690Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-22/thales-bribery-corruption-probe-dropped-by-uk-fraud-prosecutor",
+    "title": "Thales Bribery, Corruption Probe Dropped by UK Fraud Prosecutor",
+    "titleZh": "英國詐欺檢察官撤銷泰雷茲賄賂和腐敗調查",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/thales-bribery-corruption-probe-dropped-by-uk-fraud-prosecutor",
+    "image": null,
+    "pushedAt": "2026-12-22T20:39:56.076Z"
   }
 ]
