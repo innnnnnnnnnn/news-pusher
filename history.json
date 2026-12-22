@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-estrena-su-primer-fondo-de-capital-de-riesgo-tecnologico-mxtaaz97",
-    "title": "Venezuela estrena su primer fondo de capital de riesgo tecnológico",
-    "titleZh": "委內瑞拉科技首都底蘊",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-estrena-su-primer-fondo-de-capital-de-riesgo-tecnologico-mxtaaz97",
-    "image": null,
-    "pushedAt": "2026-12-18T20:16:45.769Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/nyregion/giant-insurer-unitedhealthcare-remains-a-target-of-consumer-outrage.html",
     "title": "Giant Insurer UnitedHealthcare Remains a Target of Consumer Outrage",
     "titleZh": "保險公司巨頭聯合醫療保健仍然是消費者憤怒的目標",
@@ -7260,7 +7251,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
     "image": null,
-    "pushedAt": "2026-12-22T15:58:13.084Z"
+    "pushedAt": "2026-12-22T18:28:41.153Z"
   },
   {
     "id": "https://www.bloomberg.com/news/live-blog/2026-12-22/ftse-100-live-uk-gdp-trade-data-pound-bonds-ai-stocks-oil-price-what-s-moving-uk-markets-right-now-markets-today",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-22/pauline-brown-big-brands-losing-appeal-video",
     "image": null,
     "pushedAt": "2026-12-22T18:25:43.511Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+    "title": "What to Know About the Anti-Government Protests in Israel",
+    "titleZh": "關於以色列反政府抗議活動需要了解什麼",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-protests-wwk-01-zmtw/22int-israel-protests-wwk-01-zmtw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T18:29:08.204Z"
   }
 ]
