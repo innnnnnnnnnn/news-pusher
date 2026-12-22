@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-kaasik-sees-more-worrying-outlook-as-inflation-worsens",
-    "title": "ECB’s Kaasik Sees More Worrying Outlook as Inflation Worsens",
-    "titleZh": "歐洲央行卡西克認為，隨著通膨惡化，前景更加令人擔憂",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-kaasik-sees-more-worrying-outlook-as-inflation-worsens",
-    "image": null,
-    "pushedAt": "2026-12-18T11:36:10.922Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/bni-replaces-private-credit-in-indonesia-pharma-shareholder-deal",
-    "title": "BNI Replaces Private Credit in Indonesia Pharma Shareholder Deal",
-    "titleZh": "BNI 在印尼製藥股東交易中取代私人信貸",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/bni-replaces-private-credit-in-indonesia-pharma-shareholder-deal",
-    "image": null,
-    "pushedAt": "2026-12-18T07:11:18.678Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
-    "title": "5 Takeaways From the G20 Summit",
-    "titleZh": "G20 高峰會的 5 個要點",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-takeaways-kpbz/15dc-g20-takeaways-kpbz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-18T16:31:08.438Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/uk-retail-sales-surprise-by-rising-again-in-november",
     "title": "UK Retail Sales Boosted by Promotions Ahead of Tough Christmas",
     "titleZh": "英國 11 月零售額意外再次上升",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/3212e2a1-50c7-4a6c-9178-baedd01846b3",
     "image": null,
     "pushedAt": "2026-12-22T05:13:34.595Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
+    "title": "What to Know About the Air India Flight 171 Crash Investigation",
+    "titleZh": "關於印度航空 171 號航班墜機調查需要了解哪些信息",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-india-crash-wtk-cjlg/18int-india-crash-wtk-cjlg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T05:14:04.095Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+    "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+    "titleZh": "澳洲調查發現邦迪槍手取得前臂的程序有缺陷",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-OZ-Royalcommission-jkcv/18int-OZ-Royalcommission-jkcv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T05:14:06.524Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-22/pernod-carlsberg-take-india-ipo-route-as-alcohol-market-surges",
+    "title": "Pernod, Carlsberg Take India IPO Route as Alcohol Market Surges",
+    "titleZh": "隨著酒類市場飆升，保樂力加和嘉士伯選擇印度IPO路線",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/pernod-carlsberg-take-india-ipo-route-as-alcohol-market-surges",
+    "image": null,
+    "pushedAt": "2026-12-22T05:14:10.662Z"
   }
 ]
