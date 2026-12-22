@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-18/china-s-ai-advances-put-us-chip-controls-to-the-test-video",
-    "title": "China’s AI Advances Put US Chip Controls to the Test",
-    "titleZh": "中國人工智慧的進步讓美國的晶片控制面臨考驗",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/china-s-ai-advances-put-us-chip-controls-to-the-test-video",
-    "image": null,
-    "pushedAt": "2026-12-19T00:23:51.771Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
-    "title": "Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety",
-    "titleZh": "舉報人稱新的 FAA 人工智慧工具危及飛行安全",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
-    "image": null,
-    "pushedAt": "2026-12-19T20:04:23.663Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html",
     "title": "Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break",
     "titleZh": "布魯克林的大天坑導致總水管破裂後疏散和地鐵延誤",
@@ -2688,7 +2670,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/20/young-republicans-arent-sold-on-jd-vance",
     "image": null,
-    "pushedAt": "2026-12-22T18:21:01.759Z"
+    "pushedAt": "2026-12-22T20:38:27.677Z"
   },
   {
     "id": "https://www.ft.com/content/d7d65b4f-bce8-44ab-89ef-91538baa852c",
@@ -8295,7 +8277,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-india-foreigners-gbzl/22int-india-foreigners-gbzl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T18:21:50.854Z"
+    "pushedAt": "2026-12-22T20:38:52.237Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/silver-point-s-michael-gatto-steps-back-from-private-credit-role",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-22T20:38:00.174Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
+    "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
+    "titleZh": "科里·萊萬多夫斯基因展示 D.H.S. 受到審查離開政府後在酒店佩戴徽章",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-corey-pwfq/22dc-corey-pwfq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T20:39:20.826Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
+    "title": "A.I. vs. a Killer Disease",
+    "titleZh": "人工智慧.與致命疾病",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-theworld-tb-ai-01-ktmp-promo/23int-theworld-tb-ai-01-ktmp-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T20:39:25.690Z"
   }
 ]
