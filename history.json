@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-18/ubs-cio-on-how-to-build-more-diversified-2027-portfolio-video",
-    "title": "UBS CIO on How to Build More Diversified 2027 Portfolio",
-    "titleZh": "瑞銀資訊長講述如何建構更多元化的 2027 年投資組合（影片）",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/ubs-cio-on-how-to-build-more-diversified-2027-portfolio-video",
-    "image": null,
-    "pushedAt": "2026-12-18T12:12:13.752Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
     "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
     "titleZh": "遊覽康乃狄克州的「標誌性鄉村」聖誕電影拍攝地",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-s-ctrls-yotta-raise-over-500-million-data-center-loans",
     "image": null,
     "pushedAt": "2026-12-22T09:01:35.609Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+    "title": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
+    "titleZh": "俄羅斯秘密機構對波蘭和英國的駭客攻擊訊號轉變",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-FSB-kjwf/18int-FSB-kjwf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T09:02:05.311Z"
   }
 ]
