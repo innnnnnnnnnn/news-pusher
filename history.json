@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/bank-of-spain-sees-inflation-easing-sharply-next-year-on-energy",
-    "title": "Bank of Spain Sees Inflation Easing Sharply Next Year on Energy",
-    "titleZh": "西班牙央行預計明年能源通膨將大幅放緩",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/bank-of-spain-sees-inflation-easing-sharply-next-year-on-energy",
-    "image": null,
-    "pushedAt": "2026-12-19T09:04:42.081Z"
-  },
-  {
-    "id": "https://www.ft.com/content/be1c01b7-f3ee-4900-a9ae-eda9f933087c",
-    "title": "Why does Burnham want to scrap the House of Lords?",
-    "titleZh": "為什麼安迪伯納姆想要廢除上議院？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/be1c01b7-f3ee-4900-a9ae-eda9f933087c?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-18T21:00:32.980Z"
-  },
-  {
     "id": "https://www.ft.com/content/7b0157ce-0cc3-42ec-a57b-2dbc3b16f665",
     "title": "EU targets Hollywood in crackdown on British loophole",
     "titleZh": "歐盟針對Netflix打擊英國漏洞",
@@ -3669,7 +3651,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20bizsun-retiring-forced-out-01-mvtc/20bizsun-retiring-forced-out-01-mvtc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T08:46:20.487Z"
+    "pushedAt": "2026-12-22T11:00:26.832Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
@@ -4047,7 +4029,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/20/private-firms-are-becoming-the-face-of-chinas-global-project",
     "image": null,
-    "pushedAt": "2026-12-22T08:45:56.262Z"
+    "pushedAt": "2026-12-22T11:00:00.196Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/20/young-republicans-arent-sold-on-jd-vance",
@@ -8313,7 +8295,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/ecb-european-central-bank-martins-kazaks-rate-increase",
     "image": null,
-    "pushedAt": "2026-12-22T08:46:45.939Z"
+    "pushedAt": "2026-12-22T11:00:51.201Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/turkish-finance-chief-says-disinflation-hinges-on-oil-prices",
     "image": null,
     "pushedAt": "2026-12-22T10:59:32.433Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-22/openai-s-new-tool-is-futuristic-but-impractical",
+    "title": "OpenAI’s New Tool Is Futuristic But Impractical",
+    "titleZh": "OpenAI 的新工具充滿未來感但不切實際",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/openai-s-new-tool-is-futuristic-but-impractical",
+    "image": null,
+    "pushedAt": "2026-12-22T11:01:20.178Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
+    "title": "OpenAI Skydive Review: How Well Can ChatGPT Run Your Computer by Voice?",
+    "titleZh": "OpenAI Skydive 評論：ChatGPT 透過語音運行您的電腦效果如何？",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
+    "image": null,
+    "pushedAt": "2026-12-22T11:01:24.588Z"
   }
 ]
