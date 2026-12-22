@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/us-consumer-sentiment-climbs-to-10-month-high-exceeds-forecasts",
-    "title": "US Consumer Sentiment Rises to 10-Month High, Tops Forecasts",
-    "titleZh": "美國消費者信心升至 10 個月高點，超乎預期",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-consumer-sentiment-climbs-to-10-month-high-exceeds-forecasts",
-    "image": null,
-    "pushedAt": "2026-12-18T17:28:37.759Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/pacific-northwest-storm-to-dump-three-feet-of-snow-on-cascades",
     "title": "Pacific Northwest Storm to Dump Three Feet of Snow on Cascades",
     "titleZh": "太平洋西北風暴將在瀑布上傾倒三英尺厚的積雪",
@@ -3039,7 +3030,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T13:20:56.473Z"
+    "pushedAt": "2026-12-22T15:42:49.763Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
@@ -3048,7 +3039,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
     "image": "https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T13:21:22.142Z"
+    "pushedAt": "2026-12-22T15:43:14.840Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
@@ -6495,7 +6486,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-israel-protests-001-bzfk/21int-israel-protests-001-bzfk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T13:22:16.601Z"
+    "pushedAt": "2026-12-22T15:44:04.562Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
@@ -8367,7 +8358,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-22/openai-s-new-tool-is-futuristic-but-impractical",
     "image": null,
-    "pushedAt": "2026-12-22T13:20:05.134Z"
+    "pushedAt": "2026-12-22T15:41:59.673Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
@@ -8376,7 +8367,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
     "image": null,
-    "pushedAt": "2026-12-22T13:20:30.271Z"
+    "pushedAt": "2026-12-22T15:42:24.492Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected",
@@ -8709,7 +8700,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-22T13:21:48.649Z"
+    "pushedAt": "2026-12-22T15:43:39.867Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/us-funding-market-pros-see-year-end-pressures-lifting-repo-costs",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies",
     "image": null,
     "pushedAt": "2026-12-22T15:41:31.791Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
+    "title": "Brian Roberts is Selling His Stake in Owner of CNBC and MS NOW",
+    "titleZh": "布萊恩羅伯茨 (Brian Roberts) 正在出售其在 CNBC 和 MS NOW 所有者的股份",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-roberts-versant-bpqj/22biz-roberts-versant-bpqj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T15:44:32.000Z"
   }
 ]
