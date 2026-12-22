@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
-    "title": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
-    "titleZh": "史考特貝森特的「隱形量化寬鬆」即將超速運轉",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa5cb03fc-5764-472c-b691-43c6716cbb26.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-19T03:13:02.421Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-kaplan-on-fed-policy-us-economy-ai-impact-video",
     "title": "Goldman’s Kaplan on Fed Policy, US Economy, AI Impact",
     "titleZh": "高盛卡普蘭談聯準會政策、美國經濟、人工智慧影響",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-22T15:21:17.963Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
+    "title": "Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007",
+    "titleZh": "加拿大股市自 2007 年以來最長年度連續上漲",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
+    "image": null,
+    "pushedAt": "2026-12-22T15:21:48.646Z"
   }
 ]
