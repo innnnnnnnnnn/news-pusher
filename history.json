@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/18/briefing/cooking-holidays-christmas.html",
-    "title": "What to Cook",
-    "titleZh": "煮什麼",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/briefing/cooking-holidays-christmas.html",
-    "image": "https://static01.nyt.com/images/2025/12/22/multimedia/18themorning-22FD-SIMPLE-MOCKTAIL/18themorning-22FD-SIMPLE-MOCKTAIL-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-18T19:08:50.706Z"
-  },
-  {
     "id": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral/jacky-liang-funeral-subway-attack",
     "title": "Jacky Liang Funeral to Draw Crowds, Including Mamdani and Hochul",
     "titleZh": "梁學友葬禮吸引眾人圍觀，其中包括馬姆達尼和霍楚爾",
@@ -6477,7 +6468,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-uk-drug-rape-sentencing-04-hbvm/21int-uk-drug-rape-sentencing-04-hbvm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T09:26:22.638Z"
+    "pushedAt": "2026-12-22T11:38:12.633Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/podcasts/mamdanis-new-york-one-year-later.html",
@@ -6495,7 +6486,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
     "image": "https://static01.nyt.com/images/2026/12/21/business/00open-source/00open-source-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T09:27:39.664Z"
+    "pushedAt": "2026-12-22T11:39:26.358Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
@@ -6648,7 +6639,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
     "image": null,
-    "pushedAt": "2026-12-22T09:28:04.345Z"
+    "pushedAt": "2026-12-22T11:40:15.054Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-21/brazil-risks-losing-2-billion-next-year-with-tax-reform-delay",
@@ -7426,12 +7417,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-    "title": "US Futures Fall as Chip Curbs Halt Year-End Rally: Markets Wrap",
+    "title": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
     "titleZh": "隨著人工智慧漲勢動搖，亞洲科技股可能下跌：市場結束",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
     "image": null,
-    "pushedAt": "2026-12-22T09:26:48.441Z"
+    "pushedAt": "2026-12-22T11:38:38.269Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-21/netflix-conquered-everything-but-what-s-next-video",
@@ -8412,7 +8403,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
     "image": null,
-    "pushedAt": "2026-12-22T09:27:13.002Z"
+    "pushedAt": "2026-12-22T11:39:02.347Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/uk-saving-ratio-drops-to-lowest-in-nearly-three-years",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-22T11:37:45.303Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-22/the-pulse-12-22-2026-video",
+    "title": "Europe & China Push Back Against US Chip Curbs | The Pulse 12/22/2026",
+    "titleZh": "歐洲和中國抵制美國晶片限制|脈搏 12/22/2026",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-pulse-12-22-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-22T11:41:30.858Z"
   }
 ]
