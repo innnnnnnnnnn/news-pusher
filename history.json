@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa",
-    "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
-    "titleZh": "美國指控花旗銀行員工受騙接受受制裁銀行擁有的客戶",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-20T04:49:46.922Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/opinion/science-ai-misconduct.html",
     "title": "A.I. Is About to Expose Just How Much Scientific Research Is Fraudulent",
     "titleZh": "人工智慧.即將揭露有多少科學研究是詐欺的",
@@ -6207,7 +6198,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/qyrkoyj1q?ref=rss",
     "image": "https://cdn.flipso.com/p/qyrkoyj1q_square.jpg",
-    "pushedAt": "2026-12-22T19:56:41.569Z"
+    "pushedAt": "2026-12-22T22:07:10.635Z"
   },
   {
     "id": "https://www.ft.com/content/1acd8be5-a828-401e-8a68-53f19ecfdf81",
@@ -7368,7 +7359,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms",
     "image": null,
-    "pushedAt": "2026-12-22T19:55:52.692Z"
+    "pushedAt": "2026-12-22T22:06:22.213Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
@@ -7377,7 +7368,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18daily-lutnick-fbjq/18daily-lutnick-fbjq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T19:56:17.340Z"
+    "pushedAt": "2026-12-22T22:06:46.534Z"
   },
   {
     "id": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field",
     "image": null,
     "pushedAt": "2026-12-22T22:05:54.041Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+    "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+    "titleZh": "中國鬥志旺盛的人工智慧產業正在重新佈線，迎接一個沒有英偉達晶片的世界",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+    "image": null,
+    "pushedAt": "2026-12-22T22:07:38.386Z"
   }
 ]
