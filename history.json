@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/18/arts/television/sports-documentaries.html",
-    "title": "Michael Jordan Started a TV Arms Race. The Stockpiles Are Shrinking.",
-    "titleZh": "麥可喬丹開始了電視軍備競賽。庫存正在減少。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/arts/television/sports-documentaries.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-sports-docs-vlkf/18cul-sports-docs-vlkf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T06:53:44.930Z"
-  },
-  {
     "id": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
     "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
     "titleZh": "真主黨示威活動關閉貝魯特街道",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
     "image": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg",
     "pushedAt": "2026-12-22T09:05:19.693Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+    "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+    "titleZh": "Colossal Biosciences 稱其重新創造了已滅絕的恐狼。這就是真正發生的事情。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+    "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T09:05:47.328Z"
   }
 ]
