@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/40a3feb8-f254-4c40-8e00-074feba654d1",
-    "title": "FTAV’s big Xmas charts quiz",
-    "titleZh": "FTAV 聖誕排行榜測驗",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/40a3feb8-f254-4c40-8e00-074feba654d1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0704125a-c1c5-4639-931d-fe99d04e469f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-18T14:49:53.020Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-18/uk-gilts-get-little-relief-from-surprise-boe-rate-hold",
     "title": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
     "titleZh": "英國央行意外維持利率不變，英國國債並未獲得多少緩解",
@@ -6585,7 +6576,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/17/everyones-a-star-in-chinas-hollywood",
     "image": null,
-    "pushedAt": "2026-12-22T03:50:01.321Z"
+    "pushedAt": "2026-12-22T05:58:54.806Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/17/what-newcomers-to-congress-can-learn-from-their-predecessors",
@@ -6594,7 +6585,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/17/what-newcomers-to-congress-can-learn-from-their-predecessors",
     "image": null,
-    "pushedAt": "2026-12-22T03:50:27.699Z"
+    "pushedAt": "2026-12-22T05:59:20.060Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/17/why-some-democrats-dont-want-donald-trumps-education-money",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-theworld-cuba-depend-01-fblg-promo/22int-theworld-cuba-depend-01-fblg-promo-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-22T05:55:03.282Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates",
+    "title": "BOJ’s Indicator of Inflation Trend Hits Highest in Three Years",
+    "titleZh": "日本央行通膨趨勢指標創三年來最高",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates",
+    "image": null,
+    "pushedAt": "2026-12-22T05:59:46.602Z"
   }
 ]
