@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry",
-    "title": "Venezuela Venture Fund Draws Investors in IPO With $1 Entry",
-    "titleZh": "委內瑞拉風險基金以 1 美元的入場費吸引投資者進行 IPO",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry",
-    "image": null,
-    "pushedAt": "2026-12-18T16:49:09.672Z"
-  },
-  {
     "id": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83",
     "title": "Corporate America to boost prices sharply again in 2027",
     "titleZh": "美國企業界將於 2027 年再次大幅漲價",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
     "image": null,
     "pushedAt": "2026-12-22T17:39:49.978Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+    "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
+    "titleZh": "聯準會對銀行規則的投票顯示了川普的影響力",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18DC-FED-03-fqjm/18DC-FED-03-fqjm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T17:40:17.824Z"
   }
 ]
