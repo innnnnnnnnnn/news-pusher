@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a",
-    "title": "FT People of the Year: Dario and Daniela Amodei",
-    "titleZh": "英國《金融時報》年度人物：達裡奧·阿莫代和丹妮拉·阿莫代",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-19T08:31:53.437Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-18/markets-may-have-priced-in-too-much-on-fed-hikes-foley-video",
-    "title": "Markets May Have Priced-in Too Much on Fed Hikes, Says Rabobank’s Foley",
-    "titleZh": "荷蘭合作銀行的弗利表示，市場可能對聯準會升息的定價過高",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/markets-may-have-priced-in-too-much-on-fed-hikes-foley-video",
-    "image": null,
-    "pushedAt": "2026-12-18T15:27:00.649Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/central-banks-end-2026-treading-carefully-as-2027-risks-stack-up",
     "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
     "titleZh": "2026 年結束之際，各國央行謹慎行事，因應 2027 年風險疊加",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18db-lutnick-tgjp/18db-lutnick-tgjp-mediumSquareAt3X-v2.jpg",
     "pushedAt": "2026-12-22T13:10:12.600Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+    "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+    "titleZh": "法官就 2020 年貝魯特港爆炸發出逮捕令",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22beirut-port-swap-wfhl/22beirut-port-swap-wfhl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T13:10:45.464Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
+    "title": "Warby Parker’s Next Big Bet: Smart Glasses",
+    "titleZh": "Warby Parker 的下一個大賭注：智慧眼鏡",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18db-warby-parker-hqpg/18db-warby-parker-hqpg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T13:10:50.386Z"
   }
 ]
