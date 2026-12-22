@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/af4d0802-860b-4def-9b1a-ef2b85e5b3eb",
-    "title": "Apocalypse now — inside the hidden churches of Peru",
-    "titleZh": "現代啟示錄－秘魯隱藏的教堂內",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/af4d0802-860b-4def-9b1a-ef2b85e5b3eb",
-    "image": null,
-    "pushedAt": "2026-12-18T19:55:18.242Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/german-recovery-robust-but-inflation-is-sticky-bundesbank-says",
-    "title": "German Recovery Robust But Inflation Is Sticky, Bundesbank Says",
-    "titleZh": "德國央行表示，德國經濟復甦強勁，但通膨卻很棘手",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/german-recovery-robust-but-inflation-is-sticky-bundesbank-says",
-    "image": null,
-    "pushedAt": "2026-12-19T08:08:36.708Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay",
-    "title": "Anthropic’s UK Workers Averaged About £1.2 Million in Pay",
-    "titleZh": "Anthropic 的英國員工平均薪資約 120 萬英鎊",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay",
-    "image": null,
-    "pushedAt": "2026-12-18T17:41:24.454Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen",
-    "title": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
-    "titleZh": "面對聯準會鷹派和日圓疲軟，日本央行面臨更艱難的道路",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen",
-    "image": null,
-    "pushedAt": "2026-12-19T18:52:31.786Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
     "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
     "titleZh": "黎巴嫩每晚的衝突考驗真主黨是否仍能發號施令",
@@ -8998,5 +8962,41 @@
     "url": "https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22MALLY-CHRISTMAS-01-kvgz/22MALLY-CHRISTMAS-01-kvgz-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-22T10:03:05.729Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+    "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+    "titleZh": "在尼泊爾洪水的岩石和泥土的咆哮中，她成了孤兒",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-nepal-orphan-01-btlj/22int-nepal-orphan-01-btlj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T10:06:05.946Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
+    "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
+    "titleZh": "哥倫比亞可能將關閉由 9,000 支熔化的槍支建成的和平紀念碑“Fragmentos”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/us/00int-colombia-gun-monument-cover/00int-colombia-gun-monument-cover-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T10:06:09.810Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
+    "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
+    "titleZh": "人工智慧可以嗎？幫助拯救氣候，還是保持石油供應？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/climate/00cli-ai-oil-new/00cli-ai-oil-new-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T10:06:14.660Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/dining/stewarts-shops-ice-cream-flavor-index.html",
+    "title": "He Wrote the Ultimate Guide to Stewart’s Shops Ice Cream Flavors",
+    "titleZh": "他寫了《史都華商店冰淇淋口味終極指南》",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/dining/stewarts-shops-ice-cream-flavor-index.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/22FD-ICE-CREAM-promo2-vlwc/22FD-ICE-CREAM-promo2-vlwc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-22T10:06:19.211Z"
   }
 ]
