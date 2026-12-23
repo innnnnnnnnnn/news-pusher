@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
-    "title": "Bookmarked: News Stories On Our Reading List",
-    "titleZh": "已加書籤：我們的閱讀清單中的新聞報導",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
-    "image": null,
-    "pushedAt": "2026-12-21T00:43:26.464Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
     "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
     "titleZh": "萬斯2028？在轉捩點會議上，年輕的保守派並沒有被賣掉。",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
     "image": null,
     "pushedAt": "2026-12-23T18:59:54.115Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+    "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
+    "titleZh": "烏克蘭對克里米亞重要橋樑發動新一輪攻擊",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-ukraine-attack-01-qljz/20int-ukraine-attack-01-qljz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T19:00:22.901Z"
   }
 ]
