@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb",
-    "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
-    "titleZh": "中國製造：本土奢侈品牌挑戰歐洲守舊派",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-21T09:37:00.848Z"
-  },
-  {
-    "id": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf",
-    "title": "India’s data centre backlash",
-    "titleZh": "印度資料中心的強烈反對",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-21T09:37:24.191Z"
-  },
-  {
     "id": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8",
     "title": "Europe warned of threat to tax revenues from AI revolution",
     "titleZh": "歐洲警告人工智慧革命對稅收的威脅",
@@ -2328,7 +2310,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/17/why-some-democrats-dont-want-donald-trumps-education-money",
     "image": null,
-    "pushedAt": "2026-12-23T11:46:35.056Z"
+    "pushedAt": "2026-12-23T14:19:10.976Z"
   },
   {
     "id": "https://www.ft.com/content/3987dba4-8a63-4d8d-b2c9-84d113fcd6e7",
@@ -7872,7 +7854,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/big-chinese-regions-ask-more-of-workers-to-fund-health-benefits",
     "image": null,
-    "pushedAt": "2026-12-23T11:45:14.152Z"
+    "pushedAt": "2026-12-23T14:18:22.441Z"
   },
   {
     "id": "https://www.bloomberg.com/news/live-blog/2026-12-23/ftse-100-live-updates-pound-bonds-ai-stocks-bitcoin-what-s-moving-uk-markets-right-now-markets-today",
@@ -7890,7 +7872,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/16/why-nobody-wants-luxury-stocks-this-christmas",
     "image": null,
-    "pushedAt": "2026-12-23T11:45:39.563Z"
+    "pushedAt": "2026-12-23T14:18:46.885Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-23/fight-over-korean-central-bank-s-home-puts-autonomy-in-focus",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
     "image": null,
     "pushedAt": "2026-12-23T14:17:53.976Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html",
+    "title": "One Killed, Several Injured as Tornado Rips Through East Texas",
+    "titleZh": "龍捲風席捲德州東部，造成一人死亡、多人受傷",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23xp-storms-txdot/23xp-storms-txdot-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T14:19:36.229Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html",
+    "title": "Storms, Sticker Shock and a ‘Tripledemic’? An Anxious Holiday Travel Season.",
+    "titleZh": "風暴、貼紙衝擊和「三重瘟疫」？焦慮的假期旅行季節。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22trav-holiday-anxiety-vpbk/22trav-holiday-anxiety-vpbk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T14:19:38.811Z"
   }
 ]
