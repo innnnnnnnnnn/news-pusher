@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html",
-    "title": "Thousands of Artworks Suspected as Forgeries Seized in Europe",
-    "titleZh": "歐洲查獲數千件疑似贗品的藝術品",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/arts/18cul-art-seize/18cul-art-seize-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-19T01:54:59.527Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
     "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
     "titleZh": "Oracle-OpenAI 資料中心天然氣管道延遲三個月",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2f1983d1-d9f0-425d-ab18-c1ec3fad9ae9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-23T02:42:05.067Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
+    "title": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
+    "titleZh": "奧克蘭前市長盛濤被判貪腐罪",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
+    "image": "https://static01.nyt.com/images/2026/12/02/us/00nat-oakland-mayor-trial/00nat-oakland-mayor-trial-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T03:14:40.520Z"
   }
 ]
