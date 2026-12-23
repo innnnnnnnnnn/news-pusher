@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-    "title": "Witnessing a Russia-Ukraine Prisoner Swap",
-    "titleZh": "見證俄羅斯與烏克蘭囚犯交換",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-    "image": null,
-    "pushedAt": "2026-12-20T16:13:03.935Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
-    "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
-    "titleZh": "卡尼從 G20 峰會歸來表示“沒有人能告訴我們該做什麼”",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-canada-carney-cpfg/16int-canada-carney-cpfg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-20T16:13:58.650Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
     "title": "Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ Arrives",
     "titleZh": "川普的亞洲政策、路易吉·曼焦內被判刑、「沙丘日」到來",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/holiday-shoppers-revolt-over-ai-slop-infiltrating-christmas-markets",
     "image": null,
     "pushedAt": "2026-12-23T12:01:33.398Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-23/rising-cost-of-ecb-cash-signals-return-to-pre-covid-normality",
+    "title": "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
+    "titleZh": "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/rising-cost-of-ecb-cash-signals-return-to-pre-covid-normality",
+    "image": null,
+    "pushedAt": "2026-12-23T12:02:03.030Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips",
+    "title": "US-China trade truce and chips",
+    "titleZh": "US-China trade truce and chips",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips",
+    "image": null,
+    "pushedAt": "2026-12-23T12:02:07.505Z"
   }
 ]
