@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/792291d3-82b2-4286-82ef-129d3ff0767f",
-    "title": "Can social care in the Scottish Borders offer a model for Andy Burnham?",
-    "titleZh": "蘇格蘭邊境的社會關懷能否為安迪·伯納姆提供榜樣？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/792291d3-82b2-4286-82ef-129d3ff0767f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-21T03:36:11.057Z"
-  },
-  {
     "id": "https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05",
     "title": "National Theatre should try on Wall Street’s methods as well as its money",
     "titleZh": "國家劇院應該嘗試華爾街的方法和資金",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/8618f5c0-cad6-4e88-bdfb-077e59f300ad?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F434b670b-36d6-44cc-accf-f0a7da17a6d3.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-23T14:14:52.618Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+    "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
+    "titleZh": "工人們連續數週發出警告後，礦井爆炸造成數十人死亡",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T14:15:20.408Z"
   }
 ]
