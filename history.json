@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-    "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
-    "titleZh": "烏克蘭對克里米亞重要橋樑發動新一輪攻擊",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-ukraine-attack-01-qljz/20int-ukraine-attack-01-qljz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T18:56:25.919Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
     "title": "Bookmarked: News Stories On Our Reading List",
     "titleZh": "已加書籤：我們的閱讀清單中的新聞報導",
@@ -663,7 +654,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
     "image": null,
-    "pushedAt": "2026-12-23T16:26:59.871Z"
+    "pushedAt": "2026-12-23T18:59:02.050Z"
   },
   {
     "id": "https://www.ft.com/content/9e4a959c-3067-44ae-a41c-13abfbbbb9a0",
@@ -4101,7 +4092,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-theworld-cuba-depend-01-fblg-promo/22int-theworld-cuba-depend-01-fblg-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T16:27:24.791Z"
+    "pushedAt": "2026-12-23T18:59:26.176Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates",
@@ -8331,7 +8322,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/ethiopia-slaps-egypt-with-22-5-billion-claim-over-obstruction",
     "image": null,
-    "pushedAt": "2026-12-23T16:26:36.204Z"
+    "pushedAt": "2026-12-23T18:58:37.229Z"
   },
   {
     "id": "https://www.nytimes.com/article/venezuela-government-us-trump.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-durable-goods-manufacturing-is-now-expanding-in-49-states",
     "image": null,
     "pushedAt": "2026-12-23T18:58:09.231Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
+    "title": "Anglo’s Chile Mine Faces Open-Ended Halt Over Safety Failings",
+    "titleZh": "英美資源集團智利礦場因安全問題面臨無限期停工",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
+    "image": null,
+    "pushedAt": "2026-12-23T18:59:54.115Z"
   }
 ]
