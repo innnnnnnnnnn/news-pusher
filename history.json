@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/5905c640-2359-11e0-8389-00144feab49a",
-    "title": "From the archive: ‘Tell them I’m not a bad guy’",
-    "titleZh": "來自檔案：“告訴他們我不是壞人”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/5905c640-2359-11e0-8389-00144feab49a",
-    "image": null,
-    "pushedAt": "2026-12-20T17:02:20.339Z"
-  },
-  {
     "id": "https://flipso.com/p/roy1gy7ra",
     "title": "I want to read it, but it doesn't exist yet",
     "titleZh": "我想讀它，但它還不存在",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
     "image": null,
     "pushedAt": "2026-12-23T07:57:43.628Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
+    "title": "European Gas Fluctuates",
+    "titleZh": "歐洲天然氣波動",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
+    "image": null,
+    "pushedAt": "2026-12-23T08:16:50.465Z"
   }
 ]
