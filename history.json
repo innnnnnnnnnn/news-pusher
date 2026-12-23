@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
-    "title": "Luigi Mangione Sentenced to 35 Years in Prison",
-    "titleZh": "Luigi Mangione 被判處 35 年監禁",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
-    "image": null,
-    "pushedAt": "2026-12-20T11:29:06.966Z"
-  },
-  {
     "id": "https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over",
     "title": "The era of internet anonymity is over",
     "titleZh": "網路匿名時代已經結束",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html",
     "image": "https://static01.nyt.com/images/2026/12/27/multimedia/23bizsun-alt-sugar-01-wqzb/23bizsun-alt-sugar-01-wqzb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-23T10:07:04.072Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+    "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+    "titleZh": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+    "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T10:07:33.953Z"
   }
 ]
