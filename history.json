@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over",
-    "title": "The era of internet anonymity is over",
-    "titleZh": "網路匿名時代已經結束",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over",
-    "image": null,
-    "pushedAt": "2026-12-21T17:03:45.114Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
     "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
     "titleZh": "蘭迪·維勒加斯 (Randy Villegas) 如何透過藐視民主黨的策略在加州獲勝",
@@ -834,7 +825,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T07:43:07.536Z"
+    "pushedAt": "2026-12-23T10:10:08.202Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
@@ -843,7 +834,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
     "image": "https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T07:43:30.897Z"
+    "pushedAt": "2026-12-23T10:10:33.354Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
@@ -7224,7 +7215,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1975c607-470e-438d-81fe-a84d5ba0b1da.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-23T07:42:20.212Z"
+    "pushedAt": "2026-12-23T10:09:17.708Z"
   },
   {
     "id": "https://www.ft.com/content/4d9f40d8-ef93-4d9e-a6ae-c96d62836ba7",
@@ -7233,7 +7224,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4d9f40d8-ef93-4d9e-a6ae-c96d62836ba7?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-23T07:42:43.903Z"
+    "pushedAt": "2026-12-23T10:09:42.595Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule",
@@ -8664,7 +8655,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/japan-s-debt-servicing-costs-said-to-hit-record-34-7-trillion",
     "image": null,
-    "pushedAt": "2026-12-23T07:41:53.399Z"
+    "pushedAt": "2026-12-23T10:08:52.630Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-23/insight-with-haslinda-amin-12-23-26-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-23T10:07:33.953Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+    "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+    "titleZh": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23ukraine-zaporizhzhia-01-wvfh/23ukraine-zaporizhzhia-01-wvfh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T10:11:25.630Z"
   }
 ]
