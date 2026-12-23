@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05",
-    "title": "National Theatre should try on Wall Street’s methods as well as its money",
-    "titleZh": "國家劇院應該嘗試華爾街的方法和資金",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-21T13:41:36.058Z"
-  },
-  {
-    "id": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc",
-    "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
-    "titleZh": "國防部將與人工智慧新創公司合作，從烏克蘭汲取戰場教訓",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-21T11:41:43.826Z"
-  },
-  {
     "id": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb",
     "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
     "titleZh": "中國製造：本土奢侈品牌挑戰歐洲守舊派",
@@ -2328,7 +2310,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/17/everyones-a-star-in-chinas-hollywood",
     "image": null,
-    "pushedAt": "2026-12-23T11:43:30.688Z"
+    "pushedAt": "2026-12-23T14:16:11.634Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/17/what-newcomers-to-congress-can-learn-from-their-predecessors",
@@ -2337,7 +2319,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/17/what-newcomers-to-congress-can-learn-from-their-predecessors",
     "image": null,
-    "pushedAt": "2026-12-23T11:43:55.888Z"
+    "pushedAt": "2026-12-23T14:16:35.452Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/17/why-some-democrats-dont-want-donald-trumps-education-money",
@@ -5361,7 +5343,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T11:44:21.798Z"
+    "pushedAt": "2026-12-23T14:16:58.856Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/diageo-east-african-sale-to-asahi-now-seen-in-first-half-of-2027",
@@ -5388,7 +5370,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms",
     "image": null,
-    "pushedAt": "2026-12-22T22:06:22.213Z"
+    "pushedAt": "2026-12-23T14:15:47.488Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
@@ -7881,7 +7863,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project",
     "image": null,
-    "pushedAt": "2026-12-23T11:44:46.955Z"
+    "pushedAt": "2026-12-23T14:17:23.270Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-23/big-chinese-regions-ask-more-of-workers-to-fund-health-benefits",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-23T14:15:20.408Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-23/dubai-consolidates-stake-in-top-lender-in-4-8-billion-deal",
+    "title": "Dubai Consolidates Stake in Top Lender in $4.8 Billion Deal",
+    "titleZh": "杜拜以 48 億美元的交易整合頂級貸款機構的股份",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/dubai-consolidates-stake-in-top-lender-in-4-8-billion-deal",
+    "image": null,
+    "pushedAt": "2026-12-23T14:17:50.733Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
+    "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
+    "titleZh": "股市穩定領先 PCE；川普表示沒有立即打擊伊朗的計劃",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
+    "image": null,
+    "pushedAt": "2026-12-23T14:17:53.976Z"
   }
 ]
