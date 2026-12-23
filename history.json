@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
-    "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
-    "titleZh": "人工智慧的鋸齒狀後果",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
-    "image": null,
-    "pushedAt": "2026-12-20T15:51:44.816Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
     "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
     "titleZh": "印度數十年來最致命的礦難發生在工人發出安全警告後",
@@ -1329,7 +1320,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
     "image": null,
-    "pushedAt": "2026-12-23T11:40:58.020Z"
+    "pushedAt": "2026-12-23T14:08:19.409Z"
   },
   {
     "id": "https://www.ft.com/content/9e4a959c-3067-44ae-a41c-13abfbbbb9a0",
@@ -2778,7 +2769,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/53d07ab0-2b4d-4483-b56d-ac6951073aad?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-23T11:41:49.405Z"
+    "pushedAt": "2026-12-23T14:09:08.841Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-21/openai-halts-experimental-ai-video",
@@ -3363,7 +3354,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year",
     "image": null,
-    "pushedAt": "2026-12-23T11:42:40.183Z"
+    "pushedAt": "2026-12-23T14:10:44.094Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-21/how-ai-could-transform-america-s-infrastructure-video",
@@ -4767,7 +4758,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-theworld-cuba-depend-01-fblg-promo/22int-theworld-cuba-depend-01-fblg-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T11:41:23.608Z"
+    "pushedAt": "2026-12-23T14:08:43.591Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/boj-japan-inflation-indicator-cpi-consumer-prices-index-interest-rates",
@@ -6027,7 +6018,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html",
     "image": "https://static01.nyt.com/images/2026/12/19/business/00adviser-fsa/00adviser-fsa-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-23T11:43:05.772Z"
+    "pushedAt": "2026-12-23T14:11:07.976Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/uk-grid-operator-faces-500-million-funding-gap-as-costs-soar",
@@ -7386,7 +7377,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-23T11:42:14.480Z"
+    "pushedAt": "2026-12-23T14:09:32.772Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-23/india-rupee-extends-slide-as-oil-rebounds-inflows-slow",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/ethiopia-slaps-egypt-with-22-5-billion-claim-over-obstruction",
     "image": null,
     "pushedAt": "2026-12-23T14:07:51.955Z"
+  },
+  {
+    "id": "https://www.nytimes.com/article/venezuela-government-us-trump.html",
+    "title": "Here’s How the United States Is Ruling Venezuela",
+    "titleZh": "這就是美國統治委內瑞拉的方式",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/article/venezuela-government-us-trump.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Venezuela-WTK-ljbg/11int-Venezuela-WTK-ljbg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T14:14:20.649Z"
   }
 ]
