@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87",
-    "title": "MPR preview: Bank of Japan’s December meeting",
-    "titleZh": "MPR 預覽：日本央行 12 月會議",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87",
-    "image": null,
-    "pushedAt": "2026-12-20T12:11:37.843Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
     "title": "German Far Right, in First Move Since Taking Power, Targets Public TV",
     "titleZh": "德國極右派自上台以來的第一步行動就是瞄準公共電視",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/live-blog/2026-12-23/ftse-100-live-updates-pound-bonds-ai-stocks-bitcoin-what-s-moving-uk-markets-right-now-markets-today",
     "image": null,
     "pushedAt": "2026-12-23T07:01:59.071Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/16/why-nobody-wants-luxury-stocks-this-christmas",
+    "title": "Why nobody wants luxury stocks this Christmas",
+    "titleZh": "為什麼今年聖誕節沒人想要奢侈品股票",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/16/why-nobody-wants-luxury-stocks-this-christmas",
+    "image": null,
+    "pushedAt": "2026-12-23T07:02:26.907Z"
   }
 ]
