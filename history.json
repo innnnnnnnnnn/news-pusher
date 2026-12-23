@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0",
-    "title": "Record numbers of people fly home for Christmas",
-    "titleZh": "搭飛機回家過聖誕節的人數創歷史新高",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-21T22:55:52.649Z"
-  },
-  {
-    "id": "https://flipso.com/p/7fqcba0uw",
-    "title": "Dark Was the Night by Blind Willie Johnson",
-    "titleZh": "盲人威利·約翰遜的《黑夜》",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/7fqcba0uw?ref=rss",
-    "image": "https://cdn.flipso.com/p/7fqcba0uw_square.jpg",
-    "pushedAt": "2026-12-22T17:20:58.088Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
     "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
     "titleZh": "出於安全考慮，Hochul 否決了插入式太陽能法案",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/un-general-assembly-appoints-interim-chief-as-guterres-departs",
     "image": null,
     "pushedAt": "2026-12-23T20:35:10.049Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/movies/russo-brothers-avengers-doomsday-robert-downey-jr.html",
+    "title": "The Russo Brothers on ‘Avengers: Doomsday’",
+    "titleZh": "羅素兄弟在《復仇者聯盟：世界末日》中",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/movies/russo-brothers-avengers-doomsday-robert-downey-jr.html",
+    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/23cul-russos-avengers-ckml/23cul-russos-avengers-ckml-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T20:41:13.173Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
+    "title": "Ten Historic Days",
+    "titleZh": "歷史性的十天",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
+    "image": null,
+    "pushedAt": "2026-12-23T20:41:18.234Z"
   }
 ]
