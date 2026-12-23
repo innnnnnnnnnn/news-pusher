@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
-    "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
-    "titleZh": "美國參議院證實新任華爾街監管機構及消費者金融保護局局長",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
-    "image": null,
-    "pushedAt": "2026-12-21T00:20:41.554Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
     "title": "Iran War Pushed Global Coal Use to a Record High",
     "titleZh": "伊朗戰爭將全球煤炭使用量推至歷史新高",
@@ -1662,7 +1653,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-china-mers-kwfv/21xp-china-mers-kwfv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T15:23:31.673Z"
+    "pushedAt": "2026-12-23T17:34:21.756Z"
   },
   {
     "id": "https://flipso.com/p/87mfou24b",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
     "image": null,
     "pushedAt": "2026-12-23T17:33:54.443Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
+    "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
+    "titleZh": "檢察官撤銷對作家的指控，他們稱該作家的吸血鬼小說引發了謀殺",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/world/23int-mexico-author/23int-mexico-author-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T17:34:48.670Z"
   }
 ]
