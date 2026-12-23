@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/631f7817-301f-4ef1-9022-3be875a38d72",
-    "title": "A safe space for Christmas: inside Burnham’s drive to end rough sleeping",
-    "titleZh": "聖誕節的安全空間：伯納姆結束露宿行為的努力內部",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/631f7817-301f-4ef1-9022-3be875a38d72?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-20T04:41:01.518Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-19/aldi-says-australian-systems-impacted-by-security-incident",
-    "title": "Aldi Says Australian Systems Impacted by ‘Security Incident’",
-    "titleZh": "阿爾迪表示澳洲系統受到「安全事件」的影響",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-19/aldi-says-australian-systems-impacted-by-security-incident",
-    "image": null,
-    "pushedAt": "2026-12-20T04:53:31.186Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
     "title": "Guangdong Authorities Say Huafa Payment Plan Shows Commitment",
     "titleZh": "廣東當局稱華發付款計劃體現了承諾",
@@ -8124,7 +8106,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/meloni-s-budget-approved-by-lower-house-as-italy-election-looms",
     "image": null,
-    "pushedAt": "2026-12-23T05:21:47.995Z"
+    "pushedAt": "2026-12-23T07:39:18.797Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/18/donald-trumps-epstein-problem-isnt-going-away",
@@ -8654,8 +8636,8 @@
     "titleZh": "監管機構發現人工智慧轉錄工具未能減輕警察的工作量",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Feced7c25-15f4-4101-be02-e2e3aecd656c.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-23T05:19:55.828Z"
+    "image": null,
+    "pushedAt": "2026-12-23T07:38:07.708Z"
   },
   {
     "id": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43",
@@ -8664,7 +8646,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F70e27e4b-2834-40a5-983d-6b944660a414.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-23T05:20:03.278Z"
+    "pushedAt": "2026-12-23T07:38:31.553Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video",
@@ -8673,7 +8655,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video",
     "image": null,
-    "pushedAt": "2026-12-23T05:20:07.474Z"
+    "pushedAt": "2026-12-23T07:38:55.166Z"
   },
   {
     "id": "https://www.ft.com/content/832413b2-a53e-473d-9bb4-7c2a3516e61a",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-23/trump-and-xi-in-2026-four-summits-few-breakthroughs-video",
     "image": null,
     "pushedAt": "2026-12-23T07:37:41.074Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-23/uk-s-ftse-100-offers-a-haven-from-tech-stock-turmoil",
+    "title": "UK’s FTSE 100 Offers a Haven from Tech Stock Turmoil",
+    "titleZh": "英國富時 100 指數為科技股動盪提供避風港",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/uk-s-ftse-100-offers-a-haven-from-tech-stock-turmoil",
+    "image": null,
+    "pushedAt": "2026-12-23T07:39:44.316Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-23/bathla-founders-mount-bid-to-regain-control-of-failed-developer",
+    "title": "Bathla Founders Mount Bid to Regain Control of Failed Developer",
+    "titleZh": "Bathla創辦人發起競購以重新獲得對失敗開發商的控制權",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/bathla-founders-mount-bid-to-regain-control-of-failed-developer",
+    "image": null,
+    "pushedAt": "2026-12-23T07:39:48.564Z"
   }
 ]
