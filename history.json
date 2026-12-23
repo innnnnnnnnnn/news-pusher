@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
-    "title": "China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama",
-    "titleZh": "服裝設計師讚揚達賴喇嘛後，中國撤下《沙丘》",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
-    "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19cul-dune-china-lgbt/19cul-dune-china-lgbt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-20T10:48:34.468Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
     "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
     "titleZh": "聯準會將超越首選通膨指標的適度",
@@ -7898,8 +7889,8 @@
     "titleZh": "萊茵金屬老闆押注自己的公司損失了 400 萬歐元",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F91dc918e-871e-4988-b2d6-6fdd339a1189.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-23T09:47:58.833Z"
+    "image": null,
+    "pushedAt": "2026-12-23T12:12:48.923Z"
   },
   {
     "id": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
@@ -7908,7 +7899,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb0967a73-e202-4686-81d0-fc553e31fcfd.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-23T09:48:24.988Z"
+    "pushedAt": "2026-12-23T12:13:14.220Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-23/how-younger-wealth-is-reshaping-private-jet-travel-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-23T12:12:20.658Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video",
+    "title": "US Inflation Data Key for Fed Bets, Dollar",
+    "titleZh": "US Inflation Data Key for Fed Bets, Dollar",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video",
+    "image": null,
+    "pushedAt": "2026-12-23T12:13:40.419Z"
   }
 ]
