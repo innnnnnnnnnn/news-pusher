@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-    "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
-    "titleZh": "出於安全考慮，Hochul 否決了插入式太陽能法案",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-plugin-solar-veto-gvkw/20biz-plugin-solar-veto-gvkw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T19:14:15.321Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
-    "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-    "titleZh": "微軟納德拉敦促為網路防御者提供廉價的人工智慧訪問",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
-    "image": null,
-    "pushedAt": "2026-12-21T09:12:01.224Z"
-  },
-  {
     "id": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a",
     "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
     "titleZh": "真主黨支持者在貝魯特市中心動員起來，加深政府對峙",
@@ -1446,7 +1428,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
     "image": "https://static01.nyt.com/images/2026/12/21/travel/21trav-firstclass-guide-food/21trav-firstclass-guide-food-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T18:12:22.611Z"
+    "pushedAt": "2026-12-23T20:42:10.999Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
@@ -1455,7 +1437,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
     "image": null,
-    "pushedAt": "2026-12-23T18:12:46.527Z"
+    "pushedAt": "2026-12-23T20:42:36.311Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
@@ -1464,7 +1446,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-texas-datacenters--01-gmjv/00biz-texas-datacenters--01-gmjv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T18:13:10.298Z"
+    "pushedAt": "2026-12-23T20:43:02.324Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html",
@@ -8178,7 +8160,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/23biz-inflation/10biz-inflation-rate-tqjg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T18:11:58.373Z"
+    "pushedAt": "2026-12-23T20:41:46.249Z"
   },
   {
     "id": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
     "image": null,
     "pushedAt": "2026-12-23T20:41:18.234Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+    "title": "Have We Reached the End of Normal?",
+    "titleZh": "我們已經到了正常的盡頭了嗎？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+    "image": null,
+    "pushedAt": "2026-12-23T20:43:29.732Z"
+  },
+  {
+    "id": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
+    "title": "What to Know About Cyberattacks Fueled by A.I. Tools Like Artex",
+    "titleZh": "關於人工智慧引發的網路攻擊需要了解什麼Artex 等工具",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00dc-artex-top-wqfc/00dc-artex-top-wqfc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T20:43:34.016Z"
   }
 ]
