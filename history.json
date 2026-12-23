@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
-    "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
-    "titleZh": "川普政府繞過國會向以色列提供近70億美元的武器",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-19T10:23:20.585Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
-    "title": "Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey",
-    "titleZh": "法官斥責司法部延遲承認未起訴科米",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/dc-comey-plfk/dc-comey-plfk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-19T03:49:14.664Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
     "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
     "titleZh": "Luigi Mangione 因殺害聯合醫療執行長被判 35 年徒刑",
@@ -870,7 +852,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/19/checks-and-balance-newsletter-ski-school-for-senators",
     "image": null,
-    "pushedAt": "2026-12-23T02:48:29.232Z"
+    "pushedAt": "2026-12-23T05:09:45.041Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html",
@@ -4218,7 +4200,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-israel-deadline-hqcz/21int-israel-deadline-hqcz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T02:49:19.259Z"
+    "pushedAt": "2026-12-23T05:10:33.944Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
@@ -5001,7 +4983,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/euegemy97?ref=rss",
     "image": "https://cdn.flipso.com/p/euegemy97_square.jpg",
-    "pushedAt": "2026-12-23T02:49:44.988Z"
+    "pushedAt": "2026-12-23T05:10:57.521Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
@@ -7485,7 +7467,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-23T02:48:53.817Z"
+    "pushedAt": "2026-12-23T05:10:10.530Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbafe2a9a-6c55-48a6-a892-eb55c534b1e8.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-23T05:09:17.704Z"
+  },
+  {
+    "id": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975",
+    "title": "Rheinmetall boss loses €4mn betting on his own company",
+    "titleZh": "萊茵金屬老闆押注自己的公司損失了 400 萬歐元",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F91dc918e-871e-4988-b2d6-6fdd339a1189.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-23T05:11:24.531Z"
+  },
+  {
+    "id": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+    "title": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
+    "titleZh": "隨著成本飆升，麥肯錫遏制顧問的「盲目」人工智慧支出",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb0967a73-e202-4686-81d0-fc553e31fcfd.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-23T05:11:30.281Z"
   }
 ]
