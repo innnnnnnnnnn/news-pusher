@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-    "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-    "titleZh": "驕傲和政治如何導致尼泊爾洪水災難",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T15:00:00.329Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
     "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
     "titleZh": "《Have I Been Pwned》的創作者 Troy Hunt 已被 Pwned 35 次",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-23T15:15:54.020Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+    "title": "Cancer Research Has Been Disrupted Under Trump",
+    "titleZh": "川普領導下的癌症研究受到干擾",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+    "image": "https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T15:16:22.673Z"
   }
 ]
