@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/roy1gy7ra",
-    "title": "I want to read it, but it doesn't exist yet",
-    "titleZh": "我想讀它，但它還不存在",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/roy1gy7ra?ref=rss",
-    "image": "https://cdn.flipso.com/p/roy1gy7ra_square.jpg",
-    "pushedAt": "2026-12-20T22:44:23.521Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
     "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
     "titleZh": "台灣將調查因晶片轉移而受到美國制裁的公司",
@@ -7854,7 +7845,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-22/tesla-crash-points-to-autopilot-danger-around-semis-video",
     "image": null,
-    "pushedAt": "2026-12-23T05:55:49.764Z"
+    "pushedAt": "2026-12-23T08:17:17.555Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
     "image": null,
     "pushedAt": "2026-12-23T08:16:50.465Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-23/british-tin-can-fights-for-its-own-survival-video",
+    "title": "British Tin Can Fights for Its Own Survival (Video)",
+    "titleZh": "英國錫罐為自己的生存而戰（影片）",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-23/british-tin-can-fights-for-its-own-survival-video",
+    "image": null,
+    "pushedAt": "2026-12-23T08:17:43.201Z"
   }
 ]
