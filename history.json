@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-18/guggenheim-s-siegel-on-nike-earnings-turnaround-plans-video",
-    "title": "Guggenheim’s Siegel on Nike Earnings, Turnaround Plans",
-    "titleZh": "古根漢的西格爾談耐吉的獲利與轉虧為盈計劃",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/guggenheim-s-siegel-on-nike-earnings-turnaround-plans-video",
-    "image": null,
-    "pushedAt": "2026-12-19T20:43:50.860Z"
-  },
-  {
     "id": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8",
     "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
     "titleZh": "劍橋大學校長因性行為不端指控接受調查",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/ping-pong-trades-swell-premiums-in-world-s-no-1-warrants-market",
     "image": null,
     "pushedAt": "2026-12-23T01:08:00.100Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
+    "title": "How the Grinch stole China’s consumer spending",
+    "titleZh": "格林奇如何竊取中國的消費者支出",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
+    "image": null,
+    "pushedAt": "2026-12-23T01:08:29.131Z"
   }
 ]
