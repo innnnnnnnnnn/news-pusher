@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-18/magnolia-bakery-s-recipe-for-success-video",
-    "title": "Magnolia Bakery's Recipe for Success",
-    "titleZh": "Magnolia Bakery 的成功秘訣",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-18/magnolia-bakery-s-recipe-for-success-video",
-    "image": null,
-    "pushedAt": "2026-12-19T05:45:00.220Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
     "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
     "titleZh": "高盛頂級分析師為何預期 2027 年通膨率將下降",
@@ -510,7 +501,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T22:28:35.371Z"
+    "pushedAt": "2026-12-23T00:35:33.292Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
@@ -3381,7 +3372,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/x9nrbkioc?ref=rss",
     "image": "https://cdn.flipso.com/p/x9nrbkioc_square.jpg",
-    "pushedAt": "2026-12-22T22:27:19.554Z"
+    "pushedAt": "2026-12-23T00:34:18.572Z"
   },
   {
     "id": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb",
@@ -7169,8 +7160,8 @@
     "titleZh": "美國出口限制導致晶片庫存下跌",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F532ee5a8-bcef-4842-becf-7cde4dd1da53.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-22T22:28:10.099Z"
+    "image": null,
+    "pushedAt": "2026-12-23T00:35:08.763Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/indonesia-has-now-seized-7-million-hectares-in-forestry-grab",
@@ -8583,7 +8574,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
     "image": null,
-    "pushedAt": "2026-12-22T22:27:45.316Z"
+    "pushedAt": "2026-12-23T00:34:43.863Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/4f4224d9-14bb-47fb-9ea6-54d90b4f921f?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-23T00:23:24.399Z"
+  },
+  {
+    "id": "https://flipso.com/p/2hbwp4ktf",
+    "title": "The Woman Who Mapped the Moon",
+    "titleZh": "繪製月球地圖的女人",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/2hbwp4ktf?ref=rss",
+    "image": "https://cdn.flipso.com/p/2hbwp4ktf_square.jpg",
+    "pushedAt": "2026-12-23T00:36:02.223Z"
   }
 ]
