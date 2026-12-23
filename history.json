@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
-    "title": "World Leaders Push Back on Trump Policies at G20 Summit",
-    "titleZh": "世界領導人在 G20 峰會上反駁川普政策",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-trump-deference-top-kbcg/16dc-trump-deference-top-kbcg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-20T12:40:46.580Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
-    "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-    "titleZh": "史蒂芬和凱蒂米勒在大門後接待川普精英",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
-    "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19dc-millers-02-cjft/19dc-millers-02-cjft-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-20T10:55:13.876Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-    "title": "Resy Says It Has Resolved Outage That Left Restaurants and Diners in Limbo",
-    "titleZh": "Resy 表示已經解決了導致餐廳和食客陷入困境的停電問題",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-resy/16xp-resy-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-19T19:12:34.375Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/19/world/europe/us-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosion.html",
-    "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-    "titleZh": "據稱美國將塞爾維亞工廠爆炸事件歸咎於俄羅斯間諜",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/19/world/europe/us-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosion.html",
-    "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-19T17:16:16.920Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-19/esiri-brothers-bring-virginia-woolf-to-nigeria-video",
     "title": "Esiri Brothers Bring Virginia Woolf to Nigeria",
     "titleZh": "Esiri 兄弟將弗吉尼亞·伍爾夫帶到尼日利亞",
@@ -8998,5 +8962,41 @@
     "url": "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23life-houston-records-promo-mbct/23life-houston-records-promo-mbct-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-23T11:06:21.789Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/19/checks-and-balance-newsletter-ski-school-for-senators",
+    "title": "Checks and Balance newsletter: Ski school for senators",
+    "titleZh": "Checks and Balance newsletter: Ski school for senators",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/19/checks-and-balance-newsletter-ski-school-for-senators",
+    "image": null,
+    "pushedAt": "2026-12-23T11:06:52.087Z"
+  },
+  {
+    "id": "https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech",
+    "title": "How the Big Apple came to loathe Big Tech",
+    "titleZh": "How the Big Apple came to loathe Big Tech",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech",
+    "image": null,
+    "pushedAt": "2026-12-23T11:06:55.980Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+    "titleZh": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "image": null,
+    "pushedAt": "2026-12-23T11:07:00.434Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+    "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+    "titleZh": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-taliban-1-jvgb/23int-taliban-1-jvgb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T11:07:04.577Z"
   }
 ]
