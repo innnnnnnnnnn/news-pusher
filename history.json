@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a",
-    "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
-    "titleZh": "真主黨支持者在貝魯特市中心動員起來，加深政府對峙",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-21T07:27:41.727Z"
-  },
-  {
     "id": "https://www.ft.com/content/16bff084-e82d-4067-9b77-100f60549689",
     "title": "Spanish corporate chiefs face uncertain future under new PM",
     "titleZh": "新首相領導下的西班牙企業高層面臨不確定的未來",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00dc-artex-top-wqfc/00dc-artex-top-wqfc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-23T20:43:34.016Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+    "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+    "titleZh": "出於安全考慮，Hochul 否決了插入式太陽能法案",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-plugin-solar-veto-gvkw/20biz-plugin-solar-veto-gvkw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T20:44:03.251Z"
   }
 ]
