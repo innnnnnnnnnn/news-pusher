@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/55a2d8b7-437c-41b7-9ade-4e391baae4cd",
-    "title": "For a brief moment, a blue bucket promised a more wholesome world",
-    "titleZh": "在短暫的一刻，藍色的水桶承諾了一個更健康的世界",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/55a2d8b7-437c-41b7-9ade-4e391baae4cd",
-    "image": null,
-    "pushedAt": "2026-12-21T03:32:23.025Z"
-  },
-  {
     "id": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
     "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
     "titleZh": "IPO市場的「聖誕頌歌」消息",
@@ -3381,7 +3372,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
     "image": "https://static01.nyt.com/images/2026/12/21/travel/21trav-firstclass-guide-food/21trav-firstclass-guide-food-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T04:05:29.310Z"
+    "pushedAt": "2026-12-23T06:20:59.031Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
@@ -3390,7 +3381,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
     "image": null,
-    "pushedAt": "2026-12-23T04:05:53.419Z"
+    "pushedAt": "2026-12-23T06:21:22.166Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
@@ -5883,7 +5874,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/oqjtcl8nv?ref=rss",
     "image": null,
-    "pushedAt": "2026-12-23T04:05:05.784Z"
+    "pushedAt": "2026-12-23T06:20:35.499Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-22/australia-ahead-12-22-2026-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb",
     "image": null,
     "pushedAt": "2026-12-23T06:11:52.975Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-23/swiss-stocks-are-getting-expensive-testing-their-haven-appeal",
+    "title": "Swiss Stocks Are Getting Expensive, Testing Their Haven Appeal",
+    "titleZh": "瑞士股市變得昂貴，考驗其避險吸引力",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/swiss-stocks-are-getting-expensive-testing-their-haven-appeal",
+    "image": null,
+    "pushedAt": "2026-12-23T06:21:47.969Z"
   }
 ]
