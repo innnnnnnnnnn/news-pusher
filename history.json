@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-20/btw-headlines-you-may-have-missed-video",
-    "title": "BTW: Headlines You May Have Missed",
-    "titleZh": "順便說一句：您可能錯過的頭條新聞",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-20/btw-headlines-you-may-have-missed-video",
-    "image": null,
-    "pushedAt": "2026-12-20T23:43:54.177Z"
-  },
-  {
     "id": "https://www.ft.com/content/05f33e50-359a-494f-94b7-d859c858e266",
     "title": "Moderna’s surge shows hope in the cancer fight",
     "titleZh": "Moderna 的激增為對抗癌症帶來了希望",
@@ -87,7 +78,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/20/young-republicans-arent-sold-on-jd-vance",
     "image": null,
-    "pushedAt": "2026-12-23T15:17:18.094Z"
+    "pushedAt": "2026-12-23T17:28:28.258Z"
   },
   {
     "id": "https://www.ft.com/content/d7d65b4f-bce8-44ab-89ef-91538baa852c",
@@ -5694,7 +5685,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-india-foreigners-gbzl/22int-india-foreigners-gbzl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T15:17:41.983Z"
+    "pushedAt": "2026-12-23T17:28:52.626Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/silver-point-s-michael-gatto-steps-back-from-private-credit-role",
@@ -8745,7 +8736,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/marvell-lumentum-advisers-set-for-more-than-200-million-pay-day",
     "image": null,
-    "pushedAt": "2026-12-23T15:18:08.884Z"
+    "pushedAt": "2026-12-23T17:29:17.019Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-23/aluminum-spot-premiums-ease-after-weeks-of-extreme-tightness",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen",
     "image": null,
     "pushedAt": "2026-12-23T17:21:53.612Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html",
+    "title": "I Saw the Financial Crisis Coming. Here’s What I Make of This Moment.",
+    "titleZh": "我看到金融危機即將來臨。這就是我對這一刻的看法。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html",
+    "image": "https://static01.nyt.com/images/2026/12/26/opinion/23bookstaber/23bookstaber-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-23T17:29:42.704Z"
   }
 ]
