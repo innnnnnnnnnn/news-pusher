@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27",
-    "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-    "titleZh": "押注馬杜羅被捕的美國士兵在Polymarket交易案中被判有罪",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-21T06:18:56.051Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
     "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
     "titleZh": "士兵在馬杜羅投注案中被判犯有電匯詐欺罪",
@@ -3876,7 +3867,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18PROJECTS-175-KAHN-02-hmjl/18PROJECTS-175-KAHN-02-hmjl-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-22T23:34:26.731Z"
+    "pushedAt": "2026-12-23T01:42:10.949Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
@@ -3885,7 +3876,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
     "image": null,
-    "pushedAt": "2026-12-22T23:34:51.926Z"
+    "pushedAt": "2026-12-23T01:42:35.607Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
@@ -8394,7 +8385,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns",
     "image": null,
-    "pushedAt": "2026-12-22T23:35:18.620Z"
+    "pushedAt": "2026-12-23T01:43:00.459Z"
   },
   {
     "id": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22eastwood-top-alt-vlth/22eastwood-top-alt-vlth-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-23T01:41:43.026Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-23/australian-securities-investments-commission-halts-online-services-corporate-cyber-risk",
+    "title": "Australia Corporate Watchdog Halts Online Services on Cyber Risk",
+    "titleZh": "澳洲企業監理機構因網路風險而停止線上服務",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-23/australian-securities-investments-commission-halts-online-services-corporate-cyber-risk",
+    "image": null,
+    "pushedAt": "2026-12-23T01:43:27.499Z"
   }
 ]
