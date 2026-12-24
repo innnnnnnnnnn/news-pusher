@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html",
-    "title": "Howard Lutnick in the Hot Seat",
-    "titleZh": "霍華德·勒特尼克陷入困境",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17db-lutnick-cjvl/17db-lutnick-cjvl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T12:20:40.681Z"
-  },
-  {
     "id": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
     "title": "OpenAI agents created an AI ‘daughter’ in new safety scare",
     "titleZh": "OpenAI 特工在最新的安全恐慌中追求自己的“藝術野心”",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-24/odd-lots-why-sports-fans-tell-pablo-torre-to-leave-their-team-alone",
     "image": null,
     "pushedAt": "2026-12-24T10:32:15.134Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+    "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+    "titleZh": "劇院被炸，但烏克蘭聖誕節演出仍將繼續",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-ukraine-christmas-ballet-promo/24int-ukraine-christmas-ballet-001-jphg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-24T10:32:46.087Z"
   }
 ]
