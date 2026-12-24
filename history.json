@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb",
-    "title": "Bank of England holds rates steady at 4%",
-    "titleZh": "英國央行維持利率穩定在4%",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-21T11:18:11.104Z"
-  },
-  {
     "id": "https://www.ft.com/content/1b3dd071-ba29-4c85-953f-14eb67cf6485",
     "title": "Sports venture founded by Woods and McIlroy hits $1.2bn valuation",
     "titleZh": "伍茲和麥克羅伊創立的運動企業估值達到 12 億美元",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html",
     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/24tait-vqkm/24tait-vqkm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-24T06:05:39.171Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video",
+    "title": "Botswana's Diamond Dilemma: What Comes Next? (Video)",
+    "titleZh": "波札那的鑽石困境：接下來會發生什麼事？ (影片)",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video",
+    "image": null,
+    "pushedAt": "2026-12-24T06:06:08.137Z"
   }
 ]
