@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
-    "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
-    "titleZh": "金融監理系統有一個金條形的大洞",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-iran-gold-surveillance-fcbz/17int-iran-gold-surveillance-fcbz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T08:49:40.999Z"
-  },
-  {
-    "id": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html",
-    "title": "How the Ebola Response Collapsed in This Congolese Town",
-    "titleZh": "剛果小鎮的伊波拉應對措施是如何失敗的",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html",
-    "image": null,
-    "pushedAt": "2026-12-21T08:50:03.852Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
     "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
     "titleZh": "川普官員慶祝移民外流，並著眼於加速移民外流",
@@ -1140,7 +1122,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
     "image": null,
-    "pushedAt": "2026-12-23T22:53:29.791Z"
+    "pushedAt": "2026-12-24T01:10:20.767Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
@@ -1149,7 +1131,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-texas-datacenters--01-gmjv/00biz-texas-datacenters--01-gmjv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T22:53:53.803Z"
+    "pushedAt": "2026-12-24T01:10:44.810Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-24/china-threatens-to-retaliate-against-us-over-latest-tech-curbs",
     "image": null,
     "pushedAt": "2026-12-24T01:09:52.548Z"
+  },
+  {
+    "id": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11",
+    "title": "China’s year of the robot",
+    "titleZh": "中國機器人年",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4577f848-b9bf-4b18-a99b-5f05ca69d59e.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-24T01:11:14.367Z"
+  },
+  {
+    "id": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e",
+    "title": "Tokyo’s dying nightlife",
+    "titleZh": "東京垂死的夜生活",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbe80e41c-2879-475e-a4d3-3b5eaf544645.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-24T01:11:21.151Z"
   }
 ]
