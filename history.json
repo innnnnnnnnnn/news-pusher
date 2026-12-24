@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html",
-    "title": "Something Very Disturbing Happened to My Favorite Movie",
-    "titleZh": "新「少數好人」無法面對真相",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html",
-    "image": "https://static01.nyt.com/images/2026/12/21/opinion/21cass1/21cass1-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T23:07:56.308Z"
-  },
-  {
-    "id": "https://www.ft.com/content/b4bc66cf-669d-433a-b773-5342d13069bf",
-    "title": "Kering writes down stake in Valentino",
-    "titleZh": "開雲集團減記華倫天奴 (Valentino) 股份",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/b4bc66cf-669d-433a-b773-5342d13069bf?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-22T08:13:03.570Z"
-  },
-  {
-    "id": "https://www.economist.com/china/2026/12/17/everyones-a-star-in-chinas-hollywood",
-    "title": "Everyone’s a star in China’s Hollywood",
-    "titleZh": "人人都是中國好萊塢的明星",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/china/2026/12/17/everyones-a-star-in-chinas-hollywood",
-    "image": null,
-    "pushedAt": "2026-12-24T12:10:01.889Z"
-  },
-  {
     "id": "https://www.economist.com/united-states/2026/12/17/what-newcomers-to-congress-can-learn-from-their-predecessors",
     "title": "What newcomers to Congress can learn from their predecessors",
     "titleZh": "國會新人可以從他們的前任身上學到什麼",
@@ -8998,5 +8971,32 @@
     "url": "https://www.economist.com/business/2026/12/17/lindt-needs-a-new-boss-and-a-new-board",
     "image": null,
     "pushedAt": "2026-12-24T12:53:36.023Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+    "title": "What We Know About Iran’s Military Budget",
+    "titleZh": "我們對伊朗軍事預算的了解",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00int-iran-budget-takeaways-kvfp/00int-iran-budget-takeaways-kvfp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-24T12:54:05.103Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+    "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+    "titleZh": "伊朗軍方奪取了該國的石油財富來資助戰爭機器",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+    "image": "https://static01.nyt.com/images/2026/11/11/multimedia/00int-Iran-Budget-mfqz/00int-Iran-Budget-mfqz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-24T12:54:08.211Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
+    "title": "Meta Smart Glasses Banned in Netherlands Over Privacy Concerns",
+    "titleZh": "因隱私問題 Meta 智慧眼鏡在荷蘭被禁",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
+    "image": null,
+    "pushedAt": "2026-12-24T12:54:12.360Z"
   }
 ]
