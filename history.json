@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a",
-    "title": "ECB raises interest rates a quarter point to 2.75%",
-    "titleZh": "歐洲央行將利率調高四分之一個百分點至2.75%",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-21T12:39:42.019Z"
-  },
-  {
     "id": "https://flipso.com/p/v7919ceka",
     "title": "Behind the Scenes With the World’s Top Feather Detective",
     "titleZh": "世界頂尖羽毛偵探的幕後花絮",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa51183c9-0089-4c9c-a322-314836692351.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-24T10:45:47.120Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-24/us-china-trade-truce",
+    "title": "US-China trade truce",
+    "titleZh": "美中貿易休戰",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/us-china-trade-truce",
+    "image": null,
+    "pushedAt": "2026-12-24T10:46:16.783Z"
   }
 ]
