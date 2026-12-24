@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
-    "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
-    "titleZh": "Lutnick 因 Nvidia 晶片銷往中國而將責任歸咎於 Bessent 和除了他自己之外的所有人",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-bkzp/17lutnick-bkzp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-21T13:00:12.563Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-21/royal-caribbean-looks-to-conquer-land-after-wins-at-sea",
     "title": "Royal Caribbean Looks To Conquer Land After Wins At Sea",
     "titleZh": "皇家加勒比在海上勝利後希望征服陸地",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-24T13:24:05.093Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
+    "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+    "titleZh": "晶片限制令年終漲勢停止，ASML警告短缺風險",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
+    "image": null,
+    "pushedAt": "2026-12-24T13:24:35.059Z"
   }
 ]
