@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f",
-    "title": "European gas prices tumble as mild weather eases fears of supply crunch",
-    "titleZh": "溫和天氣緩解供應緊縮擔憂，歐洲天然氣價格暴跌",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-22T11:26:41.294Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
     "title": "S&P 500 Notches Best Four-Day Rally Since 2025 on Tech Gains",
     "titleZh": "巨型科技推動年終反彈希望，美國股指期貨上漲",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff1f9421e-bb80-415c-9b2e-6fd68841335b.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-24T22:21:05.591Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+    "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+    "titleZh": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-24T22:21:36.615Z"
   }
 ]
