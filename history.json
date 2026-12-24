@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-21/private-credit-faces-a-2027-reckoning-video",
-    "title": "Private Credit Faces a 2027 Reckoning",
-    "titleZh": "私人信貸面臨 2027 年清算",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-21/private-credit-faces-a-2027-reckoning-video",
-    "image": null,
-    "pushedAt": "2026-12-21T12:17:29.534Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-21/brazil-analysts-cut-2027-selic-forecast-with-economy-cooling",
     "title": "Brazil Analysts Cut 2027 Selic Forecast With Economy Cooling",
     "titleZh": "隨著經濟降溫，巴西分析師下調 2027 年 Selic 預測",
@@ -348,7 +339,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
     "image": "https://static01.nyt.com/images/2026/12/21/business/00open-source/00open-source-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-24T15:36:21.907Z"
+    "pushedAt": "2026-12-24T17:29:41.463Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
@@ -1797,7 +1788,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-24T15:37:09.796Z"
+    "pushedAt": "2026-12-24T17:30:53.950Z"
   },
   {
     "id": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7",
@@ -1887,7 +1878,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3470e09e-59a1-49ad-8bb6-88a3a46ad0d6?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-24T15:37:59.130Z"
+    "pushedAt": "2026-12-24T17:31:42.333Z"
   },
   {
     "id": "https://www.ft.com/content/825e2460-83eb-4091-ad58-23ea8f1a6c26",
@@ -8385,7 +8376,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
     "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24Biz-Singapore-Megaspeed-qkbt/24Biz-Singapore-Megaspeed-qkbt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-24T15:37:35.736Z"
+    "pushedAt": "2026-12-24T17:31:17.976Z"
   },
   {
     "id": "https://www.ft.com/content/11bfc3a2-ef4f-4993-8c77-193d358d7aa3",
@@ -8781,7 +8772,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs",
     "image": null,
-    "pushedAt": "2026-12-24T15:36:45.971Z"
+    "pushedAt": "2026-12-24T17:30:05.943Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-24/what-s-really-the-best-way-to-get-a-stain-out-of-a-shirt",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3040c423-ebe5-43b5-a4d2-9c0ccd71c7b9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-24T17:11:42.752Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
+    "title": "The Big Climate Stories You May Have Missed",
+    "titleZh": "您可能錯過的重大氣候故事",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
+    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24cli-newsletter-overlooked-01-jgqb/24cli-newsletter-overlooked-01-jgqb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-24T17:32:55.720Z"
   }
 ]
