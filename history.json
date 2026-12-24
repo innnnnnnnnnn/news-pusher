@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-21/bloomberg-brief-12-21-2026-video",
-    "title": "Stocks Rise on Year-End Rally Hopes; Senate Passes AI Chip Export Controls; Saudi Port Attacked",
-    "titleZh": "股市因年底反彈希望而上漲；參議院透過人工智慧晶片出口管制；沙烏地阿拉伯港口遭襲擊",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-21/bloomberg-brief-12-21-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-21T13:07:23.867Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-21/applebee-s-owner-dine-brands-faces-new-activist-call-for-sale",
     "title": "Applebee’s Owner Dine Brands Faces New Activist Call for Sale",
     "titleZh": "Applebee 的所有者 Dine Brands 面臨新的激進分子呼籲出售",
@@ -7629,7 +7620,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8b4d4e1c-5288-4605-b8db-15a19a8c1e61.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-24T17:10:25.410Z"
+    "pushedAt": "2026-12-24T19:06:01.509Z"
   },
   {
     "id": "https://www.ft.com/content/8a4c8c75-318d-418b-99e5-7bea57f635ce",
@@ -8601,7 +8592,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/china/2026/12/24/china-has-an-anaconda-strategy-for-unifying-with-taiwan",
     "image": null,
-    "pushedAt": "2026-12-24T17:12:56.850Z"
+    "pushedAt": "2026-12-24T19:07:36.842Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
@@ -8907,7 +8898,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3040c423-ebe5-43b5-a4d2-9c0ccd71c7b9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-24T17:11:42.752Z"
+    "pushedAt": "2026-12-24T19:06:25.900Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
     "image": "https://static01.nyt.com/images/2026/01/21/multimedia/21biz-openai-agents-2-fpbc/21biz-openai-agents-2-fpbc-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-24T18:38:04.923Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+    "title": "Diesel Prices Dip Below $5 for First Time in Months",
+    "titleZh": "柴油價格數月來首次跌破 5 美元",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24biz-diesel-prices-cphg/24biz-diesel-prices-cphg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-24T19:08:03.016Z"
   }
 ]
