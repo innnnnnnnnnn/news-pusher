@@ -1,50 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9",
-    "title": "Act now to avoid an AI sudden stop to the economy",
-    "titleZh": "立即採取行動，避免人工智慧突然導致經濟停滯",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-24T01:55:39.469Z"
-  },
-  {
-    "id": "https://www.ft.com/content/ae8dfb0d-dee3-45bd-92de-3c9758e23d65",
-    "title": "UK-US trade pact has ‘stalled’ in crucial areas, warns business group",
-    "titleZh": "商業團體警告稱，英美貿易協定在關鍵領域“陷入停滯”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/ae8dfb0d-dee3-45bd-92de-3c9758e23d65?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-23T14:31:44.976Z"
-  },
-  {
-    "id": "https://www.ft.com/content/cd77a621-da72-47e7-8016-5f85f890134b",
-    "title": "Israeli PM Eisenkot prepares to meet with US President Trump",
-    "titleZh": "以色列總理艾森科特準備會見美國總統川普",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/cd77a621-da72-47e7-8016-5f85f890134b?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-23T05:04:43.469Z"
-  },
-  {
-    "id": "https://www.ft.com/content/69229088-763a-4028-9b07-c438525f9126",
-    "title": "Will the New South continue to surge?",
-    "titleZh": "新南線會繼續崛起嗎？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/69229088-763a-4028-9b07-c438525f9126?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-21T23:39:23.848Z"
-  },
-  {
-    "id": "https://www.ft.com/content/93676acd-2072-440a-b38e-21602e03ddd6",
-    "title": "What’s going on at Number 10 North?",
-    "titleZh": "北10號發生了什麼事？",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/93676acd-2072-440a-b38e-21602e03ddd6?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff32863c5-4328-452b-9b95-4e39adc3f42d.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-22T04:09:43.942Z"
-  },
-  {
     "id": "https://www.ft.com/content/347c47dd-63f1-4bab-bee3-36730f9a55a6",
     "title": "One-share-one-vote is a luxury EU airlines can’t easily afford",
     "titleZh": "一股一票是歐盟航空公司難以負擔的奢侈",
@@ -8998,5 +8953,50 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027",
     "image": null,
     "pushedAt": "2026-12-24T05:03:46.063Z"
+  },
+  {
+    "id": "https://www.economist.com/leaders/2026/12/17/are-we-ready-for-a-world-without-work",
+    "title": "Are we ready for a world without work?",
+    "titleZh": "我們準備好迎接一個沒有工作的世界了嗎？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/leaders/2026/12/17/are-we-ready-for-a-world-without-work",
+    "image": null,
+    "pushedAt": "2026-12-24T05:04:14.671Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+    "title": "AI will redraw the boundaries of companies",
+    "titleZh": "人工智慧將重新劃定企業邊界",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+    "image": null,
+    "pushedAt": "2026-12-24T05:04:19.313Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
+    "title": "Indians are borrowing against their family gold",
+    "titleZh": "印度人以家族黃金為抵押借款",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
+    "image": null,
+    "pushedAt": "2026-12-24T05:04:22.267Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+    "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+    "titleZh": "英國警方警告毒品強姦網絡的“全球威脅”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-uk-drug-rape-01-wgmf/21int-uk-drug-rape-01-wgmf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-24T05:04:25.288Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+    "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+    "titleZh": "印度新規導致 Meta 刪除 540 萬則社群媒體貼文",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-india-censorship-photo2-flpk/21int-india-censorship-photo2-flpk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-24T05:04:27.860Z"
   }
 ]
