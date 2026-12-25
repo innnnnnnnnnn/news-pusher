@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html",
-    "title": "Hampshire College Closes Down After a Final, Emotional Commencement",
-    "titleZh": "漢普郡學院在最後一次激動人心的畢業典禮後關閉",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html",
-    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-hampshire-college-qfzg/21nat-hampshire-college-qfzg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T10:33:56.793Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-21/argentine-economy-flatlines-ahead-of-milei-s-reelection-bid",
     "title": "Argentine Economy Flatlines Ahead of Milei’s Reelection Bid",
     "titleZh": "米萊競選連任前阿根廷經濟停滯不前",
@@ -8736,7 +8727,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F008bccdc-acbb-48aa-b06c-63a15b59f454.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-25T09:15:22.339Z"
+    "pushedAt": "2026-12-25T11:10:01.525Z"
   },
   {
     "id": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
     "image": "https://static01.nyt.com/images/2026/12/24/opinion/24friedlander-promo/24friedlander-promo-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-25T11:09:33.536Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+    "title": "Stubb Says Finland Shot Down a Likely Russian Missile This Week",
+    "titleZh": "斯塔布稱芬蘭本週擊落了一枚可能的俄羅斯飛彈",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+    "image": null,
+    "pushedAt": "2026-12-25T11:10:31.257Z"
   }
 ]
