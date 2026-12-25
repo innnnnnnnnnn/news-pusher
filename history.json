@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
-    "title": "Stocks Rally After Weeks of Steep Losses",
-    "titleZh": "股市在經歷數週的大幅下跌後反彈",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
-    "image": null,
-    "pushedAt": "2026-12-22T09:42:05.378Z"
-  },
-  {
     "id": "https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble",
     "title": "Asia Bulletin: Takaichi Sanae’s costly gamble",
     "titleZh": "亞洲快報：高一早苗的代價高昂的賭博",
@@ -6306,7 +6297,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/gcv9aq2ct?ref=rss",
     "image": "https://cdn.flipso.com/p/gcv9aq2ct_square.jpg",
-    "pushedAt": "2026-12-25T03:38:37.797Z"
+    "pushedAt": "2026-12-25T05:26:01.794Z"
   },
   {
     "id": "https://flipso.com/p/wa7nw1ph8",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-25T05:17:58.735Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
+    "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
+    "titleZh": "中國承諾2027年加速財政支出以提振經濟",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
+    "image": null,
+    "pushedAt": "2026-12-25T05:26:28.433Z"
   }
 ]
