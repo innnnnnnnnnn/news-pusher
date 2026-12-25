@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble",
-    "title": "Asia Bulletin: Takaichi Sanae’s costly gamble",
-    "titleZh": "亞洲快報：高一早苗的代價高昂的賭博",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/asia/2026/12/15/asia-bulletin-takaichi-sanaes-costly-gamble",
-    "image": null,
-    "pushedAt": "2026-12-22T16:34:38.339Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
-    "title": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
-    "titleZh": "密西根州通過法案約束政客披露向影響者支付的款項",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-paid-influence-1-qfvz/17biz-paid-influence-1-qfvz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T11:57:59.913Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-21/ukraine-central-bank-interim-chief-vows-continuity-amid-shakeup",
-    "title": "Ukraine Central Bank Interim Chief Vows Continuity Amid Shakeup",
-    "titleZh": "烏克蘭央行臨時行長誓言在改組中保持連續性",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/ukraine-central-bank-interim-chief-vows-continuity-amid-shakeup",
-    "image": null,
-    "pushedAt": "2026-12-22T14:18:34.974Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-s-communication-issues-video",
-    "title": "Anthropic Has to Find a Way to Appeal to Normal People, Goldberg Says",
-    "titleZh": "戈德堡說，人類必須找到吸引普通人的方法",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-s-communication-issues-video",
-    "image": null,
-    "pushedAt": "2026-12-22T00:50:48.303Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-songs.html",
     "title": "Frankie Valli’s 6 Essential Songs, From ‘Sherry’ to ‘Grease’",
     "titleZh": "Frankie Valli 的 6 首經典歌曲，從《Sherry》到《Grease》",
@@ -8998,5 +8962,41 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
     "image": null,
     "pushedAt": "2026-12-25T05:26:28.433Z"
+  },
+  {
+    "id": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
+    "title": "Small businesses fuel rise in AI slop on the high street",
+    "titleZh": "小型企業推動人工智慧在大街上的崛起",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-25T05:44:21.306Z"
+  },
+  {
+    "id": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0",
+    "title": "Wine investors toast gains after three years in the red",
+    "titleZh": "葡萄酒投資者在經歷三年虧損後迎來收益",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-25T05:44:23.245Z"
+  },
+  {
+    "id": "https://www.ft.com/content/d3135a3f-b574-4f3e-8936-469bf7c6c26a",
+    "title": "Can the Bible teach AI right from wrong?",
+    "titleZh": "聖經能教導人工智慧辨別是非嗎？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/d3135a3f-b574-4f3e-8936-469bf7c6c26a?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-25T05:44:25.190Z"
+  },
+  {
+    "id": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab",
+    "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
+    "titleZh": "套房現貨：五星級飯店如何因應豪華飯店低迷時期",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-25T05:44:27.111Z"
   }
 ]
