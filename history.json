@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-21/how-ai-could-transform-america-s-infrastructure-video",
-    "title": "How AI Could Transform America’s Infrastructure",
-    "titleZh": "人工智慧如何改變美國的基礎設施",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-21/how-ai-could-transform-america-s-infrastructure-video",
-    "image": null,
-    "pushedAt": "2026-12-21T19:02:04.308Z"
-  },
-  {
-    "id": "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f",
-    "title": "The woeful role of AI in Britain’s 10-year plan",
-    "titleZh": "人工智慧在英國十年計畫中扮演的悲慘角色",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd5e043de-e0b8-4be4-8e80-af2b3e5ec70c.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-22T01:32:48.765Z"
-  },
-  {
     "id": "https://www.ft.com/content/9865cde4-c706-46a2-9011-479e690d2c2b",
     "title": "GTA6, Avengers and the search for the truth",
     "titleZh": "GTA6、復仇者聯盟與尋找真相",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
     "image": null,
     "pushedAt": "2026-12-25T09:02:37.504Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year",
+    "title": "Bartleby newsletter: My books of the year",
+    "titleZh": "巴特比通訊：我的年度圖書",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year",
+    "image": null,
+    "pushedAt": "2026-12-25T09:03:07.753Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+    "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+    "titleZh": "休息時間減少，過夜時間增加：住院醫師對擬議的時間表變更感到震驚",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21WELL-DOCTORS3-kfvq/21WELL-DOCTORS3-kfvq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-25T09:03:10.914Z"
   }
 ]
