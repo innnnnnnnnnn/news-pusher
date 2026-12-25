@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
-    "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
-    "titleZh": "Anthropic Eyes自IPO以來最嚴重跌幅，結束六天連勝",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
-    "image": null,
-    "pushedAt": "2026-12-22T02:56:30.933Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-21/dj-cedric-gervais-on-opening-guest-house-aspen-video",
     "title": "DJ Cedric Gervais on Opening Guest House Aspen",
     "titleZh": "DJ Cedric Gervais 談阿斯彭賓館開業",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/m80hf0xsf?ref=rss",
     "image": "https://cdn.flipso.com/p/m80hf0xsf_square.jpg",
     "pushedAt": "2026-12-25T02:13:48.664Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+    "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+    "titleZh": "英偉達的政治問題使人工智慧的發展變得更加複雜。商品",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+    "image": "https://static01.nyt.com/images/2026/12/21/business/00open-source/00open-source-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-25T02:14:17.680Z"
   }
 ]
