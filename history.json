@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots",
-    "title": "UK Mulls How to Tax AI Before Profits Shift From Workers to Bots",
-    "titleZh": "英國考慮如何在利潤從工人轉移到機器人之前對人工智慧徵稅",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots",
-    "image": null,
-    "pushedAt": "2026-12-23T05:28:42.870Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
-    "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
-    "titleZh": "英國敦促以色列恢復領事館，作為外交重置的一部分",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-israel-tmbj/18int-uk-israel-tmbj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T08:52:10.139Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-    "title": "Germany Gives Vast New Powers to Intelligence Agencies",
-    "titleZh": "德國賦予情報機構龐大的新權力",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T08:52:34.827Z"
-  },
-  {
     "id": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16",
     "title": "AI could blow £110bn hole in UK public finances, think-tank warns",
     "titleZh": "智庫警告稱，人工智慧可能會填補英國公共財政 1,100 億英鎊的缺口",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
     "image": null,
     "pushedAt": "2026-12-26T10:05:34.609Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+    "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+    "titleZh": "在俄羅斯，普丁戰爭造成的傷亡遠在莫斯科以外",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-26T10:06:02.946Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+    "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+    "titleZh": "基督徒在加薩生活了大約 2000 年。他們想知道還能持續多久。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-26T10:06:06.038Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+    "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
+    "titleZh": "為了發展一個帝國，盧比歐和川普將歷史視為強者的勝利",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+    "image": "https://static01.nyt.com/images/2026/11/01/multimedia/01dc-rubio-history-czqp/01dc-rubio-history-czqp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-26T10:06:08.987Z"
   }
 ]
