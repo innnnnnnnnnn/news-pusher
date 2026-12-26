@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/holiday-surge-cyber-threats-expose-philippine-banks-technology-gaps",
-    "title": "Holiday Surge, Cyber Threats Expose Philippine Banks’ Technology Gaps",
-    "titleZh": "假期激增，網路威脅暴露菲律賓銀行的技術差距",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/holiday-surge-cyber-threats-expose-philippine-banks-technology-gaps",
-    "image": null,
-    "pushedAt": "2026-12-22T08:31:29.006Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/australia-s-pls-said-to-eye-more-lithium-sales-via-spot-market",
     "title": "Australian Miner PLS Eyes More Lithium Sales in Spot Market",
     "titleZh": "澳洲 PLS 稱將透過現貨市場增加鋰銷售",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html",
     "image": "https://static01.nyt.com/images/2026/12/26/opinion/26riedl/26riedl-mediumSquareAt3X.png",
     "pushedAt": "2026-12-26T16:09:00.422Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+    "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+    "titleZh": "伊朗盟友民兵警告美國駐伊拉克大使館附近的居民撤離",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-iraq-militia-warning-zbvt/26int-iraq-militia-warning-zbvt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-26T16:56:54.677Z"
   }
 ]
