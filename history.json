@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
-    "title": "Nvidia Supplier Ibiden’s Capacity Is Almost Fully Booked to 2035",
-    "titleZh": "Ibiden表示美國晶片需求沒有給中國客戶留下空間",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
-    "image": null,
-    "pushedAt": "2026-12-22T14:53:12.357Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
-    "title": "Copper Slips Below $12,000 as Tech Stocks Slide in Risk-Off Move",
-    "titleZh": "由於供應擔憂提供支撐，銅價穩定在 12,000 美元以上",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
-    "image": null,
-    "pushedAt": "2026-12-22T21:37:35.783Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/holiday-surge-cyber-threats-expose-philippine-banks-technology-gaps",
     "title": "Holiday Surge, Cyber Threats Expose Philippine Banks’ Technology Gaps",
     "titleZh": "假期激增，網路威脅暴露菲律賓銀行的技術差距",
@@ -6882,7 +6864,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
     "image": null,
-    "pushedAt": "2026-12-26T14:33:58.627Z"
+    "pushedAt": "2026-12-26T16:08:28.906Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-26/every-canada-rate-move-is-live-macklem-tells-globe-and-mail",
     "image": null,
     "pushedAt": "2026-12-26T15:56:34.071Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html",
+    "title": "What I Hate Most About A.I.",
+    "titleZh": "我最討厭人工智慧的是什麼",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html",
+    "image": "https://static01.nyt.com/images/2026/12/26/opinion/26keizer/26keizer-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-26T16:08:55.036Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html",
+    "title": "Social Security Showers Money on Our Wealthiest Generation",
+    "titleZh": "社會安全保障為我們最富有的一代提供大量資金",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html",
+    "image": "https://static01.nyt.com/images/2026/12/26/opinion/26riedl/26riedl-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-26T16:09:00.422Z"
   }
 ]
