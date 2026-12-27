@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
-    "title": "UK Deficit Falls Below Forecast in Year-End Boost for Healey",
-    "titleZh": "英國政府 11 月借款低於預期",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
-    "image": null,
-    "pushedAt": "2026-12-23T03:37:51.888Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
-    "title": "Indian Banks Face Worst Cash Crunch Since 2010 on Tax Drain",
-    "titleZh": "印度銀行因稅收流失面臨2010年以來最嚴重的現金緊縮",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
-    "image": null,
-    "pushedAt": "2026-12-22T11:39:02.347Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/uk-saving-ratio-drops-to-lowest-in-nearly-three-years",
     "title": "UK Saving Ratio Drops to Lowest in Nearly Three Years",
     "titleZh": "英國儲蓄率降至近三年來最低",
@@ -4488,7 +4470,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
     "image": "https://static01.nyt.com/images/2026/12/23/world/23int-spain-clint-000001/23int-spain-clint-000001-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-27T08:40:21.872Z"
+    "pushedAt": "2026-12-27T10:06:31.326Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-23/the-us-town-at-the-center-of-a-nuclear-future-video",
@@ -8898,7 +8880,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-27T08:39:09.760Z"
+    "pushedAt": "2026-12-27T10:05:20.646Z"
   },
   {
     "id": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
@@ -8907,7 +8889,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
     "image": null,
-    "pushedAt": "2026-12-27T08:39:33.646Z"
+    "pushedAt": "2026-12-27T10:05:44.178Z"
   },
   {
     "id": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
@@ -8916,7 +8898,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-27T08:39:58.423Z"
+    "pushedAt": "2026-12-27T10:06:07.780Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
     "image": null,
     "pushedAt": "2026-12-27T10:00:56.640Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html",
+    "title": "Emma Grede Is Not a ‘People Pleaser’",
+    "titleZh": "艾瑪·格雷德並不是一個「取悅他人」的人",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html",
+    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-corneroffice-grede-01-ljzm/00biz-corneroffice-grede-01-ljzm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-27T10:07:03.037Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
+    "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
+    "titleZh": "面臨電視產業萎縮的作家找到了新家：廣告",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/WRITERS-ROOM-qthm/WRITERS-ROOM-qthm-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-27T10:07:07.131Z"
   }
 ]
