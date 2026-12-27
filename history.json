@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-22/openai-s-new-tool-is-futuristic-but-impractical",
-    "title": "OpenAI’s New Tool Is Futuristic But Impractical",
-    "titleZh": "OpenAI 的新工具充滿未來感但不切實際",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-22/openai-s-new-tool-is-futuristic-but-impractical",
-    "image": null,
-    "pushedAt": "2026-12-22T18:14:30.649Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
-    "title": "OpenAI Skydive Review: How Well Can ChatGPT Run Your Computer by Voice?",
-    "titleZh": "OpenAI Skydive 評論：ChatGPT 透過語音運行您的電腦效果如何？",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/openai-skydive-review-how-well-can-chatgpt-run-your-computer-by-voice",
-    "image": null,
-    "pushedAt": "2026-12-22T18:14:55.242Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected",
     "title": "AI’s Debt Binge Goes Into Overdrive With $1 Trillion More Expected",
     "titleZh": "AI 的債務狂潮進入超速狀態，預計將增加 1 兆美元",
@@ -8448,7 +8430,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
     "image": null,
-    "pushedAt": "2026-12-27T21:38:31.340Z"
+    "pushedAt": "2026-12-27T23:13:31.661Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html",
@@ -8682,7 +8664,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/27/deaths-from-car-crashes-are-rising-in-american-cities",
     "image": null,
-    "pushedAt": "2026-12-27T21:38:54.765Z"
+    "pushedAt": "2026-12-27T23:13:56.435Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-27T23:01:22.245Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
+    "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
+    "titleZh": "扎希德推動提前大選，馬來西亞總理安瓦爾面臨聯盟混亂",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
+    "image": null,
+    "pushedAt": "2026-12-27T23:14:23.348Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+    "title": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
+    "titleZh": "孟加拉國因暴力事件召集軍隊，哈西娜誓言回歸",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+    "image": null,
+    "pushedAt": "2026-12-27T23:14:27.133Z"
   }
 ]
