@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/22/us/santas-wonderland-texas-christmas-park.html",
-    "title": "Santa’s Wonderland: What It Takes for Texas to Build a Christmas Theme Park",
-    "titleZh": "聖誕老人的仙境：德州如何建造聖誕主題樂園",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/us/santas-wonderland-texas-christmas-park.html",
-    "image": null,
-    "pushedAt": "2026-12-22T13:17:07.315Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/turkish-finance-chief-says-disinflation-hinges-on-oil-prices",
-    "title": "Turkish Finance Chief Says Disinflation Hinges on Oil Prices",
-    "titleZh": "土耳其財政部長表示通貨緊縮取決於油價",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/turkish-finance-chief-says-disinflation-hinges-on-oil-prices",
-    "image": null,
-    "pushedAt": "2026-12-23T05:21:23.297Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-22/openai-s-new-tool-is-futuristic-but-impractical",
     "title": "OpenAI’s New Tool Is Futuristic But Impractical",
     "titleZh": "OpenAI 的新工具充滿未來感但不切實際",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/27/style/best-photos-2026-nyt-styles.html",
     "image": "https://static01.nyt.com/images/2026/12/27/fashion/27STYLES-YIP-promo-horiz/27STYLES-YIP-promo-horiz-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-27T22:56:52.782Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+    "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
+    "titleZh": "強風暴將帶來雨、雪和強風襲擊東北地區",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+    "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27xp-northeaster-storm-bcwp/27xp-northeaster-storm-bcwp-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-27T23:01:20.312Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+    "title": "Days of Rain and Snow Predicted for California",
+    "titleZh": "預計加州將有雨雪天",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-27T23:01:22.245Z"
   }
 ]
