@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/india-s-ctrls-yotta-raise-over-500-million-data-center-loans",
-    "title": "India’s CtrlS, Yotta Raise Over $500 Million Data Center Loans",
-    "titleZh": "印度的 CtrlS 和 Yotta 籌集了超過 5 億美元的資料中心貸款",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-s-ctrls-yotta-raise-over-500-million-data-center-loans",
-    "image": null,
-    "pushedAt": "2026-12-22T15:57:23.056Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
     "title": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
     "titleZh": "俄羅斯秘密機構對波蘭和英國的駭客攻擊訊號轉變",
@@ -8007,7 +7998,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
     "image": null,
-    "pushedAt": "2026-12-27T11:13:32.575Z"
+    "pushedAt": "2026-12-27T12:40:38.709Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-27T12:18:02.266Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/27/briefing/year-in-video.html",
+    "title": "News in Motion",
+    "titleZh": "動態新聞",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/briefing/year-in-video.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/27themorning-nl-TOP/27themorning-nl-TOP-mediumSquareAt3X.gif",
+    "pushedAt": "2026-12-27T12:41:05.394Z"
   }
 ]
