@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/uk-saving-ratio-drops-to-lowest-in-nearly-three-years",
-    "title": "UK Saving Ratio Drops to Lowest in Nearly Three Years",
-    "titleZh": "英國儲蓄率降至近三年來最低",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-saving-ratio-drops-to-lowest-in-nearly-three-years",
-    "image": null,
-    "pushedAt": "2026-12-22T23:24:15.130Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-21/citic-owned-firm-debuts-stock-futures-in-india-low-tax-hub",
-    "title": "CITIC Securities Unit Debuts Stock Futures in India Low-Tax Hub",
-    "titleZh": "中信證券旗下子公司推出GIFT City股票期貨",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/citic-owned-firm-debuts-stock-futures-in-india-low-tax-hub",
-    "image": null,
-    "pushedAt": "2026-12-22T11:46:41.269Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
-    "title": "Reckitt Shares Slump as China Slowdown Triggers Outlook Cut",
-    "titleZh": "由於中國需求下降，利潔時調降收入預期",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
-    "image": null,
-    "pushedAt": "2026-12-22T11:48:20.785Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-22/uk-borrowing-figures-offer-support-for-gilt-market",
     "title": "UK Borrowing Figures Offer Support for Gilt Market",
     "titleZh": "英國借款數據為英國國債市場提供支持",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/WRITERS-ROOM-qthm/WRITERS-ROOM-qthm-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-27T10:07:07.131Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+    "title": "How Ukraine Is Fighting Russia Around the World",
+    "titleZh": "烏克蘭如何在世界各地與俄羅斯作戰",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+    "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-drone-diplomacy-phlz/27int-ukraine-drone-diplomacy-phlz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-27T10:07:36.327Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+    "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+    "titleZh": "溫暖的天氣破壞了秘魯的馬鈴薯收成，迫使餐廳實施配給",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+    "image": null,
+    "pushedAt": "2026-12-27T10:07:38.292Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
+    "title": "In Yemen, an Ancient Port City Girds for War",
+    "titleZh": "在也門，一座古老的港口城市為戰爭做好準備",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-aden-dispatch-promo-vzwq/00int-aden-dispatch-promo-vzwq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-27T10:07:42.415Z"
   }
 ]
