@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-    "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-    "titleZh": "數千名合法移民失去美國健康保險",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-immigration-qklc/00biz-immigration-qklc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-27T18:01:39.820Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
     "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
     "titleZh": "拉丁美洲最古老的民主國家正面臨壓力測試",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever",
     "image": null,
     "pushedAt": "2026-12-27T18:01:13.012Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+    "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+    "titleZh": "烏克蘭稱使用國產彈道飛彈的攻擊具有里程碑意義",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+    "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-ballistic-01-hqtk/27int-ukraine-ballistic-01-hqtk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-27T18:12:59.832Z"
   }
 ]
