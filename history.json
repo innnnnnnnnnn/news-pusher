@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-    "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks",
-    "titleZh": "由於更嚴格的籌碼規則，美國股市將連續四天上漲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-    "image": null,
-    "pushedAt": "2026-12-23T03:52:13.300Z"
-  },
-  {
     "id": "https://flipso.com/p/xx8e19s90",
     "title": "Walking With Dinosaurs — Los Cayos, Spain",
     "titleZh": "與恐龍同行－西班牙洛斯卡約斯",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
     "image": null,
     "pushedAt": "2026-12-27T17:29:15.611Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+    "title": "Can America beat China in open AI models?",
+    "titleZh": "美國能在開放人工智慧模型上擊敗中國嗎？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+    "image": null,
+    "pushedAt": "2026-12-27T17:36:58.666Z"
   }
 ]
