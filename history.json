@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3212e2a1-50c7-4a6c-9178-baedd01846b3",
-    "title": "Shopping with teens is a time machine to the 2000s",
-    "titleZh": "與青少年一起購物是回到 2000 年代的時光機",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3212e2a1-50c7-4a6c-9178-baedd01846b3",
-    "image": null,
-    "pushedAt": "2026-12-22T14:06:27.058Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
     "title": "What to Know About the Air India Flight 171 Crash Investigation",
     "titleZh": "關於印度航空 171 號航班墜機調查需要了解哪些信息",
@@ -1491,7 +1482,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-roberts-versant-bpqj/22biz-roberts-versant-bpqj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-27T02:24:41.532Z"
+    "pushedAt": "2026-12-27T04:06:45.991Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/doordash-gets-doj-request-for-more-information-on-instacart-deal",
@@ -3696,7 +3687,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23ukraine-zaporizhzhia-01-wvfh/23ukraine-zaporizhzhia-01-wvfh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-27T02:24:18.052Z"
+    "pushedAt": "2026-12-27T04:06:21.955Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html",
@@ -6990,7 +6981,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-27T02:25:28.412Z"
+    "pushedAt": "2026-12-27T04:07:36.431Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
@@ -7134,7 +7125,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
     "image": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X-v2.png",
-    "pushedAt": "2026-12-27T02:25:04.975Z"
+    "pushedAt": "2026-12-27T04:07:10.664Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/s92edw9l8?ref=rss",
     "image": "https://cdn.flipso.com/p/s92edw9l8_square.jpg",
     "pushedAt": "2026-12-27T03:46:57.482Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
+    "title": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
+    "titleZh": "韓國延世大學稱銀行詳細資料遭駭客攻擊",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
+    "image": null,
+    "pushedAt": "2026-12-27T04:08:04.603Z"
   }
 ]
