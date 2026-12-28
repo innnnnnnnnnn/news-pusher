@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains",
-    "title": "US Consumer Confidence Drops, Reversing Post-Election Gains",
-    "titleZh": "美國消費者信心下降，扭轉了大選後的成長動能",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains",
-    "image": null,
-    "pushedAt": "2026-12-23T07:25:02.702Z"
-  },
-  {
-    "id": "https://www.ft.com/content/fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a",
-    "title": "Spanish court upholds Andrea Orcel’s Santander payout claim",
-    "titleZh": "西班牙法院支持安德里亞·奧塞爾 (Andrea Orcel) 向桑坦德銀行支付賠償金的索賠",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-23T12:10:32.229Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
     "title": "Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007",
     "titleZh": "加拿大股市自 2007 年以來最長年度連續上漲",
@@ -7620,7 +7602,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
     "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-pope-prevost-01-mqhf/27int-pope-prevost-01-mqhf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T05:59:48.384Z"
+    "pushedAt": "2026-12-28T07:38:07.837Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb71e9715-a7a9-40fa-8287-d9cbb0d2112f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-28T07:27:34.240Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months",
+    "title": "The U.S. takeover of Cuba’s economy has been underway for months.",
+    "titleZh": "美國對古巴經濟的接管已經進行了幾個月。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T07:38:33.203Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+    "title": "Here’s the latest.",
+    "titleZh": "這是最新的。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+    "image": null,
+    "pushedAt": "2026-12-28T07:38:35.436Z"
   }
 ]
