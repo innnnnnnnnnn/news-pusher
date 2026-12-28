@@ -1,68 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
-    "title": "Fed to deliver more tightening in first half of 2027",
-    "titleZh": "聯準會將於 2027 年上半年實施更多緊縮政策",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
-    "image": null,
-    "pushedAt": "2026-12-28T09:27:43.355Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/shell-awards-slb-three-year-venezuela-well-services-contract",
-    "title": "Shell Awards SLB Three-Year Venezuela Well Services Contract",
-    "titleZh": "殼牌授予SLB為期三年的委內瑞拉油井服務合約",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/shell-awards-slb-three-year-venezuela-well-services-contract",
-    "image": null,
-    "pushedAt": "2026-12-22T16:57:53.329Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/trans-caledon-says-creditors-appoint-nedbank-to-advise-on-switch",
-    "title": "Trans-Caledon Says Creditors Appoint Nedbank to Advise on Switch",
-    "titleZh": "Trans-Caledon 稱債權人指定萊利銀行就轉換事宜提供諮詢",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/trans-caledon-says-creditors-appoint-nedbank-to-advise-on-switch",
-    "image": null,
-    "pushedAt": "2026-12-22T19:29:29.339Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/22/us/ice-seattle-airport-arrest-detainee-freed.html",
-    "title": "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport",
-    "titleZh": "法官釋放在西雅圖機場掙扎中被 ICE 逮捕的婦女",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/us/ice-seattle-airport-arrest-detainee-freed.html",
-    "image": "https://static01.nyt.com/images/2026/11/21/us/21NAT-ICE-ENCOUNTER-02/21NAT-ICE-ENCOUNTER-02-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T19:32:52.408Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
-    "title": "The 26 Coolest Scientific Achievements of 2026",
-    "titleZh": "2026 年 26 項最酷的科學成就",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
-    "image": null,
-    "pushedAt": "2026-12-23T09:00:54.113Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
-    "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status",
-    "titleZh": "CDC。宣布美國重新獲得消除麻疹地位的策略",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
-    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-measles-plan-bqmj/22dc-measles-plan-bqmj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T09:44:32.165Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-surveillance-12-222026-video",
-    "title": "Bloomberg Surveillance | Stocks Decline as AI Chip Crackdown Halts Rally",
-    "titleZh": "彭博監控|人工智慧晶片打擊令股市回落",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-surveillance-12-222026-video",
-    "image": null,
-    "pushedAt": "2026-12-22T19:33:43.401Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
     "title": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
     "titleZh": "法國新法明確表明，性不是“婚姻義務”",
@@ -8250,7 +8187,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/903483be-6f58-4e44-8b86-5d1e6dbbd2c8?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-28T09:17:54.272Z"
+    "pushedAt": "2026-12-28T10:52:44.947Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers",
@@ -8998,5 +8935,68 @@
     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-trump-interview-1-fvcw/28int-cuba-live-trump-interview-1-fvcw-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-28T10:33:47.708Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html",
+    "title": "$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates",
+    "titleZh": "25 美元最低工資成為 2028 年潛在民主黨候選人的目標",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html",
+    "image": "https://static01.nyt.com/images/2026/12/28/podcasts/28pol-minimum-wage/28pol-minimum-wage-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T10:53:11.726Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html",
+    "title": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?",
+    "titleZh": "德州參議院共和黨人辯論未來：兩黨合作還是封鎖？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html",
+    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-tx-gopfuture-top-kpwh/24nat-tx-gopfuture-top-kpwh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T10:53:15.262Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/movies/jim-carrey-grinch-who-stole-christmas.html",
+    "title": "When Jim Carrey Was the Grinch, the Holidays Turned Hallucinatory",
+    "titleZh": "當金·凱瑞是格林奇時，假期變成了幻覺",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/movies/jim-carrey-grinch-who-stole-christmas.html",
+    "image": "https://static01.nyt.com/images/2026/12/28/arts/28cul-goodbad-grinch-promo/28cul-goodbad-grinch-promo-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-28T10:53:18.687Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-anniversary.html",
+    "title": "What One Year of Affording New York Says About Money and the City",
+    "titleZh": "紐約的一年對金錢和城市的看法",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-anniversary.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/nyregion/affording-roundup-promo/affording-roundup-promo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T10:53:22.844Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-callout.html",
+    "title": "New Yorkers: Tell Us How You Pay for Your Life in the City",
+    "titleZh": "紐約人：告訴我們您如何支付城市生活費用",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-callout.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00met-affording-callout-fgct/00met-affording-callout-fgct-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T10:53:26.607Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html",
+    "title": "The Trump E.P.A.’s Most Significant Rollbacks in 2026",
+    "titleZh": "川普環保署 2026 年最重大的倒退",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html",
+    "image": "https://static01.nyt.com/images/2026/02/12/multimedia/23cli-epa-rollbacks-02/23cli-epa-rollbacks-02-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T10:53:29.807Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/magazine/asian-american-immigrant-fiction-novels.html",
+    "title": "‘Diaspora Slop’: Why Are Asian American Immigrant Novels Making People So Mad?",
+    "titleZh": "《Diaspora Slop》：為什麼亞裔美國移民小說會讓人如此抓狂？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/magazine/asian-american-immigrant-fiction-novels.html",
+    "image": null,
+    "pushedAt": "2026-12-28T10:53:33.858Z"
   }
 ]
