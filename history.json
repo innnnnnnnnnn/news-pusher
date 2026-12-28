@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436",
-    "title": "Hong Kong’s Jimmy Lai hospitalised",
-    "titleZh": "香港黎智英入院治療",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-23T10:23:31.596Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
     "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
     "titleZh": "科里·萊萬多夫斯基因展示 D.H.S. 受到審查離開政府後在酒店佩戴徽章",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff8a08b06-022b-4ff5-8e1f-45980ea47dcf.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-28T15:32:06.035Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-28/trump-has-obligation-to-hit-cuba-over-weapons-rubio-video",
+    "title": "Trump Has ‘Obligation’ to Strike Cuba Over Weapons, Rubio Says",
+    "titleZh": "盧比歐稱川普有「義務」就武器問題打擊古巴",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-has-obligation-to-hit-cuba-over-weapons-rubio-video",
+    "image": null,
+    "pushedAt": "2026-12-28T15:32:35.552Z"
   }
 ]
