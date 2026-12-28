@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy",
-    "title": "It’s Hard to See Where Congress Is Going With AI Policy",
-    "titleZh": "很難看出國會的人工智慧政策將走向何方",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy",
-    "image": null,
-    "pushedAt": "2026-12-22T20:22:38.420Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
     "title": "How a Tiny Chip Became America’s Biggest Weapon",
     "titleZh": "微小的晶片如何成為美國最大的武器",
@@ -8331,7 +8322,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/tdaprvav5?ref=rss",
     "image": null,
-    "pushedAt": "2026-12-28T10:37:22.871Z"
+    "pushedAt": "2026-12-28T12:18:11.429Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-28/quantum-computing-threat-offers-thales-years-of-hardware-demand",
@@ -8529,7 +8520,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
     "image": null,
-    "pushedAt": "2026-12-28T10:36:59.209Z"
+    "pushedAt": "2026-12-28T12:17:47.559Z"
   },
   {
     "id": "https://flipso.com/p/ttzsrd32c",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-western-hemisphere-01-pvfl/28int-cuba-live-western-hemisphere-01-pvfl-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-28T12:14:58.078Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
+    "title": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
+    "titleZh": "2026 年大交易占主導地位。 2027 年能否重複這項成功？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
+    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28db-anthropic-ipo-ptwk/28db-anthropic-ipo-ptwk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T12:18:36.227Z"
   }
 ]
