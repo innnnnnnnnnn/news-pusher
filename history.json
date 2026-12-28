@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
-    "title": "2026 in Pictures",
-    "titleZh": "2026 年圖片",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
-    "image": null,
-    "pushedAt": "2026-12-22T18:09:19.183Z"
-  },
-  {
     "id": "https://flipso.com/p/ir3opwdje",
     "title": "The Echidna — A Prickly Little Evolutionary Oddity",
     "titleZh": "針鼴－一個棘手的進化小怪",
@@ -5622,7 +5613,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-28T10:39:20.102Z"
+    "pushedAt": "2026-12-28T12:21:04.579Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
@@ -5631,7 +5622,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-nepal-recovery-01-hkmw/23int-nepal-recovery-01-hkmw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T10:40:07.364Z"
+    "pushedAt": "2026-12-28T12:21:51.625Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
@@ -6360,7 +6351,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
     "image": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T10:39:44.093Z"
+    "pushedAt": "2026-12-28T12:21:28.309Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
@@ -8079,7 +8070,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-28T10:38:56.797Z"
+    "pushedAt": "2026-12-28T12:20:41.043Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
     "image": null,
     "pushedAt": "2026-12-28T12:20:14.683Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-surveillance-12-222026-video",
+    "title": "Bloomberg Surveillance | Stocks Decline as AI Chip Crackdown Halts Rally",
+    "titleZh": "彭博監控|人工智慧晶片打擊令股市回落",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-surveillance-12-222026-video",
+    "image": null,
+    "pushedAt": "2026-12-28T12:22:18.602Z"
   }
 ]
