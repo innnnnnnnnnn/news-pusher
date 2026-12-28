@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html",
-    "title": "William Kennedy: An Appreciation",
-    "titleZh": "威廉甘迺迪：欣賞",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html",
-    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22kennedy-william-hbtv/22kennedy-william-hbtv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T08:46:41.893Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions",
-    "title": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
-    "titleZh": "Grab 提高新加坡客戶費用以資助工人退休金",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions",
-    "image": null,
-    "pushedAt": "2026-12-23T04:10:48.894Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
     "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
     "titleZh": "美國最大的電網監管機構呼籲停止資料中心連接",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video",
     "image": null,
     "pushedAt": "2026-12-28T19:02:36.818Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-strikes-what-next-live.html",
+    "title": "Trump Attacked Cuba. What Now?",
+    "titleZh": "川普襲擊古巴。現在怎麼辦？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-strikes-what-next-live.html",
+    "image": "https://static01.nyt.com/images/2026/12/28/opinion/28opinions-cuba-cine-art/28opinions-cuba-cine-art-mediumSquareAt3X.png",
+    "pushedAt": "2026-12-28T19:11:02.026Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+    "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+    "titleZh": "視覺分析削弱了川普關於古巴無人機構成威脅的說法",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-drones-verified-pgzh/29int-cuba-live-drones-verified-pgzh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T19:11:06.278Z"
   }
 ]
