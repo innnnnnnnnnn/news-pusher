@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6",
-    "title": "The genius of being human",
-    "titleZh": "生而為人的天才",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-23T06:38:38.461Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-22/aluminum-s-50-day-squeeze-puts-lme-under-growing-pressure",
-    "title": "Aluminum’s 50-Day Squeeze Puts LME Under Growing Pressure",
-    "titleZh": "鋁的 50 天擠壓使 LME 面臨越來越大的壓力",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/aluminum-s-50-day-squeeze-puts-lme-under-growing-pressure",
-    "image": null,
-    "pushedAt": "2026-12-22T14:36:44.935Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/there-s-a-2-1-trillion-squeeze-coming-for-the-weakest-borrowers",
-    "title": "There’s a $2.1 Trillion Squeeze Coming for the Weakest Borrowers",
-    "titleZh": "最弱借款人將面臨 2.1 兆美元的緊縮",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/there-s-a-2-1-trillion-squeeze-coming-for-the-weakest-borrowers",
-    "image": null,
-    "pushedAt": "2026-12-22T14:44:15.471Z"
-  },
-  {
     "id": "https://www.ft.com/content/03316b8a-8f30-417f-ad5f-610ff50f210f",
     "title": "When markets complicate life for policymakers",
     "titleZh": "當市場使政策制定者的生活變得複雜時",
@@ -6081,7 +6054,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
     "image": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X-v2.png",
-    "pushedAt": "2026-12-28T03:07:00.679Z"
+    "pushedAt": "2026-12-28T05:01:54.927Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
@@ -6693,7 +6666,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00biz-companies-drones-bfqg/00biz-companies-drones-bfqg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T03:08:47.690Z"
+    "pushedAt": "2026-12-28T05:02:41.540Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
@@ -6702,7 +6675,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T03:09:14.089Z"
+    "pushedAt": "2026-12-28T05:03:04.629Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
@@ -7287,7 +7260,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-28T03:08:20.993Z"
+    "pushedAt": "2026-12-28T05:02:18.033Z"
   },
   {
     "id": "https://www.ft.com/content/f2ab7116-36d9-4e14-b683-532a79d6292c",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/5fde4b2c-3ccf-4a11-9dc5-293219dd1b50?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1f60aea1-2fc1-4508-9891-ca7aa34030e3.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-28T04:45:25.849Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+    "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+    "titleZh": "孟加拉前領導人謝赫哈西娜試圖從流亡中返回，她的政黨稱",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-bangladesh-hasina-03-vpwl/28int-bangladesh-hasina-03-vpwl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T05:03:31.211Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+    "title": "Russia Frees Beach Soccer Star to Return to Brazil",
+    "titleZh": "俄羅斯釋放沙灘足球明星返回巴西",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+    "image": "https://static01.nyt.com/images/2026/01/27/multimedia/27int-brazil-russia-prisoner-zkjp/27int-brazil-russia-prisoner-zkjp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T05:03:35.740Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
+    "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+    "titleZh": "法國多年來一直對尼古拉斯·德莫蘭德警醒。然後他透露了他的秘密。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
+    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-france-anchor-profile-01-tvlz/28int-france-anchor-profile-01-tvlz-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T05:03:40.320Z"
   }
 ]
