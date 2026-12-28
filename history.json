@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html",
-    "title": "Pangram Is the Polygraph of the A.I. Era",
-    "titleZh": "Pangram 是人工智慧的測謊儀時代",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html",
-    "image": "https://static01.nyt.com/images/2026/12/24/opinion/11katwala/11katwala-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-22T15:05:19.059Z"
-  },
-  {
     "id": "https://flipso.com/p/ijccbtyml",
     "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
     "titleZh": "一次簡單的注射有望在幾週內逆轉骨關節炎",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-28/bank-japan-kazuo-ueda-regional-banks-cybersecurity-data-ai",
     "image": null,
     "pushedAt": "2026-12-28T06:58:15.131Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency",
+    "title": "Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite",
+    "titleZh": "中國晶片抑制需求，比特幣跌破 5 萬美元",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency",
+    "image": null,
+    "pushedAt": "2026-12-28T07:02:39.246Z"
   }
 ]
