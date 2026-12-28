@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/y8bdx4g42",
-    "title": "Chicago’s last manually operated public elevators retire after more than a century",
-    "titleZh": "芝加哥最後一部手動公共電梯在一個多世紀後退役",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/y8bdx4g42?ref=rss",
-    "image": "https://cdn.flipso.com/p/y8bdx4g42_square.jpg",
-    "pushedAt": "2026-12-24T20:08:38.343Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
     "title": "What China Is Doing to Save Its Stock Market",
     "titleZh": "中國正在採取哪些措施來拯救股市",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
     "image": null,
     "pushedAt": "2026-12-28T17:34:31.321Z"
+  },
+  {
+    "id": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93",
+    "title": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
+    "titleZh": "FirstFT：研究警告稱，Anthropic 的人工智慧代理護欄不足",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-28T17:34:59.821Z"
   }
 ]
