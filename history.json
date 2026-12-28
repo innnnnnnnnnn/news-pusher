@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
-    "title": "SpaceX Lands Starship, Completes First-Ever Double Catch",
-    "titleZh": "SpaceX 登陸星際飛船，完成有史以來首次雙重捕獲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
-    "image": null,
-    "pushedAt": "2026-12-23T02:45:07.422Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html",
-    "title": "Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel",
-    "titleZh": "艾森科特將在以色列的抗議和政治不確定性中會見川普",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html",
-    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22trump-eisenkot-protests-background-phtz/22trump-eisenkot-protests-background-phtz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-22T20:15:27.451Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-recovers-entire-starship-rocket-after-launch-video",
     "title": "SpaceX Recovers Entire Starship Rocket After Launch",
     "titleZh": "SpaceX 在發射後回收了整個星艦火箭",
@@ -4956,7 +4938,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
     "image": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X-v2.png",
-    "pushedAt": "2026-12-28T13:22:18.964Z"
+    "pushedAt": "2026-12-28T15:16:53.845Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
@@ -8272,12 +8254,12 @@
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-    "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+    "title": "Live Updates: Trump Speaks at Mar-a-Lago After U.S. Attack on Cuba",
     "titleZh": "即時更新：川普稱美國已對古巴發動軍事打擊",
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-promo-815am-et-qgvf/28cuba-live-promo-815am-et-qgvf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T13:22:43.591Z"
+    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-promo-930am-et/28cuba-live-carousel-0-new-plkw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T15:17:18.233Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-28/tata-trusts-face-jan-15-deadline-to-resolve-internal-disputes",
     "image": null,
     "pushedAt": "2026-12-28T15:16:26.566Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+    "title": "Market Optimism Overlooks AI Spending Risks: Noviskis",
+    "titleZh": "市場樂觀情緒忽略了人工智慧支出風險：Noviskis",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+    "image": null,
+    "pushedAt": "2026-12-28T15:17:44.597Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares",
+    "title": "Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares",
+    "titleZh": "Strategy (MSTR) 暫停 BTC 購買，回購 2.43 億美元優先股",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares",
+    "image": null,
+    "pushedAt": "2026-12-28T15:17:50.938Z"
   }
 ]
