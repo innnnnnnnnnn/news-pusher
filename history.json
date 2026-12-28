@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/doordash-gets-doj-request-for-more-information-on-instacart-deal",
-    "title": "DoorDash Gets DOJ Request for More Information on Instacart Deal",
-    "titleZh": "DoorDash 收到 DOJ 要求提供有關 Instacart 交易的更多信息",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/doordash-gets-doj-request-for-more-information-on-instacart-deal",
-    "image": null,
-    "pushedAt": "2026-12-22T22:51:52.591Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
     "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
     "titleZh": "印度禁止外國人參加被視為違背「國家利益」的抗議活動",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-28T08:28:33.432Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
+    "title": "Brian Roberts Is Selling His Stake in Owner of CNBC and MS NOW",
+    "titleZh": "布萊恩羅伯茨 (Brian Roberts) 正在出售其在 CNBC 和 MS NOW 所有者的股份",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-roberts-versant-bpqj/22biz-roberts-versant-bpqj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T08:29:00.313Z"
   }
 ]
