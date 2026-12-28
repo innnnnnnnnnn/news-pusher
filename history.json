@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-    "title": "What to Know About the Anti-Government Protests in Israel",
-    "titleZh": "關於以色列反政府抗議活動需要了解什麼",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-protests-wwk-01-zmtw/22int-israel-protests-wwk-01-zmtw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T07:14:16.097Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit",
     "title": "Anthropic Suffers Worst Two-Day Drop Since IPO as AI Sells Off",
     "titleZh": "隨著人工智慧交易受到打擊，Anthropic 的納斯達克包容性潰敗加劇",
@@ -3309,7 +3300,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T10:58:56.527Z"
+    "pushedAt": "2026-12-28T12:43:59.871Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
@@ -7458,7 +7449,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-28T10:57:15.657Z"
+    "pushedAt": "2026-12-28T12:42:25.863Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/27/briefing/year-in-video.html",
@@ -7593,7 +7584,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
     "image": null,
-    "pushedAt": "2026-12-28T10:58:32.665Z"
+    "pushedAt": "2026-12-28T12:43:36.445Z"
   },
   {
     "id": "https://flipso.com/p/oy8s83udi",
@@ -8439,7 +8430,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F716d003a-b7cb-47dd-bbf5-0315425aefee.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-28T10:57:40.212Z"
+    "pushedAt": "2026-12-28T12:42:49.483Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months",
@@ -8772,7 +8763,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-wtk-0001-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T10:58:05.581Z"
+    "pushedAt": "2026-12-28T12:43:13.067Z"
   },
   {
     "id": "https://www.ft.com/content/07415b7e-ac43-42e8-ae36-7d0b9039c149",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-28/us-launches-precision-strike-on-cuban-shipyard-video",
     "image": null,
     "pushedAt": "2026-12-28T12:40:23.000Z"
+  },
+  {
+    "id": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5",
+    "title": "Trump’s Cuban fireworks are a gamble",
+    "titleZh": "川普的古巴煙火是一場賭博",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F472352c3-287b-40eb-bf31-f0292ee4057f.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-28T12:44:28.153Z"
   }
 ]
