@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
-    "title": "Nvidia’s Credit Rating Cut by S&P on Management ‘Failure’",
-    "titleZh": "標準普爾因高階管理層「失敗」而下調英偉達信用評級",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
-    "image": null,
-    "pushedAt": "2026-12-23T00:21:17.392Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
-    "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
-    "titleZh": "聯準會對銀行規則的投票顯示了川普的影響力",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18DC-FED-03-fqjm/18DC-FED-03-fqjm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T21:21:28.957Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html",
     "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
     "titleZh": "劍橋大學要求財政大臣在不當行為調查中退出",
@@ -5091,7 +5073,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
     "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24biz-Skydance-irrelevant-01-wkfp/24biz-Skydance-irrelevant-01-wkfp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T10:07:47.196Z"
+    "pushedAt": "2026-12-28T11:45:40.831Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
@@ -8862,7 +8844,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html",
     "image": "https://static01.nyt.com/images/2026/02/19/multimedia/00xp-animals-punch2/00xp-punch2-qwlg-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-28T10:08:37.474Z"
+    "pushedAt": "2026-12-28T11:46:04.721Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-congress-reax-01-vzgj/28int-cuba-live-congress-reax-01-vzgj-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-28T11:45:14.299Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-28/us-strikes-cuban-military-sites-what-comes-next-video",
+    "title": "US Strikes Cuban Military Sites: What Comes Next?",
+    "titleZh": "美國襲擊古巴軍事地點：接下來會發生什麼事？",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-28/us-strikes-cuban-military-sites-what-comes-next-video",
+    "image": null,
+    "pushedAt": "2026-12-28T11:46:29.753Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-28/clo-market-s-next-version-fueled-by-wall-street-backed-startup",
+    "title": "CLO Market’s ‘Next Version’ Fueled by Wall Street-Backed Startup",
+    "titleZh": "華爾街支持的新創公司推動 CLO 市場的“下一個版本”",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/clo-market-s-next-version-fueled-by-wall-street-backed-startup",
+    "image": null,
+    "pushedAt": "2026-12-28T11:46:32.103Z"
   }
 ]
