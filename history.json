@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278",
-    "title": "PwC international executives rush to limit damage from Japan accounting fraud",
-    "titleZh": "普華永道國際高階主管急於限制日本會計詐欺造成的損失",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa47c9a1b-be91-45fb-88e4-a908045e6b7a.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-24T00:36:08.643Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html",
     "title": "In Congress, Trump’s Republican Trifecta Limps to the Finish",
     "titleZh": "在國會，川普的共和黨三連勝一瘸一拐地走到了終點",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-theworld-nl-top-clvh/29int-theworld-nl-top-clvh-mediumSquareAt3X-v2.jpg",
     "pushedAt": "2026-12-28T20:56:28.006Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+    "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+    "titleZh": "世界各地的城市爆發了針對美國襲擊古巴的抗議活動。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-global-protests-vid-cover-qplv/28int-cuba-live-global-protests-vid-cover-qplv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T21:01:30.828Z"
   }
 ]
