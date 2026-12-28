@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-22/wedbush-sees-long-term-opportunity-for-anthropic-shares-video",
-    "title": "Wedbush Sees Long-Term Opportunity for Anthropic Shares",
-    "titleZh": "Wedbush 看到 Anthropic 股票的長期機會",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-22/wedbush-sees-long-term-opportunity-for-anthropic-shares-video",
-    "image": null,
-    "pushedAt": "2026-12-23T00:44:32.798Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/22/us/politics/redistricting-democrats-republicans-cold-war.html",
     "title": "In the Redistricting Fight, Republicans and Democrats Play a Game of Chicken",
     "titleZh": "在選區重劃之爭中，共和黨和民主黨玩起了“膽小鬼遊戲”",
@@ -3723,7 +3714,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-28T06:22:06.416Z"
+    "pushedAt": "2026-12-28T07:58:16.040Z"
   },
   {
     "id": "https://www.ft.com/content/792123f1-faab-4387-8656-5401698651f7",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-28/nomura-agrees-to-sell-crypto-unit-laser-digital-after-losses-marex-group",
     "image": null,
     "pushedAt": "2026-12-28T07:57:49.829Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
+    "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+    "titleZh": "川普官員一直在向古巴領導人施壓，要求流亡。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cuba-intel-qmbw-alert/10dc-cuba-intel-qmbw-alert-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T07:58:40.994Z"
   }
 ]
