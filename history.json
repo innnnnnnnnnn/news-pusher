@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db",
-    "title": "Clint Eastwood, actor and director, 1930-2026",
-    "titleZh": "克林伊斯威特，演員兼導演，1930-2026 年",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2f1983d1-d9f0-425d-ab18-c1ec3fad9ae9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-23T23:53:00.591Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
     "title": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
     "titleZh": "奧克蘭前市長盛濤被判貪腐罪",
@@ -5010,7 +5001,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
     "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00biz-companies-drones-bfqg/00biz-companies-drones-bfqg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T20:40:06.734Z"
+    "pushedAt": "2026-12-28T22:26:36.551Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
@@ -8457,7 +8448,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares",
     "image": null,
-    "pushedAt": "2026-12-28T20:39:42.331Z"
+    "pushedAt": "2026-12-28T22:26:12.131Z"
   },
   {
     "id": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-28/nextdc-rejects-goodman-digital-realty-bid-to-take-board-seats",
     "image": null,
     "pushedAt": "2026-12-28T22:25:43.862Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+    "title": "Hours After U.S. Attacks Havana, Trump Warns: ‘We’re Not Finished’",
+    "titleZh": "美國襲擊哈瓦那數小時後，川普警告：“我們還沒有完成”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-leadall-mhtw/28int-cuba-leadall-mhtw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T22:27:02.581Z"
   }
 ]
