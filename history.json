@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies",
-    "title": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
-    "titleZh": "黃仁勳表示 Nvidia 制定了緊急情況繼任計劃",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies",
-    "image": null,
-    "pushedAt": "2026-12-23T00:52:58.042Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
-    "title": "Brian Roberts Is Selling His Stake in Owner of CNBC and MS NOW",
-    "titleZh": "布萊恩羅伯茨 (Brian Roberts) 正在出售其在 CNBC 和 MS NOW 所有者的股份",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
-    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-roberts-versant-bpqj/22biz-roberts-versant-bpqj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T08:12:46.520Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/doordash-gets-doj-request-for-more-information-on-instacart-deal",
     "title": "DoorDash Gets DOJ Request for More Information on Instacart Deal",
     "titleZh": "DoorDash 收到 DOJ 要求提供有關 Instacart 交易的更多信息",
@@ -1023,7 +1005,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
     "image": null,
-    "pushedAt": "2026-12-28T06:51:31.238Z"
+    "pushedAt": "2026-12-28T08:28:02.424Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
@@ -3165,7 +3147,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-uae-trump-gkbc/23biz-uae-trump-gkbc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T06:50:17.849Z"
+    "pushedAt": "2026-12-28T08:26:49.400Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
@@ -3579,7 +3561,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/OakArticle-6b2bd128-2-mfqt/OakArticle-6b2bd128-2-mfqt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T06:50:43.113Z"
+    "pushedAt": "2026-12-28T08:27:14.569Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
@@ -7026,7 +7008,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-pakistan-al-jazeera-gvhl/26int-pakistan-al-jazeera-gvhl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T06:51:07.584Z"
+    "pushedAt": "2026-12-28T08:27:37.978Z"
   },
   {
     "id": "https://www.ft.com/content/741772c0-ee76-4d3d-bfcd-4fabc1fb405d",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-28/philippine-central-bank-bangko-sentral-pilipinas-bond-loss-relief-banks",
     "image": null,
     "pushedAt": "2026-12-28T08:26:21.552Z"
+  },
+  {
+    "id": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
+    "title": "US attack targets Cuba’s drone and missile programme, Trump says",
+    "titleZh": "川普稱美國襲擊古巴無人機和飛彈計劃",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
+    "image": null,
+    "pushedAt": "2026-12-28T08:28:28.125Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+    "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+    "titleZh": "台灣否認川普關於台灣是中國一部分的說法",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T08:28:33.432Z"
   }
 ]
