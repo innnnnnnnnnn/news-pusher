@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-    "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-    "titleZh": "美國對人工智慧的限制晶片遭到中國、歐洲和日本的強烈反對",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T00:03:01.138Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-22/the-pulse-12-22-2026-video",
     "title": "Europe & China Push Back Against US Chip Curbs | The Pulse 12/22/2026",
     "titleZh": "歐洲和中國抵制美國晶片限制|脈搏 12/22/2026",
@@ -6819,7 +6810,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/21/bartleby-newsletter-my-books-of-the-year",
     "image": null,
-    "pushedAt": "2026-12-27T22:30:50.081Z"
+    "pushedAt": "2026-12-28T00:11:17.165Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
     "image": null,
     "pushedAt": "2026-12-28T00:10:47.773Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027",
+    "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+    "titleZh": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027",
+    "image": null,
+    "pushedAt": "2026-12-28T00:11:45.621Z"
   }
 ]
