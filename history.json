@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-22/the-pulse-12-22-2026-video",
-    "title": "Europe & China Push Back Against US Chip Curbs | The Pulse 12/22/2026",
-    "titleZh": "歐洲和中國抵制美國晶片限制|脈搏 12/22/2026",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-22/the-pulse-12-22-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-22T18:54:14.622Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-22/zelenskyy-names-gavrysh-as-ukraine-s-next-ambassador-to-us",
     "title": "Zelenskyy Names Gavrysh as Ukraine’s Next Ambassador to US",
     "titleZh": "澤倫斯基任命加夫里什為烏克蘭下一任駐美大使",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027",
     "image": null,
     "pushedAt": "2026-12-28T00:11:45.621Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+    "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+    "titleZh": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-28T00:12:16.801Z"
   }
 ]
