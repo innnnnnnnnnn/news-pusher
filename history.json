@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2",
-    "title": "US Consumer Spending Picks Up as Key Inflation Gauge Slows",
-    "titleZh": "美國消費者支出回升，核心個人消費支出通膨上升0.2%",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2",
-    "image": null,
-    "pushedAt": "2026-12-24T15:45:56.726Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-    "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-    "titleZh": "儘管能源成本下降，但 11 月價格仍上漲",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/23biz-inflation/10biz-inflation-rate-tqjg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T16:32:00.174Z"
-  },
-  {
-    "id": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
-    "title": "Altria and Japan Tobacco make final bid to buy Imperial Brands",
-    "titleZh": "奧馳亞提出收購帝國品牌的最終要約",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
-    "image": null,
-    "pushedAt": "2026-12-24T03:21:06.564Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
     "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
     "titleZh": "英國呼籲釋放香港民主媒體大亨黎智英",
@@ -5919,7 +5892,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/tdaprvav5?ref=rss",
     "image": null,
-    "pushedAt": "2026-12-29T16:05:55.687Z"
+    "pushedAt": "2026-12-29T18:00:42.182Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-28/quantum-computing-threat-offers-thales-years-of-hardware-demand",
@@ -8998,5 +8971,32 @@
     "url": "https://flipso.com/p/jl3qpky9y?ref=rss",
     "image": "https://cdn.flipso.com/p/jl3qpky9y_square.jpg",
     "pushedAt": "2026-12-29T17:52:16.531Z"
+  },
+  {
+    "id": "https://www.ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18",
+    "title": "Why did the US really attack Cuba?",
+    "titleZh": "美國為何真的要進攻古巴？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fuploaded-files%2F1920x1080_Display_RACHMAN-3853cfd4-9aac-4d3f-98c1-84b63782ea2f.jpeg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-29T18:01:09.001Z"
+  },
+  {
+    "id": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc",
+    "title": "Trump’s reckless trifecta of wars of choice",
+    "titleZh": "川普魯莽的三連勝選擇",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd79f9456-6c92-4069-ad14-35d0754cefd0.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-29T18:01:18.943Z"
+  },
+  {
+    "id": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23",
+    "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+    "titleZh": "在間諜軟體指控後，Anthropic 禁用隱藏的克勞德詐欺測試",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa42f40d2-8069-4a45-b13c-c8a8e459c363.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-29T18:01:25.276Z"
   }
 ]
