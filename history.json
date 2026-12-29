@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-23/british-tin-can-fights-for-its-own-survival-video",
-    "title": "British Tin Can Fights for Its Own Survival",
-    "titleZh": "英國錫罐為自己的生存而戰（影片）",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/british-tin-can-fights-for-its-own-survival-video",
-    "image": null,
-    "pushedAt": "2026-12-23T10:38:04.903Z"
-  },
-  {
-    "id": "https://flipso.com/p/1kebl6ia6",
-    "title": "Happy birthday, London Underground!",
-    "titleZh": "倫敦地鐵，生日快樂！",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/1kebl6ia6?ref=rss",
-    "image": null,
-    "pushedAt": "2026-12-25T01:35:07.808Z"
-  },
-  {
     "id": "https://flipso.com/p/3fiz5xgkr",
     "title": "Osaka Castle spent 266 years without a keep",
     "titleZh": "大阪城有 266 年沒有天守閣",
@@ -2103,7 +2085,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-29T08:23:44.935Z"
+    "pushedAt": "2026-12-29T10:04:18.270Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video",
@@ -8241,7 +8223,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
     "image": "https://static01.nyt.com/images/2026/12/28/us/28pol-cuba-2028-reaction-promo/28pol-cuba-2028-reaction-promo-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-29T08:23:21.374Z"
+    "pushedAt": "2026-12-29T10:03:54.309Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.ft.com/content/e8cc4d48-c9f2-4b89-bcbe-70c8c79df759?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-29T09:58:17.416Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
+    "title": "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
+    "titleZh": "2027 年我們將如何飲食：流食、小份量、微笑的服務員",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
+    "image": "https://static01.nyt.com/images/2026/12/30/dining/30Food-Forecast-Top-Art-Paper-Fortune/30Food-Forecast-Top-Art-Paper-Fortune-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-29T10:04:44.399Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+    "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+    "titleZh": "Megaspeed 如何成為 Nvidia 晶片進入中國的管道",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+    "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-29T10:04:49.766Z"
   }
 ]
