@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-23/europe-s-top-warehouse-developer-panattoni-eyes-major-asia-push",
-    "title": "Europe’s Top Warehouse Developer Panattoni Eyes Major Asia Push",
-    "titleZh": "歐洲頂級倉儲開發商 Panattoni 瞄準亞洲市場，計畫大舉進軍",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/europe-s-top-warehouse-developer-panattoni-eyes-major-asia-push",
-    "image": null,
-    "pushedAt": "2026-12-23T23:11:21.249Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-23/hiroshima-and-nagasaki-the-radiation-secret-video",
     "title": "Hiroshima and Nagasaki: The Radiation Secret",
     "titleZh": "廣島與長崎：輻射的祕密",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-gaming-operator-latest-to-be-hit-by-cyber-hack",
     "image": null,
     "pushedAt": "2026-12-29T10:57:52.112Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+    "title": "Live Updates: World Leaders Denounce Attack on Cuba as Trump Warns He’s ‘Not Finished’",
+    "titleZh": "即時更新：世界領導人譴責對古巴的襲擊，川普警告他“尚未完成”",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/29int-cuba-live-promolaunch/28vid-cuba-reax-cov2-qbpj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-29T10:58:22.245Z"
   }
 ]
