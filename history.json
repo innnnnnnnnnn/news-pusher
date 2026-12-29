@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-    "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-    "titleZh": "阿聯酋皇家支持的公司撤回對川普家族加密貨幣公司的投資",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-uae-trump-gkbc/23biz-uae-trump-gkbc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T21:32:58.586Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
     "title": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
     "titleZh": "參議院確認了一系列川普提名人。他們可能是他的最後一個。",
@@ -8434,12 +8425,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
-    "title": "Google System Breached by Hacker Who Stole Gemini AI Code",
+    "title": "Google System Breached by Hacker Who Stole AI Model Code",
     "titleZh": "谷歌系統被駭客竊取 Gemini AI 模型程式碼",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
     "image": null,
-    "pushedAt": "2026-12-29T21:18:47.493Z"
+    "pushedAt": "2026-12-29T23:06:57.875Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
@@ -8601,7 +8592,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
     "image": null,
-    "pushedAt": "2026-12-29T21:19:11.574Z"
+    "pushedAt": "2026-12-29T23:07:21.846Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F85ae0b7b-b833-4dd5-9e67-ec3eac3edc6a.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-29T23:06:31.304Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026",
+    "title": "From Firmus Debacle to CXMT Blockbuster: Asia’s IPOs of 2026",
+    "titleZh": "從 Firmus 崩潰到長鑫儲存重磅炸彈：2026 年亞洲 IPO",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026",
+    "image": null,
+    "pushedAt": "2026-12-29T23:07:49.582Z"
   }
 ]
