@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html",
-    "title": "Police Use of Force on Students Surges in Houston School District",
-    "titleZh": "Police Use of Force on Students Surges in Houston School District",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html",
-    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23life-houston-records-promo-mbct/23life-houston-records-promo-mbct-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T15:56:37.361Z"
-  },
-  {
     "id": "https://www.economist.com/united-states/2026/12/19/checks-and-balance-newsletter-ski-school-for-senators",
     "title": "Checks and Balance newsletter: Ski school for senators",
     "titleZh": "Checks and Balance newsletter: Ski school for senators",
@@ -5928,7 +5919,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/653quwre5?ref=rss",
     "image": "https://cdn.flipso.com/p/653quwre5_square.jpg",
-    "pushedAt": "2026-12-29T11:55:10.243Z"
+    "pushedAt": "2026-12-29T13:46:55.245Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
@@ -7503,7 +7494,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-29T11:55:34.925Z"
+    "pushedAt": "2026-12-29T13:47:20.005Z"
   },
   {
     "id": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-29/somalia-asks-us-to-drop-money-transfer-curb-plan-to-protect-poor",
     "image": null,
     "pushedAt": "2026-12-29T13:46:26.620Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-29/shopify-rebounds-to-fresh-record-high-on-ai-shopping-optimism",
+    "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism",
+    "titleZh": "人工智慧購物樂觀情緒推動 Shopify 反彈至新高",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/shopify-rebounds-to-fresh-record-high-on-ai-shopping-optimism",
+    "image": null,
+    "pushedAt": "2026-12-29T13:47:46.845Z"
   }
 ]
