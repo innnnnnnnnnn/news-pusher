@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-inflation-breaches-5-despite-hefty-borrowing-costs",
-    "title": "Brazil Inflation Tops 5% on Food Even as Rates Weigh on Growth",
-    "titleZh": "Brazil Inflation Breaches 5% Despite Hefty Borrowing Costs",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-inflation-breaches-5-despite-hefty-borrowing-costs",
-    "image": null,
-    "pushedAt": "2026-12-24T10:24:58.324Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-23/amazon-makeshift-delivery-hubs-bring-chaos-to-nyc-sidewalks",
     "title": "Amazon Makeshift Delivery Hubs Bring ‘Chaos’ to NYC Sidewalks",
     "titleZh": "Amazon Makeshift Delivery Hubs Bring ‘Chaos’ to NYC Sidewalks",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/f82a2127-aba1-4671-a93d-dc51c44a3930?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-29T15:29:29.242Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+    "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
+    "titleZh": "谷歌系統被駭客竊取 Gemini AI 模型程式碼",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+    "image": null,
+    "pushedAt": "2026-12-29T15:31:38.478Z"
   }
 ]
