@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase",
-    "title": "Tata Building Cyber Defense Platform as AI Threats Increase",
-    "titleZh": "Tata Building Cyber Defense Platform as AI Threats Increase",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase",
-    "image": null,
-    "pushedAt": "2026-12-24T11:21:18.917Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
     "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
     "titleZh": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html",
     "image": "https://static01.nyt.com/images/2026/12/10/multimedia/Birman-Folo-01-stillpromo/Birman-Folo-01-stillpromo-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-29T16:59:29.305Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html",
+    "title": "We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.",
+    "titleZh": "我們詢問了 50 位首席執行官，他們如何使用人工智慧答案令人驚訝。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/business/23DB-AI-CEOS/23DB-AI-CEOS-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-29T16:59:57.416Z"
   }
 ]
