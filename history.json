@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html",
-    "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
-    "titleZh": "Syria’s Rich Diversity: A Source of Strength or Strife?",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html",
-    "image": "https://static01.nyt.com/images/2026/11/18/multimedia/18syria-sects-top-01-pqgk/18syria-sects-top-01-pqgk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-23T10:01:37.688Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
     "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
     "titleZh": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
@@ -4776,7 +4767,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-29T09:44:48.301Z"
+    "pushedAt": "2026-12-29T11:47:15.542Z"
   },
   {
     "id": "https://www.ft.com/content/65a3f8f4-7419-40f4-bf35-0cf1483f64c3",
@@ -6081,7 +6072,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
     "image": "https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T09:44:24.755Z"
+    "pushedAt": "2026-12-29T11:46:50.352Z"
   },
   {
     "id": "https://flipso.com/p/012eirr87",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-29/nor-easter-knocks-out-power-to-650-000-as-another-us-storm-looms",
     "image": null,
     "pushedAt": "2026-12-29T11:44:35.703Z"
+  },
+  {
+    "id": "https://flipso.com/p/i2dk3jgyx",
+    "title": "Medical Imaging: How X-ray, CT, Ultrasound, PET and MRI Work",
+    "titleZh": "醫學影像：X 光、CT、超音波、PET 和 MRI 的工作原理",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/i2dk3jgyx?ref=rss",
+    "image": "https://cdn.flipso.com/p/i2dk3jgyx_square.jpg",
+    "pushedAt": "2026-12-29T11:47:44.465Z"
   }
 ]
