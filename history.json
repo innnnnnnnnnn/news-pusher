@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3c6ab2ff-3239-46b0-8071-4d15968aff02",
-    "title": "Toyota makes more hybrids than petrol cars for first time",
-    "titleZh": "豐田首次生產的混合動力車數量超過汽油車",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3c6ab2ff-3239-46b0-8071-4d15968aff02?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-24T03:29:26.828Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-23/kenya-declares-itself-ebola-free-after-42-days-of-no-infections",
     "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
     "titleZh": "肯亞在 42 天未出現感染病例後宣布該國已無伊波拉疫情",
@@ -8682,7 +8673,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/187ad699-4f37-43ce-b040-dabdf8b261c0",
     "image": null,
-    "pushedAt": "2026-12-29T08:56:00.387Z"
+    "pushedAt": "2026-12-29T10:54:49.395Z"
   },
   {
     "id": "https://www.ft.com/content/784be7ae-08ba-4531-9038-fcc58a6fc6cc",
@@ -8691,7 +8682,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/784be7ae-08ba-4531-9038-fcc58a6fc6cc?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-29T08:56:24.421Z"
+    "pushedAt": "2026-12-29T10:55:14.041Z"
   },
   {
     "id": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c",
@@ -8700,7 +8691,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4ac3dd0d-a982-4f91-b76e-f55f86d4bc65.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-29T08:56:47.664Z"
+    "pushedAt": "2026-12-29T10:55:38.954Z"
   },
   {
     "id": "https://www.ft.com/content/1827a37c-a29c-4b38-98df-320791fba715",
@@ -8709,7 +8700,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/1827a37c-a29c-4b38-98df-320791fba715?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-29T08:57:11.085Z"
+    "pushedAt": "2026-12-29T10:56:03.499Z"
   },
   {
     "id": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
@@ -8718,7 +8709,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
     "image": null,
-    "pushedAt": "2026-12-29T08:57:34.610Z"
+    "pushedAt": "2026-12-29T10:56:28.276Z"
   },
   {
     "id": "https://www.ft.com/content/84026622-55ce-4a20-af1d-e1e422f0e2b2",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-29/south-africa-s-rand-hits-record-correlation-with-gold-prices",
     "image": null,
     "pushedAt": "2026-12-29T10:52:41.572Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+    "title": "Could Trump’s Strike on Cuba Give China More Room on Taiwan?",
+    "titleZh": "川普對古巴的打擊能否給中國在台灣問題上提供更多空間？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-29T10:56:55.528Z"
   }
 ]
