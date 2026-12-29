@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
-    "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
-    "titleZh": "股市穩定領先 PCE；川普表示沒有立即打擊伊朗的計劃",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-23T14:17:53.976Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html",
     "title": "Tornado Rips Through East Texas, Killing One and Causing Injuries",
     "titleZh": "龍捲風席捲德州東部，造成一人死亡、多人受傷",
@@ -8808,7 +8799,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T16:49:53.459Z"
+    "pushedAt": "2026-12-29T18:44:12.566Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase",
     "image": null,
     "pushedAt": "2026-12-29T18:43:45.650Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
+    "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
+    "titleZh": "波特蘭在毒品危機中指定了一個新的惡棍：回收",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
+    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-portland-recycling-1-ptgh/29nat-portland-recycling-1-ptgh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-29T18:44:39.938Z"
   }
 ]
