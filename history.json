@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
-    "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
-    "titleZh": "SK 海力士將向人工智慧、半導體基金投資 100 億美元",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
-    "image": null,
-    "pushedAt": "2026-12-24T22:00:53.186Z"
-  },
-  {
     "id": "https://www.ft.com/content/0a01cdfd-44d9-4841-9140-1c01a1ed4847",
     "title": "Brazil police foil group alleged to be plotting violence before Lula’s inauguration",
     "titleZh": "巴西警方挫敗了據稱在盧拉就職前策劃暴力事件的組織",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention",
     "image": null,
     "pushedAt": "2026-12-30T05:44:58.093Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+    "title": "U.S. and China Extend Trade Truce to July",
+    "titleZh": "U.S. and China Extend Trade Truce to July",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T05:45:28.997Z"
   }
 ]
