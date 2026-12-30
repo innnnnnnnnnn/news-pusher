@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
-    "title": "Who was the best CEO of 2026?",
-    "titleZh": "誰是 2026 年最佳執行長？",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
-    "image": null,
-    "pushedAt": "2026-12-29T22:23:06.739Z"
-  },
-  {
-    "id": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
-    "title": "High PCE inflation reinforces hawkish Fed stance",
-    "titleZh": "PCE通膨高企強化聯準會鷹派立場",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
-    "image": null,
-    "pushedAt": "2026-12-24T03:29:51.277Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
     "title": "Private Credit Lenders Brace for More Defaults",
     "titleZh": "私人信貸機構準備迎接更多違約",
@@ -6738,7 +6720,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-cuba-miami-reax-01s-kfhq/28nat-cuba-miami-reax-01s-kfhq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T22:11:56.106Z"
+    "pushedAt": "2026-12-30T00:01:12.409Z"
   },
   {
     "id": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17",
@@ -7782,7 +7764,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html",
     "image": "https://static01.nyt.com/images/2027/01/03/multimedia/29gessen-01-jtkp/29gessen-01-jtkp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T22:11:32.377Z"
+    "pushedAt": "2026-12-30T00:00:48.529Z"
   },
   {
     "id": "https://flipso.com/p/1gc5l9moa",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html",
     "image": null,
     "pushedAt": "2026-12-29T23:39:59.367Z"
+  },
+  {
+    "id": "https://flipso.com/p/epy31epii",
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "titleZh": "二維碼背後的日本工程師從與父親的圍棋棋盤遊戲中汲取靈感",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/epy31epii?ref=rss",
+    "image": "https://cdn.flipso.com/p/epy31epii_square.jpg",
+    "pushedAt": "2026-12-30T00:01:40.464Z"
+  },
+  {
+    "id": "https://flipso.com/p/xc4tqrdoa",
+    "title": "Erased Duchamp Sculpture",
+    "titleZh": "被擦除的杜尚雕塑",
+    "source": "路透社 Reuters",
+    "url": "https://flipso.com/p/xc4tqrdoa?ref=rss",
+    "image": "https://cdn.flipso.com/p/xc4tqrdoa_square.jpg",
+    "pushedAt": "2026-12-30T00:01:47.272Z"
   }
 ]
