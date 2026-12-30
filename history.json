@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
-    "title": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
-    "titleZh": "斯科特·科洛姆的勝利如何凸顯了密西西比州的投票困難",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
-    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-mississippi-voting-chzl/24nat-mississippi-voting-chzl-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-24T19:00:04.913Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
     "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
     "titleZh": "隨著中美貿易休戰的延長，新興市場股票和貨幣上漲",
@@ -3426,7 +3417,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-30T14:08:37.544Z"
+    "pushedAt": "2026-12-30T16:10:05.899Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
@@ -4542,7 +4533,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/nhr4jgrpm?ref=rss",
     "image": "https://cdn.flipso.com/p/nhr4jgrpm_square.jpg",
-    "pushedAt": "2026-12-30T14:09:02.483Z"
+    "pushedAt": "2026-12-30T16:10:30.609Z"
   },
   {
     "id": "https://flipso.com/p/cclbzsj5f",
@@ -6522,7 +6513,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/lv3wdaar6?ref=rss",
     "image": "https://cdn.flipso.com/p/lv3wdaar6_square.jpg",
-    "pushedAt": "2026-12-30T14:07:46.470Z"
+    "pushedAt": "2026-12-30T16:09:16.616Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-29/poland-extends-fuel-price-shield-to-curb-rate-hike-pressure",
@@ -6594,7 +6585,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-29/-need-to-be-in-ai-trade-selectivity-is-key-says-malik-video",
     "image": null,
-    "pushedAt": "2026-12-30T14:06:03.608Z"
+    "pushedAt": "2026-12-30T16:08:26.321Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-29/ionq-to-join-s-p-midcap-400-index-xerox-rallies-video",
@@ -8007,7 +7998,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/ny10u8qhd?ref=rss",
     "image": "https://cdn.flipso.com/p/ny10u8qhd_square.jpg",
-    "pushedAt": "2026-12-30T14:08:12.928Z"
+    "pushedAt": "2026-12-30T16:09:41.192Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-30/why-japan-is-on-investors-radar-for-2027-video",
@@ -8159,8 +8150,8 @@
     "titleZh": "俄羅斯在兩天停火前幾小時襲擊了烏克蘭的電力和供水",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc6ae74c0-ae77-4f7e-af0d-0f4d6af4570c.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-30T14:07:21.682Z"
+    "image": null,
+    "pushedAt": "2026-12-30T16:08:50.907Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-30/pakistan-economy-grows-faster-than-expected-as-recovery-builds",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
     "image": null,
     "pushedAt": "2026-12-30T16:07:58.385Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video",
+    "title": "Record IPO Boom Masks Private Exit Crunch: Freidheim",
+    "titleZh": "創紀錄的IPO繁榮掩蓋了私人退出緊縮：Freidheim",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video",
+    "image": null,
+    "pushedAt": "2026-12-30T16:10:57.609Z"
   }
 ]
