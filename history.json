@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432",
-    "title": "FirstFT: OpenAI’s credit challenges",
-    "titleZh": "FirstFT：OpenAI 的信用挑戰",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-24T05:11:05.649Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
     "title": "U.S. and China Extend Trade Truce to July",
     "titleZh": "美國和中國將貿易休戰期延長至七月",
@@ -2193,7 +2184,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-30T03:32:37.187Z"
+    "pushedAt": "2026-12-30T05:32:22.791Z"
   },
   {
     "id": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872",
@@ -7602,7 +7593,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-29/shopify-rebounds-to-fresh-record-high-on-ai-shopping-optimism",
     "image": null,
-    "pushedAt": "2026-12-30T03:32:10.385Z"
+    "pushedAt": "2026-12-30T05:31:56.559Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
@@ -7818,7 +7809,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T03:31:43.129Z"
+    "pushedAt": "2026-12-30T05:31:29.823Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-29/a-key-question-for-markets-in-2027",
@@ -8169,7 +8160,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/29/the-thorny-politics-of-americas-strike-on-cuba",
     "image": null,
-    "pushedAt": "2026-12-30T03:30:21.773Z"
+    "pushedAt": "2026-12-30T05:31:03.017Z"
   },
   {
     "id": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/eaz29fchw?ref=rss",
     "image": null,
     "pushedAt": "2026-12-30T05:17:11.804Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+    "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
+    "titleZh": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+    "image": null,
+    "pushedAt": "2026-12-30T05:32:51.130Z"
   }
 ]
