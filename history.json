@@ -1,95 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-    "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
-    "titleZh": "出於安全考慮，Hochul 否決了插入式太陽能法案",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-plugin-solar-veto-gvkw/20biz-plugin-solar-veto-gvkw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-26T09:23:17.509Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-23/uruguay-hikes-key-rate-to-6-25-amid-above-target-inflation",
-    "title": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
-    "titleZh": "通膨率高於目標 烏拉圭將關鍵利率上調至 6.25%",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/uruguay-hikes-key-rate-to-6-25-amid-above-target-inflation",
-    "image": null,
-    "pushedAt": "2026-12-24T21:59:07.490Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-23/daymond-john-kerim-kfuri-on-supply-chain-management-video",
-    "title": "Daymond John & Kerim Kfuri on Supply Chain Management",
-    "titleZh": "Daymond John 與 Kerim Kfuri 談供應鏈管理",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/daymond-john-kerim-kfuri-on-supply-chain-management-video",
-    "image": null,
-    "pushedAt": "2026-12-24T20:09:58.466Z"
-  },
-  {
-    "id": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
-    "title": "US and China agree 6-month extension to trade truce",
-    "titleZh": "中美同意將貿易休戰期延長六個月",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-30T04:48:42.798Z"
-  },
-  {
-    "id": "https://www.ft.com/content/792123f1-faab-4387-8656-5401698651f7",
-    "title": "India’s Christians complain of rising threats",
-    "titleZh": "印度基督徒抱怨威脅不斷增加",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/792123f1-faab-4387-8656-5401698651f7?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-24T04:01:18.863Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
-    "title": "A Deadly Virus Nears a Megacity",
-    "titleZh": "致命病毒逼近大城市",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/21int-theworld-ebola-city-promo/21int-theworld-ebola-city-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-24T08:08:49.512Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-23/massachusetts-opts-into-trump-s-school-choice-program-on-a-lag",
-    "title": "Massachusetts Opts Into Trump School Choice Program on a Lag",
-    "titleZh": "馬薩諸塞州選擇加入川普的擇校計畫落後",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/massachusetts-opts-into-trump-s-school-choice-program-on-a-lag",
-    "image": null,
-    "pushedAt": "2026-12-24T04:03:21.098Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
-    "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
-    "titleZh": "馬可·盧比奧 (Marco Rubio) 的捐助者預計 2028 年將開啟，JD 萬斯 (JD Vance) 舉步維艱",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
-    "image": "https://static01.nyt.com/images/2026/12/23/us/23pol-rubio-vance/23pol-rubio-vance-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-24T16:20:40.603Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html",
-    "title": "Trump’s Hunt for Immigrant Voter Fraud Slows After Election",
-    "titleZh": "川普對移民選民欺詐的追捕行動在選舉後放緩",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html",
-    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-noncitizen-voters-kpqb/23dc-noncitizen-voters-kpqb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-24T10:17:41.743Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-    "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
-    "titleZh": "SpaceX 因未經授權使用無人機而在烏克蘭限制 Starlink",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-spacex-ukraine-vgtw/23biz-spacex-ukraine-vgtw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T04:49:08.799Z"
-  },
-  {
     "id": "https://flipso.com/p/9qdml0t5t",
     "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
     "titleZh": "對 20 世紀 80 年代播放聖誕歌曲的微型晶片進行逆向工程",
@@ -3327,7 +3237,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/BIZ-WHEELS-STICK-vid-cover-02-zkbq/BIZ-WHEELS-STICK-vid-cover-02-zkbq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T03:05:01.618Z"
+    "pushedAt": "2026-12-30T05:07:16.303Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
@@ -6900,7 +6810,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
     "image": null,
-    "pushedAt": "2026-12-30T03:04:34.291Z"
+    "pushedAt": "2026-12-30T05:06:49.244Z"
   },
   {
     "id": "https://flipso.com/p/ygwzr7m93",
@@ -6909,7 +6819,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/ygwzr7m93?ref=rss",
     "image": "https://cdn.flipso.com/p/ygwzr7m93_square.jpg",
-    "pushedAt": "2026-12-30T03:05:28.540Z"
+    "pushedAt": "2026-12-30T05:07:43.344Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
@@ -7458,7 +7368,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-attack-law-kmwc/29int-cuba-live-attack-law-kmwc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T03:04:06.672Z"
+    "pushedAt": "2026-12-30T05:06:22.523Z"
   },
   {
     "id": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030",
@@ -8998,5 +8908,95 @@
     "url": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/OakArticle-6b2bd128-2-mfqt/OakArticle-6b2bd128-2-mfqt-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-30T05:05:54.855Z"
+  },
+  {
+    "id": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b",
+    "title": "Five simple ways to reset your finances in 2027",
+    "titleZh": "Five simple ways to reset your finances in 2027",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-30T05:08:10.912Z"
+  },
+  {
+    "id": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46",
+    "title": "Trump is ravaging the Cuban economy — and making it more reliant on the US",
+    "titleZh": "Trump is ravaging the Cuban economy — and making it more reliant on the US",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-30T05:08:15.344Z"
+  },
+  {
+    "id": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5",
+    "title": "Rubio and the political perils of Trump’s Cuba offensive",
+    "titleZh": "Rubio and the political perils of Trump’s Cuba offensive",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-30T05:08:19.752Z"
+  },
+  {
+    "id": "https://www.ft.com/content/b6597783-bfbc-488f-92eb-15402e25ee94",
+    "title": "Northern Ireland’s fast-ageing population to further strain public finances",
+    "titleZh": "Northern Ireland’s fast-ageing population to further strain public finances",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/b6597783-bfbc-488f-92eb-15402e25ee94?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-30T05:08:24.164Z"
+  },
+  {
+    "id": "https://www.ft.com/content/4273f5ee-c59a-4f30-97b0-cd350a49bca1",
+    "title": "Inside Ura, Miami’s $20,000 omakase club",
+    "titleZh": "Inside Ura, Miami’s $20,000 omakase club",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/4273f5ee-c59a-4f30-97b0-cd350a49bca1",
+    "image": null,
+    "pushedAt": "2026-12-30T05:08:28.628Z"
+  },
+  {
+    "id": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee",
+    "title": "Wild swings in metals markets leave traders bracing for turbulence ahead",
+    "titleZh": "Wild swings in metals markets leave traders bracing for turbulence ahead",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-30T05:08:32.660Z"
+  },
+  {
+    "id": "https://www.ft.com/content/b5b01857-c13d-464b-b349-e8e319f2cb59",
+    "title": "What will you be drinking in 2027?",
+    "titleZh": "What will you be drinking in 2027?",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/b5b01857-c13d-464b-b349-e8e319f2cb59",
+    "image": null,
+    "pushedAt": "2026-12-30T05:08:36.890Z"
+  },
+  {
+    "id": "https://www.ft.com/content/3fbca8b1-aae7-4d22-af0d-9f4818f678c3",
+    "title": "Is bigger always better in policing?",
+    "titleZh": "Is bigger always better in policing?",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/3fbca8b1-aae7-4d22-af0d-9f4818f678c3?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-30T05:08:41.172Z"
+  },
+  {
+    "id": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd",
+    "title": "Europe struggles to secure place at talks on Russia-Ukraine war",
+    "titleZh": "Europe struggles to secure place at talks on Russia-Ukraine war",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-30T05:08:45.708Z"
+  },
+  {
+    "id": "https://www.ft.com/content/97a895dd-7798-4dcc-a79c-ec5b31f27af4",
+    "title": "Labour rediscovers its appetite for private finance",
+    "titleZh": "Labour rediscovers its appetite for private finance",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/97a895dd-7798-4dcc-a79c-ec5b31f27af4?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-30T05:08:50.007Z"
   }
 ]
