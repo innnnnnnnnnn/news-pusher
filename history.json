@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-    "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
-    "titleZh": "英國警方警告毒品強姦網絡的“全球威脅”",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-uk-drug-rape-01-wgmf/21int-uk-drug-rape-01-wgmf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-24T08:58:28.901Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
     "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
     "titleZh": "印度新規導致 Meta 刪除 540 萬則社群媒體貼文",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/leaders/2026/12/30/taxing-is-hard-even-in-china",
     "image": null,
     "pushedAt": "2026-12-30T12:18:40.092Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+    "title": "The Fed, A.I. and Other Big Questions for 2027",
+    "titleZh": "聯準會、A.I.以及 2027 年的其他重大議題",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30db-questions-2027-trade-cgfq/30db-questions-2027-trade-cgfq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T12:19:10.219Z"
   }
 ]
