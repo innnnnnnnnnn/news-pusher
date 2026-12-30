@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html",
-    "title": "Clint Eastwood’s Complicated Legacy Culminated in ‘Unforgiven’",
-    "titleZh": "克林伊斯威特複雜的遺產在《不可饒恕》中達到頂峰",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html",
-    "image": null,
-    "pushedAt": "2026-12-24T10:21:55.915Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
     "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
     "titleZh": "通膨數據為聯準會利率路徑提供線索，金價維持上漲",
@@ -4749,7 +4740,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-30T05:17:41.192Z"
+    "pushedAt": "2026-12-30T07:27:54.570Z"
   },
   {
     "id": "https://www.ft.com/content/03316b8a-8f30-417f-ad5f-610ff50f210f",
@@ -6279,7 +6270,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-theworld-nl-top-clvh/29int-theworld-nl-top-clvh-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-30T05:18:08.734Z"
+    "pushedAt": "2026-12-30T07:28:18.851Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/uk-house-prices-end-2026-with-another-decline-nationwide-says",
     "image": null,
     "pushedAt": "2026-12-30T07:22:08.715Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-30/cupid-stock-plunges-26-as-india-derivatives-debut-spurs-bearish-bets",
+    "title": "Cupid Stock Plunges 26% as India Derivatives Debut Spurs Bearish Bets",
+    "titleZh": "印度衍生性商品首次亮相引發看跌押注，丘比特股價暴跌 26%",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/cupid-stock-plunges-26-as-india-derivatives-debut-spurs-bearish-bets",
+    "image": null,
+    "pushedAt": "2026-12-30T07:28:47.828Z"
   }
 ]
