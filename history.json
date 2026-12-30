@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
-    "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
-    "titleZh": "印度新規導致 Meta 刪除 540 萬則社群媒體貼文",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
-    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-india-censorship-photo2-flpk/21int-india-censorship-photo2-flpk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-24T08:58:52.771Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video",
     "title": "Nissan Jumps on Reports of Honda Merger Talk",
     "titleZh": "本田合併傳聞通報導致日產股價上漲",
@@ -5919,7 +5910,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/xo8emsc9r?ref=rss",
     "image": "https://cdn.flipso.com/p/xo8emsc9r_square.jpg",
-    "pushedAt": "2026-12-30T10:16:21.629Z"
+    "pushedAt": "2026-12-30T12:32:47.803Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
@@ -7251,7 +7242,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-29/cyber-risks-weigh-on-bank-stocks-for-2027-video",
     "image": null,
-    "pushedAt": "2026-12-30T10:17:09.831Z"
+    "pushedAt": "2026-12-30T12:33:39.051Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-29/russia-mulls-cuts-to-trillions-of-rubles-in-refinery-payouts",
@@ -7935,7 +7926,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F35ff1c98-a389-4e50-925c-81aefd36467b.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-30T10:17:58.277Z"
+    "pushedAt": "2026-12-30T12:34:05.119Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
@@ -7944,7 +7935,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-injured-man1-qgmk/29int-cuba-live-injured-man1-qgmk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T10:18:22.625Z"
+    "pushedAt": "2026-12-30T12:34:30.934Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit",
@@ -8034,7 +8025,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand",
     "image": null,
-    "pushedAt": "2026-12-30T10:16:45.838Z"
+    "pushedAt": "2026-12-30T12:33:13.089Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-30/trump-suggests-iran-may-be-source-of-cuba-weapons-tech",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30db-questions-2027-trade-cgfq/30db-questions-2027-trade-cgfq-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-30T12:19:10.219Z"
+  },
+  {
+    "id": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413",
+    "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+    "titleZh": "古巴總統表示，美國襲擊後他不會“跪在帝國面前”",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd428b770-9fa4-4aad-97ef-a96b0c415992.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-30T12:34:59.564Z"
   }
 ]
