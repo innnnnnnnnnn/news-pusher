@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c",
-    "title": "Slow medical evacuations from Gaza leave many Palestinians at risk of dying",
-    "titleZh": "加薩醫療後送緩慢導致許多巴勒斯坦人面臨死亡風險",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-24T19:11:45.295Z"
-  },
-  {
-    "id": "https://www.ft.com/content/451786a5-da02-4384-aa60-fe2f7ac84bba",
-    "title": "Britain’s grid operator pays the price for unrealistic green targets",
-    "titleZh": "英國電網營運商為不切實際的綠色目標付出代價",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/451786a5-da02-4384-aa60-fe2f7ac84bba?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-25T04:59:34.690Z"
-  },
-  {
     "id": "https://www.ft.com/video/8292ff92-5ed6-4f0d-8a86-1b91a4e5c805",
     "title": "The SpaceX moonshot | FT Film",
     "titleZh": "SpaceX 登月計畫 |金融時報薄膜",
@@ -7619,8 +7601,8 @@
     "titleZh": "FBI 調查谷歌最先進的人工智慧模型被盜事件",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0bca6b22-6b55-49b8-845f-84caece9698e.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-30T09:26:03.619Z"
+    "image": null,
+    "pushedAt": "2026-12-30T11:44:26.722Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
@@ -8574,7 +8556,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/cupid-stock-plunges-26-as-india-derivatives-debut-spurs-bearish-bets",
     "image": null,
-    "pushedAt": "2026-12-30T09:25:15.009Z"
+    "pushedAt": "2026-12-30T11:44:01.494Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-30/south-africa-needs-another-715-million-for-student-funding",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html",
     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/xxthemorning-year-in-photos-TOP-pbgw/xxthemorning-year-in-photos-TOP-pbgw-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-30T11:43:32.838Z"
+  },
+  {
+    "id": "https://www.ft.com/content/a6081b4c-8b71-4a38-b1d6-4525a47da41d",
+    "title": "Denise Coates payout rises to £275mn even as Bet365 growth stalls",
+    "titleZh": "儘管 Bet365 成長停滯，丹尼斯·科茨 (Denise Coates) 的支出仍增至 2.75 億英鎊",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/a6081b4c-8b71-4a38-b1d6-4525a47da41d?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5863927b-6379-4817-96ff-abff1bed5446.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-30T11:44:56.447Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-30/2027-to-be-good-perhaps-not-great-for-investors-mahn-video",
+    "title": "2027 to Be Good, Perhaps Not Great for Investors, Hennion & Walsh CIO Says",
+    "titleZh": "Hennion & Walsh 資訊長表示，2027 年對投資者來說是美好的一年，但也許不是很好",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/2027-to-be-good-perhaps-not-great-for-investors-mahn-video",
+    "image": null,
+    "pushedAt": "2026-12-30T11:45:00.106Z"
   }
 ]
