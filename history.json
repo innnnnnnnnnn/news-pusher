@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-23/us-durable-goods-manufacturing-is-now-expanding-in-49-states",
-    "title": "US Durable Goods Manufacturing Is Now Expanding in 49 States",
-    "titleZh": "美國耐久財製造現已擴展到 49 個州",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-durable-goods-manufacturing-is-now-expanding-in-49-states",
-    "image": null,
-    "pushedAt": "2026-12-24T18:09:05.531Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
     "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
     "titleZh": "英美資源集團智利礦場因安全問題面臨無限期停工",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
     "image": null,
     "pushedAt": "2026-12-30T04:47:43.904Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+    "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+    "titleZh": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T05:02:08.328Z"
   }
 ]
