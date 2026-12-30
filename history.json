@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e20e0cdf-cf60-4051-838c-ab021cd88c86",
-    "title": "Winemaker Dermot Sugrue: ‘We need to get better at selling English wine’",
-    "titleZh": "釀酒師 Dermot Sugrue：“我們需要更好地銷售英國葡萄酒”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e20e0cdf-cf60-4051-838c-ab021cd88c86",
-    "image": null,
-    "pushedAt": "2026-12-26T05:33:31.186Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-    "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-    "titleZh": "俄羅斯與伊朗武器交易中心的億萬富翁",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-russia-weapons-01-pqzt/15int-russia-weapons-01-pqzt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-24T14:51:42.861Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-24/us-stock-futures-today-coinbase-mp-materials-usa-rare-earth",
-    "title": "US Stock Futures Today: Coinbase, MP Materials, USA Rare Earth",
-    "titleZh": "今日美國股票期貨：Coinbase、MP Materials、美國稀土",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/us-stock-futures-today-coinbase-mp-materials-usa-rare-earth",
-    "image": null,
-    "pushedAt": "2026-12-24T16:46:53.850Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
     "title": "The Irreplaceable Eyewitness",
     "titleZh": "無可取代的目擊者",
@@ -6468,7 +6441,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/7ctz7561x?ref=rss",
     "image": "https://cdn.flipso.com/p/7ctz7561x_square.jpg",
-    "pushedAt": "2026-12-30T14:47:33.615Z"
+    "pushedAt": "2026-12-30T17:09:19.409Z"
   },
   {
     "id": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
     "image": null,
     "pushedAt": "2026-12-30T17:00:50.989Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html",
+    "title": "Young Cuban Americans Have Mixed Feelings About the U.S. Attack",
+    "titleZh": "年輕的古巴裔美國人對美國的攻擊有著複雜的感受",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html",
+    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-young-cubans-1-lgqk/29nat-young-cubans-1-lgqk-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T17:09:44.718Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
+    "title": "12 Trend Predictions for Life in 2027",
+    "titleZh": "2027 年 12 個生活趨勢預測",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
+    "image": null,
+    "pushedAt": "2026-12-30T17:09:49.044Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
+    "title": "Searching for Meaning in a ‘Biological Age Test’",
+    "titleZh": "在“生物年齡測試”中尋找意義",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
+    "image": "https://static01.nyt.com/images/2026/10/08/multimedia/00SCI-BIO-TEST-FOLO-stillpromo/00SCI-BIO-TEST-FOLO-stillpromo-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T17:09:52.863Z"
   }
 ]
