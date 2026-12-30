@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-    "title": "U.S. and China Extend Trade Truce to July",
-    "titleZh": "美國和中國將貿易休戰期延長至七月",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T04:12:13.041Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
     "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
     "titleZh": "SK 海力士將向人工智慧、半導體基金投資 100 億美元",
@@ -5595,7 +5586,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28db-anthropic-ipo-ptwk/28db-anthropic-ipo-ptwk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T03:49:03.282Z"
+    "pushedAt": "2026-12-30T05:44:30.372Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
     "image": null,
     "pushedAt": "2026-12-30T05:32:51.130Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention",
+    "title": "Yen’s Sudden Spike Puts Traders on Alert for Intervention",
+    "titleZh": "Yen’s Sudden Spike Puts Traders on Alert for Intervention",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention",
+    "image": null,
+    "pushedAt": "2026-12-30T05:44:58.093Z"
   }
 ]
