@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/9qdml0t5t",
-    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
-    "titleZh": "對 20 世紀 80 年代播放聖誕歌曲的微型晶片進行逆向工程",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/9qdml0t5t?ref=rss",
-    "image": "https://cdn.flipso.com/p/9qdml0t5t_square.jpg",
-    "pushedAt": "2026-12-26T14:18:44.532Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html",
-    "title": "‘Education Is Better Than Eating’",
-    "titleZh": "“教育勝於吃飯”",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html",
-    "image": "https://static01.nyt.com/images/2026/12/23/opinion/23kristof-education/23kristof-education-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-24T04:49:20.453Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-23/hello-kitty-maker-bets-big-on-movies-and-games-video",
-    "title": "Hello Kitty Maker Bets Big on Movies and Games",
-    "titleZh": "Hello Kitty Maker 在電影和遊戲上投入巨資",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-23/hello-kitty-maker-bets-big-on-movies-and-games-video",
-    "image": null,
-    "pushedAt": "2026-12-24T21:02:53.383Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video",
     "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
     "titleZh": "摩根士丹利 Entwistle 預測，股市到 2027 年底將大幅上漲",
@@ -8998,5 +8971,32 @@
     "url": "https://www.ft.com/content/97a895dd-7798-4dcc-a79c-ec5b31f27af4?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-30T05:08:50.007Z"
+  },
+  {
+    "id": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
+    "title": "US and China agree 6-month extension to trade truce",
+    "titleZh": "US and China agree 6-month extension to trade truce",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-30T05:09:20.514Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+    "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+    "titleZh": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-spacex-ukraine-vgtw/23biz-spacex-ukraine-vgtw-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T05:09:24.968Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-30/panama-president-pushes-back-on-trump-s-canal-remark-video",
+    "title": "Panama President Pushes Back on Trump's Canal Remark (Video)",
+    "titleZh": "Panama President Pushes Back on Trump's Canal Remark (Video)",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/panama-president-pushes-back-on-trump-s-canal-remark-video",
+    "image": null,
+    "pushedAt": "2026-12-30T05:09:27.966Z"
   }
 ]
