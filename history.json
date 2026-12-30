@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1i04e6",
-    "title": "Bloomberg News Now",
-    "titleZh": "彭博新聞現在",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1i04e6",
-    "image": null,
-    "pushedAt": "2026-12-24T13:54:55.181Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
     "title": "Google Bets on AI Chips With Search Revenue Under Pressure",
     "titleZh": "谷歌押注人工智慧晶片 搜尋收入承壓",
@@ -5100,7 +5091,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/w160os4it?ref=rss",
     "image": "https://cdn.flipso.com/p/w160os4it_square.jpg",
-    "pushedAt": "2026-12-30T14:29:58.807Z"
+    "pushedAt": "2026-12-30T16:49:34.955Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
@@ -5424,7 +5415,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-Guantanamo-explainer-vzmq/28int-cuba-live-Guantanamo-explainer-vzmq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T14:30:24.399Z"
+    "pushedAt": "2026-12-30T16:50:00.015Z"
   },
   {
     "id": "https://www.ft.com/content/9a76f9fb-48b5-483c-b9ee-180e1e4322c1",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-30/cftc-clarity-to-fuel-prediction-market-growth-video",
     "image": null,
     "pushedAt": "2026-12-30T16:49:07.279Z"
+  },
+  {
+    "id": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080",
+    "title": "OpenAI Foundation beats time target for $1bn grant commitments",
+    "titleZh": "OpenAI 基金會超額完成了 10 億美元撥款承諾的時間目標",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8309022d-c04a-4092-82d3-4c8787aba72c.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-30T16:50:29.620Z"
   }
 ]
