@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/2f9714e9-1846-4fd9-a1f8-8742d5795fdf",
-    "title": "What 48 cathedrals tell us about the state of our faith",
-    "titleZh": "48 座大教堂告訴我們什麼關於我們的信仰狀況",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/2f9714e9-1846-4fd9-a1f8-8742d5795fdf",
-    "image": null,
-    "pushedAt": "2026-12-25T10:18:35.146Z"
-  },
-  {
-    "id": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-    "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
-    "titleZh": "儘管人工智慧支出蓬勃發展，華爾街股票回購仍創下 1.2 兆美元的紀錄",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-    "image": null,
-    "pushedAt": "2026-12-26T05:43:37.753Z"
-  },
-  {
     "id": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4",
     "title": "Trump family crypto ventures hard hit in digital assets slump",
     "titleZh": "川普家族的加密企業在數位資產暴跌中遭受重創",
@@ -2067,7 +2049,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
     "image": "https://static01.nyt.com/images/2026/12/23/business/00ai-agents/00ai-agents-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T09:00:38.626Z"
+    "pushedAt": "2026-12-30T11:04:09.035Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
@@ -7944,7 +7926,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026",
     "image": null,
-    "pushedAt": "2026-12-30T08:59:25.437Z"
+    "pushedAt": "2026-12-30T11:03:20.530Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
@@ -7953,7 +7935,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-uae-trump-gkbc/23biz-uae-trump-gkbc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T08:59:49.965Z"
+    "pushedAt": "2026-12-30T11:03:45.106Z"
   },
   {
     "id": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9",
@@ -8313,7 +8295,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b45dadd4-3830-44a9-9be7-10f61fcddcd0?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-30T09:01:03.244Z"
+    "pushedAt": "2026-12-30T11:04:33.249Z"
   },
   {
     "id": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b",
@@ -8321,8 +8303,8 @@
     "titleZh": "How software groups are gearing up for the AI era",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8d787362-e4e1-4c6e-8d29-866e15d2c28e.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-30T09:01:27.874Z"
+    "image": null,
+    "pushedAt": "2026-12-30T11:04:57.109Z"
   },
   {
     "id": "https://www.ft.com/content/aadc4c20-fd59-4250-8e6b-76a6b52c15f6",
@@ -8331,7 +8313,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/aadc4c20-fd59-4250-8e6b-76a6b52c15f6?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-30T09:02:16.528Z"
+    "pushedAt": "2026-12-30T11:05:21.119Z"
   },
   {
     "id": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/features/2026-12-30/how-wealthy-investors-protect-their-money-from-calls-to-tax-the-rich",
     "image": null,
     "pushedAt": "2026-12-30T11:02:52.991Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
+    "title": "California Should Act to Protect Americans From A.I.",
+    "titleZh": "加州應該採取行動保護美國人免受人工智慧侵害",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
+    "image": "https://static01.nyt.com/images/2026/12/30/opinion/30AIsafety-editorial/30AIsafety-editorial-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T11:05:47.928Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+    "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+    "titleZh": "我談判了川普剛搞砸的交易。這就是他這麼做的原因。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+    "image": "https://static01.nyt.com/images/2027/01/03/multimedia/30rhodes1-vtlj/30rhodes1-vtlj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T11:05:54.489Z"
   }
 ]
