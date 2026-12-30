@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
-    "title": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
-    "titleZh": "要了解人工智慧在 2026 年的飛躍，請觀看它玩這些遊戲",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
-    "image": null,
-    "pushedAt": "2026-12-24T23:09:45.804Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
     "title": "Are We Starting to Talk Like Chatbots?",
     "titleZh": "我們開始像聊天機器人一樣說話嗎？",
@@ -1653,7 +1644,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
     "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2026-12-30T13:58:59.484Z"
+    "pushedAt": "2026-12-30T15:59:22.176Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
@@ -6531,7 +6522,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-gold-2026-promo/00int-gold-2026-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T14:00:14.597Z"
+    "pushedAt": "2026-12-30T16:01:01.188Z"
   },
   {
     "id": "https://flipso.com/p/lv3wdaar6",
@@ -7088,8 +7079,8 @@
     "titleZh": "開雲集團執行長在 Gucci 活動上表示，頂級奢侈品客戶“一定是患有某種疾病”",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Feaf5516f-c6a6-4727-b7e1-b9ec1e4b1b49.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-30T13:59:49.748Z"
+    "image": null,
+    "pushedAt": "2026-12-30T16:00:35.912Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
@@ -8493,7 +8484,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/e2ae6b2b-227f-4280-964f-a90ed652b7c6",
     "image": null,
-    "pushedAt": "2026-12-30T14:01:10.688Z"
+    "pushedAt": "2026-12-30T16:03:05.414Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-30/coreweave-prepares-for-another-dizzying-year-in-ai-demand",
@@ -8502,7 +8493,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/coreweave-prepares-for-another-dizzying-year-in-ai-demand",
     "image": null,
-    "pushedAt": "2026-12-30T14:02:00.783Z"
+    "pushedAt": "2026-12-30T16:03:30.708Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs",
@@ -8655,7 +8646,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-30/trump-administration-faces-mounting-criticism-on-cuba-video",
     "image": null,
-    "pushedAt": "2026-12-30T14:00:42.088Z"
+    "pushedAt": "2026-12-30T16:02:40.289Z"
   },
   {
     "id": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/the-k-comes-for-corporate-america",
     "image": null,
     "pushedAt": "2026-12-30T15:56:47.058Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-30/palo-alto-anthropic-and-nrg-all-rise-video",
+    "title": "Palo Alto, Anthropic, and NRG All Rise",
+    "titleZh": "Palo Alto、Anthropic 和 NRG 均崛起",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/palo-alto-anthropic-and-nrg-all-rise-video",
+    "image": null,
+    "pushedAt": "2026-12-30T16:03:58.522Z"
   }
 ]
