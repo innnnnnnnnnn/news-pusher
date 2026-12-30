@@ -1,41 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021",
-    "title": "Hark! The Markangel Carney sings",
-    "titleZh": "全球貿易：耶穌誕生的故事",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-30T05:23:54.780Z"
-  },
-  {
-    "id": "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007",
-    "title": "Inside Moderna’s cancer vaccine factory",
-    "titleZh": "Moderna 癌症疫苗工廠內部",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F36f8fea0-218d-4cc8-a647-fed40e3d637d.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-25T04:54:56.336Z"
-  },
-  {
-    "id": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def",
-    "title": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
-    "titleZh": "中國對小型噴射發動機的出口限制懲罰了烏克蘭的戰爭努力",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-30T05:25:14.609Z"
-  },
-  {
-    "id": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6",
-    "title": "Democrats acquire the ‘Jesus-speak secret sauce’",
-    "titleZh": "民主黨獲得了“耶穌講的秘方”",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8b4d4e1c-5288-4605-b8db-15a19a8c1e61.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-25T04:56:11.453Z"
-  },
-  {
     "id": "https://www.ft.com/content/8a4c8c75-318d-418b-99e5-7bea57f635ce",
     "title": "Climate change cost London’s economy £2.5bn this summer",
     "titleZh": "今年夏天氣候變遷對倫敦經濟造成了 25 億英鎊的損失",
@@ -8998,5 +8962,41 @@
     "url": "https://www.economist.com/leaders/2026/12/30/an-ai-chernobyl-looks-horrifyingly-plausible",
     "image": null,
     "pushedAt": "2026-12-30T11:12:14.982Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
+    "title": "In praise of pessimistic newspapers",
+    "titleZh": "讚揚悲觀的報紙",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
+    "image": null,
+    "pushedAt": "2026-12-30T11:23:48.692Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+    "title": "Which stock markets did best in 2026?",
+    "titleZh": "2026 年哪些股票市場表現最好？",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
+    "image": null,
+    "pushedAt": "2026-12-30T11:23:52.220Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage",
+    "title": "China’s modest tax reform reveals a worrying lack of fiscal courage",
+    "titleZh": "中國溫和的稅制改革暴露出令人擔憂的財政勇氣缺乏",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage",
+    "image": null,
+    "pushedAt": "2026-12-30T11:23:58.632Z"
+  },
+  {
+    "id": "https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics",
+    "title": "On the hunt for AI in productivity statistics",
+    "titleZh": "在生產力統計中尋找人工智慧",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics",
+    "image": null,
+    "pushedAt": "2026-12-30T11:24:02.564Z"
   }
 ]
