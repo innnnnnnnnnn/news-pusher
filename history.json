@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-24/big-short-s-michael-burry-places-a-bet-on-british-housing-market",
-    "title": "Big Short’s Michael Burry Places a Bet on UK Housing Market",
-    "titleZh": "大空頭的邁克爾·伯里押注英國房地產市場",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/big-short-s-michael-burry-places-a-bet-on-british-housing-market",
-    "image": null,
-    "pushedAt": "2026-12-24T14:41:37.256Z"
-  },
-  {
     "id": "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0",
     "title": "Ben Wallace charged with terrorism by Russian military court",
     "titleZh": "本·華萊士被俄羅斯軍事法庭指控犯有恐怖主義罪",
@@ -7836,7 +7827,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd62cd92e-674a-4744-a211-28d9d62ec689.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-30T13:26:53.872Z"
+    "pushedAt": "2026-12-30T15:28:51.387Z"
   },
   {
     "id": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5",
@@ -7845,7 +7836,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fea1d89bb-fc8a-420f-81c8-be16a970f4f1.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-30T13:27:19.799Z"
+    "pushedAt": "2026-12-30T15:29:15.947Z"
   },
   {
     "id": "https://www.ft.com/content/b6597783-bfbc-488f-92eb-15402e25ee94",
@@ -7853,8 +7844,8 @@
     "titleZh": "Northern Ireland’s fast-ageing population to further strain public finances",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b6597783-bfbc-488f-92eb-15402e25ee94?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa30e48c7-1e25-4a9f-a184-ee0166d3e8d8.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-30T13:27:45.083Z"
+    "image": null,
+    "pushedAt": "2026-12-30T15:29:41.304Z"
   },
   {
     "id": "https://www.ft.com/content/4273f5ee-c59a-4f30-97b0-cd350a49bca1",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/cb8ee4e3-2adb-4422-a483-51e46065acb3?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F91aa1c12-789e-4833-9637-5a304f323e69.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-30T15:28:21.814Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+    "titleZh": "馬斯克 (Elon Musk) 如何複製 Anthropic 的 A.I.並被抓住",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T15:30:08.388Z"
   }
 ]
