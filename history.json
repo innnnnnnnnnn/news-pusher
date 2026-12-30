@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
-    "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
-    "titleZh": "隨著油價下跌、量子擔憂緩解，比特幣攀升至 48,000 美元以上",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
-    "image": null,
-    "pushedAt": "2026-12-24T13:46:06.810Z"
-  },
-  {
     "id": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c",
     "title": "Russia and Ukraine largely observe holiday ceasefire",
     "titleZh": "俄羅斯和烏克蘭開始假期停火",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/malaysia-s-umno-delays-decision-on-future-in-anwar-government",
     "image": null,
     "pushedAt": "2026-12-30T16:46:52.919Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+    "title": "Singapore to Bring Criminal Charges Against Megaspeed",
+    "titleZh": "新加坡將對 Megaspeed 提起刑事指控",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24Biz-Singapore-Megaspeed-qkbt/24Biz-Singapore-Megaspeed-qkbt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T16:47:22.089Z"
   }
 ]
