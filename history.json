@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video",
-    "title": "Bloomberg News Now",
-    "titleZh": "彭博新聞現在",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video",
-    "image": null,
-    "pushedAt": "2026-12-24T05:16:27.929Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
     "title": "OpenAI Resumes Use of Experimental AI Under Better Controls",
     "titleZh": "OpenAI 在更嚴格的控制下恢復使用實驗性人工智慧",
@@ -2886,7 +2877,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-30T07:32:55.332Z"
+    "pushedAt": "2026-12-30T09:30:33.978Z"
   },
   {
     "id": "https://www.ft.com/content/65a3f8f4-7419-40f4-bf35-0cf1483f64c3",
@@ -5523,7 +5514,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-global-reax-sub-qlgh/28int-cuba-live-global-reax-sub-qlgh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T07:32:30.913Z"
+    "pushedAt": "2026-12-30T09:28:58.269Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
@@ -6045,7 +6036,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-drones-verified-pgzh/29int-cuba-live-drones-verified-pgzh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T07:30:27.970Z"
+    "pushedAt": "2026-12-30T09:26:56.512Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
@@ -6126,7 +6117,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-global-protests-vid-cover-qplv/28int-cuba-live-global-protests-vid-cover-qplv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T07:31:41.845Z"
+    "pushedAt": "2026-12-30T09:28:09.320Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
@@ -7899,7 +7890,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-activists-qlpv/29int-cuba-live-activists-qlpv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T07:30:52.924Z"
+    "pushedAt": "2026-12-30T09:27:21.113Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
@@ -8043,7 +8034,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video",
     "image": null,
-    "pushedAt": "2026-12-30T07:31:17.265Z"
+    "pushedAt": "2026-12-30T09:27:45.232Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
@@ -8349,7 +8340,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
     "image": null,
-    "pushedAt": "2026-12-30T07:32:06.819Z"
+    "pushedAt": "2026-12-30T09:28:33.622Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
@@ -8998,5 +8989,14 @@
     "url": "https://www.economist.com/asia/2026/12/30/narendra-modis-party-faces-a-challenge-holding-onto-indias-most-populous-state",
     "image": null,
     "pushedAt": "2026-12-30T09:26:29.435Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-s-new-yuan-facility-sees-muted-demand-in-second-tender",
+    "title": "Hong Kong’s New Yuan Facility Sees Muted Demand in Second Tender",
+    "titleZh": "香港新人民幣機制第二輪招標需求疲軟",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-s-new-yuan-facility-sees-muted-demand-in-second-tender",
+    "image": null,
+    "pushedAt": "2026-12-30T09:31:01.292Z"
   }
 ]
