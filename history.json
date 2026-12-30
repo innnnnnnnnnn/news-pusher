@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html",
-    "title": "My Investigation Into This Strange British Christmas Sandwich",
-    "titleZh": "英國人把蘋果碎放在三明治裡，稱之為聖誕節。為什麼？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html",
-    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/24tait-vqkm/24tait-vqkm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-24T22:24:20.817Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video",
-    "title": "Botswana's Diamond Dilemma: What Comes Next?",
-    "titleZh": "波札那的鑽石困境：接下來會發生什麼事？ (影片)",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video",
-    "image": null,
-    "pushedAt": "2026-12-24T10:10:52.102Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
-    "title": "US Says China Trade Truce Extended for Six Months",
-    "titleZh": "美國稱中國貿易休戰期延長六個月",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-24T08:19:05.924Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-24/diverging-outlooks-for-european-equities-in-2027-video",
     "title": "Diverging Outlooks for European Equities in 2027",
     "titleZh": "2027 年歐洲股市的不同前景（影片）",
@@ -5370,7 +5343,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-foreign-ministry-response-jhkm/28int-cuba-live-foreign-ministry-response-jhkm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T11:52:47.741Z"
+    "pushedAt": "2026-12-30T13:50:47.940Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
@@ -8844,7 +8817,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/088b64d3-0010-493e-9626-eecb4b45d060?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-30T11:52:15.711Z"
+    "pushedAt": "2026-12-30T13:49:58.212Z"
   },
   {
     "id": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e",
@@ -8853,7 +8826,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-30T11:52:19.566Z"
+    "pushedAt": "2026-12-30T13:50:23.183Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-30/ecb-s-kocher-says-cutting-deficits-is-key-answer-to-bond-jitters",
@@ -8998,5 +8971,32 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/bmo-s-bond-market-share-hits-20-year-low-amid-hyperscaler-boom",
     "image": null,
     "pushedAt": "2026-12-30T13:40:40.687Z"
+  },
+  {
+    "id": "https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c",
+    "title": "Trump tracker: the latest data on US tariffs, trade and economy",
+    "titleZh": "川普追蹤：美國關稅、貿易和經濟的最新數據",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-30T13:51:13.935Z"
+  },
+  {
+    "id": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e",
+    "title": "Turkey removes Russian missiles in bid to secure US F-35 jets",
+    "titleZh": "土耳其移除俄羅斯飛彈保護美國F-35戰機",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-30T13:51:17.239Z"
+  },
+  {
+    "id": "https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0",
+    "title": "Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal",
+    "titleZh": "日本三井住友集團將以 57 億美元的交易收購印度 Yes Bank",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2026-12-30T13:51:21.903Z"
   }
 ]
