@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
-    "title": "What to Know About Cyberattacks Fueled by A.I. Tools Like Artex",
-    "titleZh": "關於人工智慧引發的網路攻擊需要了解什麼Artex 等工具",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
-    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00dc-artex-top-wqfc/00dc-artex-top-wqfc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-24T09:35:26.925Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
     "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
     "titleZh": "出於安全考慮，Hochul 否決了插入式太陽能法案",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/d49e9f8f-3159-483e-a5cd-5d153d5153c5?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2026-12-30T05:05:22.404Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html",
+    "title": "Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era",
+    "titleZh": "Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/OakArticle-6b2bd128-2-mfqt/OakArticle-6b2bd128-2-mfqt-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T05:05:54.855Z"
   }
 ]
