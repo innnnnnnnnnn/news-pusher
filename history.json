@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/icsjiwv9f",
-    "title": "The Berlin Wall, reconstructed",
-    "titleZh": "重建的柏林圍牆",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/icsjiwv9f?ref=rss",
-    "image": "https://cdn.flipso.com/p/icsjiwv9f_square.jpg",
-    "pushedAt": "2026-12-27T00:03:47.708Z"
-  },
-  {
-    "id": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85",
-    "title": "Embattled asset managers notch up record dealmaking streak",
-    "titleZh": "陷入困境的資產管理公司創下了創紀錄的交易記錄",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-27T06:10:17.501Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
     "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
     "titleZh": "晶片限制令年終漲勢停止，ASML警告短缺風險",
@@ -1851,7 +1833,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-30T19:23:16.389Z"
+    "pushedAt": "2026-12-30T21:25:57.848Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money",
@@ -4488,7 +4470,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
     "image": null,
-    "pushedAt": "2026-12-30T19:22:51.331Z"
+    "pushedAt": "2026-12-30T21:25:31.989Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
@@ -7197,7 +7179,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
     "image": null,
-    "pushedAt": "2026-12-30T19:23:41.371Z"
+    "pushedAt": "2026-12-30T21:26:24.812Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/ex-wilmerhale-lawyer-probed-over-chinese-espionage-allegation",
     "image": null,
     "pushedAt": "2026-12-30T21:17:18.160Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+    "title": "Trump Threatens to Ban U.S. Remittances to Somalia",
+    "titleZh": "川普威脅禁止美國向索馬利亞匯款",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-somalia-1-zckg/30int-somalia-1-zckg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T21:26:52.310Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
+    "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+    "titleZh": "由於人工智慧擔憂加劇，科技股下跌，美國股市連續第三天下跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
+    "image": null,
+    "pushedAt": "2026-12-30T21:26:56.704Z"
   }
 ]
