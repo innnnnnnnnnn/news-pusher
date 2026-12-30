@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
-    "title": "Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf",
-    "titleZh": "托馬斯·L·弗里德曼談海灣地區的“震驚和恐懼”",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
-    "image": null,
-    "pushedAt": "2026-12-25T10:27:30.178Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
     "title": "Singapore to Bring Criminal Charges Against Megaspeed",
     "titleZh": "新加坡將對 Megaspeed 提起刑事指控",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/uber-lyft-suffer-worst-years-since-2022-as-rideshare-tides-turn",
     "image": null,
     "pushedAt": "2026-12-30T16:26:46.245Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
+    "title": "Have You Found These Features in Your Phone’s Web Browser?",
+    "titleZh": "您在手機的網路瀏覽器中發現了這些功能嗎？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
+    "image": "https://static01.nyt.com/images/2026/12/28/technology/personaltech/31BIZ-TECHTIP-TOP/23BIZ-TECHTIP-TOP-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T16:27:15.076Z"
   }
 ]
