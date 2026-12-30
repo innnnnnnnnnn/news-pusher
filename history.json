@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
-    "title": "A Stunning Report About How Anthropic Really Works",
-    "titleZh": "關於人類如何真正運作的令人驚訝的報告",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
-    "image": null,
-    "pushedAt": "2026-12-24T01:24:46.203Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-23/devon-ordered-to-pay-50-million-in-permian-wastewater-dispute",
     "title": "Devon Ordered to Pay $50 Million in Permian Wastewater Dispute",
     "titleZh": "德文郡因二疊紀廢水糾紛被判賠償 5,000 萬美元",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats",
     "image": null,
     "pushedAt": "2026-12-30T04:39:42.591Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+    "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+    "titleZh": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-30T04:40:13.902Z"
   }
 ]
