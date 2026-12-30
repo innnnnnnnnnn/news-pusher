@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-    "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-    "titleZh": "巴基斯坦葬禮上自殺式爆炸造成至少21人死亡",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-pakistan-bombing-new1-wcvg/24int-pakistan-bombing-new1-wcvg-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T10:21:06.936Z"
-  },
-  {
     "id": "https://flipso.com/p/6yia0d4f4",
     "title": "Probainognathus: From Bite To Sound",
     "titleZh": "Probainognathus：從咬合到發聲",
@@ -8826,7 +8817,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
     "image": null,
-    "pushedAt": "2026-12-30T20:25:52.195Z"
+    "pushedAt": "2026-12-30T22:41:32.689Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F59374d9e-21c5-456c-b115-4080667420be.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-30T22:41:02.397Z"
+  },
+  {
+    "id": "https://www.ft.com/content/842a22c9-5f6c-45b8-bfcf-2c13a722943b",
+    "title": "Head of ONS and Lloyds chief executive receive New Year honours",
+    "titleZh": "英國國家統計局局長和勞埃德銀行執行長接受新年榮譽",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/842a22c9-5f6c-45b8-bfcf-2c13a722943b?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4554b6c8-7b98-48fa-8a6e-714d1788b954.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-30T22:42:01.498Z"
   }
 ]
