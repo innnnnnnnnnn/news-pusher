@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
-    "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
-    "titleZh": "三菱日聯經紀公司為摩根士丹利設定了更高的收入目標",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
-    "image": null,
-    "pushedAt": "2026-12-25T02:59:59.793Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
     "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
     "titleZh": "巴基斯坦葬禮上自殺式爆炸造成至少21人死亡",
@@ -2913,7 +2904,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-30T20:24:58.030Z"
+    "pushedAt": "2026-12-30T22:40:35.080Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/brookfield-and-cdk-reach-debt-revamp-deal-giving-it-more-time",
     "image": null,
     "pushedAt": "2026-12-30T22:40:06.826Z"
+  },
+  {
+    "id": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7",
+    "title": "US urges companies to accelerate efforts to upgrade encryption",
+    "titleZh": "美國敦促企業加快加密升級力度",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F59374d9e-21c5-456c-b115-4080667420be.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-30T22:41:02.397Z"
   }
 ]
