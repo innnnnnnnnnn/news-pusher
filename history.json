@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/united-states/2026/12/17/why-some-democrats-dont-want-donald-trumps-education-money",
-    "title": "Why some Democrats don’t want Donald Trump’s education money",
-    "titleZh": "為什麼有些民主黨人不想要唐納德·川普的教育經費",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/united-states/2026/12/17/why-some-democrats-dont-want-donald-trumps-education-money",
-    "image": null,
-    "pushedAt": "2026-12-24T15:00:45.848Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-23/opinion-nobody-wants-to-do-an-mba-anymore-video",
     "title": "Nobody Wants to Do an MBA Anymore",
     "titleZh": "沒有人願意再讀 MBA",
@@ -8295,7 +8286,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country",
     "image": null,
-    "pushedAt": "2026-12-30T18:08:55.741Z"
+    "pushedAt": "2026-12-30T20:10:08.793Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-30/trump-administration-faces-mounting-criticism-on-cuba-video",
@@ -8637,7 +8628,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
     "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-spying-gwpm/25dc-spying-gwpm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T18:09:20.921Z"
+    "pushedAt": "2026-12-30T20:10:34.320Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-30/the-k-comes-for-corporate-america",
@@ -8880,7 +8871,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash",
     "image": null,
-    "pushedAt": "2026-12-30T18:09:51.638Z"
+    "pushedAt": "2026-12-30T20:10:59.316Z"
   },
   {
     "id": "https://flipso.com/p/us6frvp94",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/460d59bgs?ref=rss",
     "image": "https://cdn.flipso.com/p/460d59bgs_square.jpg",
     "pushedAt": "2026-12-30T20:09:40.804Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+    "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+    "titleZh": "杜拜航空飛行員因在飛往特拉維夫的航班上遭受襲擊而面臨恐怖主義指控的審判",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-uae-flydubai-hlmf/30int-uae-flydubai-hlmf-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-30T20:11:26.022Z"
   }
 ]
