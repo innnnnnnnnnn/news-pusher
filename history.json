@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-for-the-holidays.html",
-    "title": "Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay",
-    "titleZh": "在海湖莊園的寵愛世界裡，川普將華盛頓的現實拒於門外",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-for-the-holidays.html",
-    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-25T17:25:54.091Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
     "title": "King Charles Warns of A.I. Dangers in Christmas Address",
     "titleZh": "查爾斯國王警告人工智慧聖誕演講中的危險",
@@ -8016,7 +8007,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-31/sunrise-ceo-warns-on-us-china-critical-minerals-feud-video",
     "image": null,
-    "pushedAt": "2026-12-31T10:04:26.772Z"
+    "pushedAt": "2026-12-31T12:03:03.020Z"
   },
   {
     "id": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
@@ -8772,7 +8763,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T10:04:52.367Z"
+    "pushedAt": "2026-12-31T12:03:26.977Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html",
@@ -8781,7 +8772,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00xp-nameless-streets/00xp-nameless-streets-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T10:04:56.688Z"
+    "pushedAt": "2026-12-31T12:03:50.468Z"
   },
   {
     "id": "https://www.economist.com/international/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-31T12:01:46.691Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+    "title": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
+    "titleZh": "Meta 將 Muse 推向前沿，成為人工智慧的下一個重大事件",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+    "image": null,
+    "pushedAt": "2026-12-31T12:04:40.180Z"
   }
 ]
