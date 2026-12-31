@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
-    "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
-    "titleZh": "日本將削減 2 年期債券銷售，增加 2027 財年零售債券",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
-    "image": null,
-    "pushedAt": "2026-12-26T03:26:06.123Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
     "title": "Japan’s Industry Ministry to Get $44 Billion for FY27 Budget",
     "titleZh": "日本產業省將獲得 440 億美元的 27 財年預算",
@@ -5100,7 +5091,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
     "image": null,
-    "pushedAt": "2026-12-31T03:23:08.664Z"
+    "pushedAt": "2026-12-31T05:25:44.028Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-29/south-africa-s-rand-hits-record-correlation-with-gold-prices",
@@ -6090,7 +6081,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
     "image": null,
-    "pushedAt": "2026-12-31T03:23:35.718Z"
+    "pushedAt": "2026-12-31T05:26:07.491Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
@@ -6108,7 +6099,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-theworld-cuba-taiwan-vhcp-promo/30int-theworld-cuba-taiwan-vhcp-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T03:24:47.419Z"
+    "pushedAt": "2026-12-31T05:27:18.398Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
@@ -7224,7 +7215,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/30/modis-party-may-struggle-to-hold-indias-most-populous-state",
     "image": null,
-    "pushedAt": "2026-12-31T03:24:22.750Z"
+    "pushedAt": "2026-12-31T05:26:54.544Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-30/all-the-reasons-the-dollar-kept-its-crown-in-2026",
@@ -8375,8 +8366,8 @@
     "titleZh": "聯準會會議紀要暗示進一步升息後美股下跌",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffec26b34-f95e-43b0-bc31-8a7da6f9cf36.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-31T03:23:59.151Z"
+    "image": null,
+    "pushedAt": "2026-12-31T05:26:31.108Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-30/ex-wilmerhale-lawyer-probed-over-chinese-espionage-allegation",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
     "image": null,
     "pushedAt": "2026-12-31T05:24:52.294Z"
+  },
+  {
+    "id": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066",
+    "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
+    "titleZh": "「筋疲力盡」：對沖基金在人工智慧潰敗中遭受損失",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F16f4fc1c-486b-4bb6-8ca2-a6281537daa9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-31T05:27:45.428Z"
   }
 ]
