@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-    "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
-    "titleZh": "當局稱胡塞武裝攻擊沙烏地阿拉伯首都造成兩人死亡",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-saudi-deaths-photo1-lqgz/26int-saudi-deaths-photo1-lqgz-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T09:45:12.138Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
     "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
     "titleZh": "伊爾汗·奧馬爾移民調查中至少發出 80 張傳票",
@@ -753,7 +744,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
     "image": null,
-    "pushedAt": "2026-12-31T19:50:57.903Z"
+    "pushedAt": "2026-12-31T21:46:04.486Z"
   },
   {
     "id": "https://flipso.com/p/oy8s83udi",
@@ -7530,7 +7521,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fccdc6fdc-93fb-4942-a5e1-31bae68b28dd.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-31T19:51:24.446Z"
+    "pushedAt": "2026-12-31T21:46:30.115Z"
   },
   {
     "id": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487",
@@ -7539,7 +7530,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-31T19:51:50.422Z"
+    "pushedAt": "2026-12-31T21:46:55.295Z"
   },
   {
     "id": "https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5",
@@ -8119,12 +8110,12 @@
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
-    "title": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk",
+    "title": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
     "titleZh": "石油預示風險，新興股將連續第四年上漲",
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
     "image": null,
-    "pushedAt": "2026-12-31T19:20:55.578Z"
+    "pushedAt": "2026-12-31T21:45:39.039Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-31/how-the-us-economy-job-market-and-inflation-look-heading-into-2027",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F28ba8f86-14e7-4ee2-ab13-7cc3ec289c0b.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2026-12-31T21:45:09.379Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+    "title": "Stocks Slide as Oil Surges on Fresh War Worries",
+    "titleZh": "由於新的戰爭擔憂，石油價格飆升，股市下跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+    "image": null,
+    "pushedAt": "2026-12-31T21:47:23.231Z"
   }
 ]
