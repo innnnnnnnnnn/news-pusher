@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363",
-    "title": "Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses",
-    "titleZh": "什葉派民兵威脅美國駐巴格達大使館和伊拉克總理的商業帝國",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-28T05:50:18.870Z"
-  },
-  {
     "id": "https://flipso.com/p/kdps99t1n",
     "title": "We Built the Saturn V",
     "titleZh": "我們建造了土星五號",
@@ -7529,8 +7520,8 @@
     "titleZh": "年度公司測驗",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-31T19:52:15.131Z"
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1b2de536-ee90-4150-bc63-b1e45e64ec63.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-31T21:48:23.083Z"
   },
   {
     "id": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
     "image": null,
     "pushedAt": "2026-12-31T21:47:54.332Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+    "title": "Trump Raises Tariffs on Canadian Cars, Reigniting Trade War",
+    "titleZh": "川普提高加拿大汽車關稅，貿易戰重燃",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-31T21:48:50.792Z"
   }
 ]
