@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/po2w9rlz0",
-    "title": "Favorite Holiday Movies, by Kagians",
-    "titleZh": "最喜歡的節慶電影，作者：Kagians",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/po2w9rlz0?ref=rss",
-    "image": "https://cdn.flipso.com/p/po2w9rlz0_square.jpg",
-    "pushedAt": "2026-12-28T05:24:50.060Z"
-  },
-  {
-    "id": "https://flipso.com/p/jegq8k43p",
-    "title": "Series of failures caused measles epidemic that killed more than 1400 children in…",
-    "titleZh": "一系列失敗導致麻疹流行，造成 1400 多名兒童死亡…",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/jegq8k43p?ref=rss",
-    "image": "https://cdn.flipso.com/p/jegq8k43p_square.jpg",
-    "pushedAt": "2026-12-28T05:25:13.262Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html",
     "title": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
     "titleZh": "福特起訴兩起與一氧化碳外洩有關的死亡事件",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html",
     "image": null,
     "pushedAt": "2026-12-31T11:07:18.282Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+    "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+    "titleZh": "伊朗無人機與美國政治考驗海灣地區的人工智慧野心",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X-v2.jpg",
+    "pushedAt": "2026-12-31T11:07:45.772Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+    "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+    "titleZh": "高昂的住房成本導致多代同堂的生活",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-31T11:07:49.409Z"
   }
 ]
