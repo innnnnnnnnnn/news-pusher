@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
-    "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
-    "titleZh": "強烈、異常溫暖的風暴襲擊美國東北部",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
-    "image": null,
-    "pushedAt": "2026-12-25T18:49:21.140Z"
-  },
-  {
     "id": "https://flipso.com/p/lddvr2i3w",
     "title": "What Histories of States Leave Out",
     "titleZh": "國家歷史遺漏了什麼",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
     "image": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X-v2.png",
     "pushedAt": "2026-12-31T02:35:58.728Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+    "title": "Diesel Prices Dip Below $5 for First Time in Months",
+    "titleZh": "柴油價格數月來首次跌破 5 美元",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24biz-diesel-prices-cphg/24biz-diesel-prices-cphg-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-31T02:36:26.538Z"
   }
 ]
