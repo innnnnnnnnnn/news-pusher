@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/415345c1-1b64-4086-8c7e-31fe4fdd7f81",
-    "title": "Anti-fox hunting MP attacked by fox",
-    "titleZh": "反狐狩獵議員遭狐狸攻擊",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/415345c1-1b64-4086-8c7e-31fe4fdd7f81?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-27T18:57:27.412Z"
-  },
-  {
     "id": "https://www.ft.com/content/22395400-29cc-4c04-acf3-08ece6075473",
     "title": "Foreign universities step up India campus openings",
     "titleZh": "外國大學加大在印度開設分校的力度",
@@ -2508,7 +2499,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28db-anthropic-ipo-ptwk/28db-anthropic-ipo-ptwk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T12:59:47.897Z"
+    "pushedAt": "2026-12-31T15:01:21.412Z"
   },
   {
     "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
@@ -5100,7 +5091,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
     "image": "https://static01.nyt.com/images/2026/12/24/multimedia/cli-newsletter-series1-gqpw/cli-newsletter-series1-gqpw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T13:00:12.052Z"
+    "pushedAt": "2026-12-31T15:01:45.935Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html",
@@ -6027,7 +6018,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/ny10u8qhd?ref=rss",
     "image": "https://cdn.flipso.com/p/ny10u8qhd_square.jpg",
-    "pushedAt": "2026-12-31T13:01:51.819Z"
+    "pushedAt": "2026-12-31T15:02:58.732Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-30/why-japan-is-on-investors-radar-for-2027-video",
@@ -7017,7 +7008,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
     "image": null,
-    "pushedAt": "2026-12-31T13:00:36.711Z"
+    "pushedAt": "2026-12-31T15:02:09.885Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video",
@@ -7512,7 +7503,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-encryption-tmkq/30dc-encryption-tmkq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T12:58:53.756Z"
+    "pushedAt": "2026-12-31T15:00:56.901Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
@@ -7872,7 +7863,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3537038f-0188-4e52-82f5-fb3ec713397b.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-31T13:01:27.946Z"
+    "pushedAt": "2026-12-31T15:02:34.228Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-31/china-extends-tariff-relief-on-canada-under-deal-with-carney",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-31/dan-ives-sees-markets-mispricing-tech-opportunities-video",
     "image": null,
     "pushedAt": "2026-12-31T15:00:29.758Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-31/ms-ad-seeks-30-fold-increase-in-japan-private-credit-investment",
+    "title": "MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment",
+    "titleZh": "MS&AD 尋求將日本私人信貸投資增加 30 倍",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/ms-ad-seeks-30-fold-increase-in-japan-private-credit-investment",
+    "image": null,
+    "pushedAt": "2026-12-31T15:03:24.765Z"
   }
 ]
