@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html",
-    "title": "Trump Is Helping Exactly One Type of Struggling American",
-    "titleZh": "川普正在幫助一類陷入困境的美國人",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html",
-    "image": "https://static01.nyt.com/images/2026/12/25/opinion/25grunwald-George/25grunwald-George-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-25T19:27:17.401Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
     "title": "‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.",
     "titleZh": "《哈利波特》曾經是魔法。現在這是一個兩難的境地。",
@@ -8556,7 +8547,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/31/opinion/strait-of-hormuz-economy-oil-prices.html",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29brew-wzmb/29brew-wzmb-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T08:14:16.689Z"
+    "pushedAt": "2026-12-31T10:14:15.683Z"
   },
   {
     "id": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf",
@@ -8565,7 +8556,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf",
     "image": null,
-    "pushedAt": "2026-12-31T08:14:40.010Z"
+    "pushedAt": "2026-12-31T10:14:39.056Z"
   },
   {
     "id": "https://www.ft.com/content/2aaffb47-efd1-45f4-ba46-36ed8a76c866",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-31/top-africa-water-firm-sees-cyber-attacks-as-biggest-risk",
     "image": null,
     "pushedAt": "2026-12-31T10:11:48.932Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-31/europe-is-importing-lng-at-record-levels-to-ease-supply-concerns",
+    "title": "Europe Is Importing LNG at Record Levels to Ease Supply Concerns",
+    "titleZh": "歐洲正在以創紀錄的水平進口液化天然氣，以緩解供應擔憂",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/europe-is-importing-lng-at-record-levels-to-ease-supply-concerns",
+    "image": null,
+    "pushedAt": "2026-12-31T10:15:04.237Z"
   }
 ]
