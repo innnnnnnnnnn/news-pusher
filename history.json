@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
-    "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
-    "titleZh": "囊中羞澀的英國人轉向節禮日銷售必需品",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
-    "image": null,
-    "pushedAt": "2026-12-26T10:48:44.161Z"
-  },
-  {
     "id": "https://flipso.com/p/fsqvt8sso",
     "title": "The Teletext Museum",
     "titleZh": "圖文電視博物館",
@@ -5973,7 +5964,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-31T10:23:23.818Z"
+    "pushedAt": "2026-12-31T12:24:31.477Z"
   },
   {
     "id": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5",
@@ -7116,7 +7107,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/k898rx9qg?ref=rss",
     "image": "https://cdn.flipso.com/p/k898rx9qg_square.jpg",
-    "pushedAt": "2026-12-31T10:22:36.949Z"
+    "pushedAt": "2026-12-31T12:23:44.474Z"
   },
   {
     "id": "https://flipso.com/p/l5iyu91sq",
@@ -7125,7 +7116,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/l5iyu91sq?ref=rss",
     "image": "https://cdn.flipso.com/p/l5iyu91sq_square.jpg",
-    "pushedAt": "2026-12-31T10:23:00.127Z"
+    "pushedAt": "2026-12-31T12:24:08.189Z"
   },
   {
     "id": "https://www.ft.com/content/cb8ee4e3-2adb-4422-a483-51e46065acb3",
@@ -7665,7 +7656,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-hyundai-settlement-fgwj/30xp-hyundai-settlement-fgwj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T10:23:47.437Z"
+    "pushedAt": "2026-12-31T12:24:55.645Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-31/petronet-renews-force-majeure-as-qatar-lng-supplies-uncertain",
     "image": null,
     "pushedAt": "2026-12-31T12:23:17.632Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+    "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+    "titleZh": "半島電視台記者在蘇丹酒店襲擊中喪生",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-sudan-strike-tzbp/31int-sudan-strike-tzbp-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-31T12:25:21.013Z"
   }
 ]
