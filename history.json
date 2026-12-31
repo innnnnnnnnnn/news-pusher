@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.economist.com/united-states/2026/12/21/californias-coastline-is-in-retreat",
-    "title": "California’s coastline is in retreat",
-    "titleZh": "California’s coastline is in retreat",
-    "source": "經濟學人 The Economist",
-    "url": "https://www.economist.com/united-states/2026/12/21/californias-coastline-is-in-retreat",
-    "image": null,
-    "pushedAt": "2026-12-28T11:40:25.436Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
     "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
     "titleZh": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
@@ -5748,7 +5739,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-29/-need-to-be-in-ai-trade-selectivity-is-key-says-malik-video",
     "image": null,
-    "pushedAt": "2026-12-31T02:51:28.923Z"
+    "pushedAt": "2026-12-31T04:49:22.580Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-29/ionq-to-join-s-p-midcap-400-index-xerox-rallies-video",
@@ -6234,7 +6225,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
     "image": "https://static01.nyt.com/images/2026/12/24/multimedia/cli-newsletter-series1-gqpw/cli-newsletter-series1-gqpw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T02:50:40.218Z"
+    "pushedAt": "2026-12-31T04:48:35.108Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html",
@@ -7314,7 +7305,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
     "image": null,
-    "pushedAt": "2026-12-31T02:51:53.902Z"
+    "pushedAt": "2026-12-31T04:49:46.085Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-30/pakistan-economy-grows-faster-than-expected-as-recovery-builds",
@@ -8151,7 +8142,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
     "image": null,
-    "pushedAt": "2026-12-31T02:51:03.975Z"
+    "pushedAt": "2026-12-31T04:48:58.644Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-31/india-s-central-bank-flags-concerns-over-rising-household-debt",
     "image": null,
     "pushedAt": "2026-12-31T04:38:19.283Z"
+  },
+  {
+    "id": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+    "title": "Oil rises on fears of fresh Iran attack",
+    "titleZh": "由於擔心伊朗發生新的攻擊，油價上漲",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3537038f-0188-4e52-82f5-fb3ec713397b.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-31T04:50:12.873Z"
   }
 ]
