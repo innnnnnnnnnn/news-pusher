@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/s6d3gztuh",
-    "title": "UK Pirate Radio",
-    "titleZh": "英國海盜電台",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/s6d3gztuh?ref=rss",
-    "image": "https://cdn.flipso.com/p/s6d3gztuh_square.jpg",
-    "pushedAt": "2026-12-29T07:00:27.176Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html",
     "title": "Pepper Spray Is Now Easier to Buy in New York",
     "titleZh": "新法使紐約人更容易購買防狼噴霧",
@@ -3660,7 +3651,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T20:15:52.889Z"
+    "pushedAt": "2026-12-31T22:12:53.852Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-gaming-operator-latest-to-be-hit-by-cyber-hack",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html",
     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31nat-rose-parade-pkbh/31nat-rose-parade-pkbh-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-31T22:12:25.911Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+    "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+    "titleZh": "川普選擇美國環保署署長李‧澤爾丁 (Lee Zeldin) 擔任駐聯合國代理大使",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-zeldin-gwvh/31dc-zeldin-gwvh-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-31T22:13:46.240Z"
   }
 ]
