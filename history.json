@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
-    "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-    "titleZh": "《人造》電影演員指南：誰扮演山姆奧特曼等",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
-    "image": null,
-    "pushedAt": "2026-12-31T08:25:03.959Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
     "title": "The Priest Who Became a D.J.",
     "titleZh": "成為 DJ 的神父",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
     "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-31T08:56:13.354Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+    "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
+    "titleZh": "人工智慧代理人幫我假期購物。它（主要）拯救了聖誕節。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/business/00ai-agents/00ai-agents-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-31T08:56:40.592Z"
   }
 ]
