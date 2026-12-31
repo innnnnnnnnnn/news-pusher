@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda",
-    "title": "China on course for $300bn tax record after crackdown on wealthy",
-    "titleZh": "打擊富人後，中國稅收可望創下3000億美元紀錄",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-27T05:26:57.405Z"
-  },
-  {
     "id": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
     "title": "Stop checking your phone and embrace Twixtmas",
     "titleZh": "停止查看手機，擁抱聖誕節",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-31/sugar-set-for-best-year-since-2021-on-el-nino-linked-bad-weather",
     "image": null,
     "pushedAt": "2026-12-31T13:31:23.401Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+    "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+    "titleZh": "許多法國鄉村酒吧都在說，「最後一次」。這家酒吧能重新開業嗎？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-31T13:31:53.572Z"
   }
 ]
