@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-    "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
-    "titleZh": "教皇利奧在聖誕節告訴人類“重新發現生命的意義”",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T18:17:59.537Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
     "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
     "titleZh": "在聖奧諾弗雷衝浪海灘，厄爾尼諾現象預示著更嚴峻的未來",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
     "image": null,
     "pushedAt": "2026-12-31T10:59:14.338Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-31/how-the-us-economy-job-market-and-inflation-look-heading-into-2027",
+    "title": "How the US Economy, Job Market and Inflation Look Heading Into 2027",
+    "titleZh": "展望 2027 年美國經濟、就業市場和通膨如何",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/how-the-us-economy-job-market-and-inflation-look-heading-into-2027",
+    "image": null,
+    "pushedAt": "2026-12-31T11:02:08.601Z"
   }
 ]
