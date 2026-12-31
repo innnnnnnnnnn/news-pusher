@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-    "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-    "titleZh": "OpenAI 揭示其人工智慧的成因代理人舉辦虛擬婚禮",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-    "image": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X-v2.png",
-    "pushedAt": "2026-12-31T01:53:23.198Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
     "title": "Diesel Prices Dip Below $5 for First Time in Months",
     "titleZh": "柴油價格數月來首次跌破 5 美元",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/7dux6zfso?ref=rss",
     "image": "https://cdn.flipso.com/p/7dux6zfso_square.jpg",
     "pushedAt": "2026-12-31T02:16:59.842Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/newsletters/2026-12-31/india-rupee-posts-longest-losing-streak-in-25-years-on-dollar-demand",
+    "title": "India Rupee Posts Longest Losing Streak in 25 Years on Dollar Demand",
+    "titleZh": "印度盧比因美元需求出現25年來最長連續下跌",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/india-rupee-posts-longest-losing-streak-in-25-years-on-dollar-demand",
+    "image": null,
+    "pushedAt": "2026-12-31T02:35:31.439Z"
   }
 ]
