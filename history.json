@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
-    "title": "Christmas Saturday Special",
-    "titleZh": "聖誕節週六特別優惠",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-27T17:40:48.218Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html",
     "title": "Fixing American Education, One Child at a Time",
     "titleZh": "修復美國教育，一次一個孩子",
@@ -4326,7 +4317,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T19:04:35.375Z"
+    "pushedAt": "2026-12-31T21:03:00.286Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-29/a-key-question-for-markets-in-2027",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
     "image": null,
     "pushedAt": "2026-12-31T21:02:32.452Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html",
+    "title": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
+    "titleZh": "從無家可歸歸來的劇院堅定支持者特麗懷特去世",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html",
+    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00obit-white-terri-zqwc/00obit-white-terri-zqwc-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-31T21:03:26.817Z"
   }
 ]
