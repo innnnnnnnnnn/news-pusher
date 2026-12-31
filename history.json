@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
-    "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
-    "titleZh": "伊爾汗·奧馬爾移民調查中至少發出 80 張傳票",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
-    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26nat-omar-aunt-cjzh/26nat-omar-aunt-cjzh-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-27T10:29:30.689Z"
-  },
-  {
     "id": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363",
     "title": "Shia militia threatens US embassy in Baghdad and Iraqi PM’s businesses",
     "titleZh": "什葉派民兵威脅美國駐巴格達大使館和伊拉克總理的商業帝國",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
     "image": null,
     "pushedAt": "2026-12-31T21:47:23.231Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
+    "title": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
+    "titleZh": "維吉尼亞州是第五個在網路攻擊後宣布緊急狀態的州",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
+    "image": null,
+    "pushedAt": "2026-12-31T21:47:54.332Z"
   }
 ]
