@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e",
-    "title": "What US chip export controls will mean for Nvidia and the world",
-    "titleZh": "美國晶片出口管制對英偉達和世界意味著什麼",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-27T20:53:47.157Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
     "title": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
     "titleZh": "基拉韋厄火山爆發，持續兩年，讓熔岩愛好者眼花撩亂",
@@ -8034,7 +8025,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-31/zambia-inflation-quickens-on-weaker-kwacha-return-of-fuel-vat",
     "image": null,
-    "pushedAt": "2026-12-31T19:49:42.668Z"
+    "pushedAt": "2026-12-31T21:43:21.193Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-31/what-fed-watcher-lou-crandall-learned-in-his-career-video",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
     "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-31T21:40:22.205Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/31/us/tps-extension-ukraine.html",
+    "title": "D.H.S. Extends T.P.S. for Over 100,000 Ukrainians",
+    "titleZh": "國土安全部延長 T.P.S.為超過 10 萬名烏克蘭人",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/31/us/tps-extension-ukraine.html",
+    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31nat-immig-tps-ukraine-1-tqfj/31nat-immig-tps-ukraine-1-tqfj-mediumSquareAt3X.jpg",
+    "pushedAt": "2026-12-31T21:43:48.737Z"
   }
 ]
