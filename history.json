@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
-    "title": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
-    "titleZh": "基拉韋厄火山爆發，持續兩年，讓熔岩愛好者眼花撩亂",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
-    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26xp-volcano/26xp-volcano-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-26T22:57:41.830Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
     "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
     "titleZh": "當局稱胡塞武裝攻擊沙烏地阿拉伯首都造成兩人死亡",
@@ -7503,7 +7494,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/192edf9f-9911-4572-b393-0d09c65fb3ae?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2026-12-31T19:50:07.937Z"
+    "pushedAt": "2026-12-31T21:44:17.230Z"
   },
   {
     "id": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
@@ -7512,7 +7503,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F83255edf-110a-4c75-930b-2dda2d2feeb6.png?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-31T19:50:33.024Z"
+    "pushedAt": "2026-12-31T21:44:42.412Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-31/farage-s-millions-and-burnham-s-ascent-the-uk-year-in-numbers",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/31/us/tps-extension-ukraine.html",
     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31nat-immig-tps-ukraine-1-tqfj/31nat-immig-tps-ukraine-1-tqfj-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-31T21:43:48.737Z"
+  },
+  {
+    "id": "https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c",
+    "title": "Dating apps bet on group events to help users find love",
+    "titleZh": "約會應用程式押注團體活動幫助用戶找到愛情",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F28ba8f86-14e7-4ee2-ab13-7cc3ec289c0b.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2026-12-31T21:45:09.379Z"
   }
 ]
