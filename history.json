@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-    "title": "Stocks edge higher following US-China trade truce extension",
-    "titleZh": "中美貿易休戰延長後股市小幅走高",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-    "image": null,
-    "pushedAt": "2026-12-25T10:16:29.391Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/23/arts/artists-who-died-in-2026.html",
     "title": "Artists We Lost in 2026, in Their Words",
     "titleZh": "用他們的話來說，我們在 2026 年失去的藝術家",
@@ -780,7 +771,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
     "image": null,
-    "pushedAt": "2026-12-30T22:03:21.970Z"
+    "pushedAt": "2026-12-31T00:05:57.269Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
@@ -3660,7 +3651,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-nvda-retail-vlwp/00biz-nvda-retail-vlwp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T22:06:25.303Z"
+    "pushedAt": "2026-12-31T00:08:28.426Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
@@ -4524,7 +4515,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
     "image": null,
-    "pushedAt": "2026-12-30T22:05:06.344Z"
+    "pushedAt": "2026-12-31T00:07:13.724Z"
   },
   {
     "id": "https://www.economist.com/united-states/2026/12/28/the-white-house-wants-to-overhaul-americas-drugs-regulator",
@@ -4533,7 +4524,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/united-states/2026/12/28/the-white-house-wants-to-overhaul-americas-drugs-regulator",
     "image": null,
-    "pushedAt": "2026-12-30T22:05:58.051Z"
+    "pushedAt": "2026-12-31T00:08:03.366Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
@@ -6252,7 +6243,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T22:04:15.044Z"
+    "pushedAt": "2026-12-31T00:06:22.220Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge",
@@ -7359,7 +7350,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/uk-house-prices-end-2026-with-another-decline-nationwide-says",
     "image": null,
-    "pushedAt": "2026-12-30T22:04:41.441Z"
+    "pushedAt": "2026-12-31T00:06:49.082Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-30/cupid-stock-plunges-26-as-india-derivatives-debut-spurs-bearish-bets",
@@ -8331,7 +8322,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-warns-of-tenfold-surge-in-cyberattacks-ahead-of-election",
     "image": null,
-    "pushedAt": "2026-12-30T22:05:31.477Z"
+    "pushedAt": "2026-12-31T00:07:38.777Z"
   },
   {
     "id": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
     "pushedAt": "2026-12-31T00:00:52.814Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
+    "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+    "titleZh": "隨著人工智慧熱潮消退、支出滯後，中國股市迎來了慘痛的一年",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
+    "image": null,
+    "pushedAt": "2026-12-31T00:08:55.108Z"
   }
 ]
