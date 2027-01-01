@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-28/india-police-arrest-shruti-mayur-bafna-banks-maharashtra-cyberattacks",
-    "title": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
-    "titleZh": "印度警方在銀行面臨大量網路攻擊後逮捕了夫婦",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-police-arrest-shruti-mayur-bafna-banks-maharashtra-cyberattacks",
-    "image": null,
-    "pushedAt": "2026-12-29T05:45:32.722Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
     "title": "6 People Are Injured in Shooting at Sikh Temple in California",
     "titleZh": "加州錫克教寺廟疑似有針對性攻擊 6 人受傷",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-cites-irans-conduct-and-diplomatic-failures-in-announcing-the-new-strikes.html",
     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-trump1-whbg/01iran-blog-trump1-whbg-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-01T23:49:15.222Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+    "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+    "titleZh": "新加坡就 Nvidia 晶片轉移案向 Megaspeed 收取費用",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-01T23:49:43.732Z"
   }
 ]
