@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-    "title": "10 Ways Science Is Under Siege",
-    "titleZh": "科學受到圍攻的 10 種方式",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif",
-    "pushedAt": "2026-12-28T03:59:38.649Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
-    "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
-    "titleZh": "山姆·奧爾特曼 (Sam Altman) 正在為他的房子增添準備設施。我們該擔心嗎？",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
-    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-altman-house-01-lhtf/24nat-altman-house-01-lhtf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T09:24:58.702Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
     "title": "‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.",
     "titleZh": "「看不到盡頭。」南希‧格思裡的家人在聚光燈下悲痛萬分。",
@@ -6998,8 +6980,8 @@
     "titleZh": "民主黨的階級戰士來到華盛頓",
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fccdc6fdc-93fb-4942-a5e1-31bae68b28dd.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2027-01-01T03:39:32.654Z"
+    "image": null,
+    "pushedAt": "2027-01-01T05:53:33.883Z"
   },
   {
     "id": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
     "image": null,
     "pushedAt": "2027-01-01T05:52:39.362Z"
+  },
+  {
+    "id": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555",
+    "title": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+    "titleZh": "川普為邁阿密的古巴流亡者重燃了數十年的夢想",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2027-01-01T05:54:00.002Z"
+  },
+  {
+    "id": "https://www.ft.com/content/246a6272-9e2a-42d8-9c8c-35074f460feb",
+    "title": "Scottish house prices forecast to rise faster than rest of UK in 2027",
+    "titleZh": "預計 2027 年蘇格蘭房價上漲速度將超過英國其他地區",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/246a6272-9e2a-42d8-9c8c-35074f460feb?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2027-01-01T05:54:03.441Z"
   }
 ]
