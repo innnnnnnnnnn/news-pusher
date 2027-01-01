@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/s92edw9l8",
-    "title": "I Dreamed of Building a Holzhausen. It Was Worth It.",
-    "titleZh": "我夢想建造一座 Holzhausen。這是值得的。",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/s92edw9l8?ref=rss",
-    "image": "https://cdn.flipso.com/p/s92edw9l8_square.jpg",
-    "pushedAt": "2026-12-29T11:03:59.081Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
     "title": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
     "titleZh": "韓國延世大學稱銀行詳細資料遭駭客攻擊",
@@ -681,7 +672,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
     "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27biz-holmes-lawyers-gmqt/27biz-holmes-lawyers-gmqt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T23:24:28.697Z"
+    "pushedAt": "2027-01-01T01:16:31.258Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
@@ -7782,7 +7773,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
     "image": "https://static01.nyt.com/images/2026/12/23/business/00ai-agents/00ai-agents-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-31T23:22:44.744Z"
+    "pushedAt": "2027-01-01T01:14:55.898Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
@@ -7791,7 +7782,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
     "image": null,
-    "pushedAt": "2026-12-31T23:24:04.746Z"
+    "pushedAt": "2027-01-01T01:16:07.530Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-31/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career",
@@ -8367,7 +8358,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-31/dan-ives-sees-markets-mispricing-tech-opportunities-video",
     "image": null,
-    "pushedAt": "2026-12-31T23:24:52.606Z"
+    "pushedAt": "2027-01-01T01:16:54.960Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-31/ms-ad-seeks-30-fold-increase-in-japan-private-credit-investment",
@@ -8781,7 +8772,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb7a12d13-2350-4f3f-97fb-9731564a6f07.png?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-31T23:23:09.898Z"
+    "pushedAt": "2027-01-01T01:15:19.724Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
@@ -8952,7 +8943,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/hmppvmmqk?ref=rss",
     "image": "https://cdn.flipso.com/p/hmppvmmqk_square.jpg",
-    "pushedAt": "2026-12-31T23:23:37.999Z"
+    "pushedAt": "2027-01-01T01:15:43.571Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
     "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-newsom-vouchers-qwtk/28nat-newsom-vouchers-qwtk-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-01T01:14:29.304Z"
+  },
+  {
+    "id": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e",
+    "title": "Why China is worried about AI’s encryption threat",
+    "titleZh": "為什麼中國擔心人工智慧的加密威脅",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdd839cf7-fa7e-4179-8fc2-ad0b30574ecb.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2027-01-01T01:17:23.339Z"
   }
 ]
