@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-    "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-    "titleZh": "數以千計的合法移民正在脫離醫療保險和醫療補助",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-immigration-qklc/00biz-immigration-qklc-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T16:38:33.608Z"
-  },
-  {
     "id": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb",
     "title": "US builds up military presence near Cuba as speculation of strike mounts",
     "titleZh": "隨著攻擊猜測的增加，美國在古巴附近建立了軍事存在",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html",
     "image": null,
     "pushedAt": "2027-01-01T11:03:00.635Z"
+  },
+  {
+    "id": "https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever",
+    "title": "Cruise holidays are bigger than ever",
+    "titleZh": "郵輪假期比以往任何時候都更盛大",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever",
+    "image": null,
+    "pushedAt": "2027-01-01T11:03:28.755Z"
   }
 ]
