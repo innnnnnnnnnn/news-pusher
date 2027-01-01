@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-28/quantum-computing-threat-offers-thales-years-of-hardware-demand",
-    "title": "Quantum Computing Threat Offers Thales Years of Hardware Demand",
-    "titleZh": "量子運算威脅帶來泰雷茲多年的硬體需求",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/quantum-computing-threat-offers-thales-years-of-hardware-demand",
-    "image": null,
-    "pushedAt": "2026-12-29T05:01:36.932Z"
-  },
-  {
     "id": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b",
     "title": "Amazon AI health assistant duped into helping list own bugs and errors",
     "titleZh": "亞馬遜人工智慧健康助理被騙幫忙列出自己的錯誤和錯誤",
@@ -5019,7 +5010,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/30/more-companies-are-inventing-characters-to-boost-their-brand",
     "image": null,
-    "pushedAt": "2027-01-01T21:38:31.409Z"
+    "pushedAt": "2027-01-01T23:24:53.469Z"
   },
   {
     "id": "https://www.economist.com/business/2026/12/30/big-tobaccos-last-big-deal",
@@ -8619,7 +8610,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/6a555636-8e3b-464d-ba1b-f69d06aa766b?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-01T21:38:56.691Z"
+    "pushedAt": "2027-01-01T23:25:18.308Z"
   },
   {
     "id": "https://flipso.com/p/2v94sn489",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html",
     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01calif-storms-live-tornadoes-are-rare-zvkm-copy/01calif-storms-live-tornadoes-are-rare-zvkm-copy-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-01T23:24:25.265Z"
+  },
+  {
+    "id": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+    "title": "Explosions rock Tehran and other Iranian cities",
+    "titleZh": "德黑蘭和其他伊朗城市發生爆炸",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdcbd4c28-51fb-437c-abf0-f3bac2a7cf0c.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2027-01-01T23:25:46.246Z"
   }
 ]
