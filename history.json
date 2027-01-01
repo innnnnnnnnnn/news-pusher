@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54",
-    "title": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
-    "titleZh": "中國進口價格上漲威脅歐洲廉價商品紅利",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-31T19:02:54.492Z"
-  },
-  {
-    "id": "https://flipso.com/p/grojuigao",
-    "title": "Notes on Liechtenstein",
-    "titleZh": "關於列支敦士登的註釋",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/grojuigao?ref=rss",
-    "image": "https://cdn.flipso.com/p/grojuigao_square.jpg",
-    "pushedAt": "2026-12-30T07:37:56.412Z"
-  },
-  {
     "id": "https://flipso.com/p/tdaprvav5",
     "title": "How Writing Leads to Thinking (and Not the Other Way Around)",
     "titleZh": "寫作如何引發思考（而不是相反）",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
     "image": null,
     "pushedAt": "2027-01-01T23:14:53.758Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights",
+    "title": "Israel closes its airspace to civilian flights.",
+    "titleZh": "以色列對民用航班關閉領空。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights",
+    "image": null,
+    "pushedAt": "2027-01-01T23:19:14.955Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks",
+    "title": "Trump officials wrote to Iran in December seeking direct talks.",
+    "titleZh": "川普官員去年 12 月致函伊朗尋求直接對話。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks",
+    "image": null,
+    "pushedAt": "2027-01-01T23:19:18.155Z"
   }
 ]
