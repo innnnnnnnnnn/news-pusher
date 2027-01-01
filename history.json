@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-    "title": "In Yemen, an Ancient Port City Girds for War",
-    "titleZh": "在也門，一座古老的港口城市為戰爭做好準備",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-aden-dispatch-promo-vzwq/00int-aden-dispatch-promo-vzwq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T13:12:26.109Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
     "title": "10 Ways Science Is Under Siege",
     "titleZh": "科學受到圍攻的 10 種方式",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-ramps-up-cybersecurity-measures-to-shield-indian-banks",
     "image": null,
     "pushedAt": "2027-01-01T05:52:10.445Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+    "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+    "titleZh": "溫暖的天氣破壞了秘魯的馬鈴薯收成，迫使餐廳實施配給",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+    "image": null,
+    "pushedAt": "2027-01-01T05:52:39.362Z"
   }
 ]
