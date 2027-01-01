@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
-    "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
-    "titleZh": "科羅拉多州啦啦隊長被殺 56 年後被捕",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
-    "image": null,
-    "pushedAt": "2026-12-28T04:46:39.416Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html",
     "title": "Emma Grede Is Not a ‘People Pleaser’",
     "titleZh": "艾瑪·格雷德並不是一個「取悅他人」的人",
@@ -3129,7 +3120,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
     "image": "https://static01.nyt.com/images/2026/12/30/dining/30Food-Forecast-Top-Art-Paper-Fortune/30Food-Forecast-Top-Art-Paper-Fortune-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-01T03:13:26.627Z"
+    "pushedAt": "2027-01-01T05:25:04.826Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
@@ -5586,7 +5577,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs",
     "image": null,
-    "pushedAt": "2027-01-01T03:13:02.745Z"
+    "pushedAt": "2027-01-01T05:24:39.748Z"
   },
   {
     "id": "https://www.economist.com/leaders/2026/12/30/taxing-is-hard-even-in-china",
@@ -7521,7 +7512,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
     "image": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X-v2.jpg",
-    "pushedAt": "2027-01-01T03:11:51.131Z"
+    "pushedAt": "2027-01-01T05:23:49.531Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
@@ -7656,7 +7647,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-31/how-the-us-economy-job-market-and-inflation-look-heading-into-2027",
     "image": null,
-    "pushedAt": "2027-01-01T03:13:50.612Z"
+    "pushedAt": "2027-01-01T05:25:29.438Z"
   },
   {
     "id": "https://www.ft.com/content/43aac8aa-5227-409d-9124-b66bc454865e",
@@ -7935,7 +7926,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-01T03:12:14.593Z"
+    "pushedAt": "2027-01-01T05:24:14.803Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/6cb19c28-254b-48a2-b46b-c063d8bae547?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1e5e9eda-142d-4dd3-903a-d598f222f111.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2027-01-01T05:23:21.472Z"
+  },
+  {
+    "id": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8",
+    "title": "Did we misread the youth mental health crisis?",
+    "titleZh": "我們是否誤讀了青少年心理健康危機？",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5f01592e-f572-400b-a35c-ba8890187c61.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2027-01-01T05:25:57.357Z"
   }
 ]
