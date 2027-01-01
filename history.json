@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42",
-    "title": "Kremlin’s war against Ukraine spills across borders",
-    "titleZh": "克里姆林宮對烏克蘭的戰爭蔓延到北約邊界",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
-    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F19018847-1593-48b5-a256-5d31d2dbb1f9.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
-    "pushedAt": "2026-12-28T05:12:44.492Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-    "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-    "titleZh": "內塔尼亞胡領導的騷亂為以色列新政府帶來早期考驗",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-    "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T16:10:08.140Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
     "title": "Secret Report Found Air Force Was Unprepared for Iran War",
     "titleZh": "秘密報告發現空軍對伊朗戰爭毫無準備",
@@ -4020,7 +4002,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-theworld-cuba-taiwan-vhcp-promo/30int-theworld-cuba-taiwan-vhcp-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-01T08:01:27.441Z"
+    "pushedAt": "2027-01-01T10:05:26.173Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
@@ -6441,7 +6423,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
     "image": null,
-    "pushedAt": "2027-01-01T08:01:52.297Z"
+    "pushedAt": "2027-01-01T10:05:50.282Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html",
@@ -8871,7 +8853,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html",
     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01myi-lgfq/01myi-lgfq-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-01T08:02:18.128Z"
+    "pushedAt": "2027-01-01T10:06:14.354Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2027-01-01/lagarde-2027-inflation-european-central-bank-ecb-goal",
@@ -8998,5 +8980,23 @@
     "url": "https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air",
     "image": null,
     "pushedAt": "2027-01-01T10:04:58.694Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+    "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+    "titleZh": "儘管美國發動攻擊，許多古巴人仍懷疑他們的領導人是否會屈服於川普",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-01T10:06:39.188Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+    "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+    "titleZh": "從美甲到彈藥：烏克蘭無人機製造商發現隱藏武器",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-01T10:06:44.297Z"
   }
 ]
