@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/d8989d32-b61d-472d-9beb-707413363beb",
-    "title": "Botched mis-selling redress harms UK reputation",
-    "titleZh": "拙劣的不當銷售補救措施損害了英國的聲譽",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/d8989d32-b61d-472d-9beb-707413363beb",
-    "image": null,
-    "pushedAt": "2026-12-29T11:51:22.511Z"
-  },
-  {
     "id": "https://www.ft.com/content/87752d42-9b3b-45e0-9697-83ae373f8baf",
     "title": "Politicians need to promise less and deliver more",
     "titleZh": "政治家需要少做承諾，多做事",
@@ -8583,7 +8574,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag",
     "image": null,
-    "pushedAt": "2027-01-01T21:19:43.013Z"
+    "pushedAt": "2027-01-01T23:04:36.329Z"
   },
   {
     "id": "https://flipso.com/p/jd5mewj5g",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
     "image": null,
     "pushedAt": "2027-01-01T23:03:43.836Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+    "title": "Here’s the latest.",
+    "titleZh": "這是最新的。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+    "image": null,
+    "pushedAt": "2027-01-01T23:05:01.795Z"
   }
 ]
