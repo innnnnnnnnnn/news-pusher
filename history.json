@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
-    "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
-    "titleZh": "教宗良有時仍然只是鮑勃·普雷沃斯特",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
-    "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-pope-prevost-01-mqhf/27int-pope-prevost-01-mqhf-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T10:41:40.907Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
     "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
     "titleZh": "深圳電子市場，中國夢與美國頭痛",
@@ -456,7 +447,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air",
     "image": null,
-    "pushedAt": "2027-01-01T00:20:33.957Z"
+    "pushedAt": "2027-01-01T02:12:59.549Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
@@ -3498,7 +3489,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-01T00:19:45.404Z"
+    "pushedAt": "2027-01-01T02:12:12.021Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-gaming-operator-latest-to-be-hit-by-cyber-hack",
@@ -6630,7 +6621,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/b1qtobofd?ref=rss",
     "image": null,
-    "pushedAt": "2027-01-01T00:18:55.581Z"
+    "pushedAt": "2027-01-01T02:11:22.235Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
@@ -6927,7 +6918,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/p66xmqf51?ref=rss",
     "image": "https://cdn.flipso.com/p/p66xmqf51_square.jpg",
-    "pushedAt": "2027-01-01T00:20:59.307Z"
+    "pushedAt": "2027-01-01T02:13:23.187Z"
   },
   {
     "id": "https://flipso.com/p/oisd1zcck",
@@ -7809,7 +7800,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2026-12-31/what-fed-watcher-lou-crandall-learned-in-his-career-video",
     "image": null,
-    "pushedAt": "2027-01-01T00:18:31.426Z"
+    "pushedAt": "2027-01-01T02:10:58.247Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
@@ -8457,7 +8448,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
     "image": null,
-    "pushedAt": "2027-01-01T00:21:23.780Z"
+    "pushedAt": "2027-01-01T02:13:47.101Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-31/cuba-s-fuel-crisis-delays-crucial-lifeline-of-goods-from-florida",
@@ -8844,7 +8835,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-zeldin-gwvh/31dc-zeldin-gwvh-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-01T00:20:10.125Z"
+    "pushedAt": "2027-01-01T02:12:35.798Z"
   },
   {
     "id": "https://flipso.com/p/320h24316",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/hoy0ho7e2?ref=rss",
     "image": "https://cdn.flipso.com/p/hoy0ho7e2_square.jpg",
     "pushedAt": "2027-01-01T01:56:06.001Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html",
+    "title": "Who Are the People Celebrating New Year’s Eve in Times Square?",
+    "titleZh": "誰是在時代廣場慶祝除夕夜的人？",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html",
+    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31met-times-square-crowd-1/31met-times-square-crowd-1-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-01T02:14:15.085Z"
   }
 ]
