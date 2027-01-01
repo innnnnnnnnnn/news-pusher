@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
-    "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
-    "titleZh": "ChatGPT 的記憶體功能引發隱私問題",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
-    "image": null,
-    "pushedAt": "2026-12-28T08:05:09.501Z"
-  },
-  {
     "id": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42",
     "title": "Kremlin’s war against Ukraine spills across borders",
     "titleZh": "克里姆林宮對烏克蘭的戰爭蔓延到北約邊界",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
     "image": "https://static01.nyt.com/images/2027/01/03/business/03entitlement-puzzle-illo/03entitlement-puzzle-illo-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-01T10:04:31.875Z"
+  },
+  {
+    "id": "https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air",
+    "title": "Delhi is at last getting serious about cleaning up its air",
+    "titleZh": "德里終於開始認真對待淨化空氣了",
+    "source": "經濟學人 The Economist",
+    "url": "https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air",
+    "image": null,
+    "pushedAt": "2027-01-01T10:04:58.694Z"
   }
 ]
