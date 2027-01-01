@@ -1,32 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html",
-    "title": "What My Anorexia Told Me",
-    "titleZh": "我的厭食症告訴我什麼",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html",
-    "image": "https://static01.nyt.com/images/2026/12/27/opinion/27prasad/27prasad-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T11:32:50.839Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html",
-    "title": "When Reading the New Testament Is an Act of Rebellion",
-    "titleZh": "當閱讀新約是一種叛逆行為時",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html",
-    "image": "https://static01.nyt.com/images/2026/12/27/opinion/27wehner/27wehner-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T04:54:52.569Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
-    "title": "A Quest to Undo Extinction",
-    "titleZh": "消除滅絕的探索",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
-    "image": "https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T19:32:46.691Z"
-  },
-  {
     "id": "https://flipso.com/p/012eirr87",
     "title": "Throwing the camera.",
     "titleZh": "丟相機。",
@@ -7917,7 +7890,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-01T09:48:51.547Z"
+    "pushedAt": "2027-01-01T11:37:43.958Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading",
@@ -8998,5 +8971,32 @@
     "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
     "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27biz-holmes-lawyers-gmqt/27biz-holmes-lawyers-gmqt-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-01T11:37:17.660Z"
+  },
+  {
+    "id": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d",
+    "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+    "titleZh": "根據美國各州新法律，人工智慧巨頭必須迅速報告安全違規行為",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F30f81e8d-97de-431e-98ae-0628d564fa9c.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2027-01-01T11:38:10.585Z"
+  },
+  {
+    "id": "https://www.ft.com/content/906eddb5-fccb-4c3d-a3a9-3d966c316a1d",
+    "title": "10 wonderful walks around the world",
+    "titleZh": "世界各地10條精彩的健行",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/906eddb5-fccb-4c3d-a3a9-3d966c316a1d",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd6076d1e-5536-48f3-8d61-532687942366.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2027-01-01T11:38:15.647Z"
+  },
+  {
+    "id": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea",
+    "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+    "titleZh": "隨著川普關稅的影響，美國汽車供應商尋求汽車產業以外的未來",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbc398c8a-0c0e-4bf5-b2f4-45757de9dae1.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2027-01-01T11:38:21.689Z"
   }
 ]
