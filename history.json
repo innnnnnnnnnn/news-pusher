@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/012eirr87",
-    "title": "Throwing the camera.",
-    "titleZh": "丟相機。",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/012eirr87?ref=rss",
-    "image": "https://cdn.flipso.com/p/012eirr87_square.jpg",
-    "pushedAt": "2026-12-29T23:35:47.631Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-27/guyana-to-decide-whether-to-downgrade-cuba-ties-after-summit",
     "title": "Guyana to Decide Whether to Downgrade Cuba Ties After Summit",
     "titleZh": "圭亞那將在峰會後決定是否降級古巴關係",
@@ -4128,7 +4119,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-injured-man1-qgmk/29int-cuba-live-injured-man1-qgmk-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-01T09:58:45.779Z"
+    "pushedAt": "2027-01-01T11:47:44.513Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbc398c8a-0c0e-4bf5-b2f4-45757de9dae1.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2027-01-01T11:38:21.689Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag",
+    "title": "Everybody’s Business: Is OpenAI’s Skydive Worth the Price Tag?",
+    "titleZh": "每個人的事：OpenAI 的 Skydive 值這個價嗎？",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag",
+    "image": null,
+    "pushedAt": "2027-01-01T11:48:10.012Z"
   }
 ]
