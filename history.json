@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/27/briefing/year-in-video.html",
-    "title": "News in Motion",
-    "titleZh": "動態新聞",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/briefing/year-in-video.html",
-    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/27themorning-nl-TOP/27themorning-nl-TOP-mediumSquareAt3X.gif",
-    "pushedAt": "2026-12-27T19:50:48.551Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march",
     "title": "Bank of Israel Governor Yaron to Step Down by March",
     "titleZh": "以色列央行總裁亞龍將於三月下台",
@@ -5325,7 +5316,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage",
     "image": null,
-    "pushedAt": "2027-01-01T06:54:05.943Z"
+    "pushedAt": "2027-01-01T09:00:23.471Z"
   },
   {
     "id": "https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics",
@@ -6765,7 +6756,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/hqepq7cj2?ref=rss",
     "image": "https://cdn.flipso.com/p/hqepq7cj2_square.jpg",
-    "pushedAt": "2027-01-01T06:54:30.924Z"
+    "pushedAt": "2027-01-01T09:00:46.941Z"
   },
   {
     "id": "https://flipso.com/p/enev277qj",
@@ -8628,7 +8619,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/c6202b73-e23b-44e2-831e-3607ac971c2f?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-01T06:53:41.017Z"
+    "pushedAt": "2027-01-01T09:00:00.465Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2027-01-01/japan-takaichi-economy-fiscal-policy-investment-corporate-growth-rising-wages",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/jze8eecvv?ref=rss",
     "image": "https://cdn.flipso.com/p/jze8eecvv_square.jpg",
     "pushedAt": "2027-01-01T08:57:14.219Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
+    "title": "The Odd Lots 2026 AMA Episode",
+    "titleZh": "奇怪的很多 2026 AMA 劇集",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
+    "image": null,
+    "pushedAt": "2027-01-01T09:01:11.778Z"
   }
 ]
