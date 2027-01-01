@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215",
-    "title": "Chip stocks fall on US export curbs",
-    "titleZh": "美國出口限制導致晶片庫存下跌",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-29T05:47:55.184Z"
-  },
-  {
     "id": "https://flipso.com/p/653quwre5",
     "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers",
     "titleZh": "Jucheware：北韓 IT 工人的日常軟體內部",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4397f79b-c417-44dc-b686-9cc76fc1ee35.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2027-01-01T12:41:17.459Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+    "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+    "titleZh": "衛生官員稱以色列空襲導致加薩 14 人死亡",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-01T13:21:59.269Z"
   }
 ]
