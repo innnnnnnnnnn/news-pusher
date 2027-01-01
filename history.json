@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
-    "title": "Days of Rain and Snow Predicted for California",
-    "titleZh": "預計加州將有雨雪天",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
-    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T21:26:38.162Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
     "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
     "titleZh": "扎希德推動提前大選，馬來西亞總理安瓦爾面臨聯盟混亂",
@@ -3777,7 +3768,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-01T12:11:58.712Z"
+    "pushedAt": "2027-01-01T14:05:43.078Z"
   },
   {
     "id": "https://www.nytimes.com/video/opinion/100000011370130/attacking-cuba-was-a-serious-mistake.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
     "image": "https://static01.nyt.com/images/2027/01/01/business/01biz-adviser/01biz-adviser-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-01T14:05:14.328Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+    "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+    "titleZh": "儘管美國發動攻擊，許多古巴人仍懷疑他們的領導人是否會屈服於川普",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-01T14:06:08.031Z"
   }
 ]
