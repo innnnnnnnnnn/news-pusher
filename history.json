@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-    "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
-    "titleZh": "溫暖的天氣破壞了秘魯的馬鈴薯收成，迫使餐廳實施配給",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-    "image": null,
-    "pushedAt": "2027-01-01T04:32:29.793Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
     "title": "In Yemen, an Ancient Port City Girds for War",
     "titleZh": "在也門，一座古老的港口城市為戰爭做好準備",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/WRITERS-ROOM-qthm/WRITERS-ROOM-qthm-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-01T05:51:40.444Z"
+  },
+  {
+    "id": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-ramps-up-cybersecurity-measures-to-shield-indian-banks",
+    "title": "RBI Ramps Up Cybersecurity Measures to Shield Indian Banks",
+    "titleZh": "印度儲備銀行加強網路安全措施以保護印度銀行",
+    "source": "彭博社 Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-ramps-up-cybersecurity-measures-to-shield-indian-banks",
+    "image": null,
+    "pushedAt": "2027-01-01T05:52:10.445Z"
   }
 ]
