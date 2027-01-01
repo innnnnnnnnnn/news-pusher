@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/fa232988-6f91-4066-ad72-3cf591770239",
-    "title": "Year in a word: Manchesterism",
-    "titleZh": "年份簡述：曼徹斯特主義",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/fa232988-6f91-4066-ad72-3cf591770239?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-28T06:20:32.440Z"
-  },
-  {
-    "id": "https://www.ft.com/content/dbceabdf-a0af-4e94-8b5f-786b9f096476",
-    "title": "Puddles, pucks and a probe at Britain’s biggest ice rink chain",
-    "titleZh": "英國最大連鎖溜冰場的水坑、冰球和探測器",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/dbceabdf-a0af-4e94-8b5f-786b9f096476?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-28T16:47:57.546Z"
-  },
-  {
     "id": "https://www.ft.com/content/7de0540f-86bc-4c0f-adbe-8d46a61273ab",
     "title": "How many manifesto pledges has Labour met?",
     "titleZh": "工黨兌現了多少宣言承諾？",
@@ -2085,7 +2067,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-public-power--01-blfm/20biz-public-power--01-blfm-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-01T02:55:15.675Z"
+    "pushedAt": "2027-01-01T05:04:25.175Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
@@ -4668,7 +4650,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-01T02:56:04.825Z"
+    "pushedAt": "2027-01-01T05:04:50.068Z"
   },
   {
     "id": "https://www.ft.com/content/bf0f2ff4-aa0a-481d-81d5-436d28b20354",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/Biz-Oz-Economy-01-jkpv/Biz-Oz-Economy-01-jkpv-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-01T05:03:57.584Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/30/nyregion/prostate-cancer-diagnosis-brian-cahill.html",
+    "title": "He Moved to Ohio to Die. Then an Odd Thing Happened.",
+    "titleZh": "他搬到俄亥俄州去死。然後奇怪的事情發生了。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/30/nyregion/prostate-cancer-diagnosis-brian-cahill.html",
+    "image": "https://static01.nyt.com/images/2027/01/03/nyregion/03met-cancerfriend-update-top-01-gftk/00met-cancerfriend-update-top-01-gftk-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-01T05:05:15.983Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+    "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+    "titleZh": "關於英國新禁煙令的了解及其影響對象",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+    "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-01T05:05:18.331Z"
   }
 ]
