@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder",
-    "title": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
-    "titleZh": "隨著天氣轉冷，歐洲天然氣價格上漲",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder",
-    "image": null,
-    "pushedAt": "2026-12-28T12:23:38.311Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-us-launched-precision-strike-against-cuba-video",
-    "title": "Trump Says US Launched ‘Precision Strike’ Against Cuba",
-    "titleZh": "川普稱美國對古巴發動“精確打擊”",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-us-launched-precision-strike-against-cuba-video",
-    "image": null,
-    "pushedAt": "2026-12-28T14:20:18.535Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-28/equity-futures-fall-dollar-gains-as-us-hits-cuba-video",
     "title": "Equity Futures Fall, Dollar Gains as US Hits Cuba",
     "titleZh": "美國打擊古巴，股市期貨下跌，美元上漲",
@@ -7854,7 +7836,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
     "image": null,
-    "pushedAt": "2027-01-01T23:21:01.673Z"
+    "pushedAt": "2027-01-02T01:15:14.592Z"
   },
   {
     "id": "https://flipso.com/p/ymq5jcfqy",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html",
     "image": "https://static01.nyt.com/images/2027/01/01/us/01calif-storms-live-sinkhole-top/01calif-storms-live-sinkhole-top-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-02T01:12:40.984Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
+    "title": "Iran’s security council tries to reassure its citizens.",
+    "titleZh": "伊朗安理會試圖安撫其公民。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
+    "image": null,
+    "pushedAt": "2027-01-02T01:15:41.678Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+    "title": "Airstrikes on Tehran Target Iran’s Senior Leadership",
+    "titleZh": "對德黑蘭的空襲目標是伊朗高階領導層",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-khameni-targeted1-fgbm/01iran-blog-khameni-targeted1-fgbm-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T01:15:45.861Z"
   }
 ]
