@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
-    "title": "U.S. Strike on Cuba Draws Swift Rebukes From Lawmakers",
-    "titleZh": "美國對古巴的打擊遭到立法者的迅速譴責",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strike-trump-congress.html",
-    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-congress-reax-01-vzgj/28int-cuba-live-congress-reax-01-vzgj-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-28T13:26:43.683Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-28/us-strikes-cuban-military-sites-what-comes-next-video",
     "title": "US Strikes Cuban Military Sites: What Comes Next?",
     "titleZh": "美國襲擊古巴軍事地點：接下來會發生什麼事？",
@@ -6828,7 +6819,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-02T02:32:41.523Z"
+    "pushedAt": "2027-01-02T04:19:49.469Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
     "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6285d9a5-64e2-44f9-9261-a21e6e971791.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
     "pushedAt": "2027-01-02T04:19:21.923Z"
+  },
+  {
+    "id": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+    "title": "What I Saw at the Cuban Site Bombed by the U.S.",
+    "titleZh": "我在被美國轟炸的古巴遺址看到的",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+    "image": null,
+    "pushedAt": "2027-01-02T04:20:16.079Z"
   }
 ]
