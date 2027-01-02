@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-28/charley-ellis-on-investing-errors-video",
-    "title": "Charley Ellis on Investing Errors",
-    "titleZh": "查理·艾利斯論投資錯誤",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-28/charley-ellis-on-investing-errors-video",
-    "image": null,
-    "pushedAt": "2026-12-28T15:44:15.939Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-28/banco-guayaquil-braces-for-loan-losses-as-el-nino-pounds-ecuador",
     "title": "Banco Guayaquil Braces for Loan Losses as El Niño Pounds Ecuador",
     "titleZh": "厄爾尼諾現象襲擊厄瓜多爾，瓜亞基爾銀行準備應對貸款損失",
@@ -3669,7 +3660,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/30/change-in-cuba-requires-patience-donald-trump-has-none",
     "image": null,
-    "pushedAt": "2027-01-02T03:26:48.008Z"
+    "pushedAt": "2027-01-02T05:18:59.622Z"
   },
   {
     "id": "https://www.economist.com/asia/2026/12/30/narendra-modis-party-faces-a-challenge-holding-onto-indias-most-populous-state",
@@ -8016,7 +8007,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
     "image": null,
-    "pushedAt": "2027-01-02T03:25:34.934Z"
+    "pushedAt": "2027-01-02T05:18:33.453Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2027-01-01/peru-inflation-exceeds-all-forecasts-after-surprise-rate-hold",
@@ -8088,7 +8079,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-02T03:25:10.805Z"
+    "pushedAt": "2027-01-02T05:18:06.588Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up",
     "image": null,
     "pushedAt": "2027-01-02T05:17:36.790Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+    "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
+    "titleZh": "Massive Strikes in Iran and Trump’s Unclear End Game",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-prexy-gqmp/01dc-prexy-gqmp-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T05:19:27.009Z"
   }
 ]
