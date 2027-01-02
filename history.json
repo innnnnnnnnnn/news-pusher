@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/28/movies/jim-carrey-grinch-who-stole-christmas.html",
-    "title": "When Jim Carrey Was the Grinch, the Holidays Turned Hallucinatory",
-    "titleZh": "當金·凱瑞是格林奇時，假期變成了幻覺",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/movies/jim-carrey-grinch-who-stole-christmas.html",
-    "image": "https://static01.nyt.com/images/2026/12/28/arts/28cul-goodbad-grinch-promo/28cul-goodbad-grinch-promo-mediumSquareAt3X.png",
-    "pushedAt": "2026-12-28T16:13:30.572Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/28/nyregion/affording-new-york-money-anniversary.html",
     "title": "What One Year of Affording New York Says About Money and the City",
     "titleZh": "紐約的一年對金錢和城市的看法",
@@ -8034,7 +8025,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag",
     "image": null,
-    "pushedAt": "2027-01-02T00:55:26.832Z"
+    "pushedAt": "2027-01-02T02:42:05.533Z"
   },
   {
     "id": "https://flipso.com/p/jd5mewj5g",
@@ -8214,7 +8205,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
     "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-02T00:54:32.285Z"
+    "pushedAt": "2027-01-02T02:41:40.611Z"
   },
   {
     "id": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
@@ -8457,7 +8448,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
     "image": null,
-    "pushedAt": "2027-01-02T00:55:51.124Z"
+    "pushedAt": "2027-01-02T02:42:29.855Z"
   },
   {
     "id": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158",
@@ -8998,5 +8989,14 @@
     "url": "https://flipso.com/p/qux8tcr89?ref=rss",
     "image": "https://cdn.flipso.com/p/qux8tcr89_square.jpg",
     "pushedAt": "2027-01-02T02:28:08.411Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+    "title": "Trump Declassifies Sensitive Intelligence on Iran",
+    "titleZh": "川普解密有關伊朗的敏感情報",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-intel-iran/01dc-intel-iran-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T02:42:56.763Z"
   }
 ]
