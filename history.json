@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-28/us-strikes-cuban-military-sites-what-comes-next-video",
-    "title": "US Strikes Cuban Military Sites: What Comes Next?",
-    "titleZh": "美國襲擊古巴軍事地點：接下來會發生什麼事？",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-28/us-strikes-cuban-military-sites-what-comes-next-video",
-    "image": null,
-    "pushedAt": "2026-12-28T15:22:32.050Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-28/clo-market-s-next-version-fueled-by-wall-street-backed-startup",
     "title": "CLO Market’s ‘Next Version’ Fueled by Wall Street-Backed Startup",
     "titleZh": "華爾街支持的新創公司推動 CLO 市場的“下一個版本”",
@@ -5514,7 +5505,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/02eb1468-3784-48ae-b550-7b6cfb2f1f18?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-02T02:34:43.894Z"
+    "pushedAt": "2027-01-02T04:22:20.357Z"
   },
   {
     "id": "https://www.ft.com/content/192edf9f-9911-4572-b393-0d09c65fb3ae",
@@ -5523,7 +5514,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/192edf9f-9911-4572-b393-0d09c65fb3ae?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-02T02:35:08.233Z"
+    "pushedAt": "2027-01-02T04:22:44.565Z"
   },
   {
     "id": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
@@ -7908,7 +7899,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-02T02:33:30.880Z"
+    "pushedAt": "2027-01-02T04:21:07.338Z"
   },
   {
     "id": "https://www.ft.com/content/906eddb5-fccb-4c3d-a3a9-3d966c316a1d",
@@ -7926,7 +7917,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-02T02:34:19.565Z"
+    "pushedAt": "2027-01-02T04:21:56.123Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag",
@@ -7998,7 +7989,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-02T02:33:05.954Z"
+    "pushedAt": "2027-01-02T04:20:43.245Z"
   },
   {
     "id": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
@@ -8331,7 +8322,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-02T02:33:55.172Z"
+    "pushedAt": "2027-01-02T04:21:31.839Z"
   },
   {
     "id": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
     "image": null,
     "pushedAt": "2027-01-02T04:20:16.079Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+    "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+    "titleZh": "國會民主黨人誓言遏制川普使用軍事力量",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-live-congress-reax-fwgb/01iran-blog-live-congress-reax-fwgb-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T04:23:09.067Z"
   }
 ]
