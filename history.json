@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed",
-    "title": "Putin admits Russian missile strayed into Finnish airspace",
-    "titleZh": "普丁承認俄羅斯飛彈誤入芬蘭領空",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2026-12-29T22:00:11.820Z"
-  },
-  {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-28/cuba-always-posed-a-national-security-threat-gen-clark-video",
-    "title": "Cuba Always Posed a National Security Threat, Gen. Wesley Clark Says",
-    "titleZh": "韋斯利克拉克將軍表示，古巴始終構成國家安全威脅",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-28/cuba-always-posed-a-national-security-threat-gen-clark-video",
-    "image": null,
-    "pushedAt": "2026-12-29T01:16:13.556Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
     "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
     "titleZh": "SEC 捍衛 Citadel 證券支持的結束數十年之久的規則",
@@ -2751,7 +2733,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-02T09:08:17.991Z"
+    "pushedAt": "2027-01-02T11:01:15.095Z"
   },
   {
     "id": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5",
@@ -3111,7 +3093,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/leaders/2026/12/30/change-in-cuba-requires-patience-donald-trump-has-none",
     "image": null,
-    "pushedAt": "2027-01-02T09:06:51.047Z"
+    "pushedAt": "2027-01-02T10:59:58.669Z"
   },
   {
     "id": "https://www.economist.com/asia/2026/12/30/narendra-modis-party-faces-a-challenge-holding-onto-indias-most-populous-state",
@@ -8448,7 +8430,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-prexy-gqmp/01dc-prexy-gqmp-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-02T09:07:51.216Z"
+    "pushedAt": "2027-01-02T11:00:50.815Z"
   },
   {
     "id": "https://www.ft.com/content/a93f6584-9387-4088-99b6-119d9f7d8ece",
@@ -8763,7 +8745,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/rqy4dnrmr?ref=rss",
     "image": null,
-    "pushedAt": "2027-01-02T09:07:22.357Z"
+    "pushedAt": "2027-01-02T11:00:24.208Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
@@ -8998,5 +8980,23 @@
     "url": "https://www.nytimes.com/2027/01/02/movies/denis-villeneuves-dune-james-bond.html",
     "image": null,
     "pushedAt": "2027-01-02T10:59:05.641Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+    "title": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
+    "titleZh": "隨著人工智慧輔助的駭客攻擊成倍增加，現金捲土重來",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+    "image": "https://static01.nyt.com/images/2027/01/02/world/02canadaletter-cash-02/02canadaletter-cash-02-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T11:01:42.588Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/02/world/middleeast/gulf-states-are-under-fire-again-despite-efforts-to-win-over-trump.html",
+    "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+    "titleZh": "儘管努力阻止川普，海灣國家再次受到攻擊",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/02/world/middleeast/gulf-states-are-under-fire-again-despite-efforts-to-win-over-trump.html",
+    "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-gulf-reaction-zchb/02iran-blog-gulf-reaction-zchb-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T11:01:50.474Z"
   }
 ]
