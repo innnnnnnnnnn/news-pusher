@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038",
-    "title": "FirstFT: A look at Cuban drones Trump claims threatened the US",
-    "titleZh": "FirstFT：川普對古巴的打擊是如何展開的",
-    "source": "金融時報 Financial Times",
-    "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
-    "image": null,
-    "pushedAt": "2027-01-02T13:42:57.881Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
     "title": "California Storms Bring Heavy Rain, Snow and Winds This Week",
     "titleZh": "加州面臨一周無情的風暴",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2027/01/02/world/middleeast/attacked-again-iran-is-likely-to-escalate-not-back-down-experts-say.html",
     "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-iran-assess-bkpt/02iran-blog-iran-assess-bkpt-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-02T14:37:38.998Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html",
+    "title": "Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say",
+    "titleZh": "專家稱，伊朗再次遭受攻擊可能會升級而不是退縮",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html",
+    "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-iran-assess-bkpt/02iran-blog-iran-assess-bkpt-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T14:42:36.741Z"
   }
 ]
