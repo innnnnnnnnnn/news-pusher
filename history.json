@@ -1,23 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-    "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
-    "titleZh": "隨著古巴擔憂消退，亞洲股市將上漲：市場結束",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-    "image": null,
-    "pushedAt": "2026-12-30T07:29:39.051Z"
-  },
-  {
-    "id": "https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html",
-    "title": "How DNA From 1970 Helped Crack a Long-Cold Murder Case",
-    "titleZh": "證據樣本和基因譜系如何破獲 1970 年的一起謀殺案",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html",
-    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00xp-littleton-coldcase/00xp-littleton-coldcase-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T09:40:29.277Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html",
     "title": "How Cold-Case Detectives Turn DNA Into Solved Crimes",
     "titleZh": "懸案偵探如何將 DNA 偵破犯罪案件",
@@ -6423,7 +6405,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-02T13:21:05.954Z"
+    "pushedAt": "2027-01-02T15:25:57.637Z"
   },
   {
     "id": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72",
@@ -7179,7 +7161,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
     "image": null,
-    "pushedAt": "2027-01-02T13:21:30.068Z"
+    "pushedAt": "2027-01-02T15:26:22.183Z"
   },
   {
     "id": "https://flipso.com/p/o7xtexd59",
@@ -7611,7 +7593,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/schumer-says-he-told-rubio-the-war-needs-to-end-immediately",
     "image": null,
-    "pushedAt": "2027-01-02T13:21:54.035Z"
+    "pushedAt": "2027-01-02T15:26:46.839Z"
   },
   {
     "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/intelligence-cited-by-trump-involved-lethal-plotting-against-us-officials",
@@ -7620,7 +7602,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/intelligence-cited-by-trump-involved-lethal-plotting-against-us-officials",
     "image": null,
-    "pushedAt": "2027-01-02T13:22:47.497Z"
+    "pushedAt": "2027-01-02T15:27:12.024Z"
   },
   {
     "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/airstrikes-on-tehran-targeted-irans-senior-leadership",
@@ -8998,5 +8980,23 @@
     "url": "https://www.bloomberg.com/news/videos/2027-01-02/rubio-now-is-the-time-to-finish-the-job-in-iran-video",
     "image": null,
     "pushedAt": "2027-01-02T15:25:29.724Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/02/world/middleeast/world-leaders-condemn-strikes-on-iran.html",
+    "title": "World Leaders Condemn Strikes on Iran, Fearing Wider Conflict",
+    "titleZh": "世界領導人譴責對伊朗的攻擊，擔心引發更廣泛的衝突",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/02/world/middleeast/world-leaders-condemn-strikes-on-iran.html",
+    "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-global-reax-cqlf/02iran-blog-global-reax-cqlf-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T15:27:39.917Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+    "title": "What to Know About the New U.S.-Israeli Attacks on Iran",
+    "titleZh": "關於美國和以色列對伊朗的新攻擊需要了解什麼",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+    "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02int-iran-wtk-01-cvbq/02int-iran-wtk-01-cvbq-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T15:27:45.403Z"
   }
 ]
