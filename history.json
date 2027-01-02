@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://flipso.com/p/w160os4it",
-    "title": "A Proper Street Corner Local",
-    "titleZh": "一個合適的街角當地人",
-    "source": "路透社 Reuters",
-    "url": "https://flipso.com/p/w160os4it?ref=rss",
-    "image": "https://cdn.flipso.com/p/w160os4it_square.jpg",
-    "pushedAt": "2026-12-30T20:51:19.249Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
     "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
     "titleZh": "川普涉台言論暗示重大政策變化",
@@ -6585,7 +6576,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-02T11:31:55.502Z"
+    "pushedAt": "2027-01-02T13:19:53.711Z"
   },
   {
     "id": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c",
@@ -6603,7 +6594,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-02T11:33:08.064Z"
+    "pushedAt": "2027-01-02T13:21:05.954Z"
   },
   {
     "id": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72",
@@ -7080,7 +7071,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html",
     "image": null,
-    "pushedAt": "2027-01-02T11:32:43.505Z"
+    "pushedAt": "2027-01-02T13:20:41.883Z"
   },
   {
     "id": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
@@ -7359,7 +7350,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
     "image": null,
-    "pushedAt": "2027-01-02T11:33:32.327Z"
+    "pushedAt": "2027-01-02T13:21:30.068Z"
   },
   {
     "id": "https://flipso.com/p/o7xtexd59",
@@ -7791,7 +7782,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/schumer-says-he-told-rubio-the-war-needs-to-end-immediately",
     "image": null,
-    "pushedAt": "2027-01-02T11:33:56.419Z"
+    "pushedAt": "2027-01-02T13:21:54.035Z"
   },
   {
     "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/intelligence-cited-by-trump-involved-lethal-plotting-against-us-officials",
@@ -8169,7 +8160,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html",
     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01calif-storms-live-dams-ghbv/01calif-storms-live-dams-ghbv-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-02T11:32:19.382Z"
+    "pushedAt": "2027-01-02T13:20:17.719Z"
   },
   {
     "id": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e",
@@ -8998,5 +8989,14 @@
     "url": "https://www.bloomberg.com/news/videos/2027-01-02/escalation-in-iran-puts-20-of-global-oil-supply-at-risk-video",
     "image": null,
     "pushedAt": "2027-01-02T13:19:26.202Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/attacked-again-iran-is-likely-to-escalate-not-back-down-experts-say",
+    "title": "Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say",
+    "titleZh": "專家稱，伊朗再次遭受攻擊可能會升級而不是退縮",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/attacked-again-iran-is-likely-to-escalate-not-back-down-experts-say",
+    "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-iran-assess-bkpt/02iran-blog-iran-assess-bkpt-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T13:22:20.046Z"
   }
 ]
