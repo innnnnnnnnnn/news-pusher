@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-28/trump-calls-cuba-a-strike-success-video",
-    "title": "Trump Calls Cuba Strike A Success, Warns Against Retaliation",
-    "titleZh": "川普稱古巴攻擊成功，警告不要報復",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-calls-cuba-a-strike-success-video",
-    "image": null,
-    "pushedAt": "2026-12-28T21:20:53.559Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html",
     "title": "Trump’s Attack on Cuba Is Illegal and Undisciplined",
     "titleZh": "川普最新的非法和無紀律的軍事攻擊",
@@ -8439,7 +8430,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
     "image": null,
-    "pushedAt": "2027-01-02T07:58:28.809Z"
+    "pushedAt": "2027-01-02T09:58:52.136Z"
   },
   {
     "id": "https://flipso.com/p/qux8tcr89",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-public-power--01-blfm/20biz-public-power--01-blfm-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-02T09:58:24.455Z"
+  },
+  {
+    "id": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40",
+    "title": "Attacks severely disrupt Gulf air travel",
+    "titleZh": "襲擊嚴重擾亂海灣航空旅行",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+    "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F166fd27e-50e4-4d4a-b98d-c34c010e342d.jpg?source=next-home-page&amp;dpr=2&amp;width=580&amp;fit=scale-down",
+    "pushedAt": "2027-01-02T09:59:20.267Z"
   }
 ]
