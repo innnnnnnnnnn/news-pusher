@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
-    "title": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
-    "titleZh": "保羅·麥吉尼斯去世。他讓 U2 成為搖滾巨星。",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
-    "image": null,
-    "pushedAt": "2026-12-29T23:11:54.385Z"
-  },
-  {
     "id": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
     "title": "AI is making recruiters return to old talent-hunting ways",
     "titleZh": "人工智慧正在讓招募人員回歸舊的人才搜尋方式",
@@ -1995,7 +1986,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
     "image": null,
-    "pushedAt": "2027-01-02T10:25:54.792Z"
+    "pushedAt": "2027-01-02T12:14:50.204Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
@@ -3129,7 +3120,7 @@
     "source": "經濟學人 The Economist",
     "url": "https://www.economist.com/asia/2026/12/30/modis-party-may-struggle-to-hold-indias-most-populous-state",
     "image": null,
-    "pushedAt": "2027-01-02T10:27:07.294Z"
+    "pushedAt": "2027-01-02T12:16:03.026Z"
   },
   {
     "id": "https://www.bloomberg.com/news/newsletters/2026-12-30/all-the-reasons-the-dollar-kept-its-crown-in-2026",
@@ -4281,7 +4272,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
     "image": null,
-    "pushedAt": "2027-01-02T10:26:18.770Z"
+    "pushedAt": "2027-01-02T12:15:14.422Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-30/ex-wilmerhale-lawyer-probed-over-chinese-espionage-allegation",
@@ -6954,7 +6945,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00int-Israel-protests-01-bwfc/00int-Israel-protests-01-bwfc-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-02T10:25:30.446Z"
+    "pushedAt": "2027-01-02T12:14:25.587Z"
   },
   {
     "id": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
@@ -6963,7 +6954,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31BIZ-SOMALI-REMITTANCE-02-qkgb/31BIZ-SOMALI-REMITTANCE-02-qkgb-mediumSquareAt3X.jpg",
-    "pushedAt": "2027-01-02T10:27:31.278Z"
+    "pushedAt": "2027-01-02T12:16:27.503Z"
   },
   {
     "id": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
@@ -7980,7 +7971,7 @@
     "source": "紐約時報 New York Times",
     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
     "image": null,
-    "pushedAt": "2027-01-02T10:26:42.800Z"
+    "pushedAt": "2027-01-02T12:15:38.660Z"
   },
   {
     "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/53e139d4-2a0f-4c46-b105-cc9059520556?syn-25a6b1a6=1",
     "image": null,
     "pushedAt": "2027-01-02T12:10:42.373Z"
+  },
+  {
+    "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
+    "title": "What to know about some of Iran’s nuclear sites.",
+    "titleZh": "關於伊朗的一些核設施需要了解什麼。",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
+    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00iran-blog-nuclear-wtk-tkbz/00iran-blog-nuclear-wtk-tkbz-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T12:16:53.268Z"
   }
 ]
