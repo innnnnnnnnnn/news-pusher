@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
-    "title": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
-    "titleZh": "川普稱美國對古巴的打擊目標是「大量累積」武器",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
-    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-trump-interview-1-fvcw/28int-cuba-live-trump-interview-1-fvcw-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T03:40:16.852Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html",
     "title": "$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates",
     "titleZh": "25 美元最低工資成為 2028 年潛在民主黨候選人的目標",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
     "image": null,
     "pushedAt": "2027-01-02T01:54:18.011Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
+    "title": "How One Trader Tried to Ride Out the Nvidia Storm",
+    "titleZh": "一位交易員如何試圖安然渡過 Nvidia 風暴",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-nvda-retail-vlwp/00biz-nvda-retail-vlwp-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T01:54:47.661Z"
   }
 ]
