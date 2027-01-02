@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
-    "title": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
-    "titleZh": "古巴報告稱目標工業場地和貨櫃碼頭遭到襲擊",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
-    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-havana-scene-01-fjlp/28int-cuba-live-havana-scene-01-fjlp-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-30T20:16:35.822Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-28/trump-calls-cuba-a-strike-success-video",
     "title": "Trump Calls Cuba Strike A Success, Warns Against Retaliation",
     "titleZh": "川普稱古巴攻擊成功，警告不要報復",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
     "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-promo-0210-zmgq/01iran-blog-promo-0210-zmgq-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-02T09:57:55.622Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+    "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+    "titleZh": "美國城市在停電和服務品質不佳的情況下求助於公共電力",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-public-power--01-blfm/20biz-public-power--01-blfm-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T09:58:24.455Z"
   }
 ]
