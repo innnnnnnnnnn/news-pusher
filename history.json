@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
-    "title": "California Storms Bring Heavy Rain, Snow and Winds This Week",
-    "titleZh": "加州面臨一周無情的風暴",
-    "source": "紐約時報 New York Times",
-    "url": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
-    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28wea-castorm-vcwq/28wea-castorm-vcwq-mediumSquareAt3X.jpg",
-    "pushedAt": "2026-12-29T10:14:09.034Z"
-  },
-  {
     "id": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
     "title": "Trump Says “We’re Not Finished” After US Strikes",
     "titleZh": "川普在美國襲擊後表示“我們還沒完成”",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-likely-to-escalate-experts-say.html",
     "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-iran-assess-bkpt/02iran-blog-iran-assess-bkpt-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-02T14:42:36.741Z"
+  },
+  {
+    "id": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038",
+    "title": "FirstFT: A look at Cuban drones Trump claims threatened the US",
+    "titleZh": "FirstFT：看看川普聲稱威脅美國的古巴無人機",
+    "source": "金融時報 Financial Times",
+    "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
+    "image": null,
+    "pushedAt": "2027-01-02T14:43:05.341Z"
   }
 ]
