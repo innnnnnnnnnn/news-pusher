@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/videos/2026-12-28/us-launches-precision-strike-on-cuban-shipyard-video",
-    "title": "US Launches ‘Precision Strike’ on Cuban Shipyard",
-    "titleZh": "美國對古巴造船廠發動“精確打擊”",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-28/us-launches-precision-strike-on-cuban-shipyard-video",
-    "image": null,
-    "pushedAt": "2026-12-28T16:16:46.772Z"
-  },
-  {
     "id": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5",
     "title": "Trump’s Cuban fireworks are a gamble",
     "titleZh": "川普的古巴煙火是一場賭博",
@@ -8998,5 +8989,14 @@
     "url": "https://www.ft.com/content/a7ef0bf7-6fb5-44ee-b684-c6773d6b0930",
     "image": null,
     "pushedAt": "2027-01-02T05:21:42.601Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
+    "title": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
+    "titleZh": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
+    "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28db-anthropic-ipo-ptwk/28db-anthropic-ipo-ptwk-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T05:22:13.502Z"
   }
 ]
