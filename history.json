@@ -1,14 +1,5 @@
 [
   {
-    "id": "https://www.bloomberg.com/news/articles/2026-12-28/clo-market-s-next-version-fueled-by-wall-street-backed-startup",
-    "title": "CLO Market’s ‘Next Version’ Fueled by Wall Street-Backed Startup",
-    "titleZh": "華爾街支持的新創公司推動 CLO 市場的“下一個版本”",
-    "source": "彭博社 Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/clo-market-s-next-version-fueled-by-wall-street-backed-startup",
-    "image": null,
-    "pushedAt": "2026-12-28T15:22:56.595Z"
-  },
-  {
     "id": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
     "title": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
     "titleZh": "川普為何難以在古巴尋找順從的新領導人",
@@ -5523,7 +5514,7 @@
     "source": "金融時報 Financial Times",
     "url": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
     "image": null,
-    "pushedAt": "2027-01-02T02:35:32.337Z"
+    "pushedAt": "2027-01-02T04:23:36.360Z"
   },
   {
     "id": "https://www.bloomberg.com/news/articles/2026-12-31/farage-s-millions-and-burnham-s-ascent-the-uk-year-in-numbers",
@@ -7512,7 +7503,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs",
     "image": null,
-    "pushedAt": "2027-01-02T02:36:21.548Z"
+    "pushedAt": "2027-01-02T04:24:25.086Z"
   },
   {
     "id": "https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html",
@@ -8097,7 +8088,7 @@
     "source": "彭博社 Bloomberg",
     "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
     "image": null,
-    "pushedAt": "2027-01-02T02:36:45.702Z"
+    "pushedAt": "2027-01-02T04:24:49.303Z"
   },
   {
     "id": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
@@ -8682,7 +8673,7 @@
     "source": "路透社 Reuters",
     "url": "https://flipso.com/p/upqz0sgr5?ref=rss",
     "image": "https://cdn.flipso.com/p/upqz0sgr5_square.jpg",
-    "pushedAt": "2027-01-02T02:35:56.680Z"
+    "pushedAt": "2027-01-02T04:24:00.378Z"
   },
   {
     "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
@@ -8998,5 +8989,14 @@
     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-live-congress-reax-fwgb/01iran-blog-live-congress-reax-fwgb-mediumSquareAt3X.jpg",
     "pushedAt": "2027-01-02T04:23:09.067Z"
+  },
+  {
+    "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+    "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+    "titleZh": "川普受訪時表示，他希望戰勝伊朗，而不是達成協議",
+    "source": "紐約時報 New York Times",
+    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+    "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-trump-interview/01iran-blog-trump-interview-mediumSquareAt3X.jpg",
+    "pushedAt": "2027-01-02T04:25:13.415Z"
   }
 ]
